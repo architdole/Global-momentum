@@ -1,0 +1,363 @@
+{
+ "run_at": "2026-11-29T01:27:00Z",
+ "market_brief": "Markets are still closed, so prices reflect Friday's half-day close: S&P 500 +1.6% (+5.6% on the week), Nasdaq 100 +2.6%, SOX +4.7%, while the US 10Y rose ~9bp to 4.94% and DXY held 104.0 as the Fed entered its blackout with a December 9 hike fully priced and Polymarket near 50/50 on January. Bitcoin sits near $59.3k (-1%) after record $5.78bn of November ETF outflows, while gold (~$3,640, +2.9%) and silver (+7.8%) squeezed higher. Today brings OPEC+ (Brent ~$95, WTI ~$83), where a January-only rollover is now floated alongside a Q1 extension, plus Spain's election and Swiss referendums. For India, Nifty (25,607, -1.1% Friday) and USD/INR near 93 head into Monday's Q2 GDP (estimates 7.3-7.8%), MSCI changes on Dec 1 and Friday's RBI decision, where a hike to 5.75% is widely expected.",
+ "ai_brief": "A quiet Saturday in AI was led by safety and governance: a UK Commons committee demanded an unredacted METR report on Anthropic by Dec 4, and DeepSeek reportedly commissioned an outside loss-of-control test of V4 Pro. Open-weights activity came from China, with Ant Group's 560B LingSante medical MoE and InternLM's 9B full-duplex model. Agent friction is a theme, from Google Workspace access backlash to Meta's Muse calls swamping UK restaurants, while OpenAI models reportedly head to Amazon Bedrock and Nvidia's RTX Spark desktops went on sale.",
+ "items": [
+  {
+   "feed": "markets",
+   "category": "Central bank",
+   "region": "US",
+   "importance": 3,
+   "tickers": [
+    "^TNX",
+    "TLT"
+   ],
+   "headline": "Fed enters pre-meeting blackout with a December 9 hike fully priced; 64% odds of 50bp by January",
+   "summary": "The Fed blackout runs Nov 28 to Dec 10, so no official guidance before the decision. Futures imply a 25bp December hike as certain and about 64% odds of at least 50bp of tightening by the Jan 27 meeting; Friday's short session pushed the 2Y to 4.69% and the 30Y to 5.33%.",
+   "source": "24/7 Wall St",
+   "url": "https://247wallst.com/investing/2026/11/28/the-fed-enters-its-blackout-period-this-weekend-with-a-december-rate-hike-100-priced-in/",
+   "date": "2026-11-28"
+  },
+  {
+   "feed": "markets",
+   "category": "Analyst calls",
+   "region": "US",
+   "importance": 1,
+   "tickers": [],
+   "headline": "Jefferies' Mohit Kumar argues the December FOMC should mark the peak in Fed hawkishness",
+   "summary": "Jefferies' chief Europe economist Mohit Kumar is cited as expecting the December meeting to be the high-water mark for hawkish Fed messaging, a contrarian view given roughly 71bp of hikes priced by mid-2027.",
+   "source": "24/7 Wall St",
+   "url": "https://247wallst.com/investing/2026/11/28/the-fed-enters-its-blackout-period-this-weekend-with-a-december-rate-hike-100-priced-in/",
+   "date": "2026-11-28"
+  },
+  {
+   "feed": "markets",
+   "category": "Hidden / social",
+   "region": "US",
+   "importance": 2,
+   "tickers": [],
+   "headline": "Prediction markets: Polymarket prices a January Fed hike near 53 cents; Kalshi December contract in the low 90s",
+   "summary": "Per a weekend newsletter recap, traders on Polymarket now treat a second consecutive hike in January as roughly a coin flip, while Kalshi's December quarter-point contract trades in the low 90s, slightly below futures-implied certainty.",
+   "source": "FinancialMarkets.com",
+   "url": "https://www.financialmarkets.com/article/financial-market-news-saturday-review-fbef",
+   "date": "2026-11-28"
+  },
+  {
+   "feed": "markets",
+   "category": "Market move",
+   "region": "Crypto",
+   "importance": 2,
+   "tickers": [
+    "BTC-USD",
+    "IBIT"
+   ],
+   "headline": "Bitcoin ETFs post a record $5.78bn of November outflows; eighth straight day of redemptions",
+   "summary": "US spot bitcoin ETFs lost $389m on Friday, taking November outflows to $5.78bn, above June's $4.51bn record, with BlackRock's IBIT the bulk of the week's selling. Ether ETFs have now seen nine straight outflow sessions totalling about $593m.",
+   "source": "crypto.news",
+   "url": "https://crypto.news/bitcoin-etf-outflows-november-5-78-billion/",
+   "date": "2026-11-28"
+  },
+  {
+   "feed": "markets",
+   "category": "Hidden / social",
+   "region": "Crypto",
+   "importance": 1,
+   "tickers": [
+    "BTC-USD",
+    "ETH-USD"
+   ],
+   "headline": "Bitcoin hovers near $59.5k below its 20-day average as on-chain data show whales buying",
+   "summary": "BTC traded between about $58,960 and $60,240 on Saturday, below its 20-day moving average near $64,500. CryptoQuant data cited by Investing.com show wallets holding 1k-10k BTC added a net ~121k BTC from Sep 30 to Nov 21.",
+   "source": "Investing.com",
+   "url": "https://www.investing.com/news/cryptocurrency-news/bitcoin-price-today-falls-below-60k-as-whales-buy-dip-etf-outflows-mount-5054180",
+   "date": "2026-11-28"
+  },
+  {
+   "feed": "markets",
+   "category": "Commodities",
+   "region": "OPEC+",
+   "importance": 3,
+   "tickers": [
+    "BZ=F",
+    "CL=F"
+   ],
+   "headline": "Update: OPEC+ meets today with a January-only rollover now an option alongside a Q1 2027 extension",
+   "summary": "Beyond the Reuters-sourced expectation of unchanged targets through Q1 2027, Bloomberg delegates said a one-month extension into January is also under discussion. Iraq disputes a sub-5 mb/d capacity assessment and Kazakhstan has also objected, with current production levels expiring Dec 31.",
+   "source": "Admirals",
+   "url": "https://admiralmarkets.com/analytics/traders-blog/opec-meeting-november-29-2026-preview",
+   "date": "2026-11-27"
+  },
+  {
+   "feed": "markets",
+   "category": "Policy / trade",
+   "region": "China",
+   "importance": 2,
+   "tickers": [
+    "LIT",
+    "REMX"
+   ],
+   "headline": "China extends its pause on a critical-mineral export ban to the US until January 27",
+   "summary": "Beijing pushed back the suspension of its critical-mineral export ban on the US to Jan 27, roughly aligning with the start of USTR hearings on new Section 301 tariffs on Jan 25.",
+   "source": "FinancialMarkets.com",
+   "url": "https://www.financialmarkets.com/article/financial-market-news-saturday-review-fbef",
+   "date": "2026-11-28"
+  },
+  {
+   "feed": "markets",
+   "category": "Macro data",
+   "region": "India",
+   "importance": 3,
+   "tickers": [
+    "^NSEI",
+    "^NSEBANK"
+   ],
+   "headline": "India Q2 GDP due Monday: estimates span 7.3% (Finance Ministry) to 7.8% (SBI) after Q1's 7.8%",
+   "summary": "Official July-September GDP and October IIP land Nov 30, ahead of the RBI decision on Dec 4 where most economists expect a 25bp hike to 5.75% after October CPI breached 6%. MSCI index changes also take effect Dec 1, a flows event for Indian large caps.",
+   "source": "Marketcalls",
+   "url": "https://www.marketcalls.in/futures-and-options/weekly-market-roundup-28-november-2026.html",
+   "date": "2026-11-28"
+  },
+  {
+   "feed": "markets",
+   "category": "Policy / trade",
+   "region": "Switzerland",
+   "importance": 1,
+   "tickers": [
+    "EWL",
+    "CHF=X"
+   ],
+   "headline": "Swiss vote today on a VAT rise to fund the 13th AHV pension and on a War Material Act revision",
+   "summary": "Final polls showed the VAT increase trailing (SRG 46% yes vs 51% no) while the arms-export law revision was too close to call; the outcome matters for Swiss consumption taxes from 2028 and defence-industry exports.",
+   "source": "blue News",
+   "url": "https://www.bluewin.ch/en/news/switzerland/a-nail-biter-over-ahv-funding-and-things-are-getting-tight-with-the-war-material-act-li.3677594",
+   "date": "2026-11-18"
+  },
+  {
+   "feed": "markets",
+   "category": "Company action",
+   "region": "US",
+   "importance": 2,
+   "tickers": [
+    "TSLA"
+   ],
+   "headline": "Norway's wealth fund reportedly to vote against Musk's 2025 Tesla pay package at the Dec 3 meeting",
+   "summary": "Per a weekend market newsletter, Norges Bank Investment Management plans to oppose the package, adding to governance scrutiny after Tesla rose about 5% on Friday on reports of combination talks with SpaceX.",
+   "source": "KBL Destinations (Substack)",
+   "url": "https://kbldestinations.substack.com/p/weekend-market-update-11-28-26",
+   "date": "2026-11-28"
+  },
+  {
+   "feed": "markets",
+   "category": "Hidden / social",
+   "region": "US",
+   "importance": 1,
+   "tickers": [
+    "^GSPC",
+    "RSP"
+   ],
+   "headline": "Breadth check: nearly two-thirds of S&P 500 stocks still 20%+ below highs despite best week since April 2025",
+   "summary": "A Zacks-sourced figure circulating in weekend newsletters notes that most index members remain deep below records even after the S&P's 5.6% weekly bounce; S&P Global composite PMI at 54.6 and GDPNow at 3.2% for Q4 were cited as supports.",
+   "source": "KBL Destinations (Substack)",
+   "url": "https://kbldestinations.substack.com/p/weekend-market-update-11-28-26",
+   "date": "2026-11-28"
+  },
+  {
+   "feed": "markets",
+   "category": "Market move",
+   "region": "US",
+   "importance": 1,
+   "tickers": [
+    "SPY",
+    "XLK",
+    "XLU"
+   ],
+   "headline": "Implied dispersion sits near the 85th percentile even as all 11 sectors rose Friday",
+   "summary": "Options-implied dispersion of about 41 signals traders expect single-stock outcomes to diverge sharply, despite a broad rally led by tech (+2.8%) and with utilities lagging (+0.3%).",
+   "source": "Current Logic (Substack)",
+   "url": "https://currentlogic.substack.com/p/dispersion-brief-nov-27-2026",
+   "date": "2026-11-27"
+  },
+  {
+   "feed": "markets",
+   "category": "Week ahead",
+   "region": "Global",
+   "importance": 3,
+   "tickers": [],
+   "headline": "Week ahead: OPEC+, Spain and Swiss votes today; India GDP Mon; ISM Tue; Huang on Capitol Hill; RBI and US payrolls Fri",
+   "summary": "Sunday: OPEC+ (13:00 GMT), Spain's general election, Swiss referendums. Mon: India Q2 GDP/IIP. Tue: US ISM manufacturing (consensus ~54.8) and MSCI changes; Huang House interview. Thu: Huang Senate hearing, Tesla meeting. Fri: RBI decision and US November payrolls (consensus ~90k vs 165k). FOMC Dec 8-9.",
+   "source": "Current Logic (Substack)",
+   "url": "https://currentlogic.substack.com/p/dispersion-brief-nov-27-2026",
+   "date": "2026-11-27"
+  },
+  {
+   "feed": "ai",
+   "category": "Policy & safety",
+   "region": "Anthropic",
+   "importance": 2,
+   "tickers": [
+    "ANTH"
+   ],
+   "headline": "UK Parliament committee demands an unredacted METR safety report on Anthropic by December 4",
+   "summary": "Per The Decoder, a Commons committee chaired by Liam Byrne asked for the full METR evaluation after Anthropic redacted most of the evidence in the version it shared.",
+   "source": "The Decoder",
+   "url": "https://the-decoder.com/uk-parliament-demands-unredacted-metr-safety-report-after-anthropic-redacts-most-of-the-evidence/",
+   "date": "2026-11-28"
+  },
+  {
+   "feed": "ai",
+   "category": "Policy & safety",
+   "region": "DeepSeek",
+   "importance": 2,
+   "tickers": [],
+   "headline": "DeepSeek commissions an outside test of whether V4 Pro could escape human control",
+   "summary": "DeepSeek reportedly paid Concordia AI to run an independent loss-of-control evaluation on V4 Pro, a rare third-party safety exercise for a Chinese lab.",
+   "source": "The Next Web",
+   "url": "https://thenextweb.com/news/deepseek-pays-for-outside-test-of-whether-v4-pro-could-escape-human-control",
+   "date": "2026-11-28"
+  },
+  {
+   "feed": "ai",
+   "category": "Open source",
+   "region": "Ant Group",
+   "importance": 2,
+   "tickers": [],
+   "headline": "Ant Group open-sources LingSante-3.1-flash, a 560B-parameter medical MoE under MIT licence",
+   "summary": "The model activates about 25B parameters, supports a 1M-token context and is reported to top open models on the InclusionMed benchmark.",
+   "source": "MarkTechPost",
+   "url": "https://www.marktechpost.com/2026/11/28/ant-group-lingsante-3-1-flash-open-source-medical-ai/",
+   "date": "2026-11-28"
+  },
+  {
+   "feed": "ai",
+   "category": "Open source",
+   "region": "InternLM",
+   "importance": 1,
+   "tickers": [],
+   "headline": "InternLM releases Sage-Interaction, a 9B full-duplex multimodal model built on MiniCPM-o 4.5",
+   "summary": "The open model is designed to listen and speak at the same time for real-time voice and video interaction.",
+   "source": "Pandaily",
+   "url": "https://pandaily.com/internlm-sage-interaction-minicpm-o-45-full-duplex",
+   "date": "2026-11-28"
+  },
+  {
+   "feed": "ai",
+   "category": "Industry",
+   "region": "OpenAI / AWS",
+   "importance": 2,
+   "tickers": [
+    "AMZN"
+   ],
+   "headline": "OpenAI models and Codex reportedly headed to Amazon Bedrock in limited preview",
+   "summary": "A regional trade outlet reports that OpenAI models, Codex and a \"Bedrock Managed Agents, powered by OpenAI\" offering are entering limited preview on AWS; neither company's announcement was independently verified here.",
+   "source": "BrandComm Asia",
+   "url": "https://brandcommasia.com/aws-and-openai/",
+   "date": "2026-11-27"
+  },
+  {
+   "feed": "ai",
+   "category": "Industry",
+   "region": "Google",
+   "importance": 2,
+   "tickers": [
+    "GOOGL"
+   ],
+   "headline": "Update: Google's changes to agent access for Gmail and Workspace apps draw business-customer backlash",
+   "summary": "Following Google's plan to force AI agents through secure interfaces from Feb 2027, The Information reports pushback from enterprise customers whose third-party agents depend on current access.",
+   "source": "The Information",
+   "url": "https://www.theinformation.com/articles/google-triggers-backlash-changes-agent-access-gmail-apps",
+   "date": "2026-11-28"
+  },
+  {
+   "feed": "ai",
+   "category": "Industry",
+   "region": "Meta",
+   "importance": 1,
+   "tickers": [
+    "META"
+   ],
+   "headline": "Meta's Muse AI booking calls are swamping UK restaurants, Guardian reports",
+   "summary": "Restaurants say automated reservation calls from Meta's Muse assistant are disrupting bookings, an early real-world friction point for consumer agents.",
+   "source": "The Guardian",
+   "url": "https://www.theguardian.com/business/2026/nov/28/ai-bots-wreak-havoc-uk-restaurant-bookings-meta-muse",
+   "date": "2026-11-28"
+  },
+  {
+   "feed": "ai",
+   "category": "Industry",
+   "region": "Nvidia",
+   "importance": 2,
+   "tickers": [
+    "NVDA",
+    "DELL"
+   ],
+   "headline": "Nvidia RTX Spark compact desktops go on sale from ASUS, Dell and MSI",
+   "summary": "The machines pair a 20-core Grace CPU with a Blackwell RTX GPU and up to 128GB shared memory, pitched at running models up to about 120B parameters locally; more OEMs follow later.",
+   "source": "NVIDIA Japan blog",
+   "url": "https://blogs.nvidia.co.jp/blog/rtx-spark-desktop-local-ai-available-now/",
+   "date": "2026-11-27"
+  },
+  {
+   "feed": "ai",
+   "category": "Robotics",
+   "region": "XPeng",
+   "importance": 1,
+   "tickers": [
+    "XPEV",
+    "9868.HK"
+   ],
+   "headline": "XPeng AI Day pitches a shared physical-AI stack across its IRON humanoid and YOYO-01 robotaxi",
+   "summary": "He Xiaopeng argued robot \"brain and body\" must be developed together, positioning one model stack across cars, robotaxis and humanoids.",
+   "source": "Pandaily",
+   "url": "https://pandaily.com/xpeng-ai-day-2026-he-xiaopeng-brain-and-body-must-evolve-together",
+   "date": "2026-11-28"
+  },
+  {
+   "feed": "ai",
+   "category": "Industry",
+   "region": "Sakana AI",
+   "importance": 1,
+   "tickers": [],
+   "headline": "Sakana AI's CEO says its homegrown models are about more than Japan's national security",
+   "summary": "In an interview, Sakana's chief framed sovereign Japanese models as a commercial and research bet, days after the firm released its 30B Namazu Small reasoning model.",
+   "source": "TechCrunch",
+   "url": "https://techcrunch.com/2026/11/28/sakana-ais-ceo-says-its-homegrown-models-are-about-more-than-japans-national-security/",
+   "date": "2026-11-28"
+  },
+  {
+   "feed": "ai",
+   "category": "Model launch",
+   "region": "OpenAI",
+   "importance": 1,
+   "tickers": [],
+   "headline": "ChatGPT for Android appears to be gaining calling, texting and screen-reading abilities",
+   "summary": "An app teardown reportedly shows unreleased code letting ChatGPT place calls, send texts and read on-screen content; OpenAI has not announced the features.",
+   "source": "Digital Trends",
+   "url": "https://www.digitaltrends.com/computing/chatgpt-on-android-is-apparently-learning-to-call-text-and-read-your-screen/",
+   "date": "2026-11-28"
+  },
+  {
+   "feed": "ai",
+   "category": "Industry",
+   "region": "US data centres",
+   "importance": 1,
+   "tickers": [],
+   "headline": "AI data-centre builds in Texas run short of construction workers",
+   "summary": "CNBC reports labour shortages around sites such as Abilene are becoming a bottleneck for AI capacity buildouts, alongside power and equipment constraints.",
+   "source": "CNBC",
+   "url": "https://www.cnbc.com/2026/11/28/ai-data-center-construction-worker-shortage-texas.html",
+   "date": "2026-11-28"
+  },
+  {
+   "feed": "ai",
+   "category": "Industry",
+   "region": "Research",
+   "importance": 1,
+   "tickers": [],
+   "headline": "Terence Tao sees AI ushering in \"Big Math\" but criticises big-tech proof dumps",
+   "summary": "The mathematician welcomed AI-scaled collaboration but reportedly called unverified mass-produced proofs from major labs \"toxic waste\", amid Google's recent burst of agent-written math papers.",
+   "source": "The Decoder",
+   "url": "https://the-decoder.com/terence-tao-sees-ai-ushering-in-big-math-but-calls-major-tech-firms-proofs-toxic-waste/",
+   "date": "2026-11-28"
+  }
+ ]
+}
