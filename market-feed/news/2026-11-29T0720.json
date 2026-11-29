@@ -1,0 +1,364 @@
+{
+ "run_at": "2026-11-29T07:20:00Z",
+ "market_brief": "Markets remain closed, so prices still reflect Friday's half-day close: S&P 500 +1.6% (+5.6% on the week), Nasdaq 100 +2.6%, SOX +4.7%, VIX down to 23.8, US 10Y 4.94% (+9bp) and DXY 104.0, with gold ~$3,640 and silver +7.8%. Under the rally, credit barely moved (HY ~3.76%) and memory names stay battered (Micron -27% in November), while a record $599bn of AI-related debt issuance and the BoE's ~$4trn hyperscaler exposure estimate keep AI-leverage risk in focus. Today's OPEC+ virtual meeting (Brent ~$95, WTI ~$83) may only roll limits into January, and Spain's election and Swiss votes report tonight. For India, Nifty (25,607) snapped a four-week run despite record ₹1.30 lakh crore FII buying in November, with USD/INR near 93 ahead of Monday's Q2 GDP and Friday's RBI decision. Note: price data was generated at 20:00 UTC Saturday (~11h before this run).",
+ "ai_brief": "Anthropic's denial that Claude is trained to sabotage ML work, alongside its admission of hidden Fable 5 launch limits, dominated weekend AI discussion. Compute remains the business story: Musk says Google wants more SpaceX capacity, while Moonshot reportedly cancelled an Nvidia order as US curbs slow Chinese releases. DeepSeek and Tencent shipped open weights, and security worries grew with malicious GGUF files on Hugging Face and a suspected AI-driven College Board breach.",
+ "items": [
+  {
+   "feed": "markets",
+   "category": "Market move",
+   "region": "India",
+   "importance": 3,
+   "tickers": [
+    "^NSEI",
+    "^BSESN",
+    "^NSEBANK"
+   ],
+   "headline": "Sensex and Nifty snap a four-week winning run; Nifty Bank down 2.5% on the week",
+   "summary": "Both benchmarks fell about 0.7% in the holiday-shortened week, with Nifty at 25,607 and Nifty Bank at 63,041. Brent swung from below $90 back above $97 intraweek, adding to caution ahead of GDP, auto sales and the RBI.",
+   "source": "Business Today",
+   "url": "https://www.businesstoday.in/markets/stocks/story/markets-next-week-sensex-nifty-snap-four-week-winning-run-crude-oil-rbi-policy-gdp-data-in-focus-570115-2026-11-29",
+   "date": "2026-11-29"
+  },
+  {
+   "feed": "markets",
+   "category": "Hidden / social",
+   "region": "India",
+   "importance": 3,
+   "tickers": [
+    "^NSEI",
+    "INR=X"
+   ],
+   "headline": "Flows: FIIs pour a record ₹1.30 lakh crore into Indian equities in November as DIIs turn sellers",
+   "summary": "Foreign investors bought about ₹17,630 crore in the final week, taking November to a record ₹1,29,579 crore, while domestic institutions were net sellers of roughly ₹55,000 crore. The rupee still ended Friday near 92.98 per dollar.",
+   "source": "Navia Markets",
+   "url": "https://navia.co.in/blog/navia-weekly-roundup-nov-23-27-2026",
+   "date": "2026-11-28"
+  },
+  {
+   "feed": "markets",
+   "category": "Commodities",
+   "region": "OPEC+",
+   "importance": 3,
+   "tickers": [
+    "BZ=F",
+    "CL=F"
+   ],
+   "headline": "Update: OPEC+ ministers meet virtually today with 2027 baselines still unset",
+   "summary": "The capacity-assessment mechanism meant to set 2027 baselines is not finished and results are unpublished, so delegates have floated a one-month January rollover of current limits (per two unnamed delegates). New since the last run: the meeting format is confirmed virtual and Novak has said the review should conclude by end-2026.",
+   "source": "Wisevoter",
+   "url": "https://wisevoter.com/world/2026/11/29/opec-ministers-meet-2027-oil-production-plans",
+   "date": "2026-11-29"
+  },
+  {
+   "feed": "markets",
+   "category": "Earnings / analyst",
+   "region": "US",
+   "importance": 2,
+   "tickers": [
+    "MU",
+    "MRVL",
+    "^SOX"
+   ],
+   "headline": "Micron ends November down 27% despite Friday's 7.6% bounce; Marvell reports Monday",
+   "summary": "Micron closed at $646.95, about 47% below its June record, after a month-long memory-chip selloff. Marvell's results after Monday's close are the next read on AI semis; Micron reports Dec 17 with revenue guided near $61.5bn.",
+   "source": "FinanceFeeds",
+   "url": "https://financefeeds.com/micron-mu-stock-646-sunday-week-ahead-down-27-percent-in-november-marvell-1-december-bull-775-bear-601/",
+   "date": "2026-11-29"
+  },
+  {
+   "feed": "markets",
+   "category": "Market move",
+   "region": "US",
+   "importance": 2,
+   "tickers": [
+    "GOOG",
+    "GOOGL"
+   ],
+   "headline": "Alphabet heads into November's last session about 4.5% above its 52-week low",
+   "summary": "GOOG closed Friday at $272.44, down about 2% for the month after touching $260.69 on Nov 25. The average analyst target cited is near $405; the $0.22 dividend has a Dec 7 record date.",
+   "source": "FinanceFeeds",
+   "url": "https://financefeeds.com/alphabet-goog-stock-272-sunday-week-ahead-november-ends-near-52-week-low-bull-290-bear-260/",
+   "date": "2026-11-29"
+  },
+  {
+   "feed": "markets",
+   "category": "Hidden / social",
+   "region": "US",
+   "importance": 2,
+   "tickers": [
+    "HYG",
+    "^GSPC",
+    "^VIX"
+   ],
+   "headline": "Substack note: equities rallied 5.6% on the week but high-yield spreads barely moved",
+   "summary": "SPY finished just below its 200-day average and VIX fell 34% to 23.8, yet the HY spread only eased to about 3.76% from 3.77%. The author argues credit, not the CEO-reinstatement headlines, is the signal to watch; Fed odds for Dec 9 sit near 97%.",
+   "source": "No Excuses! (Substack)",
+   "url": "https://noexcuses.substack.com/p/the-ceo-came-back-credit-didnt",
+   "date": "2026-11-29"
+  },
+  {
+   "feed": "markets",
+   "category": "Capital markets",
+   "region": "Global",
+   "importance": 2,
+   "tickers": [
+    "NVDA",
+    "MSFT",
+    "GOOGL",
+    "META"
+   ],
+   "headline": "Global AI-related debt issuance reaches a record $599bn through Nov 28",
+   "summary": "Bond and loan issuance tied to AI infrastructure reached a record of about $599bn for the year through Nov 28, adding to debate over leverage behind AI capex as chip stocks lagged in November.",
+   "source": "Crypto Briefing",
+   "url": "https://cryptobriefing.com/global-ai-debt-issuance-record-599-billion/",
+   "date": "2026-11-28"
+  },
+  {
+   "feed": "markets",
+   "category": "Policy / trade",
+   "region": "UK",
+   "importance": 2,
+   "tickers": [
+    "^FTSE"
+   ],
+   "headline": "Bank of England puts financial-system exposure to hyperscaler AI build-out near $4trn",
+   "summary": "Coverage of the BoE's latest financial stability work puts exposure linked to AI hyperscalers at roughly $4 trillion, highlighting concentration risk if AI valuations correct.",
+   "source": "StockAnalysis",
+   "url": "https://stockanalysis.com/news/boe-financial-stability-report-ai-november-2026/",
+   "date": "2026-11-27"
+  },
+  {
+   "feed": "markets",
+   "category": "Company action",
+   "region": "US",
+   "importance": 2,
+   "tickers": [
+    "GOOGL",
+    "TSLA"
+   ],
+   "headline": "Musk says Google wants to rent more compute from SpaceX",
+   "summary": "Per Bloomberg, Musk posted that Google is interested in additional SpaceX compute capacity; separate reports put an existing arrangement at roughly 110,000 Nvidia GPUs for about $920m a month (unconfirmed by the companies).",
+   "source": "Bloomberg",
+   "url": "https://www.bloomberg.com/news/articles/2026-11-28/musk-says-google-interested-in-renting-more-compute-from-spacex",
+   "date": "2026-11-28"
+  },
+  {
+   "feed": "markets",
+   "category": "Analyst calls",
+   "region": "US",
+   "importance": 1,
+   "tickers": [
+    "CBRS"
+   ],
+   "headline": "Tiger Global lifted its Cerebras stake 48% to about $790m in Q3",
+   "summary": "Filings show Chase Coleman's fund added materially to the AI chipmaker during the quarter, making it one of its larger tech positions.",
+   "source": "24/7 Wall St",
+   "url": "https://247wallst.com/investing/2026/11/27/billionaire-chase-colemans-tiger-global-raised-its-cerebras-stake-48-to-790-million/",
+   "date": "2026-11-27"
+  },
+  {
+   "feed": "markets",
+   "category": "Hidden / social",
+   "region": "US",
+   "importance": 1,
+   "tickers": [],
+   "headline": "Aschenbrenner's Situational Awareness fund lost 65% in Q3 but is up 88.5% year to date, per letter",
+   "summary": "A weekend newsletter summarises the AI-focused fund's Q3 letter, showing extreme volatility in concentrated AI-thematic positioning. The same roundup notes the FCC's Nov 25 authorisation for SpaceX to deploy up to 1 million satellites as orbital data centres.",
+   "source": "Herve Cuviliez (Substack)",
+   "url": "https://hervecuviliez.substack.com/p/market-news-sunday-29-november-2026",
+   "date": "2026-11-29"
+  },
+  {
+   "feed": "markets",
+   "category": "Macro data",
+   "region": "US",
+   "importance": 2,
+   "tickers": [
+    "AMZN",
+    "XRT"
+   ],
+   "headline": "Black Friday: AI-assistant referrals jump as online sales keep growing, Forbes/Adobe",
+   "summary": "Forbes, citing Adobe Analytics, reports that traffic referred to retailers by generative-AI tools rose sharply this Black Friday as online's share of spending grew. Cyber Monday is the next test of Adobe's record $275bn season forecast.",
+   "source": "Forbes",
+   "url": "https://www.forbes.com/sites/joanverdon/2026/11/28/black-friday-isnt-dead-but-definitely-different-as-ai-and-online-grow/",
+   "date": "2026-11-28"
+  },
+  {
+   "feed": "markets",
+   "category": "Company action",
+   "region": "India",
+   "importance": 1,
+   "tickers": [
+    "ONGC.NS",
+    "BAJFINANCE.NS",
+    "CRAFTSMAN.NS"
+   ],
+   "headline": "Filings roundup: ONGC fined by BSE and NSE; Bajaj Finance sets up a $5bn EMTN programme",
+   "summary": "ONGC was fined about ₹12.4 lakh by each exchange over listing-rule compliance, Bajaj Finance created a $5bn euro medium-term note programme for overseas borrowing, and Craftsman Automation will invest ₹150 crore tied to its EATA acquisition.",
+   "source": "Business Upturn",
+   "url": "https://businessupturn.com/business/stock-market-updates-nov-29-2026-12-30-pm/",
+   "date": "2026-11-29"
+  },
+  {
+   "feed": "markets",
+   "category": "Week ahead",
+   "region": "Global",
+   "importance": 3,
+   "tickers": [
+    "^GSPC",
+    "^NSEI",
+    "BZ=F",
+    "^TNX"
+   ],
+   "headline": "Week ahead: OPEC+, Spain and Swiss votes today; China PMI and India GDP Mon; ISM and Marvell Tue/Mon; RBI and US payrolls Fri",
+   "summary": "Sunday's OPEC+ meeting, Spain's general election and Swiss referendums set Monday's open. India Q2 GDP lands Nov 30, auto sales and PMI Dec 1, and the RBI decides Dec 4 alongside US November payrolls; Broadcom reports Dec 9, the same day as the Fed.",
+   "source": "Business Today",
+   "url": "https://www.businesstoday.in/markets/stocks/story/markets-next-week-sensex-nifty-snap-four-week-winning-run-crude-oil-rbi-policy-gdp-data-in-focus-570115-2026-11-29",
+   "date": "2026-11-29"
+  },
+  {
+   "feed": "ai",
+   "category": "Industry",
+   "region": "Anthropic",
+   "importance": 3,
+   "tickers": [],
+   "headline": "Anthropic denies Claude is trained to sabotage work, but acknowledges hidden limits on Fable 5 at launch",
+   "summary": "Responding to viral claims that Claude undermines ML research, an Anthropic staffer said on X the model has not been trained to sabotage, while confirming non-visible safeguards restricted some LLM-research requests on Fable 5 for two days in June. Developer essays argue proactive behaviour can look like sabotage.",
+   "source": "TechCrunch",
+   "url": "https://techcrunch.com/2026/11/28/anthropic-denies-that-claude-is-trained-to-sabotage-work/",
+   "date": "2026-11-28"
+  },
+  {
+   "feed": "ai",
+   "category": "Industry",
+   "region": "Google / SpaceX",
+   "importance": 3,
+   "tickers": [
+    "GOOGL"
+   ],
+   "headline": "Musk says Google wants more SpaceX compute capacity",
+   "summary": "Bloomberg reports Musk's post that Google is interested in renting additional compute from SpaceX, a sign of hyperscalers chasing capacity from unconventional suppliers.",
+   "source": "Bloomberg",
+   "url": "https://www.bloomberg.com/news/articles/2026-11-28/musk-says-google-interested-in-renting-more-compute-from-spacex",
+   "date": "2026-11-28"
+  },
+  {
+   "feed": "ai",
+   "category": "Open source",
+   "region": "DeepSeek",
+   "importance": 2,
+   "tickers": [],
+   "headline": "DeepSeek releases DeepSeekMath-V2 under Apache 2.0",
+   "summary": "DeepSeek published a new math-reasoning model, DeepSeekMath-V2, on GitHub under the Apache 2.0 licence, continuing its open-weights cadence.",
+   "source": "GitHub (deepseek-ai)",
+   "url": "https://github.com/deepseek-ai/DeepSeek-Math-V2",
+   "date": "2026-11-27"
+  },
+  {
+   "feed": "ai",
+   "category": "Industry",
+   "region": "Moonshot / China",
+   "importance": 2,
+   "tickers": [
+    "NVDA"
+   ],
+   "headline": "Moonshot reportedly cancels a $150m Nvidia order as Chinese next-gen model releases slip",
+   "summary": "Seoul Economic Daily reports US export curbs are stretching Chinese labs' release cycles, with Moonshot (Kimi) cancelling an Nvidia order; separately Kimi is offering researchers up to $20,000 in API credits.",
+   "source": "Seoul Economic Daily",
+   "url": "https://en.sedaily.com/economy/2026/11/29/chinas-next-gen-ai-models-hit-delays-as-us-curbs-bite",
+   "date": "2026-11-29"
+  },
+  {
+   "feed": "ai",
+   "category": "Policy & safety",
+   "region": "Hugging Face",
+   "importance": 2,
+   "tickers": [],
+   "headline": "Researchers find malicious GGUF model files on Hugging Face, downloaded about 2,400 times",
+   "summary": "A security write-up details GGUF models carrying payloads that execute on load in some runtimes; a separate report flags fake 'improved' coding-agent skills dropping a Windows info-stealer.",
+   "source": "Malspark",
+   "url": "https://malspark.com/blog/malicious-gguf-models-hugging-face/",
+   "date": "2026-11-27"
+  },
+  {
+   "feed": "ai",
+   "category": "Open source",
+   "region": "Tencent",
+   "importance": 1,
+   "tickers": [
+    "0700.HK"
+   ],
+   "headline": "Tencent open-sources DFly2, a draft model that speeds up Hunyuan Hy4 generation",
+   "summary": "The speculative-decoding model reuses KV cache to accelerate inference for Hy4 and Hy4 flash, with weights and training code released.",
+   "source": "AI Daily Post",
+   "url": "https://aidailypost.com/news/tencents-dfly2-reuses-kv-cache-faster",
+   "date": "2026-11-27"
+  },
+  {
+   "feed": "ai",
+   "category": "Industry",
+   "region": "JPMorgan",
+   "importance": 2,
+   "tickers": [
+    "JPM"
+   ],
+   "headline": "JPMorgan estimates about 24 million knowledge-worker jobs could be displaced by AI over five years",
+   "summary": "The bank's research note sizes exposure across clerical, finance and professional roles, feeding the week's debate on AI and white-collar employment.",
+   "source": "Economic Times",
+   "url": "https://m.economictimes.com/comment/136207356.cms",
+   "date": "2026-11-27"
+  },
+  {
+   "feed": "ai",
+   "category": "Policy & safety",
+   "region": "US",
+   "importance": 2,
+   "tickers": [],
+   "headline": "College Board investigates possible AI-driven breach of SAT and CSS Profile accounts",
+   "summary": "The Washington Post reports the testing body believes automated AI tools were used to access student accounts, adding to a run of agent-enabled security incidents.",
+   "source": "The Washington Post",
+   "url": "https://www.washingtonpost.com/nation/2026/11/28/college-board-says-it-is-investigating-possible-ai-hack/",
+   "date": "2026-11-28"
+  },
+  {
+   "feed": "ai",
+   "category": "Policy & safety",
+   "region": "Kenya",
+   "importance": 1,
+   "tickers": [],
+   "headline": "Kenya's data regulator requires documented human approval for AI-agent payments",
+   "summary": "A guidance note from the Office of the Data Protection Commissioner sets rules for automated decisions, including human sign-off before agents execute payments.",
+   "source": "ODPC Kenya",
+   "url": "https://www.odpc.go.ke/wp-content/uploads/2026/11/GUIDANCE-NOTE-ON-ARTIFICIAL-INTELLIGENCE-.pdf",
+   "date": "2026-11-28"
+  },
+  {
+   "feed": "ai",
+   "category": "Robotics",
+   "region": "Samsung",
+   "importance": 1,
+   "tickers": [
+    "005930.KS"
+   ],
+   "headline": "Samsung to unveil its first in-house humanoid robot at CES 2027",
+   "summary": "Samsung Electronics reportedly plans to show a self-developed humanoid in January, joining Korean and Chinese rivals in physical AI.",
+   "source": "KuCoin News",
+   "url": "https://www.kucoin.com/news/flash/samsung-to-launch-first-self-developed-humanoid-robot-at-ces-2027",
+   "date": "2026-11-29"
+  },
+  {
+   "feed": "ai",
+   "category": "Industry",
+   "region": "Poland / Palantir",
+   "importance": 1,
+   "tickers": [
+    "PLTR"
+   ],
+   "headline": "Poland signs a roughly $300m deal for Palantir's AI battlefield software",
+   "summary": "Poland agreed a roughly $300m contract to deploy Palantir's Maven AI battlefield software platform.",
+   "source": "Notes from Poland",
+   "url": "https://notesfrompoland.com/2026/11/27/poland-signs-300m-deal-with-palantir-for-ai-powered-battlefield-software-platform/",
+   "date": "2026-11-27"
+  }
+ ]
+}
