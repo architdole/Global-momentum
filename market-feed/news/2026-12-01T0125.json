@@ -1,0 +1,395 @@
+{
+ "run_at": "2026-12-01T01:25:00Z",
+ "market_brief": "US stocks salvaged month-end with an AI-led bounce (S&P 500 +0.7%, Nasdaq 100 +1.4%, SOX +3.4%, VIX down 7% to ~22) as Alphabet jumped ~7% on agentic-search plans and Anthropic rebounded 16%, yet the S&P and Nasdaq still logged their worst November since 2008. Asia's chip boom has hard data behind it: Korea's November exports doubled to a record $121.6bn with chips over half the total, and the Nikkei closed back above 60,000. Rates and the dollar stay restrictive: a 25bp Fed hike on Dec 9 is fully priced, the US 10Y holds ~4.94%, DXY ~104.4 and USD/JPY ~159.6 with a BoJ hike seen likely. Bitcoin (-2.8% to ~$58k) ended a ~24% monthly drop as Strategy left MSCI indexes, while WTI (~$83) and gold (~$3,660) were steady; the -7% Brent print on the dashboard looks like a contract roll. Today: US ISM, Huang's House sessions, and India heads into Friday's RBI decision with the Nifty near an 11-month high.",
+ "ai_brief": "Lab messaging turned toward restraint: Anthropic pushed its next frontier pre-training to January in a Dario Amodei essay, and OpenAI's leaders proposed capability-threshold limits on superintelligence on the same day. Commercially, Cursor became xAI's Grok Build, Gemini 4 Argon/Carbon API prices double from today, and AWS re:Invent keynotes start with Sam Altman on stage. Nvidia tightened GPU location checks ahead of Huang's congressional testimony.",
+ "items": [
+  {
+   "feed": "markets",
+   "category": "Market move",
+   "region": "US",
+   "importance": 3,
+   "tickers": [
+    "^GSPC",
+    "^IXIC",
+    "^DJI"
+   ],
+   "headline": "Wall Street ends November with a chip-and-AI rebound, but S&P 500 and Nasdaq log worst November since 2008",
+   "summary": "The S&P 500 rose 0.65% to 7,344.73 and the Nasdaq 1.45% to 24,479.21 on Monday, while the Dow added 0.10%; both the S&P (-3.1%) and Nasdaq (-3.8%) still posted their weakest November since 2008. Six of 11 S&P sectors fell, showing the gains were concentrated in tech.",
+   "source": "The Motley Fool",
+   "url": "https://www.fool.com/coverage/stock-market-today/2026/11/30/stock-market-today-nov-30-ai-stocks-rebound-but-s-and-p-500-and-nasdaq-post-worst-november-since-2008/",
+   "date": "2026-11-30"
+  },
+  {
+   "feed": "markets",
+   "category": "Company action",
+   "region": "US",
+   "importance": 3,
+   "tickers": [
+    "GOOGL",
+    "GOOG"
+   ],
+   "headline": "Alphabet jumps ~7% on report Google plans to turn Search into a personal AI agent",
+   "summary": "Business Insider reported an internal Google document describing Search evolving into a personalised agent that completes tasks for users; Alphabet shares rose about 7.3% and led Monday's AI rebound. The open question for investors is how agentic search affects traditional ad clicks.",
+   "source": "Finimize",
+   "url": "https://finimize.com/content/googles-plan-to-turn-search-into-an-ai-agent-lifted-alphabet",
+   "date": "2026-11-30"
+  },
+  {
+   "feed": "markets",
+   "category": "Market move",
+   "region": "US",
+   "importance": 2,
+   "tickers": [
+    "ANTH",
+    "AVGO",
+    "CRWV",
+    "NBIS"
+   ],
+   "headline": "Update: Anthropic shares surge 16% to $106.45, back well above $83 IPO price; Broadcom, CoreWeave rally",
+   "summary": "Material update to yesterday's lock-up story: Anthropic stock rose 16% on Monday after briefly trading below its $83 IPO price last week, while Broadcom gained nearly 4%, CoreWeave almost 9% and Nebius 6.6%, per Reuters.",
+   "source": "The Standard (Reuters)",
+   "url": "https://www.thestandard.com.hk/finance/article/350069/Wall-Street-ends-up-led-by-rebounding-Alphabet-other-AI-stocks",
+   "date": "2026-11-30"
+  },
+  {
+   "feed": "markets",
+   "category": "Central bank",
+   "region": "US",
+   "importance": 3,
+   "tickers": [
+    "^IRX",
+    "^TNX"
+   ],
+   "headline": "Money markets fully price a 25bp Fed hike at the Dec 8-9 meeting; 10Y holds near 4.94%",
+   "summary": "Futures fully discount a quarter-point increase next week, with debate now on the path into 2027 after Governor Waller earlier floated a larger move. The 10-year Treasury yield was steady around 4.92-4.94% and the dollar index near 104.4.",
+   "source": "The Standard (Reuters)",
+   "url": "https://www.thestandard.com.hk/finance/article/350069/Wall-Street-ends-up-led-by-rebounding-Alphabet-other-AI-stocks",
+   "date": "2026-11-30"
+  },
+  {
+   "feed": "markets",
+   "category": "Market move",
+   "region": "Japan",
+   "importance": 2,
+   "tickers": [
+    "^N225",
+    "USDJPY"
+   ],
+   "headline": "Nikkei closes above 60,000 for the first time since Nov 13 as chip dip-buying returns",
+   "summary": "The Nikkei 225 gained 2.32% to 60,070.75 and TOPIX 1.66%, led by Kioxia (+12%), Tokyo Electron and Advantest (+6% each). Swaps price roughly 86% odds of a BoJ hike to 1.5% on Dec 18, while USD/JPY sits near 159.5, close to the 160 level seen as an intervention line.",
+   "source": "The Library Estate",
+   "url": "https://thelibraryestate.com/japan-markets-pre-market-briefing-nikkei-tops-60000-as-chip-dip-buying-returns-dec-1-2026/",
+   "date": "2026-11-30"
+  },
+  {
+   "feed": "markets",
+   "category": "Macro data",
+   "region": "South Korea",
+   "importance": 3,
+   "tickers": [
+    "^KS11",
+    "005930.KS",
+    "000660.KS"
+   ],
+   "headline": "Korea's November exports double to a record $121.6bn; chips are more than half the total",
+   "summary": "Exports rose 100.2% y/y to $121.64bn, with semiconductors up 264.9% to $62.98bn (51.8% of the total) and non-chip exports up 35%. The trade surplus was $48.6bn and January-November exports topped $1 trillion, backing the Kospi's chip-led rally.",
+   "source": "Seoul Economic Daily",
+   "url": "https://en.sedaily.com/economy/2026/12/01/koreas-november-exports-hit-record-1216-billion-doubling",
+   "date": "2026-12-01"
+  },
+  {
+   "feed": "markets",
+   "category": "Market move",
+   "region": "China",
+   "importance": 2,
+   "tickers": [
+    "000001.SS",
+    "^HSI",
+    "USDCNY"
+   ],
+   "headline": "Shanghai Composite gains ~1.9% and offshore yuan strengthens past 6.6 per dollar",
+   "summary": "Mainland stocks extended gains despite a second month of sub-50 official factory PMI, helped by state-fund support pledges; the Hang Seng rose about 0.9%. The yuan's firmness stands out against a broadly stronger dollar.",
+   "source": "Finexus",
+   "url": "https://api.finexus.net/api/news/earnings/130496/html",
+   "date": "2026-11-30"
+  },
+  {
+   "feed": "markets",
+   "category": "Crypto",
+   "region": "Global",
+   "importance": 2,
+   "tickers": [
+    "BTC-USD",
+    "MSTR"
+   ],
+   "headline": "Update: Bitcoin slips below $59k as Strategy's MSCI exit takes effect; Strategy still buys 1,195 BTC",
+   "summary": "Bitcoin hit an intraday low near $58,500 and ended November down about 24%, its biggest monthly drop of the cycle, as US spot ETFs saw a record ~$5.8bn of monthly outflows. Strategy added 1,195 BTC ($71.5m), taking holdings to 852,500 BTC, on the day it left the MSCI USA index.",
+   "source": "Bitcoin.com News",
+   "url": "https://news.bitcoin.com/market-updates/bitcoin-slips-below-59k-strategy-msci-exit-deepens-demand-concerns/",
+   "date": "2026-11-30"
+  },
+  {
+   "feed": "markets",
+   "category": "Company action",
+   "region": "US",
+   "importance": 2,
+   "tickers": [
+    "LIND"
+   ],
+   "headline": "Lindblad Expeditions agrees to $3.2bn cash takeover by Advance at a 26% premium",
+   "summary": "Advance will pay $41.00 per share, a 26% premium to the Nov 27 close, with no financing condition; insiders holding about 19% have agreed to support it. Closing is targeted for spring 2027; Lindblad shares rose about 25%.",
+   "source": "FinScans",
+   "url": "https://finscans.com/news/2026/11/30/lindblad-expeditions-to-be-acquired-by-advance-in-32",
+   "date": "2026-11-30"
+  },
+  {
+   "feed": "markets",
+   "category": "Policy / trade",
+   "region": "Europe",
+   "importance": 2,
+   "tickers": [
+    "DB1.DE",
+    "ALLFG.AS"
+   ],
+   "headline": "EU clears Deutsche Börse's €5.3bn Allfunds acquisition unconditionally",
+   "summary": "The European Commission approved the deal after a Phase I review; the scheme still needs other regulatory approvals and an English court sanction, with completion expected in Q1 2027. Holders of about 48.9% of Allfunds, including BNP Paribas, have given irrevocable undertakings.",
+   "source": "The TRADE",
+   "url": "https://www.thetradenews.com/deutsche-borse-receives-clearance-for-e5-3-billion-allfunds-acquisition/",
+   "date": "2026-11-30"
+  },
+  {
+   "feed": "markets",
+   "category": "Company action",
+   "region": "US",
+   "importance": 2,
+   "tickers": [
+    "SMMT",
+    "PANW",
+    "NKE"
+   ],
+   "headline": "Movers: Summit Therapeutics nearly doubles on Phase 3 win; Palo Alto +10%; Nike -2.8%",
+   "summary": "Summit jumped about 80-92% after its cancer drug beat a rival treatment in a Phase 3 trial, Palo Alto Networks led a cybersecurity rebound with a ~10% gain, and Nike fell on reports of weak store foot traffic.",
+   "source": "The Motley Fool",
+   "url": "https://www.fool.com/coverage/stock-market-today/2026/11/30/stock-market-today-nov-30-ai-stocks-rebound-but-s-and-p-500-and-nasdaq-post-worst-november-since-2008/",
+   "date": "2026-11-30"
+  },
+  {
+   "feed": "markets",
+   "category": "Analyst calls",
+   "region": "US",
+   "importance": 2,
+   "tickers": [
+    "NVDA",
+    "AMBA",
+    "INSM"
+   ],
+   "headline": "Broker moves: Bernstein upgrades Nvidia to Outperform ($200); Morgan Stanley cuts Ambarella target 40%; Insmed hit by ten downgrades",
+   "summary": "Per ORTEX's weekly digest, Bernstein moved Nvidia to Outperform with a $200 target, Morgan Stanley cut its Ambarella target to $42 from $70, and Insmed collected ten downgrades within 48 hours (mean target ~$181.50).",
+   "source": "ORTEX News",
+   "url": "https://ortex.news/articles/227535/earnings-season-ends-index-clock-starts-the-week-that-priced-the-year",
+   "date": "2026-11-30"
+  },
+  {
+   "feed": "markets",
+   "category": "Hidden / social",
+   "region": "US",
+   "importance": 1,
+   "tickers": [
+    "ROIV",
+    "EBAY",
+    "SNDK"
+   ],
+   "headline": "Index-inclusion positioning: ORTEX models eBay at 99% for Nasdaq-100 entry, Roivant 73% for the S&P 500",
+   "summary": "ORTEX data put eBay's Nasdaq-100 addition odds at 99% ahead of the Dec 11 announcement and Roivant's S&P 500 odds at 73% before Dec 4; SanDisk's put/call ratio hit 8.47, a 52-week high, signalling heavy hedging. These are model estimates, not confirmed changes.",
+   "source": "ORTEX News",
+   "url": "https://ortex.news/articles/227535/earnings-season-ends-index-clock-starts-the-week-that-priced-the-year",
+   "date": "2026-11-30"
+  },
+  {
+   "feed": "markets",
+   "category": "Commodities",
+   "region": "Global",
+   "importance": 2,
+   "tickers": [
+    "CL=F",
+    "BZ=F",
+    "GC=F"
+   ],
+   "headline": "Oil ends November near $83 WTI after a ~20% monthly slide; gold steady around $3,650-3,660",
+   "summary": "WTI January settled around $82.7 and gold near $3,651-3,660 an ounce on Monday, after OPEC+ deferred 2027 output baselines to June. Note: the dashboard's 7.4% one-day Brent drop likely reflects the front-month contract roll rather than a same-size price move.",
+   "source": "Vista Partners",
+   "url": "https://vistapglobal.com/stocks-rally-into-month-end-november-30-2026-nasdaq-jumps-1-45-as-ai-trade-rebounds-summit-therapeutics-soars-and-cybersecurity-climbs-on-way-to-jobs-data-ant-eprx-googl-modd-mu-nflx-n/",
+   "date": "2026-11-30"
+  },
+  {
+   "feed": "markets",
+   "category": "Market move",
+   "region": "Singapore",
+   "importance": 1,
+   "tickers": [
+    "^STI"
+   ],
+   "headline": "Singapore's STI is the region's lone decliner as property and offshore names weigh",
+   "summary": "The STI slipped 0.1% to 4,988.56 at its session low on Monday while Kospi, Taiwan and Nikkei rallied hard, with Seatrium (-3.9%) the top loser; banks were near flat.",
+   "source": "The Library Estate",
+   "url": "https://thelibraryestate.com/singapore-markets-pre-market-briefing-sti-slips-as-region-rallies-dec-1-2026/",
+   "date": "2026-11-30"
+  },
+  {
+   "feed": "markets",
+   "category": "Week ahead",
+   "region": "Global",
+   "importance": 3,
+   "tickers": [],
+   "headline": "Week ahead: US ISM today; Huang closed-door House sessions Dec 1-2 and Senate Dec 3; RBI decision and US November payrolls Friday Dec 4",
+   "summary": "Also on deck: euro-area flash HICP Tuesday, AWS re:Invent keynotes all week, Roivant/S&P index decision Dec 4, then the Fed (Dec 8-9) and BoJ (Dec 17-18). In India, the Nifty sits near an 11-month high heading into the RBI meeting.",
+   "source": "Tradetank (Substack)",
+   "url": "https://tradetank66.substack.com/p/daily-global-macro-morning-note-05b",
+   "date": "2026-11-30"
+  },
+  {
+   "feed": "ai",
+   "category": "Policy & safety",
+   "region": "Anthropic",
+   "importance": 3,
+   "tickers": [
+    "ANTH"
+   ],
+   "headline": "Anthropic pushes next frontier pre-training to January in Amodei essay on pacing AI",
+   "summary": "In an essay dated Nov 30, Dario Amodei said Anthropic will delay pre-training of its next frontier model from November to January and proposed legislative principles; per the digest, no safety incident prompted the move. Anthropic stock rose the same day.",
+   "source": "DEV Community (AI Daily Digest, citing Quartz)",
+   "url": "https://dev.to/hiroki-ii-ai/ai-daily-digest-december-1-2026-anthropic-hits-the-brakes-openai-proposes-a-superintelligence-3oj4",
+   "date": "2026-11-30"
+  },
+  {
+   "feed": "ai",
+   "category": "Policy & safety",
+   "region": "OpenAI",
+   "importance": 2,
+   "tickers": [],
+   "headline": "OpenAI leaders propose evolving limits on how far superintelligence may exceed humans",
+   "summary": "A post co-signed by Sam Altman and Greg Brockman reportedly proposes capability thresholds with safeguards required before each is crossed. It lands the same day as Anthropic's pacing essay, signalling a shift in lab messaging toward self-imposed limits.",
+   "source": "DEV Community (AI Daily Digest, citing TechCrunch)",
+   "url": "https://dev.to/hiroki-ii-ai/ai-daily-digest-december-1-2026-anthropic-hits-the-brakes-openai-proposes-a-superintelligence-3oj4",
+   "date": "2026-11-30"
+  },
+  {
+   "feed": "ai",
+   "category": "Industry",
+   "region": "xAI / SpaceX",
+   "importance": 2,
+   "tickers": [],
+   "headline": "Cursor is rebranded as Grok Build, merging with xAI's coding TUI",
+   "summary": "Cursor's desktop app and the Grok Build terminal tool merge under the Grok Build name, adding a rewritten agents window, multiplayer projects, an Agents SDK and SSH agents; Slack/GitHub mentions switch to @build from Dec 7. SpaceX completed its Cursor acquisition in August.",
+   "source": "DEV Community (AI Daily Digest)",
+   "url": "https://dev.to/hiroki-ii-ai/ai-daily-digest-december-1-2026-anthropic-hits-the-brakes-openai-proposes-a-superintelligence-3oj4",
+   "date": "2026-11-30"
+  },
+  {
+   "feed": "ai",
+   "category": "Pricing",
+   "region": "Google",
+   "importance": 2,
+   "tickers": [
+    "GOOGL"
+   ],
+   "headline": "Gemini 4 Argon and Carbon API prices double today as introductory rates expire",
+   "summary": "Per the Gemini API changelog as summarised by the digest, Argon/Carbon go to $4/$20 per million input/output tokens from $2/$10, and legacy gemini-2.5 endpoints are now answered by newer Flash models. OpenAI also retires old GPT-5 and o3 snapshots on Dec 11.",
+   "source": "DEV Community (AI Daily Digest)",
+   "url": "https://dev.to/hiroki-ii-ai/ai-daily-digest-december-1-2026-anthropic-hits-the-brakes-openai-proposes-a-superintelligence-3oj4",
+   "date": "2026-12-01"
+  },
+  {
+   "feed": "ai",
+   "category": "Policy & safety",
+   "region": "Nvidia",
+   "importance": 2,
+   "tickers": [
+    "NVDA"
+   ],
+   "headline": "Nvidia requires overseas neoclouds to verify GPU location, adds a Chief Compliance Officer",
+   "summary": "Non-US cloud providers must use Nvidia's Fleet Intelligence to confirm GPU identity and location for export-control audits, and the security chief now reports to the CEO, per the digest. Jensen Huang faces closed House sessions today and a public Senate Banking hearing Dec 3.",
+   "source": "DEV Community (AI Daily Digest)",
+   "url": "https://dev.to/hiroki-ii-ai/ai-daily-digest-december-1-2026-anthropic-hits-the-brakes-openai-proposes-a-superintelligence-3oj4",
+   "date": "2026-11-30"
+  },
+  {
+   "feed": "ai",
+   "category": "Industry",
+   "region": "Anthropic",
+   "importance": 2,
+   "tickers": [
+    "ANTH"
+   ],
+   "headline": "Update: Anthropic publishes lattice-cryptography papers, says they have no practical consequences",
+   "summary": "Material update to the weekend X thread: Anthropic released the theoretical papers, and Scientific American reportedly found the method faster in theory on some module-lattice problems but slower than brute force at real key sizes. The Verge described the episode as causing alarm in AI circles.",
+   "source": "RC Labs AI Daily",
+   "url": "https://daily.rclabs.in/day/2026-12-01",
+   "date": "2026-11-30"
+  },
+  {
+   "feed": "ai",
+   "category": "Industry",
+   "region": "Amazon / AWS",
+   "importance": 2,
+   "tickers": [
+    "AMZN"
+   ],
+   "headline": "AWS re:Invent: Garman keynote today with Altman; Amazon reportedly to sell Trainium chips externally from late 2027",
+   "summary": "Matt Garman's Dec 1 keynote is expected to cover inference, data and agent platforms, with Sam Altman and Peter DeSantis on stage. Bloomberg reported Amazon plans outside Trainium sales from late 2027, building on OpenAI's ~2GW Trainium commitment.",
+   "source": "Seoul Economic Daily",
+   "url": "https://en.sedaily.com/business/2026/12/01/aws-unveils-ai-strategy-from-chips-to-agents-at-reinvent",
+   "date": "2026-12-01"
+  },
+  {
+   "feed": "ai",
+   "category": "Industry",
+   "region": "Australia",
+   "importance": 1,
+   "tickers": [
+    "ANTH"
+   ],
+   "headline": "Queensland pauses planning for A$32bn Western Downs data-centre park slated to host Anthropic",
+   "summary": "The state froze the 1.44GW project near Dalby for 60 business days, citing power and water demand and about 730 public submissions, pushing a decision into 2027. It adds to the list of AI data-centre projects meeting local resistance.",
+   "source": "DEV Community (Australia AI Briefing)",
+   "url": "https://dev.to/vuhung16au/australia-daily-ai-llm-briefing-1-december-2026-447h",
+   "date": "2026-11-30"
+  },
+  {
+   "feed": "ai",
+   "category": "Policy & safety",
+   "region": "Australia",
+   "importance": 1,
+   "tickers": [],
+   "headline": "ASIC warns of lifelike AI voice bots cold-calling Australians about superannuation",
+   "summary": "The regulator flagged human-sounding AI callers offering 'free super health checks' and advised people to hang up, a sign of AI-enabled financial scams reaching retail savers.",
+   "source": "DEV Community (Australia AI Briefing, citing The Guardian)",
+   "url": "https://dev.to/vuhung16au/australia-daily-ai-llm-briefing-1-december-2026-447h",
+   "date": "2026-11-30"
+  },
+  {
+   "feed": "ai",
+   "category": "Policy & safety",
+   "region": "EU",
+   "importance": 1,
+   "tickers": [],
+   "headline": "EU AI Act machine-readable output marking deadline for legacy generative systems is Dec 2",
+   "summary": "Generative AI systems on the EU market before Aug 2, 2026 must mark outputs in machine-readable form by Dec 2 under Article 50(2), per the May AI Omnibus deal. Labs are rolling out watermarking schemes to comply.",
+   "source": "DEV Community (AI Daily Digest)",
+   "url": "https://dev.to/hiroki-ii-ai/ai-daily-digest-december-1-2026-anthropic-hits-the-brakes-openai-proposes-a-superintelligence-3oj4",
+   "date": "2026-11-30"
+  },
+  {
+   "feed": "ai",
+   "category": "GitHub / open source",
+   "region": "Open source",
+   "importance": 1,
+   "tickers": [],
+   "headline": "Michael Nielsen takes down his free 'Neural Networks and Deep Learning' book after 13 years",
+   "summary": "The widely used online textbook and its code repository were removed on Nov 27, per a site note and repo commit, prompting discussion among developers about losing a classic free resource.",
+   "source": "RC Labs AI Daily",
+   "url": "https://daily.rclabs.in/day/2026-12-01",
+   "date": "2026-11-27"
+  }
+ ]
+}
