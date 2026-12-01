@@ -1,0 +1,383 @@
+{
+ "run_at": "2026-12-01T07:28:00Z",
+ "market_brief": "Asia opened December still riding chips (Kospi +1.6%, Taiwan +1.5% in the snapshot) after Wall Street's AI-led month-end bounce (Nasdaq 100 +1.3%, SOX +2.7%, VIX ~22), but India is taking profits: the Nifty slid about 1% intraday toward 25,880 led by IT, even as FIIs logged a 14th straight day of buying and India's November PMI reportedly hit a nine-month high. Rates remain the binding constraint: a Dec 9 Fed hike is ~95% priced, the US 10Y sits near 4.92-4.98%, DXY ~104.4 and USD/JPY ~159.6 as Ueda flags a December BoJ hike. Oil firmed on Hormuz disruptions (Brent ~$91 front-month; the -7.8% dashboard print is a roll), gold eased to ~$3,620 and bitcoin holds ~$59k. Watch euro-area HICP and US ISM today, Huang's congressional sessions, and Friday's RBI decision and US payrolls.",
+ "ai_brief": "AWS re:Invent's main keynote lands today with Sam Altman on stage and a Trainium roadmap in focus, while OpenAI's legal fight with Apple escalated into a trade-secrets countersuit. Mistral open-sourced a compact multimodal embedding model, OpenAI begins retiring older image and GPT-5 API models, and Nvidia expanded GPU location tracking as Huang meets lawmakers. India-relevant: OpenAI argues local copyright law does not reach overseas training.",
+ "items": [
+  {
+   "feed": "markets",
+   "category": "Market move",
+   "region": "India",
+   "importance": 3,
+   "tickers": [
+    "^NSEI",
+    "^BSESN",
+    "^CNXIT"
+   ],
+   "headline": "Sensex and Nifty give back ~1% at midday as IT and banks see profit-taking after Monday's GDP rally",
+   "summary": "By noon IST the Sensex was down about 690 points at 84,332 and the Nifty near 25,882, with Nifty IT off about 2% and Tech Mahindra, ICICI Bank and NTPC among the biggest drags; small caps held up.",
+   "source": "Business Standard",
+   "url": "https://www.business-standard.com/markets/news/stock-market-live-december-1-nse-bse-sensex-today-nifty50-gift-nifty-crude-oil-prices-ipo-today-126120100091_1.html",
+   "date": "2026-12-01"
+  },
+  {
+   "feed": "markets",
+   "category": "Hidden / social",
+   "region": "India",
+   "importance": 2,
+   "tickers": [
+    "^NSEI"
+   ],
+   "headline": "FIIs extend buying streak to 14 sessions with Rs 6,305 crore net purchases on Monday",
+   "summary": "Foreign investors kept buying Indian cash equities while domestic institutions were net sellers of about Rs 2,305 crore, a flow mix that helped lift the Nifty within reach of its record before today's pullback.",
+   "source": "ETV Bharat (IANS)",
+   "url": "https://www.etvbharat.com/en/business/stock-market-on-december-1-2026-bse-sensex-nifty-top-stocks-fii-buying-enn26120101098",
+   "date": "2026-12-01"
+  },
+  {
+   "feed": "markets",
+   "category": "Macro data",
+   "region": "Asia-Pacific",
+   "importance": 2,
+   "tickers": [
+    "^NSEI",
+    "^TWII",
+    "^KS11"
+   ],
+   "headline": "November factory PMIs: India and Taiwan lead Asia at 55.7; Japan and Korea firm, Australia contracts",
+   "summary": "India's manufacturing PMI reportedly rose to a nine-month high of 55.7, matching Taiwan; Japan improved to 53.6 and South Korea to 52.4, while Australia (49.1) and the Philippines stayed below 50.",
+   "source": "The Edge Consultancy",
+   "url": "https://edgeconsultancykw.com/asia-manufacturing-pmis-november-2026/",
+   "date": "2026-12-01"
+  },
+  {
+   "feed": "markets",
+   "category": "Macro data",
+   "region": "China",
+   "importance": 2,
+   "tickers": [
+    "000001.SS",
+    "USDCNY"
+   ],
+   "headline": "China's RatingDog manufacturing PMI slips to a three-month low of 51.6, still above forecasts",
+   "summary": "The private gauge eased from 52.0 but beat the 51.5 consensus, while the official NBS PMI stayed in contraction at 49.4; export momentum cooled and the Shanghai Composite drifted lower.",
+   "source": "TMGM / FXStreet",
+   "url": "https://www.tmgm.com/en/analysis/market-news/article/516-chinas-ratingdog-manufacturing-pmi-eases-in-november-but-beats-market-expectations-202612010146",
+   "date": "2026-12-01"
+  },
+  {
+   "feed": "markets",
+   "category": "Market move",
+   "region": "Korea / Taiwan",
+   "importance": 2,
+   "tickers": [
+    "^KS11",
+    "000660.KS",
+    "^TWII"
+   ],
+   "headline": "Update: Kospi jumps nearly 3% on SK Hynix before paring gains; Taiex up as chip rally rolls on",
+   "summary": "Reuters' Morning Bid noted Kospi up 2.8% early with SK Hynix about 5% higher after record chip exports; per mlq.ai the index later pared to roughly +1.2%, while Hong Kong slipped.",
+   "source": "Reuters via Investing.com",
+   "url": "https://www.investing.com/news/economy-news/morning-bid-santa-rally-coming-to-town-5057467",
+   "date": "2026-12-01"
+  },
+  {
+   "feed": "markets",
+   "category": "Central bank",
+   "region": "Japan",
+   "importance": 3,
+   "tickers": [
+    "USDJPY",
+    "^N225"
+   ],
+   "headline": "BoJ's Ueda signals strong chance of a December hike to 1.5%",
+   "summary": "Governor Ueda said financial conditions remain loose and recent equity weakness won't sway the board, pointing to a move from 1.25% at the Dec 17-18 meeting; most analysts polled by Reuters expect 1.75% by end-March.",
+   "source": "Reuters via KELO",
+   "url": "https://kelo.com/2026/11/29/boj-will-make-appropriate-rate-decision-including-at-next-meeting-ueda-says/",
+   "date": "2026-11-30"
+  },
+  {
+   "feed": "markets",
+   "category": "Hidden / social",
+   "region": "United States",
+   "importance": 2,
+   "tickers": [
+    "ZQ",
+    "DX-Y.NYB"
+   ],
+   "headline": "Prediction markets put ~95% odds on a 25bp Fed hike on Dec 9; CME implies ~8% for a half-point",
+   "summary": "Kalshi's Fed market shows roughly 95% for a quarter-point hike and Reuters cites CME FedWatch at about 8% for 50bp, keeping the dollar near 104 and Treasury yields elevated ahead of Friday's payrolls.",
+   "source": "Kalshi",
+   "url": "https://kalshi.com/economics/fed-rate-odds",
+   "date": "2026-12-01"
+  },
+  {
+   "feed": "markets",
+   "category": "Policy / trade",
+   "region": "United States",
+   "importance": 2,
+   "tickers": [
+    "NVDA"
+   ],
+   "headline": "Update: Huang's closed-door congressional interview begins; Himes says House Intelligence Committee was excluded",
+   "summary": "Nvidia's CEO faces lawmakers over a suspected Chinese espionage case and chip diversion before Thursday's Senate Banking testimony; Rep. Jim Himes said his committee was cut out of the session.",
+   "source": "TipRanks",
+   "url": "https://www.tipranks.com/news/markets-enter-december-with-huangs-congressional-interview-in-focus",
+   "date": "2026-12-01"
+  },
+  {
+   "feed": "markets",
+   "category": "Market move",
+   "region": "United States",
+   "importance": 2,
+   "tickers": [
+    "ES=F",
+    "NQ=F",
+    "NVDA"
+   ],
+   "headline": "US futures edge higher after a November in which the S&P fell 3.1% and Nvidia 25%",
+   "summary": "Equity futures ticked up into December after a third straight monthly loss for the S&P 500 (-3.1%) and Nasdaq (-3.8%); the 10-year yield hovered near 4.95-4.98% ahead of today's ISM manufacturing.",
+   "source": "IC Markets",
+   "url": "https://www.icmarkets.com.au/blog/u-s-futures-edge-higher-as-november-ends-1st-december-2026-ic-markets/",
+   "date": "2026-12-01"
+  },
+  {
+   "feed": "markets",
+   "category": "Commodities",
+   "region": "Global",
+   "importance": 2,
+   "tickers": [
+    "BZ=F",
+    "CL=F"
+   ],
+   "headline": "Oil rises about 1-2% as Strait of Hormuz attacks offset glut worries; Saudi seen cutting January OSPs",
+   "summary": "Brent traded around $90.7-92 and WTI near $82.5-84 in Asia; a Reuters survey expects Saudi Arabia to trim its Arab Light price to Asia for a third month, and Iraq denied plans to suspend OPEC membership. The dashboard's -7.8% Brent print reflects a contract roll.",
+   "source": "Profit / Reuters",
+   "url": "https://profit.pakistantoday.com.pk/2026/12/01/oil-edges-higher-as-middle-east-disruptions-counter-supply-glut-concern",
+   "date": "2026-12-01"
+  },
+  {
+   "feed": "markets",
+   "category": "Company action",
+   "region": "US / Switzerland",
+   "importance": 3,
+   "tickers": [
+    "ASH",
+    "CLN.SW"
+   ],
+   "headline": "Clariant agrees to buy Ashland for $74 a share, about $4.7bn enterprise value",
+   "summary": "The all-cash deal is roughly a 29% premium to Ashland's unaffected June price of $57.46; Ashland's board approved it unanimously and closing is targeted for late 2027 pending shareholder and regulatory approval.",
+   "source": "Ashland (SEC filing)",
+   "url": "https://www.sec.gov/Archives/edgar/data/0001674862/000119312526481015/d181196dex991.htm",
+   "date": "2026-11-30"
+  },
+  {
+   "feed": "markets",
+   "category": "Analyst calls",
+   "region": "United States",
+   "importance": 1,
+   "tickers": [
+    "ASH",
+    "CADL"
+   ],
+   "headline": "Broker moves: BMO cuts Ashland after Clariant deal; Jefferies downgrades Candel Therapeutics on FDA filing risk",
+   "summary": "BMO Capital reportedly lowered its Ashland rating as the stock converges on the cash offer, while Jefferies cut Candel citing regulatory filing risk.",
+   "source": "Investing.com",
+   "url": "https://www.investing.com/news/analyst-ratings/jefferies-downgrades-candel-therapeutics-stock-on-fda-filing-risk-93CH-5057548",
+   "date": "2026-12-01"
+  },
+  {
+   "feed": "markets",
+   "category": "Policy / trade",
+   "region": "France / Europe",
+   "importance": 2,
+   "tickers": [
+    "^FCHI",
+    "EURUSD=X"
+   ],
+   "headline": "S&P affirms France at A+ but cuts outlook to negative; euro extends losses",
+   "summary": "French 10-year yields still fell about 9bp to 4.615% after the decision, while the DAX slipped 0.3% and EUR/USD dropped toward 1.087 as US hike pricing firmed.",
+   "source": "investingLive",
+   "url": "https://investinglive.com/stocks/european-stocks-close-mostly-lower-as-german-inflation-cools-and-the-euro-extends-losses/",
+   "date": "2026-11-30"
+  },
+  {
+   "feed": "markets",
+   "category": "Company action",
+   "region": "India",
+   "importance": 2,
+   "tickers": [
+    "M&M.NS",
+    "HYUNDAI.NS"
+   ],
+   "headline": "November auto sales: M&M falls 3.5% on a 9% tractor slump; Hyundai India sales up 5.6%",
+   "summary": "Mahindra's total November sales rose about 14% but tractor volumes dropped to 40,592 units, hitting the stock; Hyundai sold 70,550 units with exports up 13%.",
+   "source": "Business Standard",
+   "url": "https://www.business-standard.com/markets/news/stock-market-live-december-1-nse-bse-sensex-today-nifty50-gift-nifty-crude-oil-prices-ipo-today-126120100091_1.html",
+   "date": "2026-12-01"
+  },
+  {
+   "feed": "markets",
+   "category": "IPO / capital markets",
+   "region": "India",
+   "importance": 1,
+   "tickers": [],
+   "headline": "Matangi Rubber IPO subscribed 4.3x on day one, led by QIBs at 10.5x",
+   "summary": "Institutional demand drove the SME-size issue's first-day book, with retail at about 1.9x by late morning.",
+   "source": "Business Standard",
+   "url": "https://www.business-standard.com/markets/news/stock-market-live-december-1-nse-bse-sensex-today-nifty50-gift-nifty-crude-oil-prices-ipo-today-126120100091_1.html",
+   "date": "2026-12-01"
+  },
+  {
+   "feed": "markets",
+   "category": "Week ahead",
+   "region": "Global",
+   "importance": 2,
+   "tickers": [],
+   "headline": "Today: euro-area flash HICP and US ISM; Marvell and Okta after the bell. Later: Huang at Senate Thu, RBI and US payrolls Fri, RBA Dec 7-8, Fed Dec 9, BoJ Dec 17-18",
+   "summary": "CommBank expects the RBA to hold at 4.85% next week after November's split-vote hike, while the Fed is priced to hike and the BoJ is signalling a move.",
+   "source": "Admiral Markets",
+   "url": "https://admiralmarkets.com/analytics/traders-blog/week-ahead-30-november-4-december-2026",
+   "date": "2026-11-30"
+  },
+  {
+   "feed": "ai",
+   "category": "Industry",
+   "region": "AWS",
+   "importance": 2,
+   "tickers": [
+    "AMZN"
+   ],
+   "headline": "Update: AWS re:Invent keynote today pairs Garman with Altman and DeSantis; Trainium4 slated for next year",
+   "summary": "OpenAI's roughly 2 GW AWS commitment runs on Trainium3 with Trainium4 due next year, and Amazon reportedly plans to sell Trainium to outside customers from late 2027.",
+   "source": "Seoul Economic Daily",
+   "url": "https://en.sedaily.com/business/2026/12/01/aws-unveils-ai-strategy-from-chips-to-agents-at-reinvent",
+   "date": "2026-12-01"
+  },
+  {
+   "feed": "ai",
+   "category": "Open source",
+   "region": "Mistral",
+   "importance": 2,
+   "tickers": [],
+   "headline": "Mistral releases Clipstral, a 1.24B open-weight multimodal embedding model",
+   "summary": "Apache-2.0 licensed with 1,024-dim embeddings on a single H100; Mistral claims best-in-class multilingual image-text retrieval among open models up to 4B.",
+   "source": "Mistral AI",
+   "url": "https://mistral.ai/news/mistral-multimodal-embed/",
+   "date": "2026-11-30"
+  },
+  {
+   "feed": "ai",
+   "category": "Model launch",
+   "region": "OpenAI",
+   "importance": 2,
+   "tickers": [],
+   "headline": "OpenAI retires older image models today; GPT-5 and GPT-5 Mini leave the API on Dec 11",
+   "summary": "Developers are pointed to GPT-Image-2.6 and GPT-6.1 variants, and self-serve fine-tuning job creation reportedly closes Dec 15.",
+   "source": "The Hans India",
+   "url": "https://www.thehansindia.com/tech/upcoming-ai-updates-in-december-2026-google-openai-and-more-1147442",
+   "date": "2026-12-01"
+  },
+  {
+   "feed": "ai",
+   "category": "Policy & safety",
+   "region": "OpenAI / Apple",
+   "importance": 2,
+   "tickers": [
+    "AAPL"
+   ],
+   "headline": "OpenAI countersues Apple over trade secrets and anticompetitive conduct",
+   "summary": "The countersuit escalates the companies' legal fight; Apple separately reportedly says it has identified 481+ trade secrets taken by OpenAI and wants to amend its own suit.",
+   "source": "The Verge",
+   "url": "https://www.theverge.com/ai-artificial-intelligence/1046922/openai-apple-trade-secrets-countersuit",
+   "date": "2026-11-30"
+  },
+  {
+   "feed": "ai",
+   "category": "Policy & safety",
+   "region": "Nvidia",
+   "importance": 2,
+   "tickers": [
+    "NVDA"
+   ],
+   "headline": "Update: Nvidia 'Fleet Intelligence' tracks 100,000+ GPUs deployed overseas for export compliance",
+   "summary": "The location-verification system extends last week's neocloud checks and lands as Huang meets lawmakers on chip diversion concerns.",
+   "source": "Tech in Asia",
+   "url": "https://www.techinasia.com/news/nvidia-expands-export-compliance-overseas-gpu-tracking",
+   "date": "2026-12-01"
+  },
+  {
+   "feed": "ai",
+   "category": "Policy & safety",
+   "region": "OpenAI / India",
+   "importance": 2,
+   "tickers": [],
+   "headline": "OpenAI argues Indian copyright law does not cover AI training done overseas",
+   "summary": "The position, filed in India's ongoing copyright dispute with publishers, could shape how Indian courts treat foreign model training.",
+   "source": "Tech in Asia",
+   "url": "https://www.techinasia.com/news/openai-indian-copyright-law-cover-overseas-ai-training",
+   "date": "2026-11-30"
+  },
+  {
+   "feed": "ai",
+   "category": "Capital markets",
+   "region": "India",
+   "importance": 1,
+   "tickers": [],
+   "headline": "Indian industrial-AI startup Ripik.ai raises $14M to expand its factory platform",
+   "summary": "The round funds expansion of its computer-vision and process-optimisation software for heavy industry.",
+   "source": "Tech in Asia",
+   "url": "https://www.techinasia.com/news/indian-ai-startup-ripikai-raises-14m-expand-factory-platform",
+   "date": "2026-11-30"
+  },
+  {
+   "feed": "ai",
+   "category": "Open source",
+   "region": "AI2 / IBM",
+   "importance": 1,
+   "tickers": [
+    "IBM"
+   ],
+   "headline": "AI2 ships Olmicro small hybrid models; IBM releases compact Granite Docling V2 vision-language models",
+   "summary": "Both target on-device and document-parsing workloads with permissive open releases on Hugging Face.",
+   "source": "Hugging Face",
+   "url": "https://huggingface.co/blog/allenai/olmicro",
+   "date": "2026-11-30"
+  },
+  {
+   "feed": "ai",
+   "category": "GitHub / open source",
+   "region": "Community",
+   "importance": 1,
+   "tickers": [],
+   "headline": "Claude-BugHunter, a security-testing skill bundle for Claude Code, cracks Trendshift's weekly top 10",
+   "summary": "The community repo packages 85 skills and 16 slash commands for bug-bounty workflows; QuixiAI/nvdriver topped the weekly GitHub trending list.",
+   "source": "GitHub",
+   "url": "https://github.com/elementalsouls/Claude-BugHunter",
+   "date": "2026-11-30"
+  },
+  {
+   "feed": "ai",
+   "category": "Industry",
+   "region": "Research",
+   "importance": 2,
+   "tickers": [],
+   "headline": "MIT Technology Review: AI helped crack a top open problem in mathematics, raising questions over credit",
+   "summary": "The piece examines how AI-assisted proofs are changing research norms, a theme also running through X discussion of recent lab math results.",
+   "source": "MIT Technology Review",
+   "url": "https://www.technologyreview.com/2026/11/30/1150179/ai-has-helped-crack-the-no-1-problem-in-math-what-now/",
+   "date": "2026-11-30"
+  },
+  {
+   "feed": "ai",
+   "category": "Policy & safety",
+   "region": "United States",
+   "importance": 1,
+   "tickers": [],
+   "headline": "College Board breach exposes student names and emails; attackers may have used AI tools",
+   "summary": "The incident adds to concern over AI-assisted intrusion against education and consumer data holders.",
+   "source": "The Verge",
+   "url": "https://www.theverge.com/ai-artificial-intelligence/1047164/sat-ai-data-breach",
+   "date": "2026-11-30"
+  }
+ ]
+}
