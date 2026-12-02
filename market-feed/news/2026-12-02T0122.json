@@ -1,0 +1,420 @@
+{
+ "run_at": "2026-12-02T01:22:00Z",
+ "market_brief": "Risk appetite held for a third day: the S&P 500 closed +0.8% and the chip index +4.7% (the dashboard's 16:11 UTC snapshot shows SOX +3.6%, VIX -11% to 19.5), but hot ISM (55.4) and JOLTS (7.74m) data sent the US 10Y back above 5% (snapshot 5.04%, +12bp) and cemented a Dec 9 Fed hike, with DXY firm near 104.6. Oil is the other big mover: WTI +4.8% in the snapshot and Brent near $95 in Asia on renewed Hormuz tanker attacks, while gold eased ~0.9% to ~$3,630 and bitcoin's bounce to ~$61k is fading. Warren Buffett's death at 96 dominates overnight headlines; Marvell, Okta and MongoDB fell after hours despite beats. India (Nifty -1% to 25,893) awaits Friday's RBI decision, and Australia's soft Q3 GDP contrasts with Bullock's hawkish tone.",
+ "ai_brief": "AWS re:Invent dominated: Amazon released the open-weight Ergo model, the Trainium3SR inference chip and agent-centric Quick office apps, while OpenAI put GPT-6 Cyber on Bedrock and agreed joint field-engineering teams with AWS. On policy, Nvidia reportedly stopped fighting NDAA chip-export curbs as Huang testified, and OpenAI proposed shared safety standards. Funding stayed brisk with Eon ($7B valuation), Kernel and Nuvacore.",
+ "items": [
+  {
+   "feed": "markets",
+   "category": "Company action",
+   "region": "US",
+   "importance": 3,
+   "tickers": [
+    "BRK-B",
+    "BRK-A"
+   ],
+   "headline": "Warren Buffett dies at 96; Berkshire B shares dip ~0.9% after hours",
+   "summary": "Berkshire Hathaway announced the death of its chairman emeritus on Tuesday; Greg Abel, who succeeded him as CEO, led tributes. Class B shares slipped modestly in extended trading, with no change to Berkshire's management structure announced.",
+   "source": "Business Wire / ABC News (AU)",
+   "url": "https://www.businesswire.com/news/home/20261201817704/en/Berkshire-Hathaway-Announces-the-Passing-of-Warren-E.-Buffett-its-Chairman-Emeritus",
+   "date": "2026-12-01"
+  },
+  {
+   "feed": "markets",
+   "category": "Market move",
+   "region": "US",
+   "importance": 3,
+   "tickers": [
+    "^GSPC",
+    "^IXIC",
+    "^SOX",
+    "NVDA",
+    "CBRS"
+   ],
+   "headline": "Wall Street closes higher for a third day: Nasdaq +1.3%, S&P +0.8%, chip index +4.7%",
+   "summary": "The S&P 500 finished at 7,404 and the Nasdaq at 24,800 as industrials and tech led; Nvidia rose 2.8% and Cerebras 17% on their inference tie-up. Hut 8 gained 15% on a $7.2bn AI lease and Bloom Energy 18% on a reported SpaceX fuel-cell order.",
+   "source": "Reuters via Free Malaysia Today",
+   "url": "https://www.freemalaysiatoday.com/category/business/2026/12/02/wall-street-ends-higher-as-bruised-ai-trade-steadies",
+   "date": "2026-12-02"
+  },
+  {
+   "feed": "markets",
+   "category": "Macro data",
+   "region": "US",
+   "importance": 3,
+   "tickers": [],
+   "headline": "ISM manufacturing holds at 55.4 in November; employment gauge highest since 2022",
+   "summary": "US factory activity stayed near four-year highs with strong new orders, beating forecasts. The hiring sub-index rose to its best level since mid-2022, reinforcing the case for Fed tightening.",
+   "source": "Kalkine",
+   "url": "https://kalkine.com/news/general-news/ism-manufacturing-pmi-holds-at-554-in-november-as-employment-reaches-highest-since-2022",
+   "date": "2026-12-01"
+  },
+  {
+   "feed": "markets",
+   "category": "Macro data",
+   "region": "US",
+   "importance": 2,
+   "tickers": [],
+   "headline": "JOLTS: October job openings jump to 7.74 million, most since May 2024",
+   "summary": "Openings unexpectedly rose and topped forecasts, though the quits rate slipped. Together with ISM, the data pushed Treasury yields higher ahead of Friday's payrolls.",
+   "source": "StockAnalysis",
+   "url": "https://stockanalysis.com/news/jolts-job-openings-october-2026/",
+   "date": "2026-12-01"
+  },
+  {
+   "feed": "markets",
+   "category": "Bonds",
+   "region": "US",
+   "importance": 3,
+   "tickers": [
+    "^TNX",
+    "^FVX"
+   ],
+   "headline": "US 10-year yield climbs back above 5% after strong data; Atlanta Fed GDPNow jumps to 3.1%",
+   "summary": "The 10-year rose about 13bp and the 2-year about 10bp on the session. GDPNow's Q4 estimate rose from 1.9%, and banks tapped about $65bn from the Fed's Standing Repo Facility over two days, the most since last December.",
+   "source": "N Globe News",
+   "url": "https://nglobenews.com/en/article/us-stocks-december-rally-jolts-ism-pmi-treasury-five-percent-2026-12-01",
+   "date": "2026-12-01"
+  },
+  {
+   "feed": "markets",
+   "category": "Central bank",
+   "region": "US",
+   "importance": 2,
+   "tickers": [],
+   "headline": "Traders now price a Fed hike on Dec 9 and see rising odds of another in January",
+   "summary": "After ISM and JOLTS, futures and prediction markets moved to near-certainty on a 25bp December hike, with a follow-up January move now seen as roughly a coin flip.",
+   "source": "24/7 Wall St.",
+   "url": "https://247wallst.com/investing/2026/12/01/traders-now-see-the-fed-hiking-rates-in-december-and-again-in-january/",
+   "date": "2026-12-01"
+  },
+  {
+   "feed": "markets",
+   "category": "Earnings / analyst",
+   "region": "US",
+   "importance": 3,
+   "tickers": [
+    "MRVL"
+   ],
+   "headline": "Marvell posts record $3.16bn quarter and guides FY28 above $22bn; shares slip ~5.6% after hours",
+   "summary": "Revenue rose 52% with data center at $2.65bn; Q4 guidance is about $3.9bn and FY27 revenue was lifted to ~$12bn. The stock closed up 6% before reversing in extended trade on high expectations; Marvell also gave an update on its pending Lumentum deal.",
+   "source": "Investing.com",
+   "url": "https://ph.investing.com/news/stock-market-news/marvell-q3-fy2027-slides-ai-surge-drives-52-revenue-jump-shares-dip-93CH-2729419",
+   "date": "2026-12-02"
+  },
+  {
+   "feed": "markets",
+   "category": "Earnings / analyst",
+   "region": "US",
+   "importance": 2,
+   "tickers": [
+    "GTLB",
+    "OKTA",
+    "MDB",
+    "CRDO",
+    "NTAP"
+   ],
+   "headline": "After-hours: GitLab +22%, Okta -8%, MongoDB -4%, Credo -6% despite beats",
+   "summary": "GitLab rallied on a beat, raised guidance and buybacks; NetApp rose on strong all-flash demand. Okta, MongoDB and Credo all beat but sold off on cautious seat growth, profit-taking or valuation.",
+   "source": "Investing.com",
+   "url": "https://www.investing.com/news/stock-market-news/afterhours-movers-gtlb-mdb-okta-ntap-mrvl-crdo-432SI-5059685",
+   "date": "2026-12-01"
+  },
+  {
+   "feed": "markets",
+   "category": "Company action",
+   "region": "US",
+   "importance": 2,
+   "tickers": [
+    "MSFT",
+    "AMZN"
+   ],
+   "headline": "Microsoft falls ~2.4% as Amazon unveils Quick Docs, Sheets and Slides",
+   "summary": "Amazon's agent-centric office apps, priced aggressively against Word, Excel and PowerPoint, weighed on Microsoft, which also faces an expected EU gatekeeper designation for Azure. Amazon rose about 1.5% and is raising $13bn via convertible notes.",
+   "source": "MoneyCheck",
+   "url": "https://moneycheck.com/microsoft-msft-stock-drops-as-amazon-launches-rival-office-apps/",
+   "date": "2026-12-01"
+  },
+  {
+   "feed": "markets",
+   "category": "Policy / trade",
+   "region": "US",
+   "importance": 3,
+   "tickers": [
+    "NVDA"
+   ],
+   "headline": "Update: Huang tells House panels he did not believe Alice Huang was a spy; Senate hearing Thursday",
+   "summary": "In a closed-door interview, Huang said he shared no sensitive information and apologized for affairs; lawmakers questioned his credibility. Nvidia's general counsel meets the panels Wednesday, a transcript may be released, and Huang testifies publicly to Senate Banking on Dec 3.",
+   "source": "PBS NewsHour",
+   "url": "https://www.pbs.org/newshour/politics/nvidias-jensen-huang-appears-for-questioning-on-capitol-hill",
+   "date": "2026-12-01"
+  },
+  {
+   "feed": "markets",
+   "category": "Analyst calls",
+   "region": "Global",
+   "importance": 2,
+   "tickers": [],
+   "headline": "BlackRock Investment Institute upgrades US stocks to overweight for 2027, cuts euro-area bonds",
+   "summary": "Weeks after cutting US equities to neutral, BII flipped back, arguing AI adoption can broaden earnings beyond current pricing. It moved euro-zone government bonds to underweight on debt pressures and French elections.",
+   "source": "Reuters via Yahoo Finance",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/blackrock-investment-institute-upgrades-us-135934819.html",
+   "date": "2026-12-01"
+  },
+  {
+   "feed": "markets",
+   "category": "IPO / capital markets",
+   "region": "US",
+   "importance": 1,
+   "tickers": [
+    "RKT"
+   ],
+   "headline": "Rocket Companies to join the S&P 500 on Dec 4; stock up ~6% after hours",
+   "summary": "S&P Dow Jones Indices said the mortgage lender will replace Bio-Techne in the benchmark, prompting index-fund buying expectations.",
+   "source": "The Company Chronicle",
+   "url": "https://thecompanychronicle.com/story/rocket-companies-join-sp-500-replaces-bio-techne-december-4-2026",
+   "date": "2026-12-01"
+  },
+  {
+   "feed": "markets",
+   "category": "Commodities",
+   "region": "Middle East",
+   "importance": 3,
+   "tickers": [
+    "BZ=F",
+    "CL=F"
+   ],
+   "headline": "Update: Brent jumps ~5% toward $95 on renewed Hormuz tanker attacks, best day in about three months",
+   "summary": "Fresh attacks on shipping in the Strait of Hormuz overrode glut worries; Brent was quoted near $94.8 in Asia. (The dashboard's -4% Brent print reflects a contract roll and a mid-session snapshot.) Copper also rebounded from its worst month in 15 years.",
+   "source": "ABC News (Australia)",
+   "url": "https://www.abc.net.au/news/2026-12-02/asx-markets-business-live-news/107449496",
+   "date": "2026-12-02"
+  },
+  {
+   "feed": "markets",
+   "category": "Macro data",
+   "region": "Australia",
+   "importance": 2,
+   "tickers": [
+    "^AXJO",
+    "AUDUSD=X"
+   ],
+   "headline": "Australia Q3 GDP grows 0.3%, missing forecasts; Bullock keeps hike risk alive",
+   "summary": "Annual growth slowed to 1.9% and wage growth to 5.5%, the slowest since 2021, while business investment jumped on data centres. The RBA governor called inflation uncomfortably high and did not rule out another hike before the Dec 7-8 meeting; AUD slipped.",
+   "source": "ABC News (Australia)",
+   "url": "https://www.abc.net.au/news/2026-12-02/gdp-q3-economic-growth/107450724",
+   "date": "2026-12-02"
+  },
+  {
+   "feed": "markets",
+   "category": "Market move",
+   "region": "Asia",
+   "importance": 2,
+   "tickers": [
+    "^KS11",
+    "^HSI",
+    "005930.KS",
+    "000660.KS"
+   ],
+   "headline": "Update: Kospi closes +1.2% after record $121.6bn November exports; Hang Seng and Shanghai fall",
+   "summary": "South Korea's exports more than doubled year on year on chip demand, though the Kospi pared an early 3% jump. Hong Kong fell 0.7% and Shanghai 0.6% on Tuesday; the ASX opened ~0.8% higher Wednesday led by energy.",
+   "source": "AP via News4JAX",
+   "url": "https://www.news4jax.com/business/2026/12/01/asian-shares-trade-mixed-after-technology-stocks-led-gains-on-wall-street/",
+   "date": "2026-12-01"
+  },
+  {
+   "feed": "markets",
+   "category": "Hidden / social",
+   "region": "US",
+   "importance": 2,
+   "tickers": [
+    "ANT"
+   ],
+   "headline": "Options traders pile into Anthropic calls as shares rise a fourth day toward IPO highs",
+   "summary": "Anthropic gained about 4% to $110.76 Tuesday, well above its $83 IPO price after briefly dipping below it last week; options activity points to bets on further gains ahead of the Dec 15 lock-up expiry.",
+   "source": "CNBC",
+   "url": "https://www.cnbc.com/2026/12/01/anthropic-stock-options-traders.html",
+   "date": "2026-12-01"
+  },
+  {
+   "feed": "markets",
+   "category": "Crypto",
+   "region": "Global",
+   "importance": 2,
+   "tickers": [
+    "BTC-USD"
+   ],
+   "headline": "Bitcoin starts December under pressure after $6.2bn of November ETF outflows",
+   "summary": "Spot bitcoin ETFs saw heavy redemptions last month; BTC bounced above $61k Tuesday with crypto stocks but was back near $59.7k in Asian trade.",
+   "source": "FXStreet",
+   "url": "https://www.fxstreet.com/cryptocurrencies/news/bitcoin-price-forecast-btc-enters-december-under-pressure-after-november-etf-outflows-hit-620-billion-202612010906",
+   "date": "2026-12-01"
+  },
+  {
+   "feed": "markets",
+   "category": "Week ahead",
+   "region": "Global",
+   "importance": 2,
+   "tickers": [],
+   "headline": "Ahead: Nvidia GC meets House panels Wed, Huang at Senate Banking Thu, RBI and US payrolls Fri, Fed Dec 8-9",
+   "summary": "Also on the calendar: Rocket joins the S&P 500 Dec 4, RBA Dec 7-8, Anthropic's lock-up expiry Dec 15 and the BoJ Dec 17-18. Year-end NDAA chip-export provisions are also in play.",
+   "source": "CASRAI",
+   "url": "https://casrai.org/news/nvidia-stands-down-lobbying-us-ndaa-chip-export-restrictions-2026",
+   "date": "2026-12-01"
+  },
+  {
+   "feed": "ai",
+   "category": "Model launch",
+   "region": "Amazon",
+   "importance": 3,
+   "tickers": [
+    "AMZN"
+   ],
+   "headline": "Amazon releases Ergo open-weight model and Trainium3SR inference chip at re:Invent",
+   "summary": "Ergo targets agentic coding and professional work and is free to download, positioned against Chinese-dominated open weights. Trainium3SR adds on-chip memory so a group of chips can hold an entire model for faster inference.",
+   "source": "Reuters via WTVB",
+   "url": "https://wtvbam.com/2026/12/01/amazon-unveils-new-open-weight-ai-model-faster-chip-at-annual-conference/",
+   "date": "2026-12-01"
+  },
+  {
+   "feed": "ai",
+   "category": "Industry",
+   "region": "OpenAI",
+   "importance": 2,
+   "tickers": [
+    "AMZN"
+   ],
+   "headline": "OpenAI and AWS deepen ties: GPT-6 Cyber on Bedrock and joint forward-deployed engineers",
+   "summary": "Sam Altman appeared in the AWS keynote; approved customers can use GPT-6 Cyber on Bedrock, with future cyber models to launch there on day one. The two will co-staff engineering teams inside customer companies.",
+   "source": "GeekWire",
+   "url": "https://www.geekwire.com/2026/sam-altman-makes-aws-cameo-as-amazon-and-openai-expand-cybersecurity-partnership/",
+   "date": "2026-12-01"
+  },
+  {
+   "feed": "ai",
+   "category": "Industry",
+   "region": "Amazon",
+   "importance": 2,
+   "tickers": [
+    "AMZN",
+    "MSFT"
+   ],
+   "headline": "AWS launches Quick Docs, Sheets and Slides where agents edit alongside staff",
+   "summary": "Quick Docs enters preview in December, with Sheets and Slides due in January 2027; the launch hit Microsoft shares.",
+   "source": "The Neuron",
+   "url": "https://www.theneuron.ai/digest/everything-that-happened-in-ai-today-december-1-2026/",
+   "date": "2026-12-01"
+  },
+  {
+   "feed": "ai",
+   "category": "Policy & safety",
+   "region": "US",
+   "importance": 2,
+   "tickers": [
+    "NVDA"
+   ],
+   "headline": "Nvidia reportedly drops opposition to NDAA chip-export curbs, backs location verification",
+   "summary": "Per Politico, Nvidia is now negotiating implementation details of bills like the Chip Security Act rather than fighting them, and said it supports statutory remote-access rules.",
+   "source": "CASRAI",
+   "url": "https://casrai.org/news/nvidia-stands-down-lobbying-us-ndaa-chip-export-restrictions-2026",
+   "date": "2026-12-01"
+  },
+  {
+   "feed": "ai",
+   "category": "Policy & safety",
+   "region": "Google",
+   "importance": 1,
+   "tickers": [
+    "GOOGL"
+   ],
+   "headline": "Google lets users keep search history while opting out of AI training",
+   "summary": "After criticism from consumer groups, Google added a control separating search-history retention from use in future generative AI training.",
+   "source": "TechCrunch",
+   "url": "https://techcrunch.com/2026/11/30/google-backtracks-on-controversial-ai-training-policy/",
+   "date": "2026-11-30"
+  },
+  {
+   "feed": "ai",
+   "category": "Policy & safety",
+   "region": "OpenAI",
+   "importance": 1,
+   "tickers": [],
+   "headline": "OpenAI proposes shared industry safeguards to keep people in control of advanced AI",
+   "summary": "OpenAI published a set of common standards it wants developers to adopt as systems grow more capable, a day after Anthropic called for laws to pace frontier training.",
+   "source": "OpenAI",
+   "url": "https://openai.com/index/people-must-remain-in-control-of-the-future/",
+   "date": "2026-12-01"
+  },
+  {
+   "feed": "ai",
+   "category": "Capital markets",
+   "region": "Eon",
+   "importance": 2,
+   "tickers": [],
+   "headline": "AI data startup Eon raises $250M at a $7B valuation",
+   "summary": "Georgian led the round with Sequoia, Lightspeed and Greenoaks; the CEO cited roughly 10x growth in run-rate revenue.",
+   "source": "BozokMedia",
+   "url": "https://www.bozokmedia.com/en/business/2026/12/01/ai-data-startup-eon-raises-250m-at-7b-valuation-453653/",
+   "date": "2026-12-01"
+  },
+  {
+   "feed": "ai",
+   "category": "Capital markets",
+   "region": "Kernel",
+   "importance": 1,
+   "tickers": [],
+   "headline": "Kernel raises $60M Series B at $600M valuation for AI-agent cloud browsers",
+   "summary": "Lightspeed led the round for the San Francisco startup, per Semafor.",
+   "source": "DigestAI",
+   "url": "https://digestai.news/story/kernel-raises-60m-series-b-at-600m-valuation-for-ai-agent-browsers",
+   "date": "2026-12-01"
+  },
+  {
+   "feed": "ai",
+   "category": "Capital markets",
+   "region": "Nuvacore",
+   "importance": 1,
+   "tickers": [],
+   "headline": "Ex-Apple chip engineers' Nuvacore reportedly raising $200M+ at $2.2B valuation",
+   "summary": "Coatue is reportedly among investors in the startup building next-generation CPUs for AI computing, per Axios.",
+   "source": "Axios",
+   "url": "https://www.axios.com/2026/11/30/ex-apple-founders-nuvacore-funding-arm",
+   "date": "2026-11-30"
+  },
+  {
+   "feed": "ai",
+   "category": "Industry",
+   "region": "Cursor / SpaceXSI",
+   "importance": 2,
+   "tickers": [],
+   "headline": "Cursor rebrands as Grok Build after merging with SpaceXSI's coding products",
+   "summary": "A Cursor forum post says the desktop app has been renamed and combined with the SpaceX-affiliated coding tools, promising performance gains.",
+   "source": "Cursor Forum",
+   "url": "https://forum.cursor.com/t/cursor-is-now-grok-build/179623",
+   "date": "2026-12-01"
+  },
+  {
+   "feed": "ai",
+   "category": "Model launch",
+   "region": "Anthropic",
+   "importance": 1,
+   "tickers": [],
+   "headline": "Anthropic launches Claude Security for GitHub Actions to block vulnerable merges",
+   "summary": "The tool reviews code changes for vulnerabilities, suggests fixes and can gate merges, per the Claude developers account on X.",
+   "source": "Claude Devs on X",
+   "url": "https://x.com/ClaudeDevs/status/2127487260300079139",
+   "date": "2026-12-01"
+  },
+  {
+   "feed": "ai",
+   "category": "GitHub / open source",
+   "region": "GitHub",
+   "importance": 1,
+   "tickers": [],
+   "headline": "Trendshift week 48: 'unslop-anything' UI agent skill and ARTEX autonomous pentesting climb",
+   "summary": "New entrants alongside the orca bot-fleet runner include an agent skill that fixes AI-looking UI, a self-hosted AI pentest system and the Girru local desktop assistant.",
+   "source": "Trendshift",
+   "url": "https://trendshift.io/weekly",
+   "date": "2026-11-30"
+  }
+ ]
+}
