@@ -1,0 +1,385 @@
+{
+ "run_at": "2026-12-03T07:40:00Z",
+ "market_brief": "The AI split continues: after Wall Street's flat S&P 500 (-0.04%), weaker Nasdaq 100 (-0.6%) and 2.6% drop in the chip index, Asia bought the dip in hardware, with Kospi up 3.2%, Taiwan up 1.9% and the Nikkei up 1.6%, while the Hang Seng (-0.6%) and Shanghai lagged on bank weakness. Nvidia's governance overhang deepens ahead of Jensen Huang's public Senate Banking hearing today, after his general counsel's closed-door testimony reportedly clashed with his account. Rates and the dollar stay tight: the US 10Y is near 5.08%, DXY about 105.0, EUR/USD around 1.08 and USD/JPY 160.9 before today's Katayama-Bessent call. India underperforms again (Nifty -0.6%, Bank Nifty -1.2%, USD/INR ~93) a day before an RBI decision where most economists expect +25bp but some see 50bp. Silver (+4.8%), platinum (+3%) and wheat (+5.6%) keep rallying with gold near $3,714, while bitcoin dropped about 5% to roughly $56.5k on long liquidations; Brent is about $95 in spot reports (the feed's front-month shows ~$92).",
+ "ai_brief": "Distribution and deployment dominate: Anthropic shipped Claude for Apple Watch and AWS began offering Claude on-premises, while OpenAI took its Dots agent to all Plus users worldwide. On capital, Jeff Dean's Discovery Loop reportedly closed a $1.2bn seed round, and Nvidia's GTC Washington detailed an orbital data-centre plan with SpaceX. Hugging Face's annual report puts open models 2-5 months behind the frontier at a tenth of the cost, and Apple and OpenAI's trade-secret spat is the day's talking point.",
+ "items": [
+  {
+   "feed": "markets",
+   "category": "Market move",
+   "region": "Asia",
+   "importance": 3,
+   "tickers": [
+    "^KS11",
+    "^N225",
+    "9984.T",
+    "8035.T",
+    "000660.KS"
+   ],
+   "headline": "Kospi jumps 3.1% and Nikkei 1.6% as AI buying returns; Hong Kong and Shanghai slip",
+   "summary": "Samsung (+3.1%), SK Hynix (+4.1%), SoftBank Group (+9.2%) and Tokyo Electron (+6.4%) led Thursday's Asian chip rebound, while the Hang Seng fell about 1% and the Shanghai Composite eased 0.2%. US futures were directionless after Nvidia slipped further after hours.",
+   "source": "AP via WRAL",
+   "url": "https://www.wral.com/news/ap/17c22-asian-stocks-are-mixed-as-the-nvidia-inquiry-widens-in-the-us/",
+   "date": "2026-12-03"
+  },
+  {
+   "feed": "markets",
+   "category": "Policy / trade",
+   "region": "US",
+   "importance": 3,
+   "tickers": [
+    "NVDA"
+   ],
+   "headline": "Update: Nvidia inquiry widens as general counsel's closed-door testimony appears to clash with Huang's; public Senate hearing today",
+   "summary": "New since last run: Nvidia general counsel Tim Teter testified privately on Wednesday, and lawmakers say parts of it appear to contradict Huang's earlier account; Rep. Meeks said Huang acknowledged for the first time that some chips (not necessarily Nvidia's) were diverted. Huang appears before Senate Banking publicly on Thursday; shares fell another ~0.9% after hours.",
+   "source": "Business Standard",
+   "url": "https://www.business-standard.com/amp/world-news/jensen-huang-to-testify-publicly-as-nvidia-scrutiny-deepens-on-capitol-hill-126120300268_1.html",
+   "date": "2026-12-03"
+  },
+  {
+   "feed": "markets",
+   "category": "Market move",
+   "region": "India",
+   "importance": 3,
+   "tickers": [
+    "^NSEI",
+    "^BSESN",
+    "^NSEBANK",
+    "HAPPSTMNDS.NS",
+    "FORTIS.NS"
+   ],
+   "headline": "Sensex sheds ~500 points by midday and Nifty slips to 25,526 as a gap-up open fades",
+   "summary": "Cement and auto names (UltraTech, Grasim, Tata Motors PV) led losses and Bank Nifty fell over 1% a day before the RBI decision. Happiest Minds jumped up to 13% after CCI cleared ITC Infotech's stake deal, and Fortis rose ~6% on a planned fundraising board meeting.",
+   "source": "Upstox",
+   "url": "https://upstox.com/news/market-news/stocks/share-market-live-news-updates-nse-nifty-bse-sensex-share-price-today-on-december-3-2026/liveblog-204370/",
+   "date": "2026-12-03"
+  },
+  {
+   "feed": "markets",
+   "category": "Central bank",
+   "region": "India",
+   "importance": 3,
+   "tickers": [
+    "^NSEBANK",
+    "INR=X"
+   ],
+   "headline": "RBI preview: Bloomberg survey sees 25bp hike to 5.75% on Friday, with a sizeable minority expecting 50bp",
+   "summary": "Update on earlier polling: 31 of 40 economists surveyed expect a 25bp repo hike and nine expect 50bp, with the decision due at 10:00 IST on Friday Dec 4. October CPI breached the 6% upper band; Barclays says a 50bp move could end the cycle.",
+   "source": "BigGo Finance (citing Bloomberg survey)",
+   "url": "https://finance.biggo.com/news/4217c531-a11d-4347-bb02-26be23c66e65",
+   "date": "2026-12-03"
+  },
+  {
+   "feed": "markets",
+   "category": "Central bank",
+   "region": "India",
+   "importance": 2,
+   "tickers": [
+    "INR=X"
+   ],
+   "headline": "Correction/update: rupee's slide to ~93 follows RBI pulling back dollar support for state oil refiners",
+   "summary": "The RBI reportedly told state refiners to buy about half their dollar needs in the open market again, ending part of a window that kept an estimated $10-12bn a month of demand off the market. Note: 93 is not a record low; the rupee was near 97 in October, so the move reverses a recent rally rather than breaking new ground.",
+   "source": "Startup Fortune",
+   "url": "https://startupfortune.com/rupee-slides-to-93-per-dollar-after-rbi-rolls-back-fx-support-for-oil-refiners/",
+   "date": "2026-12-02"
+  },
+  {
+   "feed": "markets",
+   "category": "Analyst calls",
+   "region": "US",
+   "importance": 2,
+   "tickers": [
+    "CRM"
+   ],
+   "headline": "Update: analysts cut Salesforce targets en masse after slowing cRPO guidance",
+   "summary": "JPMorgan cut its target to $200 from $245, RBC to $200 from $235, UBS to $162 (Neutral), Wells Fargo to $175 and Oppenheimer to $185, though most kept positive ratings. Shares were down about 10-11% after the results.",
+   "source": "Benzinga",
+   "url": "https://benzinga.com/z/29925333",
+   "date": "2026-12-03"
+  },
+  {
+   "feed": "markets",
+   "category": "Market move",
+   "region": "Japan",
+   "importance": 1,
+   "tickers": [
+    "9983.T",
+    "6098.T",
+    "^N225"
+   ],
+   "headline": "Nikkei heads for sixth straight gain, but Fast Retailing's ~6% drop is the biggest drag",
+   "summary": "Fast Retailing and Recruit (-4%) weighed while chip names led; a Daiwa strategist said investors remain unsure whether AI infrastructure spending will materialise and that Nikkei valuations look less attractive.",
+   "source": "Business Recorder (Reuters)",
+   "url": "https://www.brecorder.com/news/40451900/japans-nikkei-rises-as-tech-stocks-rally-ai-us-rate-uncertainty-limits-gains",
+   "date": "2026-12-03"
+  },
+  {
+   "feed": "markets",
+   "category": "Market move",
+   "region": "Hong Kong / China",
+   "importance": 1,
+   "tickers": [
+    "^HSI",
+    "1658.HK",
+    "3328.HK",
+    "0981.HK"
+   ],
+   "headline": "Hang Seng falls ~0.9% for a third session as mainland banks slide; chipmakers buck the trend",
+   "summary": "Postal Savings Bank (-5.3%) and Bank of Communications (-4.4%) led losses while SMIC (+2.5%) and Hua Hong (+3%) gained; the CSI 300 slipped about 0.6% despite a firmer private services survey.",
+   "source": "The Library (market report)",
+   "url": "https://thelibraryestate.com/hong-kong-markets-mid-afternoon-update-hang-seng-loss-deepens-as-regional-rally-loses-momentum-dec-3-2026/",
+   "date": "2026-12-03"
+  },
+  {
+   "feed": "markets",
+   "category": "Policy / trade",
+   "region": "Japan / US",
+   "importance": 2,
+   "tickers": [
+    "JPY=X"
+   ],
+   "headline": "Katayama-Bessent online talks set for 14:00 GMT today with yen near 161",
+   "summary": "Japan's finance minister and the US Treasury Secretary will hold virtual talks at 23:00 JST, reportedly focused on the weak yen; USD/JPY was around 160.9 in Asia and traders are watching for any signal on coordinated action.",
+   "source": "Jiji Press",
+   "url": "https://jen.jiji.com/business/economy/2026120300289/",
+   "date": "2026-12-03"
+  },
+  {
+   "feed": "markets",
+   "category": "Commodities",
+   "region": "Global",
+   "importance": 2,
+   "tickers": [
+    "BTC-USD",
+    "ETH-USD",
+    "SOL-USD"
+   ],
+   "headline": "Bitcoin breaks below $57,000 as about $247m of leveraged longs are wiped out in an hour",
+   "summary": "BTC fell to roughly $56,600 on Coinbase, still above its November low, per CoinGlass liquidation data; ether and solana fell harder (~-4.5% and ~-7.6% in the price feed).",
+   "source": "The Defiant",
+   "url": "https://thedefiant.io/news/markets/bitcoin-drops-below-57-000-as-leveraged-longs-unwind",
+   "date": "2026-12-03"
+  },
+  {
+   "feed": "markets",
+   "category": "Commodities",
+   "region": "Global",
+   "importance": 2,
+   "tickers": [
+    "GC=F",
+    "SI=F",
+    "PL=F",
+    "ZW=F"
+   ],
+   "headline": "Silver extends its surge as gold firms near $3,700 despite a dollar index at 105",
+   "summary": "Silver added close to 5% and platinum about 3% in the latest futures data, while gold rose about 1%; markets price roughly a 91% chance of a 25bp Fed hike on Dec 9 and about 9% for 50bp.",
+   "source": "Goodreturns",
+   "url": "https://www.goodreturns.in/news/gold-silver-rate-today-3-12-2026-live-updates-spot-gold-silver-price-mcx-gold-24k-22k-18k-gold-rate-1551145.html",
+   "date": "2026-12-03"
+  },
+  {
+   "feed": "markets",
+   "category": "Commodities",
+   "region": "Middle East",
+   "importance": 2,
+   "tickers": [
+    "BZ=F",
+    "CL=F"
+   ],
+   "headline": "Oil steadies in Asia with Brent near $95 as Hormuz risks persist",
+   "summary": "Brent eased about 0.2% to roughly $95.10 and WTI to $86.85 in Asian trade, versus about $72 before the Iran war began in February. The dashboard's front-month Brent series shows a lower ~$92 print, so check contract roll before reading the -3% move.",
+   "source": "AP via WRAL",
+   "url": "https://www.wral.com/news/ap/17c22-asian-stocks-are-mixed-as-the-nvidia-inquiry-widens-in-the-us/",
+   "date": "2026-12-03"
+  },
+  {
+   "feed": "markets",
+   "category": "IPO / capital markets",
+   "region": "India",
+   "importance": 2,
+   "tickers": [
+    "BSE.NS"
+   ],
+   "headline": "Razorpay refiles for ₹2,700cr IPO, MSEDCL files ₹10,000cr DRHP, and SEBI clears MSCI BSE India derivatives",
+   "summary": "Razorpay filed updated draft papers with SEBI and Maharashtra's power distributor filed for a ₹10,000 crore issue, while BSE won SEBI approval for derivative contracts on the MSCI BSE India index.",
+   "source": "Upstox",
+   "url": "https://upstox.com/news/market-news/stocks/share-market-live-news-updates-nse-nifty-bse-sensex-share-price-today-on-december-3-2026/liveblog-204370/",
+   "date": "2026-12-03"
+  },
+  {
+   "feed": "markets",
+   "category": "Hidden / social",
+   "region": "US",
+   "importance": 1,
+   "tickers": [
+    "VRT",
+    "ETN"
+   ],
+   "headline": "Per X posts, Perplexity's AI agent phoned 323 supplier branches to channel-check data-centre power bottlenecks",
+   "summary": "CEO Aravind Srinivas shared a test in which the agent placed calls across all 50 states and the UK; per the posts, 279 connected and only one branch had spot stock, with findings compared against about $87bn of 10-K backlog. Unverified, but a notable example of AI-driven channel checks circulating on fintwit.",
+   "source": "X (@AravSrinivas)",
+   "url": "https://x.com/AravSrinivas",
+   "date": "2026-12-02"
+  },
+  {
+   "feed": "markets",
+   "category": "Week ahead",
+   "region": "Global",
+   "importance": 2,
+   "tickers": [
+    "NVDA",
+    "TSLA",
+    "^TNX",
+    "INR=X"
+   ],
+   "headline": "Ahead: Huang at Senate Banking and Tesla AGM (4pm ET) today; RBI 10:00 IST and US payrolls Fri; FOMC Dec 9",
+   "summary": "Also today: Katayama-Bessent talks (14:00 GMT) and US ISM services. Reports say a SpaceX-Tesla merger is not on the AGM ballot. The Fed decision on Dec 9 is priced as a near-certain hike, with the ECB meeting the following week.",
+   "source": "Nacionale",
+   "url": "https://www.nacionale.com/en/articles/when-is-tesla-shareholder-meeting-2026-december-3-denholm-vote-spacex-merger-not-on-ballot",
+   "date": "2026-12-02"
+  },
+  {
+   "feed": "ai",
+   "category": "Model launch",
+   "region": "Anthropic",
+   "importance": 2,
+   "tickers": [],
+   "headline": "Anthropic launches Claude for Apple Watch with voice chats and on-wrist tool approvals",
+   "summary": "Users can start or resume voice conversations and approve connected-tool actions from the watch; it needs watchOS 26+ and a paired iPhone, and enterprise admins must enable it.",
+   "source": "Claude Help Center",
+   "url": "https://support.claude.com/en/articles/18637277-use-claude-for-apple-watch",
+   "date": "2026-12-03"
+  },
+  {
+   "feed": "ai",
+   "category": "Industry",
+   "region": "Anthropic / AWS",
+   "importance": 2,
+   "tickers": [
+    "AMZN"
+   ],
+   "headline": "AWS makes Claude available on-premises for the first time via AI Factories",
+   "summary": "Enterprises can run Claude inside their own data centres as a fully managed Bedrock offering, without sharing physical infrastructure with other cloud customers.",
+   "source": "TechCrunch",
+   "url": "https://techcrunch.com/2026/12/01/aws-is-making-anthropic-claude-available-on-premises-for-the-first-time/",
+   "date": "2026-12-01"
+  },
+  {
+   "feed": "ai",
+   "category": "Model launch",
+   "region": "OpenAI",
+   "importance": 2,
+   "tickers": [],
+   "headline": "Update: OpenAI opens Dots agent to all ChatGPT Plus users worldwide; enterprise gets it free until Jan 13",
+   "summary": "Beyond the EU/UK expansion reported earlier, Dots now reaches Plus subscribers globally with a redesigned app, 1Password integration with approvals and Wallet checkout for US users; enterprise workspaces move to flat-rate billing on Jan 14.",
+   "source": "OpenAI",
+   "url": "https://openai.com/index/bringing-dots-to-more-people-in-chatgpt/",
+   "date": "2026-12-02"
+  },
+  {
+   "feed": "ai",
+   "category": "Capital markets",
+   "region": "Discovery Loop",
+   "importance": 3,
+   "tickers": [
+    "GOOGL"
+   ],
+   "headline": "Jeff Dean's Discovery Loop reportedly closes a $1.2bn seed round led by Radical and Khosla",
+   "summary": "The public-benefit startup, which is pursuing automated scientific discovery and recursive self-improvement, has Alphabet as an initial compute partner; reports of a $50bn valuation were disputed by FT sources.",
+   "source": "Reuters via Yahoo Finance",
+   "url": "https://finance.yahoo.com/technology/ai/articles/ex-google-chief-scientist-jeff-180826292.html",
+   "date": "2026-12-02"
+  },
+  {
+   "feed": "ai",
+   "category": "Industry",
+   "region": "Nvidia / SpaceX",
+   "importance": 2,
+   "tickers": [
+    "NVDA"
+   ],
+   "headline": "Nvidia and SpaceX detail 'Kyber Galaxy' orbital data centre, with 72 Rubin chips due to fly next year",
+   "summary": "Announced at GTC Washington alongside an 8B Nemotron 3.5 Decision model due mid-December and GR00T 2 robotics gains; LG is deploying GR00T-based robots in a Tennessee plant.",
+   "source": "Nvidia blog",
+   "url": "https://blogs.nvidia.com/blog/ian-buck-gtc-dc-26/",
+   "date": "2026-12-02"
+  },
+  {
+   "feed": "ai",
+   "category": "Open source",
+   "region": "Hugging Face",
+   "importance": 2,
+   "tickers": [],
+   "headline": "Hugging Face report: open models trail the frontier by 2-5 months at about a tenth of the price",
+   "summary": "The fall 2026 report notes the Hub now hosts over 3M models and releases UltraTerminal, an RL environment that lifted Qwen3.8-27B's Terminal-Bench pass rate from 39% to 55%. Open models still lag sharply on science-terminal tasks (13% vs 63%).",
+   "source": "Hugging Face",
+   "url": "https://huggingface.co/blog",
+   "date": "2026-12-02"
+  },
+  {
+   "feed": "ai",
+   "category": "Industry",
+   "region": "UC Berkeley",
+   "importance": 1,
+   "tickers": [],
+   "headline": "Berkeley's FrontierCS 2 benchmark: Claude Opus 5.5 reimplements 28 of 48 research papers, ahead of Gemini 4 variants",
+   "summary": "Agents had five hours to beat each paper's removed implementation; Gemini 4 Carbon and Argon passed 26 each, and no agent in a separate 12-agent run cleared more than 16.",
+   "source": "BAIR blog",
+   "url": "https://bair.berkeley.edu/blog/2026/12/02/fcs2/",
+   "date": "2026-12-02"
+  },
+  {
+   "feed": "ai",
+   "category": "Industry",
+   "region": "Apple / OpenAI",
+   "importance": 2,
+   "tickers": [
+    "AAPL"
+   ],
+   "headline": "Apple and OpenAI trade accusations of stealing AI hardware trade secrets",
+   "summary": "The dispute highlights rising friction as OpenAI builds consumer devices with former Apple talent; The Neuron outlines the competing claims.",
+   "source": "The Neuron",
+   "url": "https://www.theneuron.ai/news/why-apple-and-openai-are-accusing-each-other-of-stealing-hardware-secrets/",
+   "date": "2026-12-03"
+  },
+  {
+   "feed": "ai",
+   "category": "Capital markets",
+   "region": "GovAI",
+   "importance": 1,
+   "tickers": [],
+   "headline": "GovAI raises $18m to bring AI agents to local governments",
+   "summary": "The round includes a $10m Series A led by Inovia; more than 200 North American local governments use the platform, with staff approving consequential outputs.",
+   "source": "PR Newswire",
+   "url": "https://www.prnewswire.com/news-releases/govai-raises-18m-to-bring-ai-agents-to-local-governments-across-north-america-302954704.html",
+   "date": "2026-12-03"
+  },
+  {
+   "feed": "ai",
+   "category": "Robotics",
+   "region": "Serve Robotics",
+   "importance": 1,
+   "tickers": [
+    "SERV"
+   ],
+   "headline": "Serve Robotics launches a shared-space foundation model for its delivery robots",
+   "summary": "Trained on millions of real-world robot experiences, the model reportedly cut human interventions by about a third and lifted speeds by over 50% in crowded areas in early rollout.",
+   "source": "Serve Robotics",
+   "url": "https://ir.serverobotics.com/news-releases/news-release-details/serve-robotics-launches-shared-space-foundation-model-bringing",
+   "date": "2026-12-02"
+  },
+  {
+   "feed": "ai",
+   "category": "Industry",
+   "region": "Novo Nordisk",
+   "importance": 1,
+   "tickers": [
+    "NVO"
+   ],
+   "headline": "Novo Nordisk opens an AI-and-robotics lab at its $250m Waltham research site",
+   "summary": "The lab combines automation and AI for round-the-clock experiments, and Waltham will host the first site of Novo's new global incubator programme.",
+   "source": "PR Newswire",
+   "url": "https://www.prnewswire.com/news-releases/novo-opens-state-of-the-art-ai-lab-and-launches-global-incubator-program-302954682.html",
+   "date": "2026-12-03"
+  }
+ ]
+}
