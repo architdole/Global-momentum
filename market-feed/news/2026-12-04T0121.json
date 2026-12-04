@@ -1,0 +1,401 @@
+{
+ "run_at": "2026-12-04T01:21:00Z",
+ "market_brief": "Wall Street shook off the morning's encryption scare: the S&P 500 closed +0.06% at 7,406 and the Nasdaq 100 rose 0.9% as the chip index jumped 3.9% (AMD +6%, Intel +4%), even though Nvidia slipped about 0.8% during Jensen Huang's combative Senate hearing; the Dow (-0.2%) ended a seven-day winning streak. Asia is extending the hardware bid on Friday, with Kospi up about 5.9% and the Nikkei 2.5% above 62,000 in the feed. Bitcoin is the outlier, down about 9% to roughly $53.5k after briefly breaking below $51k, while gold rose 2.4% to about $3,767 and silver 4.2%. Rates stay pinned (US 10Y 5.08%, DXY 105.2) as claims fell to 181k, a 57-year low, ahead of today's payrolls (consensus ~80-90k) and a widely expected Fed hike on Dec 9. Brent fell 5.4% in the feed (settling near $93 per reports) on record US output, and India awaits the RBI's 10:00 IST decision with the rupee near 93.",
+ "ai_brief": "Capital keeps flowing to AI coding and security: Cognition raised over $3bn at a $78bn valuation and Belgium's Aikido raised $370m at $4bn, while listed Anthropic shares rose about 8% to close above their debut price on the post-quantum encryption push. On models, MiniMax launched M4, a 2.74-trillion-parameter MoE priced at $0.80/$3.10 per million tokens, and AWS's open-weights Ergo is drawing comparisons with Kimi K3.1. Policy pressure is rising: Huang told senators he now believes Nvidia-equipped servers are being smuggled, and Newsom plans an executive order to fast-track California's AI safety rules.",
+ "items": [
+  {
+   "feed": "markets",
+   "category": "Market move",
+   "region": "US",
+   "importance": 3,
+   "tickers": [
+    "^GSPC",
+    "^NDX",
+    "^DJI",
+    "^SOX",
+    "PANW",
+    "CSCO"
+   ],
+   "headline": "Update: Stocks recover from encryption scare as chips and cybersecurity rally; Dow's 7-day streak ends",
+   "summary": "After futures fell about 1.2% premarket, the S&P 500 ended up 0.07% at 7,406 and the Nasdaq Composite rose 0.34%, while the Dow slipped 0.2%. Palo Alto jumped about 14% and Cisco 7.5% on the federal encryption warnings; C3.ai fell 34% and DexCom 16% on a Medicare proposal.",
+   "source": "The Motley Fool",
+   "url": "https://www.fool.com/coverage/stock-market-today/2026/12/03/stock-market-today-dec-3-cybersecurity-stocks-soar-as-nvidia-faces-congress-and-the-dow-slips/",
+   "date": "2026-12-03"
+  },
+  {
+   "feed": "markets",
+   "category": "Company action",
+   "region": "US",
+   "importance": 3,
+   "tickers": [
+    "NVDA"
+   ],
+   "headline": "Update: Huang tells senators he now believes Nvidia-equipped servers are being smuggled, takes 'full responsibility'",
+   "summary": "At the Senate Banking hearing Huang still said he did not believe Megaspeed diverted chips, but acknowledged smuggling through assemblers and that Nvidia is learning about affiliated firms in real time; Sen. Ricketts said he did not believe him. Nvidia closed about 0.8% lower while most chipmakers rallied.",
+   "source": "PBS NewsHour",
+   "url": "https://www.pbs.org/newshour/politics/3-takeaways-from-nvidia-ceo-jensen-huangs-senate-testimony",
+   "date": "2026-12-03"
+  },
+  {
+   "feed": "markets",
+   "category": "Market move",
+   "region": "Asia",
+   "importance": 3,
+   "tickers": [
+    "^KS11",
+    "^N225"
+   ],
+   "headline": "Kospi surges and Nikkei tops 62,000 on Friday as the chip rally carries into Asia",
+   "summary": "Kospi jumped over 2.5% in early trade and was up about 5.9% in the latest feed, with CNBC saying it is entering bull-market territory, 20%+ above its November low. The Nikkei crossed 62,000 for the first time.",
+   "source": "JBizNews",
+   "url": "https://jbiznews.com/kospi-jumps-more-than-2-5-nikkei-crosses-62000-in-early-friday-trading-after-the-dows-seven-session-winning-streak-ends/",
+   "date": "2026-12-04"
+  },
+  {
+   "feed": "markets",
+   "category": "Central bank",
+   "region": "India",
+   "importance": 3,
+   "tickers": [
+    "^NSEI",
+    "^NSEBANK",
+    "INR=X"
+   ],
+   "headline": "RBI decision due at 10:00 IST: ~90% of Reuters-polled economists expect a 25bp hike to 5.75%",
+   "summary": "The repo rate is 5.50% after October's hike; a minority sees 50bp to 6% as inflation broadens beyond food and fuel. The rupee sits near 93 per dollar and Bank Nifty has underperformed into the meeting.",
+   "source": "Kotak Neo",
+   "url": "https://www.kotakneo.com/news/regulations/rbi-monetary-policy-meeting-december-2-4-2026-repo-rate-decision-date-time-and-hike-expectations/",
+   "date": "2026-12-02"
+  },
+  {
+   "feed": "markets",
+   "category": "Macro data",
+   "region": "US",
+   "importance": 3,
+   "tickers": [
+    "^TNX",
+    "DX-Y.NYB"
+   ],
+   "headline": "Jobless claims fall to 181,000, lowest since 1969; ISM services rises to 55.8",
+   "summary": "Initial claims beat the 195k forecast, though Thanksgiving may have flattered the number; continuing claims rose to 1.73m. ISM services hit 55.8 with new orders at a near five-year high, but its employment gauge contracted and prices paid eased to 68.5.",
+   "source": "The Spokesman-Review (Reuters)",
+   "url": "https://www.spokesman.com/stories/2026/dec/03/us-labor-market-resilient-as-weekly-jobless-claims/",
+   "date": "2026-12-03"
+  },
+  {
+   "feed": "markets",
+   "category": "Central bank",
+   "region": "Japan",
+   "importance": 2,
+   "tickers": [
+    "JPY=X"
+   ],
+   "headline": "Katayama vows 'bold action' on one-sided yen moves after call with Bessent",
+   "summary": "Japan's finance minister said she and Bessent agreed to coordinate closely on FX with a high sense of urgency; no intervention was reported. USD/JPY holds near 161 in the feed.",
+   "source": "FinScans",
+   "url": "https://finscans.com/news/2026/12/03/japan-finance-minister-katayama-signals-bold-fx-action",
+   "date": "2026-12-03"
+  },
+  {
+   "feed": "markets",
+   "category": "Market move",
+   "region": "Europe",
+   "importance": 2,
+   "tickers": [
+    "^STOXX",
+    "STM.PA",
+    "GSK.L"
+   ],
+   "headline": "STOXX 600 notches sixth straight gain as defence and tech offset a bank slide",
+   "summary": "The index closed slightly higher at 656.67, its longest winning run since August; defence rose 2.1% and tech 1.7% while banks and insurers fell 1.4-1.6%. STMicro gained 5.5% on an acquisition, and an ECB 25bp hike is expected next week.",
+   "source": "Longbridge",
+   "url": "https://longbridge.com/en/news/307668413",
+   "date": "2026-12-03"
+  },
+  {
+   "feed": "markets",
+   "category": "Commodities",
+   "region": "Global",
+   "importance": 2,
+   "tickers": [
+    "BZ=F",
+    "CL=F"
+   ],
+   "headline": "Update: Brent settles down 2.5% at $92.94 as record US output outweighs Hormuz tanker attack",
+   "summary": "WTI fell 3% to $84.36 after US production hit a record 14.09m bpd for a sixth week and crude stocks rose 3.3m barrels; the IEA sees a Q4 supply surplus. The feed's front-month Brent shows about $90.",
+   "source": "Nation Thailand",
+   "url": "https://www.nationthailand.com/news/world/40074244",
+   "date": "2026-12-04"
+  },
+  {
+   "feed": "markets",
+   "category": "Commodities",
+   "region": "Global",
+   "importance": 2,
+   "tickers": [
+    "GC=F",
+    "SI=F"
+   ],
+   "headline": "Update: Gold climbs 2.4% to about $3,766 and silver tops $46",
+   "summary": "Precious metals extended gains as the crypto rout and encryption fears drove haven demand; the gold-silver ratio is compressing toward 80. Platinum, copper and wheat also rose in the feed.",
+   "source": "USAGOLD",
+   "url": "https://www.usagold.com/daily-precious-metals-market-report-december-3-2026/",
+   "date": "2026-12-03"
+  },
+  {
+   "feed": "markets",
+   "category": "Commodities",
+   "region": "Crypto",
+   "importance": 2,
+   "tickers": [
+    "BTC-USD",
+    "MSTR",
+    "COIN",
+    "IBIT"
+   ],
+   "headline": "Update: Bitcoin touches $50,855 as record ETF outflows compound the cryptography scare",
+   "summary": "US spot bitcoin ETFs lost a record $6.2bn in November, about $5.2bn from IBIT, and the 14-day RSI fell below 18. Saylor argued there is no proven AI or quantum threat to bitcoin; the feed shows BTC near $53.5k, down about 9%.",
+   "source": "crypto.news",
+   "url": "https://crypto.news/bitcoin-price-50000-selloff-december-3/",
+   "date": "2026-12-03"
+  },
+  {
+   "feed": "markets",
+   "category": "Earnings / analyst",
+   "region": "US",
+   "importance": 2,
+   "tickers": [
+    "DOCU",
+    "ULTA"
+   ],
+   "headline": "DocuSign and Ulta beat and raise; shares up after hours",
+   "summary": "DocuSign posted EPS of $1.25 on revenue of $896.8m and lifted FY27 revenue guidance to $3.51-3.52bn, sending shares up more than 4.5% late. Ulta's Q3 EPS of $5.90 beat estimates and it raised full-year sales and EPS guidance, with shares up about 2%.",
+   "source": "Investing.com",
+   "url": "https://www.investing.com/news/earnings/docusign-shares-rise-on-q3-beat-raised-guidance-5065454",
+   "date": "2026-12-03"
+  },
+  {
+   "feed": "markets",
+   "category": "Company action",
+   "region": "US",
+   "importance": 2,
+   "tickers": [
+    "TSLA"
+   ],
+   "headline": "Tesla holders back Musk pay and re-elect Musk, Denholm and Straubel; chair says no SpaceX deal yet",
+   "summary": "The advisory pay vote passed, and Denholm said merger talks with SpaceX are advancing but complex issues remain. CNBC reported, citing insiders, that the sides aim to announce a deal before Christmas.",
+   "source": "Longbridge",
+   "url": "https://longbridge.com/en/news/307667522",
+   "date": "2026-12-03"
+  },
+  {
+   "feed": "markets",
+   "category": "Analyst calls",
+   "region": "US",
+   "importance": 2,
+   "tickers": [
+    "MU",
+    "TMUS",
+    "T",
+    "UNH",
+    "HUM",
+    "NVDA",
+    "NXPI"
+   ],
+   "headline": "Goldman upgrades Micron to Buy; Wells cuts T-Mobile on Starlink threat; Raymond James turns bullish on UNH and Humana",
+   "summary": "Goldman sees attractive risk/reward in Micron after its pullback, UBS reiterated Buy on Nvidia saying it sees no AI capex peak, and Jefferies initiated Chime and Klarna at Buy. Goldman separately downgraded NXP to Neutral.",
+   "source": "News Minimalist",
+   "url": "https://www.newsminimalist.com/articles/thursdays-top-analyst-calls-micron-atandt-unitedhealth-chime-and-more-c826ca61",
+   "date": "2026-12-03"
+  },
+  {
+   "feed": "markets",
+   "category": "Market move",
+   "region": "China / Hong Kong",
+   "importance": 2,
+   "tickers": [
+    "^HSI",
+    "000300.SS"
+   ],
+   "headline": "China stocks slip as the 'national team' rally fades; local chip-equipment names gain on Nvidia scrutiny",
+   "summary": "The CSI300 fell 0.4% and the Hang Seng 0.6% on Thursday; Oxford Economics called state buying more a safety net than stimulus. Goldman sees China's growth easing to 4.2% in 2027, while Chinese AI firms fell on chip-access worries.",
+   "source": "Business Recorder (Reuters)",
+   "url": "https://www.brecorder.com/news/40452039/china-stocks-slip-as-policy-driven-rally-fades",
+   "date": "2026-12-04"
+  },
+  {
+   "feed": "markets",
+   "category": "Market move",
+   "region": "India",
+   "importance": 2,
+   "tickers": [
+    "^NSEI",
+    "PAYTM.NS",
+    "MEESHO.NS",
+    "LENSKART.NS"
+   ],
+   "headline": "Block deals: Vijay Shekhar Sharma's vehicle sells 1.97% of Paytm; SoftBank trims Meesho and Lenskart",
+   "summary": "Resilient Asset Management sold Paytm shares worth ₹2,233cr at ₹1,761.60, while SoftBank affiliates sold 1.58% of Meesho and 1.5% of Lenskart for about ₹1,850-1,880cr each. On Thursday, PSU banks led losses (-1.8%) while pharma gained.",
+   "source": "DSIJ",
+   "url": "https://insights.dsij.in/dsijarticledetail/pre-market-update-gift-nifty-rises-230-points-crude-oil-near-96-per-barrel-rbi-policy-in-focus-today",
+   "date": "2026-12-03"
+  },
+  {
+   "feed": "markets",
+   "category": "Hidden / social",
+   "region": "US",
+   "importance": 1,
+   "tickers": [
+    "^IRX"
+   ],
+   "headline": "Polymarket prices a 94% chance of a Fed hike next week, a touch lower after the encryption sell-off",
+   "summary": "Per Unusual Whales, prediction-market odds for a 25bp December hike slipped from 96% to 94% on Thursday. Calendar consensus for today's payrolls sits near 80,000, with unemployment at 4.1%.",
+   "source": "Unusual Whales",
+   "url": "https://unusualwhales.com/news/november-jobs-report-preview-fed-hike-odds-2026-12-03",
+   "date": "2026-12-03"
+  },
+  {
+   "feed": "markets",
+   "category": "Week ahead",
+   "region": "Global",
+   "importance": 2,
+   "tickers": [],
+   "headline": "Ahead: RBI (10:00 IST) and US November payrolls (13:30 GMT) today; FOMC Dec 8-9; ECB next week; US funding deadline Dec 11",
+   "summary": "Reuters' poll sees payrolls near 90k after October's 165k, with a 25bp Fed hike to 4.00-4.25% widely expected. Newsom's AI executive order and possible Tesla-SpaceX deal news are also on the radar.",
+   "source": "Newsquawk",
+   "url": "https://www.newsquawk.com/headlines/preview-us-november-2026-jobs-data-is-due-on-4th-december-at-1330gmt0830est",
+   "date": "2026-12-03"
+  },
+  {
+   "feed": "ai",
+   "category": "Capital markets",
+   "region": "Cognition",
+   "importance": 3,
+   "tickers": [],
+   "headline": "Cognition raises over $3bn at a $78bn valuation, up from $48bn in September",
+   "summary": "Founders Fund, General Catalyst, Lightspeed, Khosla and Avenir led the round, per Reuters. The AI coding firm's annualized revenue run-rate rose to over $1.4bn from about $900m.",
+   "source": "Investing.com (Reuters)",
+   "url": "https://www.investing.com/news/stock-market-news/ai-startup-cognition-valued-at-78-billion-in-3-billion-funding-round-5065329",
+   "date": "2026-12-03"
+  },
+  {
+   "feed": "ai",
+   "category": "Capital markets",
+   "region": "Anthropic",
+   "importance": 2,
+   "tickers": [
+    "ANT"
+   ],
+   "headline": "Anthropic shares rise about 8%, closing above their $111.50 debut price, after backing the post-quantum push",
+   "summary": "The stock was up about 44% over the week, per 24/7 Wall St. It rose alongside cybersecurity names after Anthropic, Apple and others backed faster adoption of NIST post-quantum standards.",
+   "source": "CNBC",
+   "url": "https://cnbc.com/2026/12/03/anthropic-rises-8percent-closing-above-111point50-debut-price-.html",
+   "date": "2026-12-03"
+  },
+  {
+   "feed": "ai",
+   "category": "Model launch",
+   "region": "MiniMax",
+   "importance": 2,
+   "tickers": [],
+   "headline": "MiniMax launches M4, a 2.74T-parameter MoE that tops open models on agent and web-dev arenas",
+   "summary": "Early evaluations put M4 at 1,194 on the Agent Arena index and first among open models on Code Arena WebDev, though it still trails top proprietary models on coding. It is priced at $0.80 in and $3.10 out per million tokens with a 1M-token context.",
+   "source": "Crypto Briefing",
+   "url": "https://cryptobriefing.com/minimax-m4-ai-model-benchmarks-launch/",
+   "date": "2026-12-03"
+  },
+  {
+   "feed": "ai",
+   "category": "Open source",
+   "region": "Amazon",
+   "importance": 2,
+   "tickers": [
+    "AMZN"
+   ],
+   "headline": "AWS releases Ergo, a 1.1T-parameter open-weights model aimed at agentic coding",
+   "summary": "Weights are on Hugging Face under a commercial-use licence, and Bedrock pricing is $1/$3 per million tokens at 400+ tokens per second. AWS calls it the best US open-weights coding model, though Kimi K3.1 Pro wins 8 of the 12 benchmarks AWS reported.",
+   "source": "The New Stack",
+   "url": "https://thenewstack.io/aws-ergo-model/",
+   "date": "2026-12-01"
+  },
+  {
+   "feed": "ai",
+   "category": "Model launch",
+   "region": "OpenAI",
+   "importance": 2,
+   "tickers": [
+    "MSFT",
+    "AMZN"
+   ],
+   "headline": "OpenAI announces GPT-6.2 Cyber for vetted defenders and red-teamers, plus $25m in AWS credits",
+   "summary": "Access is via its Daybreak program on the API, Codex and Bedrock, per a developer digest. Readers note public pricing pages still list only GPT-6 Cyber, so availability appears narrower than the headline.",
+   "source": "DEV Community",
+   "url": "https://dev.to/hiroki-ii-ai/ai-daily-digest-december-3-2026-openai-ships-gpt-62-cyber-nvidia-sends-compute-to-orbit-jeff-22gi",
+   "date": "2026-12-02"
+  },
+  {
+   "feed": "ai",
+   "category": "Capital markets",
+   "region": "Aikido Security",
+   "importance": 2,
+   "tickers": [],
+   "headline": "Aikido raises $370m at a $4bn valuation as AI-security funding surges",
+   "summary": "The Belgian firm is now Europe's most valuable cybersecurity startup, per TechCrunch, and will expand into cloud, endpoint and anti-phishing tools. Method Security ($140m) and Pangram ($50m) also raised the same day.",
+   "source": "PYMNTS",
+   "url": "https://pymnts.com/news/investment-tracker/2026/aikido-raises-370-million-for-ai-powered-security",
+   "date": "2026-12-03"
+  },
+  {
+   "feed": "ai",
+   "category": "Policy & safety",
+   "region": "Nvidia",
+   "importance": 2,
+   "tickers": [
+    "NVDA"
+   ],
+   "headline": "Nvidia will require overseas AI clouds to run chip identity and location checks",
+   "summary": "Overseas operators must run its Fleet Intelligence software to support Commerce audits, and Nvidia is creating compliance and national-security roles that report to Huang. Attestation covers only Blackwell and Vera Rubin, leaving Hopper fleets unclear.",
+   "source": "The Rundown AI",
+   "url": "https://www.therundown.ai/news/nvidia-overseas-ai-chip-checks-export-controls",
+   "date": "2026-12-02"
+  },
+  {
+   "feed": "ai",
+   "category": "Policy & safety",
+   "region": "California",
+   "importance": 2,
+   "tickers": [],
+   "headline": "Newsom plans executive order to get agencies ready for AI safety bills before they pass",
+   "summary": "The draft bills would add AI safety standards, mandatory evaluations and a development 'pacing' regime. Gov.-elect Becerra has backed independent verification, incident reporting and shutdown authority.",
+   "source": "CalMatters",
+   "url": "https://calmatters.org/politics/2026/12/newsom-plans-executive-order-to-fast-track-ai-safety-laws-before-they-pass",
+   "date": "2026-12-01"
+  },
+  {
+   "feed": "ai",
+   "category": "Industry",
+   "region": "Meta",
+   "importance": 1,
+   "tickers": [
+    "META"
+   ],
+   "headline": "Meta's $299 Muse Charm AI gadget goes on sale, with purchases approved inside its AI agent",
+   "summary": "The Tamagotchi-style device includes a year of Verizon data and reached Meta stores on Dec 3. Bloomberg's Gurman reported lag on weak connections; a court filing rules out OpenAI hardware before end-February.",
+   "source": "The Rundown AI",
+   "url": "https://www.therundown.ai/news/meta-muse-charm-ai-device-launch",
+   "date": "2026-12-02"
+  },
+  {
+   "feed": "ai",
+   "category": "GitHub / open source",
+   "region": "GitHub",
+   "importance": 1,
+   "tickers": [],
+   "headline": "Trending: Claude-BugHunter security skills, firecrawl and obra/superpowers lead daily star gains",
+   "summary": "Agent skill bundles dominate the daily trending list, with Claude-BugHunter up about 1,400 stars, firecrawl about 970 and superpowers about 900. minimind, which trains a 64M-parameter LLM in about two hours, is also climbing.",
+   "source": "ai-radar (GitHub)",
+   "url": "https://github.com/HuggerHustle/ai-radar/issues/387",
+   "date": "2026-12-04"
+  }
+ ]
+}
