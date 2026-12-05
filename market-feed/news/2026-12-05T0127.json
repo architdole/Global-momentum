@@ -1,0 +1,406 @@
+{
+ "run_at": "2026-12-05T01:27:00Z",
+ "market_brief": "Friday's US session turned into a broad AI de-rating: the S&P 500 fell 1.4% and the Nasdaq 100 2.6%, while the chip index dropped about 6% as the OpenAI revenue report and a reported Nvidia 10-Q delay hit Nvidia (-7.8%), Oracle (-9.4%) and CoreWeave (-12%). November payrolls fell 6,000, which pulled the 10-year yield about 5bp lower to 5.02%, but markets still price a ~95% chance of a Fed hike on Dec 9. Bitcoin broke below $50k to near $48k (-8.5% 1D), gold rebounded about 1% to $3,812, and Brent slipped to about $91.5 on glut worries. Europe was more resilient, with the STOXX 600 flat and up about 2% on the week, and India's November FPI inflows of $17.8bn support the RBI's tightening path. Next week brings the Fed, BoC and RBNZ decisions, then US CPI on Dec 10.",
+ "ai_brief": "OpenAI's stalled $50bn run rate remains the dominant theme, with fundraising reportedly scaled back to about $20bn and spillover into Oracle, Nvidia and neoclouds. Policy pressure is building: Sen. Warren is seeking a DOJ referral of Jensen Huang, and China will license exports of advanced legged robots from Dec 29. In China, MiniMax shares spiked as much as 48% on M4, while Google, Mistral and the EU added domain-specific models and industrial AI programmes.",
+ "items": [
+  {
+   "feed": "markets",
+   "category": "Market move",
+   "region": "US",
+   "importance": 3,
+   "tickers": [
+    "SPX",
+    "NDX",
+    "SOX",
+    "VIX"
+   ],
+   "headline": "Wall Street ends sharply lower: S&P 500 -1.5%, Nasdaq 100 -2.6%, chip index -6.4%",
+   "summary": "The OpenAI revenue report, an Nvidia filing scare and a payrolls miss combined to wipe out the S&P 500's weekly gain; the index finished the week roughly flat. VIX rose about 17% to near 21.7.",
+   "source": "The Company Chronicle",
+   "url": "https://thecompanychronicle.com/story/stocks-close-openai-nvidia-nasdaq-chips-slide-sp-500-flat-week-december-4-2026",
+   "date": "2026-12-04"
+  },
+  {
+   "feed": "markets",
+   "category": "Company action",
+   "region": "US",
+   "importance": 3,
+   "tickers": [
+    "NVDA"
+   ],
+   "headline": "Nvidia falls 7.8% after Semafor reports it is expected to miss its 10-Q deadline",
+   "summary": "CFO Colette Kress said the company needed additional diligence on risk disclosures but that the filing was progressing; the reason for any delay was not given. Lawmakers had questioned Nvidia's internal controls at Huang's Senate hearing.",
+   "source": "Investing.com",
+   "url": "https://www.investing.com/news/stock-market-news/nvidia-shares-slide-as-semafor-reports-company-expected-to-delay-10q-filing-5067502",
+   "date": "2026-12-04"
+  },
+  {
+   "feed": "markets",
+   "category": "Macro data",
+   "region": "US",
+   "importance": 3,
+   "tickers": [
+    "NFP"
+   ],
+   "headline": "US payrolls fall 6,000 in November vs ~90k expected; prior two months revised down 78k",
+   "summary": "Unemployment slipped to 4.0% from 4.1% and average hourly earnings rose 0.2% m/m, 3.0% y/y. CME FedWatch still showed about a 95% chance of a 25bp hike on Dec 9, to 4.00-4.25%.",
+   "source": "GazeWire",
+   "url": "https://gazewire.com/economy/macroeconomics/us-economy-sheds-6-000-jobs-in-november-as-fed-hike-odds-hold",
+   "date": "2026-12-04"
+  },
+  {
+   "feed": "markets",
+   "category": "Bonds",
+   "region": "US",
+   "importance": 2,
+   "tickers": [
+    "UST10Y"
+   ],
+   "headline": "10-year Treasury yield slides about 5bp to near 5.02% after the jobs miss",
+   "summary": "Treasuries rallied across the curve after the surprise payroll decline, with the 5-year down about 6bp, though hike pricing for next week barely moved.",
+   "source": "CNBC",
+   "url": "https://www.cnbc.com/2026/12/04/treasury-yields-bonds-fed.html",
+   "date": "2026-12-04"
+  },
+  {
+   "feed": "markets",
+   "category": "Hidden / social",
+   "region": "US",
+   "importance": 2,
+   "tickers": [
+    "Kalshi",
+    "Polymarket"
+   ],
+   "headline": "Prediction markets hold ~96% odds of a Dec 9 Fed hike despite missing badly on payrolls",
+   "summary": "Kalshi traders had pegged the payrolls median at 100-125k; after the -6k print, Kalshi showed about 95.5% and Polymarket about 96.7% for a 25bp hike, with 50bp at 1.5-2.5%, per a tracker.",
+   "source": "PredictionMarketsPicks",
+   "url": "https://predictionmarketspicks.com/tools/fed-rate-tracker/december-2026",
+   "date": "2026-12-04"
+  },
+  {
+   "feed": "markets",
+   "category": "Company action",
+   "region": "US",
+   "importance": 2,
+   "tickers": [
+    "ORCL",
+    "CRWV",
+    "AMD",
+    "AVGO"
+   ],
+   "headline": "Oracle sinks 9.4% to a three-year low and its bonds sell off; CoreWeave drops 12%",
+   "summary": "Oracle's dollar bonds also weakened, with yields on three issues reportedly hitting records, as investors reassessed OpenAI-linked commitments. AMD and Broadcom each fell about 8%.",
+   "source": "HK MoneyClub / TradingKey",
+   "url": "https://www.hkmoneyclub.com/en/2026/12/05/oracle-shares-hit-over-three-year-low-why-did-openais-stalled-annualized-revenue-growth-trigger-a-stock-and-bond-rout/",
+   "date": "2026-12-05"
+  },
+  {
+   "feed": "markets",
+   "category": "Crypto",
+   "region": "Global",
+   "importance": 2,
+   "tickers": [
+    "BTC",
+    "ALGO",
+    "ZEC"
+   ],
+   "headline": "Update: Bitcoin breaks below $50,000 for the first time since 2024, trading near $48k late Friday",
+   "summary": "Bitcoin is below its realized price (~$52.9k) and heading for a ninth straight weekly loss, which would match the record streak. Quantum-resistant tokens such as Algorand and Zcash rallied against the trend.",
+   "source": "CoinDesk",
+   "url": "https://www.coindesk.com/markets/2026/12/04/bitcoin-extends-decline-tests-usd50-000-amid-ai-stock-selloff-quantum-resistant-tokens-rally",
+   "date": "2026-12-04"
+  },
+  {
+   "feed": "markets",
+   "category": "Macro data",
+   "region": "US",
+   "importance": 2,
+   "tickers": [
+    "UMich"
+   ],
+   "headline": "UMich sentiment rises to 55.7, a 10-month high, beating 53.0 forecast; 5-year inflation expectations ease to 3.2%",
+   "summary": "The preliminary December reading improved as holiday shopping got under way, while longer-run inflation expectations moved lower.",
+   "source": "Advisor Perspectives",
+   "url": "https://www.advisorperspectives.com/dshort/updates/2026/12/04/consumer-sentiment-university-michigan-december-2026-preliminary-report",
+   "date": "2026-12-04"
+  },
+  {
+   "feed": "markets",
+   "category": "Market move",
+   "region": "Europe",
+   "importance": 2,
+   "tickers": [
+    "SXXP",
+    "SAP",
+    "CAP"
+   ],
+   "headline": "Update: STOXX 600 closes flat at 656.5 but logs a second weekly gain of about 2%",
+   "summary": "Industrials and defence drove the week, the biggest two-week rise since April, as investors rotated away from US tech. Chip names AT&S and Soitec fell over 5% Friday while Capgemini and SAP gained.",
+   "source": "Business Recorder (Reuters)",
+   "url": "https://www.brecorder.com/news/40452178/european-stocks-log-second-straight-weekly-gain-on-ai-rotation",
+   "date": "2026-12-05"
+  },
+  {
+   "feed": "markets",
+   "category": "Analyst calls",
+   "region": "US",
+   "importance": 2,
+   "tickers": [
+    "META",
+    "FTNT",
+    "TSLA",
+    "TXN",
+    "AMGN",
+    "PG"
+   ],
+   "headline": "Scotiabank upgrades Meta ($750) and Fortinet ($240) to Outperform; CLSA lifts Tesla to Buy",
+   "summary": "Scotiabank argued Meta's price already reflects AI capex without crediting the upside; Fortinet rose 8.3%. Goldman moved Texas Instruments to Hold from Sell, Wells Fargo upgraded Amgen and TD Cowen upgraded P&G.",
+   "source": "Unusual Whales",
+   "url": "https://unusualwhales.com/news/analyst-upgrades-downgrades-week-meta-dexcom-fortinet-2026-12-04",
+   "date": "2026-12-04"
+  },
+  {
+   "feed": "markets",
+   "category": "Analyst calls",
+   "region": "US",
+   "importance": 1,
+   "tickers": [
+    "GEV",
+    "BAC",
+    "PGR",
+    "MRNA"
+   ],
+   "headline": "Rothschild cuts GE Vernova to Hold, shares -6.7%; Morgan Stanley downgrades Bank of America and Progressive",
+   "summary": "Rothschild & Co Redburn set a $590 target on GE Vernova, reportedly citing gas-turbine oversupply risk. Deutsche Bank moved Moderna to Sell.",
+   "source": "Unusual Whales",
+   "url": "https://unusualwhales.com/news/ge-vernova-downgraded-rothschild-gas-turbine-oversupply-2026-12-04",
+   "date": "2026-12-04"
+  },
+  {
+   "feed": "markets",
+   "category": "Commodities",
+   "region": "Global",
+   "importance": 2,
+   "tickers": [
+    "CL",
+    "BZ"
+   ],
+   "headline": "Oil settles lower: WTI $83.15, Brent $91.63 as record US output and the jobs miss feed glut fears",
+   "summary": "US crude stocks rose 3.3m barrels while output hit a record 14.09m b/d, and Gulf exports are back above 80% of prewar levels. Brent's ~4% weekly drop is partly a contract-roll effect.",
+   "source": "EnergyNow",
+   "url": "https://energynow.ca/2026/12/oil-prices-fall-friday-as-u-s-job-losses-and-rising-inventories-fuel-oversupply-concerns-wti-closes-at-83-15-brent-at-91-63/",
+   "date": "2026-12-04"
+  },
+  {
+   "feed": "markets",
+   "category": "Commodities",
+   "region": "Global",
+   "importance": 1,
+   "tickers": [
+    "GC",
+    "SI"
+   ],
+   "headline": "Update: Gold rebounds about 1% to ~$3,810 after Thursday's slide as yields fall",
+   "summary": "Gold futures and silver each gained roughly 1% after the payroll miss pulled Treasury yields lower, recovering part of the prior day's drop. The dollar index was little changed near 104.9.",
+   "source": "Investing.com",
+   "url": "https://www.investing.com/news/stock-market-news/us-stocks-lower-at-close-of-trade-dow-jones-industrial-average-down-078-5068080",
+   "date": "2026-12-04"
+  },
+  {
+   "feed": "markets",
+   "category": "Capital flows",
+   "region": "India",
+   "importance": 2,
+   "tickers": [
+    "NIFTY",
+    "INR"
+   ],
+   "headline": "India saw $17.8bn of net FPI inflows in November, reversing ~$10bn of April-October outflows",
+   "summary": "Alongside its 50bp hike, the RBI created a 'Single Access Route' for FPI corporate-debt investment that removes ceilings and maturity limits, and raised its FY27 GDP forecast to 7.5%.",
+   "source": "Business Today",
+   "url": "https://www.businesstoday.in/latest/economy/story/from-10-billion-outflows-to-17-8-billion-inflows-can-rbi-sustain-indias-fpi-comeback-571279-2026-12-04",
+   "date": "2026-12-04"
+  },
+  {
+   "feed": "markets",
+   "category": "Macro data",
+   "region": "Global",
+   "importance": 2,
+   "tickers": [],
+   "headline": "OECD nudges global growth outlook up to 3% for 2027-28 but warns buffers are 'wearing thin'",
+   "summary": "The OECD Economic Outlook flagged a possible AI-related market sell-off and energy shocks as key downside risks to growth.",
+   "source": "CNBC",
+   "url": "https://www.cnbc.com/2026/12/04/oecd-growth-forecast-ai-sell-off.html",
+   "date": "2026-12-04"
+  },
+  {
+   "feed": "markets",
+   "category": "FX",
+   "region": "Japan",
+   "importance": 1,
+   "tickers": [
+    "USDJPY"
+   ],
+   "headline": "USD/JPY eases to ~160.6 as Japan and the US repeat warnings on one-sided yen moves",
+   "summary": "Officials in Tokyo and Washington signalled concern as the pair hovered near 160, reportedly keeping intervention risk in focus ahead of the Dec 18 BoJ meeting.",
+   "source": "Babypips",
+   "url": "https://www.babypips.com/news/headline-japan-us-send-warning-usd-jpy-nears-160-2026-12-04",
+   "date": "2026-12-04"
+  },
+  {
+   "feed": "markets",
+   "category": "Week ahead",
+   "region": "Global",
+   "importance": 3,
+   "tickers": [
+    "FOMC",
+    "CPI",
+    "AVGO"
+   ],
+   "headline": "Week ahead: RBA and China trade Dec 8; Fed, BoC, RBNZ hikes priced and Broadcom earnings Dec 9; US CPI and SNB Dec 10",
+   "summary": "A 25bp Fed hike is almost fully priced, with focus on 2027 guidance; Brazil is expected to hold at 13.75% and SNB hike odds are near 20%. Also: US funding deadline Dec 11, BoJ Dec 18, Anthropic's Nasdaq-100 entry Dec 21.",
+   "source": "Investing.com (Reuters)",
+   "url": "https://www.investing.com/news/economy-news/take-five-a-final-rate-reckoning-5066855",
+   "date": "2026-12-04"
+  },
+  {
+   "feed": "ai",
+   "category": "Industry",
+   "region": "OpenAI",
+   "importance": 3,
+   "tickers": [
+    "ORCL",
+    "MSFT"
+   ],
+   "headline": "Update: OpenAI's $50bn run rate was flat for two months; fundraising reportedly cut to ~$20bn",
+   "summary": "TechCrunch notes a GPT-6.2 billing bug had under-charged usage until late November, and CFO Sarah Friar cited a one-day $3bn annualized ad run rate on Cyber Monday. OpenAI reportedly holds over $130bn in cash.",
+   "source": "TechCrunch",
+   "url": "https://techcrunch.com/2026/12/04/openais-annualized-revenue-reportedly-hovers-at-50b/",
+   "date": "2026-12-04"
+  },
+  {
+   "feed": "ai",
+   "category": "Policy & safety",
+   "region": "Nvidia",
+   "importance": 2,
+   "tickers": [
+    "NVDA"
+   ],
+   "headline": "Sen. Warren says Huang 'lied to Congress' about chip diversion and will seek a DOJ referral",
+   "summary": "Warren pointed to Huang's past denials of chips reaching China; it is unclear whether the committee would back a referral, and the DOJ has said it is not investigating Nvidia.",
+   "source": "TechCrunch",
+   "url": "https://techcrunch.com/2026/12/03/jensen-huang-lied-to-congress-and-should-be-prosecuted-warren-says/",
+   "date": "2026-12-03"
+  },
+  {
+   "feed": "ai",
+   "category": "Robotics",
+   "region": "China",
+   "importance": 2,
+   "tickers": [],
+   "headline": "China to require export licences for advanced legged robots, joints and robot software from Dec 29",
+   "summary": "Thresholds include 80kg+ weight, 20km/h speed or 60cm jumps, and the rules also cover simulation and AI training tools. Chinese firms supplied an estimated 97% of global humanoid shipments this year.",
+   "source": "The Rundown AI",
+   "url": "https://www.therundown.ai/news/china-robot-export-controls-us-trade-tensions",
+   "date": "2026-12-04"
+  },
+  {
+   "feed": "ai",
+   "category": "Model launch",
+   "region": "MiniMax",
+   "importance": 2,
+   "tickers": [
+    "MiniMax"
+   ],
+   "headline": "Update: MiniMax shares spike as much as 48% on the M4 launch before closing about 13% higher",
+   "summary": "The move valued MiniMax near $53bn; the company says M4 leads Chinese open-source rivals but still trails top overseas models.",
+   "source": "Caixin Global",
+   "url": "https://www.caixinglobal.com/2026-12-04/chinese-ai-firm-minimax-surges-48-after-launching-flagship-model-102511748.html",
+   "date": "2026-12-04"
+  },
+  {
+   "feed": "ai",
+   "category": "Industry",
+   "region": "Anthropic",
+   "importance": 1,
+   "tickers": [
+    "8750.T"
+   ],
+   "headline": "Dai-ichi Life plans to deploy Anthropic's Claude Mythos for cyber defence from as early as Feb 2027",
+   "summary": "Per Nikkei, it would be the first Japanese insurer to use the security-focused model, aimed at protecting customer data such as medical records.",
+   "source": "Crypto Briefing (Nikkei)",
+   "url": "https://cryptobriefing.com/dai-ichi-life-anthropic-claude-mythos-2027/",
+   "date": "2026-12-04"
+  },
+  {
+   "feed": "ai",
+   "category": "Policy & safety",
+   "region": "Cloudflare / UK NCSC",
+   "importance": 1,
+   "tickers": [
+    "NET"
+   ],
+   "headline": "Cloudflare pulls its full post-quantum migration target forward to 2027 from 2029",
+   "summary": "The UK NCSC set Jan 1, 2031 for highest-priority actions, as The Rundown AI and others focus on the industry push for faster encryption upgrades.",
+   "source": "The Rundown AI",
+   "url": "https://www.therundown.ai/news/ai-discoveries-encryption-upgrades",
+   "date": "2026-12-04"
+  },
+  {
+   "feed": "ai",
+   "category": "Model launch",
+   "region": "Google",
+   "importance": 1,
+   "tickers": [
+    "GOOGL"
+   ],
+   "headline": "Google releases MedGemma 2, a Gemma 4-based model for healthcare agents",
+   "summary": "The open model is aimed at clinical and medical-workflow agents; Google also opened a free preview of Pillowfort, a Gemini 4 game builder.",
+   "source": "SiliconANGLE",
+   "url": "https://siliconangle.com/2026/12/04/google-unveils-medgemma-2-to-power-ai-agents-in-healthcare/",
+   "date": "2026-12-04"
+  },
+  {
+   "feed": "ai",
+   "category": "Industry",
+   "region": "Amazon",
+   "importance": 1,
+   "tickers": [
+    "AMZN",
+    "GOOGL"
+   ],
+   "headline": "Amazon reportedly building a fast inference chip to chase Google's TPU momentum",
+   "summary": "Per The Information, the effort targets low-latency inference as hyperscalers compete on custom silicon.",
+   "source": "The Information",
+   "url": "https://www.theinformation.com/articles/amazon-chases-googles-tpu-momentum-fast-inference-chip",
+   "date": "2026-12-04"
+  },
+  {
+   "feed": "ai",
+   "category": "Open source",
+   "region": "Mistral",
+   "importance": 1,
+   "tickers": [],
+   "headline": "Mistral releases Crashtral, a 1.5B-parameter foundation model for crash simulation",
+   "summary": "The domain-specific model targets automotive engineering workloads, part of a wider shift toward smaller industrial models.",
+   "source": "MarkTechPost",
+   "url": "https://www.marktechpost.com/2026/12/04/mistral-crashtral-crash-simulation-foundation-model/",
+   "date": "2026-12-04"
+  },
+  {
+   "feed": "ai",
+   "category": "Policy & safety",
+   "region": "EU",
+   "importance": 1,
+   "tickers": [
+    "ASML",
+    "SAP"
+   ],
+   "headline": "EU launches eight chip and industrial AI projects with ASML, SAP, Siemens and Mistral",
+   "summary": "The initiative aims to help Europe catch up with the US and China in industrial AI and semiconductors.",
+   "source": "The Decoder",
+   "url": "https://the-decoder.com/eu-and-eight-major-corporations-launch-chip-and-industrial-ai-push-to-catch-up-with-the-us-and-china/",
+   "date": "2026-12-04"
+  }
+ ]
+}
