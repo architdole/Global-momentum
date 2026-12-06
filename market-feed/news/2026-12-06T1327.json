@@ -1,0 +1,293 @@
+{
+ "run_at": "2026-12-06T13:27:00Z",
+ "market_brief": "Sunday's Gulf news keeps oil risk two-sided for the Sunday-night reopen: Iran's army says another tanker hit a mine east of Hormuz and Saudi Arabia intercepted a Houthi drone aimed at Riyadh, yet analysts still lean bearish on crude because the market has been in surplus since October (Brent $91.6, -1.4% 1D, -4.0% 1W; WTI $83.2). Saudi stocks, the only major market open, slipped just 0.33%. Crypto is bouncing from Saturday's $41k low, with bitcoin at $43.8k (+1.9% 1D, -26.9% 1W) and ether +5.0%. Friday's tech sell-off is the starting point for the week (Nasdaq 100 -2.6%, SOX -6.4%, KOSPI -5.0%, VIX 21.7), with the US 10Y at 5.02%, DXY 104.9, gold $3,783 and USD/INR 92.98. A 25bp Fed hike on Wednesday is ~97% priced, so attention moves to the 2027 dot, Thursday's CPI (WSJ survey: -0.1% headline, +0.3% core), Broadcom's AI guidance and the Dec 11 US funding deadline. Note: equities and FX are Friday closes (weekend).",
+ "ai_brief": "A quieter Sunday in AI. Beijing's new licensing rule for advanced legged-robot exports (from Dec 29) is the main policy item and adds to US-China tech friction. On the developer side, GitHub's Copilot Fusion topped an independent coding-agent index, Microsoft previewed a consumer Copilot Code tab, and Salesforce and Black Forest Labs released new open-weight models. Developers are also shipping post-quantum migration tools after the OpenAI-Anthropic cryptography statement.",
+ "items": [
+  {
+   "feed": "markets",
+   "category": "Commodities",
+   "region": "Middle East",
+   "importance": 3,
+   "tickers": [
+    "BZ=F",
+    "CL=F"
+   ],
+   "headline": "Update: Iran's army says another tanker caught fire after hitting a mine east of Hormuz on Sunday",
+   "summary": "Per Tasnim, Iran's army says the unnamed tanker had switched off its tracking systems and ignored warnings before entering the restricted zone. There is no independent confirmation, and no casualty or damage details were given. This adds to Saturday's reported tanker strikes ahead of Sunday night's oil reopen.",
+   "source": "Wisevoter (citing Tasnim)",
+   "url": "https://wisevoter.com/world/2026/12/06/oil-tanker-fire-sea-mine-hormuz",
+   "date": "2026-12-06"
+  },
+  {
+   "feed": "markets",
+   "category": "Policy / trade",
+   "region": "Middle East",
+   "importance": 2,
+   "tickers": [],
+   "headline": "Saudi air defences intercept a Houthi drone aimed at Riyadh; mediators say US-Iran talks have stalled",
+   "summary": "The Saudi-led coalition said it downed a drone heading for the Riyadh region early Sunday and struck two missile launchers in Sanaa and Dhamar, after a Houthi missile hit a pier at Farasan port on Saturday. At the Doha Forum, Iran's Araghchi warned the US-Iran conflict could escalate.",
+   "source": "Gulf News",
+   "url": "https://gulfnews.com/uae/middle-east-war-houthis-target-riyadh-as-us-iran-talks-face-deadlock-1.500772797",
+   "date": "2026-12-06"
+  },
+  {
+   "feed": "markets",
+   "category": "Market move",
+   "region": "Saudi Arabia",
+   "importance": 1,
+   "tickers": [
+    "TASI"
+   ],
+   "headline": "Saudi stocks slip 0.33% on Sunday, the first major market to trade after the weekend's Gulf attacks",
+   "summary": "The Tadawul All Share Index fell 0.33% with decliners outnumbering advancers 190 to 129; media, multi-investment and food stocks led losses while some insurers jumped about 10%. The muted move suggests limited regional panic so far.",
+   "source": "Investing.com",
+   "url": "https://www.investing.com/news/stock-market-news/saudi-arabia-stocks-lower-at-close-of-trade-tadawul-all-share-down-033-5069620",
+   "date": "2026-12-06"
+  },
+  {
+   "feed": "markets",
+   "category": "Commodities",
+   "region": "Global",
+   "importance": 2,
+   "tickers": [
+    "BZ=F",
+    "CL=F"
+   ],
+   "headline": "Analysts lean bearish on crude for the week despite Hormuz attacks, citing a market in surplus since October",
+   "summary": "Religare's Ajit Mishra sees a moderately bearish near-term bias for Brent, with about $90 as key support. Analysts point to rising US inventories and record US output, which they say outweigh the shipping attacks. Brent ended last week down about 4% at $91.6.",
+   "source": "Wisevoter (citing Moneycontrol)",
+   "url": "https://wisevoter.com/world/2026/12/06/crude-oil-bearish-global-supply-surplus",
+   "date": "2026-12-06"
+  },
+  {
+   "feed": "markets",
+   "category": "Market move",
+   "region": "Crypto",
+   "importance": 2,
+   "tickers": [
+    "BTC-USD",
+    "ETH-USD"
+   ],
+   "headline": "Update: Bitcoin holds a relief bounce near $44k after Saturday's $41k low; ether leads with about +5% on the day",
+   "summary": "Bitcoin traded around $43.9k early Sunday in a $41.0k-$45.3k 24-hour range, still about 26% down on the week. US spot bitcoin ETFs lost well over $1bn on Dec 3-4, and the Fear & Greed index sits at 8. Analysts name Wednesday's Fed decision and daily ETF flows as the next catalysts.",
+   "source": "SecureShift",
+   "url": "https://secureshift.io/blog/bitcoin-price-analysis-december-6-2026",
+   "date": "2026-12-06"
+  },
+  {
+   "feed": "markets",
+   "category": "Central bank",
+   "region": "United States",
+   "importance": 3,
+   "tickers": [
+    "^TNX",
+    "^IRX"
+   ],
+   "headline": "Fed preview: a 25bp hike to 4.00-4.25% is near-certain, so focus shifts to the 2027 dot",
+   "summary": "Futures price about 97% odds of a hike on Dec 9. September's median end-2027 dot was 4.125%; Wells Fargo expects 4.375%, and a higher median would read as hawkish. Chair Warsh does not submit a dot and has downplayed forward guidance, so the statement and projections carry the signal.",
+   "source": "FatTail",
+   "url": "https://fattail.ai/dec-9-fomc-preview-2026",
+   "date": "2026-12-04"
+  },
+  {
+   "feed": "markets",
+   "category": "Macro data",
+   "region": "United States",
+   "importance": 2,
+   "tickers": [],
+   "headline": "November CPI expectations: WSJ survey sees headline -0.1% m/m and core +0.3% on Thursday",
+   "summary": "The WSJ survey median is -0.1% headline and +0.3% core; Wells Fargo sees -0.2% and +0.17%, and the Cleveland Fed nowcast is near -0.06% and +0.21%. Options price Wednesday's Fed day and Thursday's CPI day for similar-sized moves.",
+   "source": "FatTail",
+   "url": "https://fattail.ai/dec-9-fomc-preview-2026",
+   "date": "2026-12-04"
+  },
+  {
+   "feed": "markets",
+   "category": "Earnings / analyst",
+   "region": "United States",
+   "importance": 2,
+   "tickers": [
+    "AVGO",
+    "ADBE",
+    "COST"
+   ],
+   "headline": "Broadcom, Adobe and Costco this week: consensus sits at or just above company guidance",
+   "summary": "Analysts expect Broadcom Q4 revenue of $34.89bn against guidance of about $34.8bn, with focus on custom AI chips and next-year guidance after Friday's 6.4% SOX drop. Adobe guided $6.80-6.85bn and consensus is at the top of that range. Costco reports Thursday after the close.",
+   "source": "Regards of Wall Street",
+   "url": "https://www.regardsofwallstreet.com/news/stock-market-week-ahead-december-7-2026",
+   "date": "2026-12-05"
+  },
+  {
+   "feed": "markets",
+   "category": "Company action",
+   "region": "United States",
+   "importance": 2,
+   "tickers": [
+    "MU",
+    "SPCX"
+   ],
+   "headline": "Micron's $35bn buyback can start Dec 9, and part of SpaceX's IPO lockup ends Dec 8",
+   "summary": "Micron's $35.16bn repurchase programme becomes executable on Wednesday; investors will watch pace versus memory capex. Transfer restrictions on some SpaceX shares lift Tuesday, with the unlocked count put at roughly 328m or 798m depending on early-release conditions; Musk's shares stay locked longer.",
+   "source": "TradingKey",
+   "url": "https://www.tradingkey.com/analysis/stocks/us-stocks/262336404-week-ahead-fed-decision-nov-cpi-broadcom-earnings-micron-buyback-spacex-lockup-tradingkey",
+   "date": "2026-12-06"
+  },
+  {
+   "feed": "markets",
+   "category": "Policy / trade",
+   "region": "Vietnam / US",
+   "importance": 2,
+   "tickers": [],
+   "headline": "USTR proposes Section 301 tariffs of up to 35% on Vietnam, above the 20% ceiling for most Chinese goods",
+   "summary": "The proposal, dated Nov 25, accuses Vietnam of building structural excess capacity; the rate includes existing duties, and some electronics and semiconductors are proposed for exemption. Comments are due Jan 5, hearings start Jan 25, and a final decision is expected by Mar 11. Hanoi says a reciprocal deal could cut it to 20%.",
+   "source": "Modern Diplomacy",
+   "url": "https://moderndiplomacy.eu/2026/12/06/end-of-china-plus-one-vietnam-section-301-tariffs/",
+   "date": "2026-12-06"
+  },
+  {
+   "feed": "markets",
+   "category": "Market move",
+   "region": "Europe",
+   "importance": 1,
+   "tickers": [
+    "^STOXX",
+    "SAP",
+    "CAP.PA"
+   ],
+   "headline": "European stocks post a second weekly gain as investors rotate away from US tech; Citi targets STOXX 600 at 730",
+   "summary": "The STOXX 600 ended Friday flat at about 656.5, with industrials and defence leading the week and Capgemini (+4%) and SAP (+2%) rising while chip suppliers fell over 5%. Citi sees the index at 730 by end-2027, about 11% higher.",
+   "source": "IUX24",
+   "url": "https://www.iux24.com/news/european-stocks-notch-second-consecutive-weekly-gain-as-investors-rotate-away-from-us-technology-shares-20261204/",
+   "date": "2026-12-04"
+  },
+  {
+   "feed": "markets",
+   "category": "Market move",
+   "region": "India",
+   "importance": 2,
+   "tickers": [
+    "^NSEI",
+    "^NSEBANK"
+   ],
+   "headline": "India: markets absorbed the RBI's 50bp hike, with defence and private banks leading; Bank Nifty resistance seen at 65,300",
+   "summary": "Friday's gains were led by defence (+4.6%), pharma and private banks; small caps rose 1.2% but breadth was slightly negative. Analysts see Nifty resistance at 26,000 (support 25,500) and Bank Nifty resistance at 65,300 (support 63,200). The trade deal and US Fed are the swing factors.",
+   "source": "Goodreturns",
+   "url": "https://www.goodreturns.in/news/indian-stock-market-outlook-next-week-7-11-dec-sensex-nifty-may-extend-gains-amid-india-us-trade-1551707.html",
+   "date": "2026-12-05"
+  },
+  {
+   "feed": "markets",
+   "category": "Week ahead",
+   "region": "Global",
+   "importance": 3,
+   "tickers": [],
+   "headline": "Week ahead (UTC): Mon Lilly Innovation Day, NY Fed expectations survey; Tue SpaceX lockup, Lululemon, AutoZone, RBA; Wed FOMC 19:00 and Broadcom/Adobe; Thu US CPI 13:30, Costco, IBM Quantum Day; Fri US funding deadline, FTSE Russell rebalance; Sat India CPI",
+   "summary": "Wednesday also has a Rivian AI event and the start of Micron's buyback window; Thursday brings Ciena results. Fed speakers stay in their quiet period until after the decision.",
+   "source": "TradingKey",
+   "url": "https://www.tradingkey.com/analysis/stocks/us-stocks/262336404-week-ahead-fed-decision-nov-cpi-broadcom-earnings-micron-buyback-spacex-lockup-tradingkey",
+   "date": "2026-12-06"
+  },
+  {
+   "feed": "ai",
+   "category": "Robotics",
+   "region": "China",
+   "importance": 2,
+   "tickers": [],
+   "headline": "China will require export licences for advanced legged robots, parts and training software from Dec 29",
+   "summary": "The rules cover legged robots meeting any of several thresholds (e.g. 80kg+, 20km/h+, 60cm jumps or extreme-temperature operation), plus joints and software such as simulation and AI-training tools; some fixed bipeds are exempt. Beijing cites dual-use national-security concerns, following earlier US FCC curbs on foreign robots.",
+   "source": "The Rundown AI",
+   "url": "https://www.therundown.ai/news/china-robot-export-controls-us-trade-tensions",
+   "date": "2026-12-04"
+  },
+  {
+   "feed": "ai",
+   "category": "GitHub / open source",
+   "region": "GitHub (Microsoft)",
+   "importance": 2,
+   "tickers": [
+    "MSFT"
+   ],
+   "headline": "GitHub Copilot Fusion tops Artificial Analysis's Coding Agent Index, per an X post",
+   "summary": "Artificial Analysis posted that Copilot Fusion, GitHub's multi-model routing agent, ranked first on its coding-agent index. Fusion became generally available in late October and routes tasks across models to balance quality and cost.",
+   "source": "Artificial Analysis on X",
+   "url": "https://x.com/ArtificialAnlys/status/2128897423720202341",
+   "date": "2026-12-06"
+  },
+  {
+   "feed": "ai",
+   "category": "Model launch",
+   "region": "Microsoft",
+   "importance": 1,
+   "tickers": [
+    "MSFT"
+   ],
+   "headline": "Microsoft previews Copilot Code, a consumer agentic coding tab, for Windows Insiders",
+   "summary": "The preview lets Windows users ask Copilot to build small tools and apps for themselves. It is aimed at non-developers and is available only in the Insider program for now.",
+   "source": "Windows Insider Blog",
+   "url": "https://blogs.windows.com/windows-insider/2026/12/04/copilot-code-preview-now-available-to-windows-insiders-build-the-tool-youve-been-wishing-for/",
+   "date": "2026-12-04"
+  },
+  {
+   "feed": "ai",
+   "category": "Open source",
+   "region": "Salesforce",
+   "importance": 1,
+   "tickers": [
+    "CRM"
+   ],
+   "headline": "Salesforce releases an Apache-2.0 open-weight speech-to-action model built on Gemma 4 31B",
+   "summary": "The model pairs a speech encoder with a Gemma 4 31B backbone and runs on a single 80GB H100 or H200, with weights on Hugging Face. It is English-only and waits for the speaker to finish rather than handling interruptions.",
+   "source": "ai.info",
+   "url": "https://ai.info/news/salesforce-sov-omni-1-mini-open-weight-speech-model",
+   "date": "2026-12-04"
+  },
+  {
+   "feed": "ai",
+   "category": "Open source",
+   "region": "Black Forest Labs",
+   "importance": 1,
+   "tickers": [],
+   "headline": "Black Forest Labs publishes FLUNG 8B, a flow-matching language model under a non-commercial licence",
+   "summary": "The image-model lab applied flow matching, the technique behind its FLUX image models, to text generation in an 8B model. It is released under CC-BY-NC-4.0, so commercial use is not allowed.",
+   "source": "arXiv",
+   "url": "https://arxiv.org/abs/2612.06003",
+   "date": "2026-12-03"
+  },
+  {
+   "feed": "ai",
+   "category": "Industry",
+   "region": "Poetic",
+   "importance": 1,
+   "tickers": [],
+   "headline": "Agent-automation startup Poetic buys Aneta, whose agents ran for days to produce long research reports",
+   "summary": "Terms were not disclosed. Aneta's founder joins Poetic to lead compiler and runtime work; Poetic, valued at $500m in a Kleiner Perkins-led Series A, counts AIG, SoFi and Chime as customers.",
+   "source": "ai.info",
+   "url": "https://ai.info/news/poetic-acquires-aneta-research-agents",
+   "date": "2026-12-04"
+  },
+  {
+   "feed": "ai",
+   "category": "GitHub / open source",
+   "region": "GitHub",
+   "importance": 1,
+   "tickers": [],
+   "headline": "Trending repos: Orca adds 14.5k stars in a week; post-quantum migration skills appear after the labs' crypto warning",
+   "summary": "stablyai/orca topped weekly GitHub trending, followed by video-clipping tool autoclip. Developers are also publishing agent skills for post-quantum migration, such as a Claude Code skill, after Saturday's OpenAI-Anthropic cryptography statement.",
+   "source": "GitHub",
+   "url": "https://github.com/stablyai/orca/releases/tag/v1.4.291",
+   "date": "2026-12-05"
+  },
+  {
+   "feed": "ai",
+   "category": "Open source",
+   "region": "llama.cpp",
+   "importance": 1,
+   "tickers": [],
+   "headline": "llama.cpp pull request adds pipelined disk streaming of MoE experts for running large models on small machines",
+   "summary": "The PR streams mixture-of-experts weights from disk in a pipeline, so models larger than RAM can run locally more quickly. A related vLLM PR adds a ROCm decode path for AMD GPUs.",
+   "source": "GitHub",
+   "url": "https://github.com/ggml-org/llama.cpp/pull/33698",
+   "date": "2026-12-06"
+  }
+ ]
+}
