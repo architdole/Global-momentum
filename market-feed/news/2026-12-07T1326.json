@@ -1,0 +1,403 @@
+{
+ "run_at": "2026-12-07T13:26:00Z",
+ "market_brief": "Nvidia's problems spread to Taiwan on Monday. The Taiex fell 5.1% to 38,886 (TSMC -5.3%) after Nvidia said it is reviewing shipments of controlled products there, while the Nikkei (-0.5%), Shanghai (-0.5%) and STOXX 600 (-0.15%) eased and US tech futures stayed weak (Nasdaq 100 about -0.4%, Nvidia -3.5% premarket). Tesla fell about 9% premarket after its merger talks with SpaceX ended over valuation, and Bernstein's 42% target cut on Micron hit memory stocks after Friday's 6.4% SOX drop. India went the other way: the Sensex rose about 0.8% to 84,478 and the Nifty closed near 25,921 on a 4.6% IT rally, though USD/INR is weaker at 92.83. Rates set the tone for the week: a 25bp Fed hike on Wednesday is almost fully priced, the 10Y is at 5.02% and DXY at 104.8, and Thursday's CPI follows. Brent is up 1.3% at $92.85 on Hormuz risk, gold is $3,814 (+0.8%) and Bitcoin has rebounded to about $48.1k (+3.7% 1D, still -19% 1W).",
+ "ai_brief": "OpenAI chief scientist Jakub Pachocki proposed an industry-wide 'stopping point' for AI progress, measured with a shared perplexity metric, and Anthropic leaders reportedly backed the idea. Security is the main theme: Pipedream took its agent-integration service offline after stolen API keys were misused, and Perplexity disabled its Pipedream connectors. The NYT reports US officials suspect China-linked hackers used AI in breaches of US government systems. Unconfirmed reports point to a busy December of model launches, including Claude Opus/Sonnet 5.6, Gemini 4 'Krypton', Grok 4.8, DeepSeek V5 and GLM-5.5.",
+ "items": [
+  {
+   "feed": "markets",
+   "category": "Market move",
+   "region": "Taiwan",
+   "importance": 3,
+   "tickers": [
+    "^TWII",
+    "TSM",
+    "2330.TW",
+    "2454.TW"
+   ],
+   "headline": "Taiwan's Taiex sinks 5.1% to 38,886 as Taipei weighs tighter chip export controls; TSMC -5.3%",
+   "summary": "Taiwan stocks had one of their worst days of the year after Nvidia flagged a compliance review of shipments there and Taiwan said it may widen controls on advanced chips and is helping the US investigate transshipment. MediaTek fell 3.3%.",
+   "source": "Malay Mail (AFP)",
+   "url": "https://www.malaymail.com/news/money/2026/12/07/taiwan-stocks-plunge-more-than-5pc-in-chipmaker-selloff/246327",
+   "date": "2026-12-07"
+  },
+  {
+   "feed": "markets",
+   "category": "Company action",
+   "region": "US",
+   "importance": 3,
+   "tickers": [
+    "TSLA",
+    "SPCX"
+   ],
+   "headline": "Tesla and SpaceX end merger talks over valuation; Tesla falls about 9% premarket",
+   "summary": "A Tesla filing said the two companies' special committees could not agree on terms, including valuation, and Tesla has dissolved its committee. Tesla was down 9.4% premarket at 7:01 a.m. ET, while SpaceX shares rose 3.3%.",
+   "source": "StockAnalysis (Reuters)",
+   "url": "https://stockanalysis.com/news/tesla-spacex-end-merger-talks-valuation/",
+   "date": "2026-12-07"
+  },
+  {
+   "feed": "markets",
+   "category": "Market move",
+   "region": "US",
+   "importance": 3,
+   "tickers": [
+    "NVDA",
+    "AMD",
+    "AVGO",
+    "MU",
+    "GOOGL",
+    "LNG"
+   ],
+   "headline": "Update: US futures mixed as the AI trade is questioned again; Nvidia -3.5% premarket, Cheniere to join the S&P 500",
+   "summary": "Nasdaq 100 futures were down about 0.3% and Dow futures up slightly in the first 23-hour session. AMD, Broadcom and Micron fell 1-3% while Alphabet rose; Modexus jumped about 42% on the Samsung deal report, and Cheniere gained after being named an S&P 500 addition from Dec 21.",
+   "source": "Yahoo Finance (Reuters)",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/p-dow-futures-drift-investors-110354057.html",
+   "date": "2026-12-07"
+  },
+  {
+   "feed": "markets",
+   "category": "Company action",
+   "region": "US",
+   "importance": 3,
+   "tickers": [
+    "NVDA"
+   ],
+   "headline": "Update: Nvidia's late-filing notice says PwC's internal-control opinion should no longer be relied on",
+   "summary": "Nvidia's Form 12b-25 says its earlier conclusions that controls were effective, and PwC's opinion on those controls, can no longer be relied on, though past financial statements are not restated. It plans to file the 10-Q by Dec 9, and its investigation also covers possible export-control violations.",
+   "source": "Stock Titan",
+   "url": "https://www.stocktitan.net/articles/nvidia-late-10-q-material-weaknesses-december-2026",
+   "date": "2026-12-04"
+  },
+  {
+   "feed": "markets",
+   "category": "Policy / trade",
+   "region": "Taiwan",
+   "importance": 2,
+   "tickers": [
+    "2357.TW",
+    "2324.TW",
+    "NVDA"
+   ],
+   "headline": "Asustek and Compal deny Nvidia asked them to stop AI server shipments, after a Nikkei report",
+   "summary": "Taiwanese server makers have paused sensitive AI server shipments to Thailand, Singapore, Malaysia, Indonesia and Brazil since a US licence rule took effect on Nov 19. Asustek and Compal told the exchange that Nvidia did not order the halt.",
+   "source": "investingLive",
+   "url": "https://investinglive.com/stocks/taiwan-ai-server-makers-pause-shipments-to-5-markets-but-deny-nvidia-ordered-it/",
+   "date": "2026-12-07"
+  },
+  {
+   "feed": "markets",
+   "category": "Analyst calls",
+   "region": "US",
+   "importance": 2,
+   "tickers": [
+    "MU"
+   ],
+   "headline": "Bernstein cuts Micron to Market Perform and slashes its target 42% to $760",
+   "summary": "Bernstein cited weaker conventional DRAM demand, reported order cuts from Chinese cloud providers and gains by Chinese rivals such as CXMT. Micron fell nearly 4% premarket. Goldman had upgraded the stock to Buy days earlier.",
+   "source": "Finexus",
+   "url": "https://api.finexus.net/api/news/earnings/133598/html",
+   "date": "2026-12-07"
+  },
+  {
+   "feed": "markets",
+   "category": "Market move",
+   "region": "Europe",
+   "importance": 2,
+   "tickers": [
+    "^STOXX",
+    "IFX.DE",
+    "ASML",
+    "R3NK.DE",
+    "VAR.OL"
+   ],
+   "headline": "European stocks slip as chipmakers weaken; JPMorgan downgrade sinks RENK",
+   "summary": "The STOXX 600 eased about 0.2% with tech down 0.4% (Infineon -2%) ahead of Nvidia's delayed report, while airlines fell on higher oil. RENK lost 4.5% after a JPMorgan cut to Neutral, and Var Energi rose on an RBC upgrade.",
+   "source": "Business Recorder (Reuters)",
+   "url": "https://www.brecorder.com/news/40452444/european-shares-edge-lower-as-tech-weighs-gdp-data-fed-in-focus",
+   "date": "2026-12-07"
+  },
+  {
+   "feed": "markets",
+   "category": "Market move",
+   "region": "India",
+   "importance": 2,
+   "tickers": [
+    "^BSESN",
+    "^NSEI",
+    "TECHM.NS",
+    "HCLTECH.NS",
+    "TCS.NS",
+    "INFY.NS"
+   ],
+   "headline": "Update: Sensex closes about 0.8% higher at 84,478 and Nifty at 25,921 as IT stocks rally 4.6%",
+   "summary": "IT stocks led the gains on the first day of SEBI's new closing auction, with pharma and healthcare also strong and realty down 2%. Kotak Mahindra Bank, BSE and Trent were among the biggest Nifty losers.",
+   "source": "Kotak Neo",
+   "url": "https://www.kotakneo.com/news/market-news/stock-market-ends-in-green-as-sensex-nifty-extend-gains/",
+   "date": "2026-12-07"
+  },
+  {
+   "feed": "markets",
+   "category": "Central bank",
+   "region": "US",
+   "importance": 3,
+   "tickers": [
+    "^TNX",
+    "DX-Y.NYB"
+   ],
+   "headline": "Fed preview: a 25bp hike is near-certain; markets watch whether the dots show more than two 2027 hikes",
+   "summary": "Futures point to a quarter-point hike on Wednesday from 3.75-4%, with core PCE at 3.3%. AllianceBernstein's Eric Winograd said a dot plot showing more than two hikes next year would be a hawkish signal.",
+   "source": "Yahoo Finance (Moneywise)",
+   "url": "https://finance.yahoo.com/economy/policy/articles/investors-expect-fed-pencil-2-193000129.html",
+   "date": "2026-12-06"
+  },
+  {
+   "feed": "markets",
+   "category": "Central bank",
+   "region": "Euro area",
+   "importance": 2,
+   "tickers": [
+    "EURUSD=X"
+   ],
+   "headline": "ECB is almost fully priced to raise its deposit rate to 2.75% on Dec 17",
+   "summary": "Every economist in a Reuters poll expects a 25bp hike, and money markets put the odds at about 96% even though November inflation eased to 3.7%. Pablo Hernández de Cos is lined up to succeed Lagarde in February.",
+   "source": "Admiral Markets",
+   "url": "https://admiralmarkets.com/analytics/traders-blog/ecb-rate-decision-december-2026-preview",
+   "date": "2026-12-02"
+  },
+  {
+   "feed": "markets",
+   "category": "Macro data",
+   "region": "China",
+   "importance": 2,
+   "tickers": [
+    "CNY=X",
+    "000001.SS"
+   ],
+   "headline": "China's November trade data on Tuesday: exports seen up about 30% and the surplus near $122bn",
+   "summary": "A Reuters poll expects exports to slow from October's 35.2% growth but stay strong on AI hardware demand, while the domestic economy stays weak. The US-China tariff truce expires Jan 10 and is expected to come up at a December summit.",
+   "source": "WHTC (Reuters)",
+   "url": "https://whtc.com/2026/12/07/chinas-exports-seen-extending-solid-momentum-in-november-reuters-poll/",
+   "date": "2026-12-07"
+  },
+  {
+   "feed": "markets",
+   "category": "Commodities",
+   "region": "Global",
+   "importance": 2,
+   "tickers": [
+    "BZ=F",
+    "CL=F",
+    "GC=F"
+   ],
+   "headline": "Brent rises about 1% to $92.70 on Hormuz shipping concerns; gold holds above $3,800",
+   "summary": "Oil gained on worries about disruption in the Strait of Hormuz after last week's tanker incidents. Gold is at about $3,814 (+0.8% 1D) and silver up 1.3%, per the latest price data.",
+   "source": "TipRanks",
+   "url": "https://www.tipranks.com/news/stock-market-today-dec-7-markets-turn-to-feds-interest-rate-decision-cpi-report",
+   "date": "2026-12-07"
+  },
+  {
+   "feed": "markets",
+   "category": "Hidden / social",
+   "region": "US",
+   "importance": 2,
+   "tickers": [
+    "NVDA",
+    "TSLA",
+    "GOOGL",
+    "MU"
+   ],
+   "headline": "r/wallstreetbets mood: strongly bearish on Nvidia, fear gauge near 25/100, Alphabet seen as the AI safe haven",
+   "summary": "A sentiment tracker of WSB posts shows Nvidia mentions far ahead of other stocks and mostly bearish, along with Tesla after the merger collapse. Posters say thin overnight volume in the new 23-hour sessions makes premarket moves unreliable. These are site-generated estimates.",
+   "source": "SellTheNews",
+   "url": "https://sellthenews.org/wsb/daily",
+   "date": "2026-12-07"
+  },
+  {
+   "feed": "markets",
+   "category": "Commodities",
+   "region": "Crypto",
+   "importance": 1,
+   "tickers": [
+    "BTC-USD",
+    "ETH-USD"
+   ],
+   "headline": "Update: Bitcoin reclaims $48k and Ether $1,500 ahead of Fed week",
+   "summary": "Crypto bounced further on Monday (BTC +3.7%, ETH +4.6% 1D in the latest data), though Bitcoin is still down about 19% on the week as encryption concerns linger.",
+   "source": "The Crypto Times",
+   "url": "https://www.cryptotimes.io/2026/12/07/crypto-news-live-bitcoin-price-reclaims-48k-market-cap-at-1-82t-ahead-of-fed-week/",
+   "date": "2026-12-07"
+  },
+  {
+   "feed": "markets",
+   "category": "Earnings / analyst",
+   "region": "US",
+   "importance": 2,
+   "tickers": [
+    "AVGO",
+    "ADBE",
+    "SNPS",
+    "COST",
+    "LULU",
+    "GME"
+   ],
+   "headline": "Earnings this week: Broadcom, Adobe, Synopsys, Costco, Lululemon and GameStop",
+   "summary": "Broadcom's report will be the main test of AI spending after Nvidia's turmoil. Adobe and Synopsys report on software and chip design, and Costco and Lululemon on consumer demand.",
+   "source": "TipRanks",
+   "url": "https://www.tipranks.com/news/stock-market-today-dec-7-markets-turn-to-feds-interest-rate-decision-cpi-report",
+   "date": "2026-12-07"
+  },
+  {
+   "feed": "markets",
+   "category": "Week ahead",
+   "region": "Global",
+   "importance": 2,
+   "tickers": [],
+   "headline": "Week ahead (UTC): Tue RBA, China trade, Japan GDP revision; Wed BoC 14:45, FOMC 19:00, Nvidia 10-Q deadline; Thu US CPI 13:30; Fri Nasdaq-100 changes; Dec 17 ECB, Dec 17-18 BoJ",
+   "summary": "The Fed decision and Warsh press conference on Wednesday, then CPI on Thursday, are the main events. Nasdaq publishes its annual index changes after Friday's close, with the ECB and BoJ next week.",
+   "source": "Yahoo Finance (Reuters)",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/p-dow-futures-drift-investors-110354057.html",
+   "date": "2026-12-07"
+  },
+  {
+   "feed": "ai",
+   "category": "Policy & safety",
+   "region": "OpenAI",
+   "importance": 3,
+   "tickers": [],
+   "headline": "OpenAI's chief scientist calls for an industry-wide 'stopping point' on AI progress",
+   "summary": "Jakub Pachocki proposed that labs agree to pause at a shared threshold measured by perplexity, warning that a slowdown by one lab alone could concentrate power. Anthropic's Dario Amodei and Jared Kaplan reportedly praised the idea (per an AI-generated summary of MIT Technology Review).",
+   "source": "Digest AI / MIT Technology Review",
+   "url": "https://digestai.news/story/openai-chief-scientist-calls-for-industry-stopping-point-on-ai-progres",
+   "date": "2026-12-07"
+  },
+  {
+   "feed": "ai",
+   "category": "Policy & safety",
+   "region": "Pipedream / Perplexity",
+   "importance": 3,
+   "tickers": [],
+   "headline": "Pipedream takes its agent-integration platform offline after stolen API keys are misused; Perplexity disables connectors",
+   "summary": "An attacker used a workspace-invitation flaw to steal static API keys from some customer workspaces and made calls to third-party apps for some users. Perplexity turned off its Pipedream-powered connectors and told users to rotate keys.",
+   "source": "AI.info",
+   "url": "https://ai.info/news/pipedream-offline-api-key-breach",
+   "date": "2026-12-06"
+  },
+  {
+   "feed": "ai",
+   "category": "Model launch",
+   "region": "Industry",
+   "importance": 2,
+   "tickers": [
+    "GOOGL",
+    "ANT"
+   ],
+   "headline": "Rumoured December launches: Claude Opus/Sonnet 5.6, Gemini 4 'Krypton', Grok 4.8, DeepSeek V5, GPT-6.3, GLM-5.5",
+   "summary": "A roundup of leaks and code strings suggests several frontier releases are close, though none are confirmed. Anthropic reportedly said on Nov 30 a full 5.6 release would wait for safety-classifier work, and Zhipu denied a reported delay of GLM-5.5.",
+   "source": "KuCoin News (BlockBeats)",
+   "url": "https://www.kucoin.com/news/flash/december-ai-model-race-anthropic-google-xai-deepseek-openai-and-zhipu-to-launch-new-models",
+   "date": "2026-12-07"
+  },
+  {
+   "feed": "ai",
+   "category": "Policy & safety",
+   "region": "US / China",
+   "importance": 2,
+   "tickers": [],
+   "headline": "NYT: US officials suspect China-linked hackers used an AI tool in breaches touching CIA and FBI systems",
+   "summary": "How far the intrusions went, and whether sensitive data was taken, is still unclear. The report adds to last week's warnings about autonomous AI-driven attacks.",
+   "source": "AI.info",
+   "url": "https://ai.info/news/china-linked-hackers-ai-us-government-breaches-report",
+   "date": "2026-12-07"
+  },
+  {
+   "feed": "ai",
+   "category": "Industry",
+   "region": "Nvidia",
+   "importance": 2,
+   "tickers": [
+    "NVDA"
+   ],
+   "headline": "House panels release Jensen Huang's testimony, which shows 'I do not recall' 138 times",
+   "summary": "The House Foreign Affairs Committee transcript comes as lawmakers press Nvidia on how its chips reached China. Nvidia's 10-Q is due Wednesday.",
+   "source": "AI.info",
+   "url": "https://ai.info/news/huang-house-testimony-transcript-recall-responses",
+   "date": "2026-12-07"
+  },
+  {
+   "feed": "ai",
+   "category": "Industry",
+   "region": "OpenAI",
+   "importance": 2,
+   "tickers": [],
+   "headline": "OpenAI's CFO says its $3bn ad run-rate was annualised from a single day of Cyber Monday spending",
+   "summary": "Sarah Friar clarified that the ChatGPT advertising figure came from one peak shopping day, which tempers last week's revenue headlines.",
+   "source": "AI.info",
+   "url": "https://ai.info/news/openai-ad-run-rate-cyber-monday",
+   "date": "2026-12-07"
+  },
+  {
+   "feed": "ai",
+   "category": "Industry",
+   "region": "Anthropic",
+   "importance": 2,
+   "tickers": [
+    "ANT"
+   ],
+   "headline": "Clay Institute says an AI-assisted Riemann Hypothesis claim still needs human understanding",
+   "summary": "An Anthropic mathematician said on Nov 20 that he believed he had found a proof with Claude's help. The Clay Mathematics Institute says the formally verified claim still has a long way to go before mathematicians understand it.",
+   "source": "AI.info",
+   "url": "https://ai.info/news/clay-riemann-proof-human-understanding-ai",
+   "date": "2026-12-07"
+  },
+  {
+   "feed": "ai",
+   "category": "Policy & safety",
+   "region": "UK",
+   "importance": 1,
+   "tickers": [],
+   "headline": "MI6 chief calls for AI crisis hotlines with China",
+   "summary": "The UK spy chief reportedly urged direct channels with Beijing to handle AI incidents and warned about recursive self-improvement.",
+   "source": "AI.info",
+   "url": "https://ai.info/news/mi6-chief-ai-crisis-hotlines-china",
+   "date": "2026-12-07"
+  },
+  {
+   "feed": "ai",
+   "category": "Capital markets",
+   "region": "Riverlane",
+   "importance": 1,
+   "tickers": [],
+   "headline": "Riverlane raises a $140m Series D for quantum error correction",
+   "summary": "The round comes as concern about AI-found encryption weaknesses draws more attention to quantum and post-quantum security.",
+   "source": "AI.info",
+   "url": "https://ai.info/news/riverlane-140-million-quantum-error-correction-series-d",
+   "date": "2026-12-07"
+  },
+  {
+   "feed": "ai",
+   "category": "Industry",
+   "region": "Google",
+   "importance": 1,
+   "tickers": [
+    "GOOGL"
+   ],
+   "headline": "Google and Molecule.one use AI to devise a new carbon-carbon bond reaction",
+   "summary": "A month-long experiment tested whether AI could design useful chemistry, adding to recent AI-for-science results.",
+   "source": "AI.info",
+   "url": "https://ai.info/news/google-molecule-one-ai-chemistry-reaction",
+   "date": "2026-12-07"
+  },
+  {
+   "feed": "ai",
+   "category": "GitHub / open source",
+   "region": "Developers",
+   "importance": 1,
+   "tickers": [],
+   "headline": "Developer tooling: Datasette Agent shows AI-assisted SQLite charts; app builder Anything is shutting down",
+   "summary": "A Datasette Agent demo showing AI-assisted analysis and charts of SQLite data is getting attention among developers. Separately, AI app builder Anything says its editor shuts on Dec 11 and hosting ends on Jan 4.",
+   "source": "AI.info",
+   "url": "https://ai.info/news/anything-winds-down-ai-app-builder-skydive",
+   "date": "2026-12-07"
+  }
+ ]
+}
