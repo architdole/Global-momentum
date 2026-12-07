@@ -1,0 +1,358 @@
+{
+ "run_at": "2026-12-07T07:39:00Z",
+ "market_brief": "Monday's relief bid faded. US futures reversed lower overnight (S&P 500 -0.3%, Nasdaq 100 -0.4%) after briefly rising on the Justice Department's 'no evidence' finding on Nvidia, and the Nikkei (-0.3%) and Kospi (-1.4%) slipped after Friday's chip rout (SOX -6.4%, Nasdaq 100 -2.6%, VIX 21.7). Rates are the main event: a Kyodo report says the BoJ plans to hike to 1.5% on Dec 17-18 with USD/JPY near 161, and prediction markets put Wednesday's Fed hike at about 96-98%, with the 10Y at 5.02% and DXY at 104.9. Nvidia must file its delayed 10-Q by Wednesday. Brent (~$92, $91.6 Friday close) is holding a range as the US disabled a blockade-running tanker in the Gulf of Oman, and gold is testing $3,800. Indian stocks opened slightly higher (Nifty ~25,756) on the first day of SEBI's new closing-auction regime, with USD/INR at 92.96. Note: price data was generated Dec 6 20:30 UTC, so equities, bonds and most FX are Friday closes.",
+ "ai_brief": "A quieter weekend in AI, with the focus on hardware and policy rather than new frontier models. Bloomberg says China's Moore Threads delivered 20,000 GPUs for a single AI cluster, and Intel launched a 32GB Arc 'Super' GPU. The fallout from the AI labs' cryptography findings keeps spreading: Germany and Estonia may speed up post-quantum timelines, and the FBI is urging automated defences against AI-driven attacks, while the UK rejected mandatory independent testing of frontier models. On the developer side, Amazon's open Chronos-3 forecasting models, Ai2's cheaply trained DR Tulu 2 research agent and Google's Antigravity agents for Eclipse are drawing attention.",
+ "items": [
+  {
+   "feed": "markets",
+   "category": "Market move",
+   "region": "Asia",
+   "importance": 3,
+   "tickers": [
+    "^N225",
+    "^KS11",
+    "NVDA"
+   ],
+   "headline": "Update: Asia gives up its early chip bounce; Nikkei -0.3%, Kospi -1.4% as Nvidia's troubles weigh",
+   "summary": "Update to the earlier open: Tokyo and Seoul turned lower and MSCI Asia ex-Japan fell 0.3%, after the Kospi's 6.6% weekly gain. Banks are reportedly more cautious about lending to some Asian AI-infrastructure firms as US chip export rules tighten.",
+   "source": "BigGo Finance",
+   "url": "https://finance.biggo.com/news/f03fa787-f961-45e8-b202-92010b65ac4b",
+   "date": "2026-12-07"
+  },
+  {
+   "feed": "markets",
+   "category": "Market move",
+   "region": "US",
+   "importance": 3,
+   "tickers": [
+    "ES=F",
+    "NQ=F",
+    "NVDA"
+   ],
+   "headline": "Update: US futures turn negative after an early lift from the DOJ's Nvidia statement",
+   "summary": "S&P 500 futures fell 0.26% and Nasdaq 100 futures fell 0.4% in Sunday-evening trade, reversing the initial gain. The DOJ said it had seen no evidence of crimes by Nvidia or Jensen Huang but is still examining the company's business ties.",
+   "source": "Investing.com via Yahoo Finance",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/u-stock-index-futures-rise-003006114.html",
+   "date": "2026-12-06"
+  },
+  {
+   "feed": "markets",
+   "category": "Central bank",
+   "region": "Japan",
+   "importance": 3,
+   "tickers": [
+    "JPY=X",
+    "^N225"
+   ],
+   "headline": "BoJ reportedly tells the government it plans to raise its policy rate to 1.5% at its Dec 17-18 meeting",
+   "summary": "Per Kyodo, the hike would take the rate to its highest since 1995 and mark a third increase this year, aimed at inflation risks from oil and the weak yen. The BoJ will reportedly confirm only after checking markets, given recent stock volatility.",
+   "source": "Seoul Economic Daily (Kyodo)",
+   "url": "https://en.sedaily.com/world/2026/12/07/kyodo-boj-tells-government-it-plans-rate-hike-to-15-percent",
+   "date": "2026-12-07"
+  },
+  {
+   "feed": "markets",
+   "category": "Company action",
+   "region": "US",
+   "importance": 3,
+   "tickers": [
+    "NVDA"
+   ],
+   "headline": "Nvidia's delayed 10-Q is due Wednesday after it cited material weaknesses in internal controls",
+   "summary": "Investors are watching whether the filing arrives on time and whether auditors sign off. Huang is due before the House Intelligence Committee on Thursday, and the stock has lost about $2.6tn in value since its October peak, per Bloomberg data cited by BigGo.",
+   "source": "Indian Express",
+   "url": "https://indianexpress.com/article/technology/tech-news-technology/nvidia-delays-10-q-admits-management-failings-as-scrutiny-over-huang-mounts-10993593/",
+   "date": "2026-12-06"
+  },
+  {
+   "feed": "markets",
+   "category": "Hidden / social",
+   "region": "US",
+   "importance": 2,
+   "tickers": [
+    "ZQ=F"
+   ],
+   "headline": "Prediction markets put a 25bp Fed hike on Wednesday at about 96-98%; 50bp odds fall to roughly 1.5%",
+   "summary": "Kalshi, Polymarket and fed funds futures largely agree on a quarter-point move to 4.00-4.25%. Kalshi's thinly traded dot-plot contracts are now the place to watch for bets on the 2027 path.",
+   "source": "PredictionMarketsPicks",
+   "url": "https://predictionmarketspicks.com/articles/fed-rate-december-2026-odds-half-point-hike-dot-plot-kalshi-polymarket-futures",
+   "date": "2026-12-05"
+  },
+  {
+   "feed": "markets",
+   "category": "Commodities",
+   "region": "Middle East",
+   "importance": 3,
+   "tickers": [
+    "BZ=F",
+    "CL=F"
+   ],
+   "headline": "US says it disabled an Angola-flagged tanker trying to run the Iran blockade in the Gulf of Oman as Hormuz talks stall",
+   "summary": "This is the first US strike on a ship since the weekend's IRGC tanker-explosion claims. Brent is holding a $91-93 range, as a market in surplus since October offsets the supply risk.",
+   "source": "CNBC",
+   "url": "https://www.cnbc.com/2026/12/07/iran-trump-war-hormuz-oil.html",
+   "date": "2026-12-07"
+  },
+  {
+   "feed": "markets",
+   "category": "Commodities",
+   "region": "Global",
+   "importance": 2,
+   "tickers": [
+    "GC=F"
+   ],
+   "headline": "Gold tests $3,800 resistance, up about 10.5% from its 15-month low, after weak US payrolls",
+   "summary": "Spot gold traded near $3,779 as November payrolls (-6,000 against +90,000 expected) and softer yields offset hike expectations. Thursday's CPI is seen as the next test.",
+   "source": "Mitrade",
+   "url": "https://www.mitrade.com/insights/commodity-analysis/gold/gold-nears-3800-weak-jobs-fed-test",
+   "date": "2026-12-07"
+  },
+  {
+   "feed": "markets",
+   "category": "Market move",
+   "region": "India",
+   "importance": 2,
+   "tickers": [
+    "^NSEI",
+    "^BSESN"
+   ],
+   "headline": "Sensex and Nifty open modestly higher ahead of the Fed; FIIs sold ₹456 crore on Friday",
+   "summary": "The Sensex opened 0.29% higher at 84,038 and the Nifty 0.22% higher at 25,756. Domestic institutions bought ₹743 crore on Friday against foreign selling.",
+   "source": "Trade Brains",
+   "url": "https://tradebrains.in/indian-markets/sensex-nifty-50-stock-market-live-updates-today-7-december-gift-nifty-signals-muted-start-rbi-rate-hike-and-fed-policy-in-focus-12872462",
+   "date": "2026-12-07"
+  },
+  {
+   "feed": "markets",
+   "category": "Policy / trade",
+   "region": "India",
+   "importance": 2,
+   "tickers": [
+    "^NSEI"
+   ],
+   "headline": "SEBI's revised closing auction goes live today: a 3:30-3:40pm CAS window and VWAP-based F&O settlement",
+   "summary": "Regular trading still ends at 3:30pm, followed by a 10-minute closing auction. Derivatives expiry now settles on the VWAP of the last 30 minutes, which could change how closing prices are set.",
+   "source": "Kotak Neo",
+   "url": "https://www.kotakneo.com/news/regulations/nse-new-closing-auction-and-f-and-o-trading-rules-from-7-december/",
+   "date": "2026-12-07"
+  },
+  {
+   "feed": "markets",
+   "category": "Company action",
+   "region": "India",
+   "importance": 1,
+   "tickers": [
+    "ADANIPORTS.NS",
+    "IOC.NS",
+    "DRREDDY.NS"
+   ],
+   "headline": "India stocks in focus: Adani Ports buys Karanja Terminal, IOC approves ₹16,649 crore of capex, Dr Reddy's gets FDA nod",
+   "summary": "Adani Ports is buying Karanja Terminal for ₹682 crore. Dr Reddy's hit a 52-week high after US FDA approval of its denosumab biosimilars, while SpiceJet fell about 5% on a wider loss.",
+   "source": "Upstox",
+   "url": "https://upstox.com/news/market-news/stocks/further-gains-for-dalal-street-today-gift-nifty-futures-signal-gap-up-open-on-dec-7-key-things-that-could-move-markets/article-204542/",
+   "date": "2026-12-07"
+  },
+  {
+   "feed": "markets",
+   "category": "IPO / capital markets",
+   "region": "US",
+   "importance": 2,
+   "tickers": [
+    "NDAQ",
+    "ICE",
+    "NVDA"
+   ],
+   "headline": "Update: 23-hour US stock trading is live; Nvidia led the first night session and systems ran normally",
+   "summary": "Nasdaq and NYSE Arca's overnight sessions began Sunday evening, per MLQ. Asian strategists say the longer US day could pull liquidity away from regional exchanges.",
+   "source": "MLQ.ai",
+   "url": "https://mlq.ai/news/23-hour-us-stock-trading-opens-nvidia-leads-night-one-systems-normal/",
+   "date": "2026-12-07"
+  },
+  {
+   "feed": "markets",
+   "category": "Analyst calls",
+   "region": "Taiwan",
+   "importance": 2,
+   "tickers": [
+    "NVDA",
+    "2330.TW"
+   ],
+   "headline": "KGI dismisses AI-bubble fears and forecasts a 24-fold rise in computing demand by 2030",
+   "summary": "The Taiwanese broker argues that inference and agent workloads will keep demand ahead of supply. That runs against the current sell-off in AI-infrastructure stocks.",
+   "source": "South China Morning Post",
+   "url": "https://www.scmp.com/tech/tech-trends/article/3376911/kgi-dismisses-ai-bubble-fears-sees-24-fold-surge-computing-demand-2030",
+   "date": "2026-12-06"
+  },
+  {
+   "feed": "markets",
+   "category": "Market move",
+   "region": "Korea",
+   "importance": 1,
+   "tickers": [
+    "^KS11",
+    "005930.KS",
+    "000660.KS"
+   ],
+   "headline": "Kospi's round trip: from near 5,700 to 5,200 in a day as the US chip sell-off hit Samsung and SK Hynix",
+   "summary": "Seoul Economic Daily traces Friday's 5% drop to the SOX plunge, after a record-setting run. Digitimes separately flags new risks for the memory makers from US curbs on Nvidia chips.",
+   "source": "Seoul Economic Daily",
+   "url": "https://en.sedaily.com/market/2026/12/06/kospi-nears-5700-then-tumbles-to-5200-as-us-chip-stocks",
+   "date": "2026-12-06"
+  },
+  {
+   "feed": "markets",
+   "category": "Hidden / social",
+   "region": "Crypto",
+   "importance": 2,
+   "tickers": [
+    "BTC-USD",
+    "BNB-USD"
+   ],
+   "headline": "Update: Bitcoin slips back to about $46k; Binance launches a $10m programme on AI-driven encryption threats",
+   "summary": "Bitcoin eased after its weekend bounce, still about 22% lower on the week on fears that AI-found cryptography flaws could threaten digital assets. Binance's fund targets post-quantum and AI-security preparation for the industry.",
+   "source": "Indian Express",
+   "url": "https://indianexpress.com/article/technology/tech-news-technology/binance-launches-10-million-program-to-help-crypto-prepare-for-ai-driven-encryption-threats-10993586/",
+   "date": "2026-12-06"
+  },
+  {
+   "feed": "markets",
+   "category": "Week ahead",
+   "region": "Global",
+   "importance": 2,
+   "tickers": [],
+   "headline": "Week ahead (UTC): Tue RBA, Japan GDP revision, China trade; Wed BoC 14:45, FOMC 19:00, Nvidia 10-Q deadline; Thu US CPI 13:30, Huang at House Intel; Dec 17-18 BoJ",
+   "summary": "Futures imply about 89bp of Fed tightening by July, so the dot plot and Thursday's CPI decide whether that gets trimmed. India CPI is due Saturday and the US funding deadline is Friday.",
+   "source": "BigGo Finance",
+   "url": "https://finance.biggo.com/news/f03fa787-f961-45e8-b202-92010b65ac4b",
+   "date": "2026-12-07"
+  },
+  {
+   "feed": "ai",
+   "category": "Industry",
+   "region": "Moore Threads",
+   "importance": 2,
+   "tickers": [],
+   "headline": "China's Moore Threads delivers 20,000 GPUs for a single AI cluster",
+   "summary": "Bloomberg reports the domestic GPU maker completed one of China's largest home-grown deployments. This adds to signs that Chinese labs are scaling without Nvidia hardware.",
+   "source": "Bloomberg",
+   "url": "https://www.bloomberg.com/news/articles/2026-12-06/china-s-moore-threads-delivers-20-000-gpus-for-ai-cluster",
+   "date": "2026-12-06"
+  },
+  {
+   "feed": "ai",
+   "category": "Industry",
+   "region": "Intel",
+   "importance": 1,
+   "tickers": [
+    "INTC"
+   ],
+   "headline": "Intel launches its first 'Super' Arc GPU with 32GB of VRAM",
+   "summary": "The large memory pool targets local AI inference at a time when memory shortages are pushing hardware prices up.",
+   "source": "Digital Trends",
+   "url": "https://www.digitaltrends.com/computing/nvidia-look-away-intel-just-launched-a-super-gpu-before-you-did/",
+   "date": "2026-12-06"
+  },
+  {
+   "feed": "ai",
+   "category": "Open source",
+   "region": "Amazon",
+   "importance": 2,
+   "tickers": [
+    "AMZN"
+   ],
+   "headline": "Amazon releases Chronos-3, open time-series forecasting models from 25M to 1.5B parameters that can be steered with text",
+   "summary": "The new family lets users guide forecasts with natural-language context. This is relevant to finance and operations forecasting.",
+   "source": "MarkTechPost",
+   "url": "https://www.marktechpost.com/2026/12/05/amazon-chronos-3-time-series-foundation-model/",
+   "date": "2026-12-05"
+  },
+  {
+   "feed": "ai",
+   "category": "Open source",
+   "region": "Ai2",
+   "importance": 1,
+   "tickers": [],
+   "headline": "Ai2's DR Tulu 2 research agent trains in a mock internet built for $17.52",
+   "summary": "The Decoder reports that the synthetic-web training beat systems trained on the live web on research benchmarks. That points to much cheaper ways to train agents.",
+   "source": "The Decoder",
+   "url": "https://the-decoder.com/a-fake-mini-internet-built-for-under-20-can-train-ai-research-tools-that-outperform-systems-trained-on-the-live-web/",
+   "date": "2026-12-06"
+  },
+  {
+   "feed": "ai",
+   "category": "Model launch",
+   "region": "Google",
+   "importance": 1,
+   "tickers": [
+    "GOOGL"
+   ],
+   "headline": "Google brings its Antigravity coding agents to the Eclipse IDE",
+   "summary": "Google is extending its agentic development platform to Eclipse, which is widely used in enterprise Java shops.",
+   "source": "Google Developers Blog",
+   "url": "https://developers.googleblog.com/bringing-google-antigravity-to-your-eclipse-ide/",
+   "date": "2026-12-05"
+  },
+  {
+   "feed": "ai",
+   "category": "Industry",
+   "region": "Apple",
+   "importance": 2,
+   "tickers": [
+    "AAPL"
+   ],
+   "headline": "Apple is reportedly discussing an app store for AI agents",
+   "summary": "Per Bloomberg's Power On newsletter, Apple is weighing a dedicated storefront for third-party agents. That would give it a distribution role in the agent market.",
+   "source": "Bloomberg",
+   "url": "https://www.bloomberg.com/news/newsletters/2026-12-06/apple-discusses-ai-agent-app-store-exploring-leather-like-techwoven-replacement",
+   "date": "2026-12-06"
+  },
+  {
+   "feed": "ai",
+   "category": "Policy & safety",
+   "region": "Europe",
+   "importance": 2,
+   "tickers": [],
+   "headline": "Germany and Estonia may bring forward post-quantum encryption timelines after the AI labs' findings",
+   "summary": "Per Politico via TNW, this follows OpenAI and Anthropic's joint statement and the mid-2027 upgrade target. It adds to regulator pressure on banks to migrate sooner.",
+   "source": "The Next Web",
+   "url": "https://thenextweb.com/news/europe-encryption-germany-estonia-post-quantum-politico",
+   "date": "2026-12-06"
+  },
+  {
+   "feed": "ai",
+   "category": "Policy & safety",
+   "region": "UK",
+   "importance": 2,
+   "tickers": [],
+   "headline": "UK rejects mandatory independent testing of frontier AI models",
+   "summary": "The FT reports that the government opposes a law to slow frontier AI. Business secretary Jonathan Reynolds called such a law counterproductive.",
+   "source": "Financial Times",
+   "url": "https://www.ft.com/content/cfb56b85-d80f-4131-9e1e-b71332489116",
+   "date": "2026-12-06"
+  },
+  {
+   "feed": "ai",
+   "category": "Policy & safety",
+   "region": "US",
+   "importance": 2,
+   "tickers": [],
+   "headline": "FBI urges automated incident response as hackers use autonomous AI tools against US targets",
+   "summary": "The bureau warns that AI-driven attacks now move faster than manual defences. This follows reports that China-linked actors used an AI tool in breaches of US agencies.",
+   "source": "BleepingComputer",
+   "url": "https://www.bleepingcomputer.com/news/security/fbi-urges-automated-defenses-against-ai-powered-cyberattacks/",
+   "date": "2026-12-06"
+  },
+  {
+   "feed": "ai",
+   "category": "Policy & safety",
+   "region": "China",
+   "importance": 1,
+   "tickers": [],
+   "headline": "Chinese police reportedly found AI data-handling problems at more than 60% of firms inspected",
+   "summary": "Bloomberg reports the findings came from a security inspection campaign. This signals tighter enforcement of China's data rules for AI developers.",
+   "source": "Bloomberg",
+   "url": "https://www.bloomberg.com/news/articles/2026-12-06/china-police-find-ai-data-issues-at-over-60-of-firms-inspected",
+   "date": "2026-12-06"
+  }
+ ]
+}
