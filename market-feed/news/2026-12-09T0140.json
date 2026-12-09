@@ -1,0 +1,423 @@
+{
+ "run_at": "2026-12-09T01:40:00Z",
+ "market_brief": "The Fed is expected to hike 25bp today (19:00 UTC), and that sets the tone everywhere. Tuesday's US session steadied after the AI-led selloff: S&P 500 +0.5%, Nasdaq 100 +0.9% and the Dow +0.6% as software and cable stocks rallied, while chips lagged again (SOX -0.6%, -9.6% over the week) and the VIX eased 6% to 21.8. Nvidia remains the main risk, with DOJ charges in the Megaspeed diversion case, its delayed 10-Q due today and Huang's classified hearing Thursday. Synopsys's beat-and-raise after hours helped sentiment, but Asia is slightly softer this morning. The RBNZ hiked to 3% overnight. Rates are on hold, with the 10Y at 5.00% after a solid auction, DXY 104.8 and USD/JPY 160.8 near intervention levels. Brent is at about $90.7 (+0.9%) on Gulf tanker attacks, gold is near $3,780, wheat jumped 5% and Bitcoin is steady around $47.5k. India looks set for a gap-up after a flat Tuesday (Nifty 25,921 on the dashboard).",
+ "ai_brief": "Cryptography is the main AI theme: Anthropic banned using Claude to develop attacks on widely used cryptography, following the NSA's call to move urgently to post-quantum standards, while crypto markets remain shaken by the elliptic-curve findings. Google shipped Nano Banana 3 with layer-based image editing, and Cohere released open-weight speech models. Funding continued with DatologyAI ($100m at $1bn) and agent-commerce startup Bites, and WPP Media expects AI-search advertising to more than double in 2027.",
+ "items": [
+  {
+   "feed": "markets",
+   "category": "Market move",
+   "region": "US",
+   "importance": 3,
+   "tickers": [
+    "^GSPC",
+    "^NDX",
+    "^DJI",
+    "SAIL",
+    "OKTA",
+    "XLC"
+   ],
+   "headline": "Update: Wall Street closes higher before the Fed. S&P 500 +0.5%, Nasdaq 100 +0.9%, and the Dow snaps a three-day losing streak",
+   "summary": "Software and communication services led Tuesday's rebound (XLC +1.7%, XLK +1.5%), with SailPoint up about 11% on a beat and Fortinet and Okta also strongly higher. Chipmakers lagged again (SOX -0.6%) and the Russell 2000 slipped 0.3%.",
+   "source": "Unusual Whales",
+   "url": "https://unusualwhales.com/news/stock-market-close-software-cable-stocks-fed-2026-12-08",
+   "date": "2026-12-08"
+  },
+  {
+   "feed": "markets",
+   "category": "Market move",
+   "region": "Asia",
+   "importance": 2,
+   "tickers": [
+    "^N225",
+    "^KS11",
+    "USDJPY"
+   ],
+   "headline": "Asia slips on Wednesday ahead of the Fed: MSCI Asia Pacific -0.3%, with Japan and South Korea lower; yen near 160.9",
+   "summary": "US futures edged lower in early Asian trade, the 10Y yield eased to about 5.01%, and spot gold rose 0.3%. Bloomberg cites doubts over the AI trade, Nvidia's delayed quarterly filing and fresh tanker attacks in the Gulf as the main worries.",
+   "source": "Bloomberg via Swissinfo",
+   "url": "https://www.swissinfo.ch/eng/asian-stocks-decline,-bonds-steady-in-runup-to-fed:-markets-wrap/92509541",
+   "date": "2026-12-09"
+  },
+  {
+   "feed": "markets",
+   "category": "Central bank",
+   "region": "New Zealand",
+   "importance": 3,
+   "tickers": [
+    "NZDUSD"
+   ],
+   "headline": "RBNZ raises the OCR 25bp to 3.00% by consensus and signals further hikes are likely",
+   "summary": "It is the third hike since the Middle East conflict hit energy markets. The new rate track shows earlier hikes and a slightly higher peak than in September, though the committee says it won't necessarily move at every meeting. CPI is seen peaking near 4.3% in Q4; the next decision is 10 February.",
+   "source": "investingLive",
+   "url": "https://investinglive.com/central-banks/nzd-rbnz-raises-its-cash-rate-target-by-25bp-to-3-as-expected/",
+   "date": "2026-12-09"
+  },
+  {
+   "feed": "markets",
+   "category": "Central bank",
+   "region": "US",
+   "importance": 3,
+   "tickers": [
+    "^TNX",
+    "DXY"
+   ],
+   "headline": "Fed decision today (19:00 UTC): a 25bp hike is near-certain while Trump publicly demands a 'giant' rate cut",
+   "summary": "Trump posted that rates are far too high and blamed the Fed for a weak housing market, and he says Chair Warsh called him on December 3. Futures price hikes at the December, January and March meetings, so the dot plot and Warsh's press conference are the focus.",
+   "source": "TheStreet",
+   "url": "https://thestreet.com/fed/trump-fed-rate-cuts-kevin-warsh-interest-rate-hike",
+   "date": "2026-12-06"
+  },
+  {
+   "feed": "markets",
+   "category": "Hidden / social",
+   "region": "US",
+   "importance": 1,
+   "tickers": [
+    "^IRX"
+   ],
+   "headline": "Prediction markets: Kalshi prices a Fed hike today at about 99%; demand for a 50bp move has faded to about 1-2%",
+   "summary": "The odds of a half-point hike fell from about 8.5% in mid-November to roughly 1.5% by December 5 on both Kalshi and Polymarket. Kalshi's dot-plot contracts are thinly traded, per the tracker.",
+   "source": "PredictionMarketsPicks",
+   "url": "https://predictionmarketspicks.com/articles/fed-rate-december-2026-odds-half-point-hike-dot-plot-kalshi-polymarket-futures",
+   "date": "2026-12-08"
+  },
+  {
+   "feed": "markets",
+   "category": "Macro data",
+   "region": "US",
+   "importance": 2,
+   "tickers": [],
+   "headline": "US Q3 productivity revised to +4.9% as unit labour costs fall 2%; NFIB small-business optimism drops to a two-year low of 95.2",
+   "summary": "Per a daily market summary, the labour share of output fell to 52.7%, reportedly the lowest since 1947. Germany's October industrial output fell 2.8%, with autos down 12.3%.",
+   "source": "VistaPGlobal",
+   "url": "https://vistapglobal.com/wall-street-closes-higher-as-tech-rebounds-ahead-of-wednesdays-fed-decision-daily-market-summary-for-tuesday-december-8-2026-amzn-ant-bug-eprx-gs-googl-modd-nvda-okta-panw-sail-ser/",
+   "date": "2026-12-08"
+  },
+  {
+   "feed": "markets",
+   "category": "Macro data",
+   "region": "US",
+   "importance": 2,
+   "tickers": [
+    "^TNX"
+   ],
+   "headline": "Update: $39bn 10-year reopening clears at 4.977%, below the 5.020% at the previous sale",
+   "summary": "After strong 3-year demand on Monday, the 10-year sale also went smoothly, and the 10Y yield ended unchanged at 5.00% (-5bp on the week). The $22bn 30-year bond auction is due Thursday after CPI.",
+   "source": "Unusual Whales",
+   "url": "https://unusualwhales.com/news/stock-market-close-software-cable-stocks-fed-2026-12-08",
+   "date": "2026-12-08"
+  },
+  {
+   "feed": "markets",
+   "category": "Company action",
+   "region": "US",
+   "importance": 3,
+   "tickers": [
+    "NVDA",
+    "SMCI"
+   ],
+   "headline": "DOJ charges three people, including a Super Micro co-founder, over diverting Nvidia GPU servers to China for Megaspeed",
+   "summary": "Prosecutors allege the group bought Nvidia-equipped servers and shipped them to China for Megaspeed and its customers, some with military ties. Nvidia and Jensen Huang are not accused. The case adds to scrutiny before Nvidia's delayed 10-Q (due December 9) and Huang's December 10 classified House hearing.",
+   "source": "Fortune",
+   "url": "https://fortune.com/2026/12/08/doj-charges-chinese-tech-executives-in-nvidia-chip-smuggling-scheme-involving-megaspeed/",
+   "date": "2026-12-08"
+  },
+  {
+   "feed": "markets",
+   "category": "Company action",
+   "region": "US",
+   "importance": 3,
+   "tickers": [
+    "TSLA",
+    "SPCX"
+   ],
+   "headline": "Tesla and SpaceX end merger talks over valuation; Tesla fell about 10% on Monday and slipped another 0.9% Tuesday",
+   "summary": "An 8-K says the special committees could not agree on terms, including valuation. Tesla lost more than $150bn of market value on Monday, while SpaceX (SPCX) rose about 5% on Tuesday.",
+   "source": "Electrek",
+   "url": "https://electrek.co/2026/12/07/tesla-tsla-stock-crashes-spacex-merger-talks-end/",
+   "date": "2026-12-07"
+  },
+  {
+   "feed": "markets",
+   "category": "Analyst calls",
+   "region": "US",
+   "importance": 2,
+   "tickers": [
+    "TSLA",
+    "UBER",
+    "LYFT"
+   ],
+   "headline": "BNP Paribas Exane cuts Tesla to Underperform with a $268 target; Uber and Lyft also fall on downgrades",
+   "summary": "The $268 target implies about 27% downside, per MarketBeat. The downgrade came the day after the SpaceX talks collapsed.",
+   "source": "MarketBeat",
+   "url": "https://www.marketbeat.com/instant-alerts/analyst-tesla-nasdaq-tsla-stock-gets-downgrade-from-bnp-paribas-exane-2026-12-08/",
+   "date": "2026-12-08"
+  },
+  {
+   "feed": "markets",
+   "category": "Earnings / analyst",
+   "region": "US",
+   "importance": 2,
+   "tickers": [
+    "SNPS"
+   ],
+   "headline": "Synopsys rises about 7% after hours: Q4 revenue of $2.61bn and EPS of $4.42 beat, and FY27 guidance is above consensus",
+   "summary": "FY2027 revenue guidance is $11.1-11.2bn against a $10.96bn consensus, and adjusted EPS guidance is $19.04-19.12 against $18.80. The chip-design software maker also targets a 44% non-GAAP operating margin.",
+   "source": "Yahoo Finance",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/synopsys-surges-6-7-strong-214223267.html",
+   "date": "2026-12-08"
+  },
+  {
+   "feed": "markets",
+   "category": "Earnings / analyst",
+   "region": "US",
+   "importance": 2,
+   "tickers": [
+    "LULU",
+    "WOOF",
+    "AVAV"
+   ],
+   "headline": "After-hours earnings: Lululemon -6.4% as revenue falls about 10%; Petco -13.9%; AeroVironment +10.7%",
+   "summary": "Lululemon's EPS beat but revenue of about $2.3bn missed slightly. Petco missed on both lines, while AeroVironment's revenue rose 16% and beat by about $40m.",
+   "source": "Seeking Alpha via TradingView",
+   "url": "https://www.tradingview.com/news/seekingalpha:ea0f179cc094b:0-stocks-to-watch-after-hours-woof-lulu-avav-and-snps/",
+   "date": "2026-12-08"
+  },
+  {
+   "feed": "markets",
+   "category": "Company action",
+   "region": "US",
+   "importance": 2,
+   "tickers": [
+    "CHTR",
+    "CMCSA",
+    "T"
+   ],
+   "headline": "Charter +11.5% and Comcast +8.5% after AT&T's CEO flags lighter Q4 broadband additions",
+   "summary": "Investors read the AT&T comments as easing fibre pressure on cable. AT&T itself slipped, and Comcast also had an analyst upgrade.",
+   "source": "Unusual Whales",
+   "url": "https://unusualwhales.com/news/stock-market-close-software-cable-stocks-fed-2026-12-08",
+   "date": "2026-12-08"
+  },
+  {
+   "feed": "markets",
+   "category": "Market move",
+   "region": "India",
+   "importance": 2,
+   "tickers": [
+    "^NSEI",
+    "^BSESN",
+    "USDINR"
+   ],
+   "headline": "Update: Nifty ends flat at about 25,917 on Tuesday; GIFT Nifty near 26,170 points to a gap-up open Wednesday",
+   "summary": "Breadth was even. The rupee firmed on softer crude and a weaker dollar, and analysts see 92.20-93.00 as the USD/INR range. They also say the Nifty needs a decisive break above 26,100 to extend gains before the Fed.",
+   "source": "HDFC Sky",
+   "url": "https://hdfcsky.com/news/gift-nifty-points-to-higher-open-for-sensex-nifty-on-wednesday",
+   "date": "2026-12-08"
+  },
+  {
+   "feed": "markets",
+   "category": "Commodities",
+   "region": "Middle East",
+   "importance": 2,
+   "tickers": [
+    "BZ=F",
+    "CL=F"
+   ],
+   "headline": "Tanker attacks off the UAE coast keep oil supported: Marisks counts up to six incidents in 48 hours, and an Indian-flagged tanker was hit at Fujairah",
+   "summary": "Houthis also reportedly struck a power plant on Saudi Arabia's Farasan Island. Brent rebounded toward $91 (+0.9% 1D on the dashboard) after last week's slide, though it is still -4.3% over the week.",
+   "source": "Arab News",
+   "url": "https://www.arabnews.com/energy/oil-rises-over-1-a-barrel-on-supply-concerns-tanker-attacks-3015509",
+   "date": "2026-12-07"
+  },
+  {
+   "feed": "markets",
+   "category": "Commodities",
+   "region": "Global",
+   "importance": 2,
+   "tickers": [
+    "BTC-USD",
+    "ETH-USD"
+   ],
+   "headline": "Bitcoin steadies near $47.5k after Anthropic bars using Claude to attack cryptography; spot ETFs lost about $1.8bn last week",
+   "summary": "Bitcoin hit about $41k on Saturday amid fears about AI-found weaknesses in elliptic-curve cryptography, then partly recovered. Vitalik Buterin said Ethereum validator crypto is no longer comfortably safe, and developers are speeding up a shift to hash-based schemes.",
+   "source": "The Block",
+   "url": "https://www.theblock.co/news/markets/2026-12-08-anthropic-bans-claude-use-cryptography-451592",
+   "date": "2026-12-08"
+  },
+  {
+   "feed": "markets",
+   "category": "Earnings / analyst",
+   "region": "US",
+   "importance": 2,
+   "tickers": [
+    "AVGO",
+    "ADBE"
+   ],
+   "headline": "Broadcom and Adobe report after Wednesday's close: Broadcom consensus is $34.9bn revenue and EPS of $3.82, with options implying about ±11%",
+   "summary": "Broadcom guided AI semiconductor revenue to about $21.7bn, which is the key test for the AI trade after the chip sell-off. Adobe's consensus is about $6.84bn revenue and $6.32 EPS.",
+   "source": "Admiral Markets",
+   "url": "https://admiralmarkets.com/analytics/traders-blog/broadcom-adobe-earnings-9-december-2026-ai-test",
+   "date": "2026-12-07"
+  },
+  {
+   "feed": "markets",
+   "category": "Week ahead",
+   "region": "Global",
+   "importance": 2,
+   "tickers": [],
+   "headline": "Week ahead (UTC): Wed BoC 14:45, FOMC 19:00, Warsh 19:30, Nvidia 10-Q due, Broadcom/Adobe; Thu Huang House Intel hearing, US CPI 13:30 (~3.7% y/y expected), Costco; Dec 11 PRISM IPO; Dec 15 Anthropic unlock; Dec 17 ECB; Dec 17-18 BoJ",
+   "summary": "The BoJ is expected to raise rates from 1.25% to 1.50%, with USD/JPY near 160.8, a level seen as raising intervention risk. CPI arrives the morning after the Fed decision.",
+   "source": "The Library (Japan pre-market briefing)",
+   "url": "https://thelibraryestate.com/japan-markets-pre-market-briefing-nikkei-back-above-60000-as-chip-rebound-meets-fed-decision-day-dec-9-2026/",
+   "date": "2026-12-09"
+  },
+  {
+   "feed": "ai",
+   "category": "Policy & safety",
+   "region": "Anthropic",
+   "importance": 3,
+   "tickers": [
+    "ANT"
+   ],
+   "headline": "Anthropic bans using Claude to develop new ways to break widely used cryptography or to solve the math it depends on",
+   "summary": "The usage-policy change took effect December 8 and applies to all customers, including the Cyber Verification Program. Teaching and unrelated maths research are still allowed. Critics such as researcher Lukasz Olejnik argue it offers only a symbolic delay and may hinder legitimate research.",
+   "source": "The Register",
+   "url": "https://www.theregister.com/ai-and-ml/2026/12/08/anthropic-forbids-claude-from-being-used-to-conjure-hostile-math/5315434",
+   "date": "2026-12-08"
+  },
+  {
+   "feed": "ai",
+   "category": "Policy & safety",
+   "region": "US government",
+   "importance": 2,
+   "tickers": [],
+   "headline": "NSA tells national-security system owners to immediately accelerate the move to post-quantum cryptography, citing AI-lab discoveries",
+   "summary": "The advisory tells owners to flag elliptic curves other than P-384 and P-521 during inventory and to write CNSA 2.0 into procurement. A joint ONCD/NSA/CISA statement said the advances pose no immediate, widespread threat.",
+   "source": "CSO Online",
+   "url": "https://www.csoonline.com/article/4256210/nsa-urges-immediate-post-quantum-shift-after-ai-labs-report-cryptography-breakthroughs.html",
+   "date": "2026-12-03"
+  },
+  {
+   "feed": "ai",
+   "category": "Model launch",
+   "region": "Google",
+   "importance": 2,
+   "tickers": [
+    "GOOGL"
+   ],
+   "headline": "Google launches Nano Banana 3, an image model with object-level editing, layers, exact hex colours and SVG output",
+   "summary": "It is rolling out in the Gemini app, Search, Flow and the paid Gemini API at the same price as Nano Banana 2.1, from $0.034 per 1K image. It supports native 2K output with upscaling to 8K, and images carry SynthID and C2PA credentials.",
+   "source": "TestingCatalog",
+   "url": "https://www.testingcatalog.com/google-launches-nano-banana-3-with-layers-and-object-editing/",
+   "date": "2026-12-08"
+  },
+  {
+   "feed": "ai",
+   "category": "Policy & safety",
+   "region": "Nvidia",
+   "importance": 2,
+   "tickers": [
+    "NVDA"
+   ],
+   "headline": "Jensen Huang testifies at a classified House Intelligence Committee hearing on December 10",
+   "summary": "The closed-door session follows his heated public testimony on December 3 and comes as DOJ widens the Megaspeed server-diversion case and Nvidia delays its 10-Q over internal-control weaknesses.",
+   "source": "House Intelligence Committee",
+   "url": "https://intelligence.house.gov/2026/12/04/nvidias-jensen-huang-set-to-appear-for-classified-hearing-before-house-intel-committee-on-december-10/",
+   "date": "2026-12-04"
+  },
+  {
+   "feed": "ai",
+   "category": "Open source",
+   "region": "Cohere",
+   "importance": 2,
+   "tickers": [],
+   "headline": "Cohere releases Transcribe 2 and an on-device Nano model as open-weight speech recognition under Apache 2.0",
+   "summary": "The models cover 14 languages. Transcribe 2 posts a 4.39% average word error rate across seven English benchmarks, and Nano targets everyday devices.",
+   "source": "TechCrunch",
+   "url": "https://techcrunch.com/2026/12/07/cohere-updates-its-open-source-transcription-model-launches-a-nano-version/",
+   "date": "2026-12-07"
+  },
+  {
+   "feed": "ai",
+   "category": "Capital markets",
+   "region": "DatologyAI",
+   "importance": 2,
+   "tickers": [],
+   "headline": "DatologyAI raises a $100m Series B at a $1bn valuation for AI training-data curation",
+   "summary": "Bain Capital Ventures and NEA co-led the round. The startup curates and filters data to make model training more efficient.",
+   "source": "Investing.com",
+   "url": "https://www.investing.com/news/stock-market-news/ai-data-startup-datology-raises-100-million-at-1-billion-valuation-5070305",
+   "date": "2026-12-07"
+  },
+  {
+   "feed": "ai",
+   "category": "Capital markets",
+   "region": "Bites",
+   "importance": 1,
+   "tickers": [
+    "DASH",
+    "UBER"
+   ],
+   "headline": "Grubhub co-founder's Bites raises a $6m seed led by GV to let people order food through ChatGPT and other AI assistants",
+   "summary": "Bites charges $1 per side per order and says it already lists more than 100,000 restaurants, bypassing DoorDash and Uber Eats. The Verge reports DoorDash warned restaurants that were listed on it.",
+   "source": "TechCrunch",
+   "url": "https://techcrunch.com/2026/12/08/grubhub-co-founders-ai-native-food-ordering-startup-bites-raises-6-million/",
+   "date": "2026-12-08"
+  },
+  {
+   "feed": "ai",
+   "category": "Industry",
+   "region": "WPP Media",
+   "importance": 2,
+   "tickers": [
+    "WPP",
+    "GOOGL",
+    "META"
+   ],
+   "headline": "WPP Media raises its 2026 global ad growth forecast to 11% and projects AI-search ad revenue rising from $9.8bn to $22.9bn in 2027",
+   "summary": "The end-of-year report puts total ad revenue at about $1.3tn, with AI credited for the stronger growth. It projects AI-search ads above $120bn by 2030.",
+   "source": "WPP Media",
+   "url": "https://www.wppmedia.com/is/news/report-this-year-next-year-end-of-year-2026",
+   "date": "2026-12-08"
+  },
+  {
+   "feed": "ai",
+   "category": "GitHub / open source",
+   "region": "GitHub",
+   "importance": 1,
+   "tickers": [],
+   "headline": "GitHub weekly trending: agent skill packs dominate, along with n8n's local personal agent 'nod' and Alibaba's open-code-review",
+   "summary": "Top star gainers include the last30days research skill, an FFmpeg skill with an MCP server, and Google's stitch-skills and Obsidian skills collections. n8n's nod is a research-preview agent with approval and policy controls.",
+   "source": "Shareuhack",
+   "url": "https://www.shareuhack.com/en/posts/github-trending-weekly-2026-12-02",
+   "date": "2026-12-02"
+  },
+  {
+   "feed": "ai",
+   "category": "Open source",
+   "region": "Vidu / ShengShu",
+   "importance": 1,
+   "tickers": [],
+   "headline": "Vidu S3 introduces interactive video generation for virtual characters, live editing and games, reportedly at 1080p on consumer GPUs",
+   "summary": "The paper describes three models, with weights and code slated for release. The claims have not been independently verified.",
+   "source": "arXiv",
+   "url": "https://arxiv.org/abs/2612.05429",
+   "date": "2026-12-07"
+  },
+  {
+   "feed": "ai",
+   "category": "Robotics",
+   "region": "Kawasaki",
+   "importance": 1,
+   "tickers": [
+    "7012.T"
+   ],
+   "headline": "Kawasaki trials its Home LEO eldercare robot at a Kobe care facility ahead of a planned fiscal 2028 launch",
+   "summary": "The five-day trial tests assistance tasks in a real care setting as Japan looks to robotics to ease care-worker shortages.",
+   "source": "IBTimes Japan",
+   "url": "https://jp.ibtimes.com/kawasaki-heavy-industries-tests-home-leo-robot-eldercare-105427",
+   "date": "2026-12-07"
+  }
+ ]
+}
