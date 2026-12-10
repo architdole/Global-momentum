@@ -1,0 +1,386 @@
+{
+ "run_at": "2026-12-10T07:34:00Z",
+ "market_brief": "Overnight attention moved from the Fed back to AI-capex financing. Nscale paused its $45bn West Virginia build for Anthropic until financing closes in Q1 2027, and Nasdaq 100 futures fell about 1.5%. That gave back some of Wednesday's chip rebound (SOX +3.3%, S&P 500 +0.01% at 7,258 in our 03:00 UTC snapshot). Asia still closed higher but well off the open (Kospi +1.7%, Nikkei +0.8%), while India is lower mid-session (Nifty about 25,857) as IT drops 2% and the SAIL OFS weighs. Rates and FX are steady after Wednesday's rally (10Y 4.94%, DXY 104.7, USD/JPY 161.1), with a hot Japan PPI keeping a BoJ hike in view. Brent is near $90 for February (snapshot front-month $87.5 after -3.6%), gold is about $3,800 and bitcoin is back below $49k. Next up: the SNB, US November CPI at 13:30 UTC, where futures price about 77% odds of a January hike, and Friday's US funding deadline.",
+ "ai_brief": "Strains in financing AI infrastructure lead the news after Nscale paused the Anthropic data-centre build, coming a day after Nvidia's 10-Q flagged neocloud funding delays. Capital still flows to agent infrastructure: Exa raised $500m at $7bn. Anthropic launched Explore, a directory for sharing artifacts at work, and OpenAI added teen routing and violence interventions to ChatGPT. Image-model updates (Midjourney V9, open-weight Ideogram 4.6 Dev) and the Qwen4 open-weight ecosystem dominate builder chatter.",
+ "items": [
+  {
+   "feed": "markets",
+   "category": "Company action",
+   "region": "US / UK",
+   "importance": 3,
+   "tickers": [
+    "NSCL",
+    "ANT",
+    "NVDA",
+    "NQ=F"
+   ],
+   "headline": "Nscale pauses its $45bn West Virginia data-centre build for Anthropic until financing closes; Nasdaq 100 futures slide",
+   "summary": "Nvidia-backed neocloud Nscale halted work on its Monarch campus late Wednesday, saying project financing should close in Q1 2027; it also pushed its IPO to next year and dropped a $1.65bn Anyscale deal. Nasdaq 100 futures fell about 1.5% and bitcoin slipped below $49k on the news.",
+   "source": "CoinDesk",
+   "url": "https://www.coindesk.com/markets/2026/12/09/uk-s-nscale-pauses-construction-on-usd45-billion-anthropic-data-center-sending-risk-markets-lower",
+   "date": "2026-12-09"
+  },
+  {
+   "feed": "markets",
+   "category": "Macro data",
+   "region": "US",
+   "importance": 3,
+   "tickers": [
+    "^TNX",
+    "DX-Y.NYB"
+   ],
+   "headline": "Update on today's US CPI (13:30 UTC): after the hawkish dots, futures price about a 77% chance of a January Fed hike",
+   "summary": "Previews say core CPI at 0.3% m/m or higher would likely push January odds toward fully priced, while 0.2% or below would cut them; headline is seen at -0.1% m/m (3.7% y/y) on cheaper gasoline. New since our last note: the median 2027 dot implies 50bp of hikes versus 25bp expected.",
+   "source": "investingLive",
+   "url": "https://investinglive.com/news/us-cpi-preview-the-3-numbers-that-could-decide-a-january-fed-hike-after-wednesday-s-move/",
+   "date": "2026-12-10"
+  },
+  {
+   "feed": "markets",
+   "category": "Market move",
+   "region": "Asia",
+   "importance": 2,
+   "tickers": [
+    "^N225",
+    "^KS11",
+    "000001.SS",
+    "^HSI"
+   ],
+   "headline": "Update: Asia closes higher but off the open — Kospi +1.7%, Nikkei +0.8%, Shanghai +1.1%, Hang Seng flat",
+   "summary": "The Kospi closed at 5,351 after opening more than 3% higher, and the Nikkei ended at 59,814 as Nscale news and Nvidia's filing tempered the Broadcom-led chip rally. SK Hynix, Samsung and SoftBank were among the gainers.",
+   "source": "TokenPost / AP",
+   "url": "https://www.tokenpost.com/news/investing/72100",
+   "date": "2026-12-10"
+  },
+  {
+   "feed": "markets",
+   "category": "Market move",
+   "region": "India",
+   "importance": 2,
+   "tickers": [
+    "^NSEI",
+    "^BSESN",
+    "SAIL.NS",
+    "ADANIPOWER.NS"
+   ],
+   "headline": "India: Nifty slips about 0.4% to 25,857 mid-session as IT falls 2%, snapping a four-day rally; SAIL drops on its OFS",
+   "summary": "The BSE IT index lost about 2% and metals 0.7%, while realty and autos edged up and Adani Power rose about 3%. Update on SAIL: the government's 7% OFS at a Rs 148 floor runs Dec 10-11, and Morgan Stanley keeps Underweight with a Rs 140 target; the rupee eased to the day's low.",
+   "source": "IndiaIPO / Business Standard",
+   "url": "https://www.indiaipo.in/news/detail/sensex-today-stock-market-live-sensex-down-190-pts-nifty-below-25900-adani-power-sail-hal-mo",
+   "date": "2026-12-10"
+  },
+  {
+   "feed": "markets",
+   "category": "Macro data",
+   "region": "Japan",
+   "importance": 2,
+   "tickers": [
+    "JPY=X",
+    "^N225"
+   ],
+   "headline": "Japan's November producer prices jump 7.7% y/y (7.2% expected), reinforcing bets on a BoJ hike next week",
+   "summary": "Corporate goods prices rose 0.6% m/m versus 0.4% expected, driven largely by petroleum and coal products, while the BSI large-manufacturer reading weakened. USD/JPY traded on both sides of 161 with intervention risk still in focus.",
+   "source": "Newsquawk (via StockNow)",
+   "url": "https://stocknow.ai/en/breaking-news/n774ghs3a5wkene9zjaqtrv9/newsquawk-daily-european-opening-news-10th-december-2026",
+   "date": "2026-12-10"
+  },
+  {
+   "feed": "markets",
+   "category": "Central bank",
+   "region": "Hong Kong / Switzerland / Turkey",
+   "importance": 2,
+   "tickers": [
+    "CHF=X",
+    "^HSI"
+   ],
+   "headline": "HKMA lifts its base rate 25bp to 4.50% in step with the Fed; SNB (08:30 UTC, seen holding at 0%) and Turkey's CBRT decide today",
+   "summary": "Hong Kong's peg-driven hike followed the Fed's move to 4.00-4.25%. Consensus expects the Swiss National Bank to keep its policy rate at zero, with Chairman Schlegel speaking afterwards.",
+   "source": "FXStreet / Newsquawk",
+   "url": "https://www.fxstreet.com/analysis/us-cpi-in-focus-after-a-hike-from-the-fed-202612100653",
+   "date": "2026-12-10"
+  },
+  {
+   "feed": "markets",
+   "category": "Policy / trade",
+   "region": "US",
+   "importance": 2,
+   "tickers": [
+    "^GSPC"
+   ],
+   "headline": "US shutdown risk rises: the Senate fails to advance its funding package before Friday's deadline; House stopgap runs to March 19",
+   "summary": "The House passed a continuing resolution at current levels through March 19, but the Senate's competing package stalled, leaving Congress a day to avoid a lapse from Dec 12. Futures desks cited the shutdown risk alongside AI-financing worries overnight.",
+   "source": "FXStreet",
+   "url": "https://www.fxstreet.com/analysis/us-cpi-in-focus-after-a-hike-from-the-fed-202612100653",
+   "date": "2026-12-10"
+  },
+  {
+   "feed": "markets",
+   "category": "Company action",
+   "region": "US",
+   "importance": 2,
+   "tickers": [
+    "NVDA"
+   ],
+   "headline": "Nvidia cuts Jensen Huang's base salary to $1 with no bonus or new stock through fiscal 2028; four executives get $15m awards",
+   "summary": "Filings show Huang forfeited about $189m of unvested equity when he resigned on Nov 11 before being reinstated on Nov 23. CFO Colette Kress, interim CEO for 12 days, received a $20m stock award; Huang appears before the House Intelligence Committee today.",
+   "source": "Gulf News",
+   "url": "https://gulfnews.com/technology/companies/nvidia-ceo-jensen-huang-agrees-to-1-annual-salary-forfeits-189-million-in-stock-awards-1.500777930",
+   "date": "2026-12-10"
+  },
+  {
+   "feed": "markets",
+   "category": "Company action",
+   "region": "US / EU",
+   "importance": 2,
+   "tickers": [
+    "MSFT",
+    "AMZN"
+   ],
+   "headline": "Microsoft falls 4%, its worst day since June, on AI-cyberattack worries and the EU's DMA gatekeeper label for Azure",
+   "summary": "The drop reversed Tuesday's 4% gain and leaves the stock about 18% below its Nov 4 close. The Commission designated Azure and AWS as gatekeepers, giving Microsoft six months to comply, which some managers see as weakening cloud lock-in.",
+   "source": "StockAnalysis",
+   "url": "https://stockanalysis.com/news/microsoft-stock-falls-cybersecurity-eu-cloud-rules/",
+   "date": "2026-12-09"
+  },
+  {
+   "feed": "markets",
+   "category": "Analyst calls",
+   "region": "US",
+   "importance": 1,
+   "tickers": [
+    "SMR"
+   ],
+   "headline": "BofA cuts NuScale Power to Underperform with a $3 target; shares fall about 8% to a 52-week low",
+   "summary": "The downgrade from Neutral sent the small-modular-reactor developer to $2.98, with an intraday low of $2.92.",
+   "source": "Defense World",
+   "url": "https://www.defenseworld.net/2026/12/10/nuscale-power-nysesmr-sets-new-1-year-low-on-analyst-downgrade.html",
+   "date": "2026-12-10"
+  },
+  {
+   "feed": "markets",
+   "category": "Commodities",
+   "region": "Global",
+   "importance": 2,
+   "tickers": [
+    "BZ=F",
+    "CL=F",
+    "GC=F"
+   ],
+   "headline": "Oil steadies near $90 (Brent Feb) as the IRGC reports tanker blasts east of Hormuz; gold falls about 1% to $3,798",
+   "summary": "Crude stayed choppy after this week's US stock builds, with Kuwait cutting January prices for Asia and the FT reporting a US request for traders to move more oil through Hormuz. Gold slid in Asian trade after whipsawing on the Fed; Saxo notes $1.6bn of November gold-ETF outflows.",
+   "source": "Newsquawk (via StockNow)",
+   "url": "https://stocknow.ai/en/breaking-news/n774ghs3a5wkene9zjaqtrv9/newsquawk-daily-european-opening-news-10th-december-2026",
+   "date": "2026-12-10"
+  },
+  {
+   "feed": "markets",
+   "category": "Hidden / social",
+   "region": "India / Crypto",
+   "importance": 1,
+   "tickers": [
+    "^NSEI",
+    "INR=X",
+    "BTC-USD",
+    "MSTR",
+    "COIN"
+   ],
+   "headline": "Flows: global-fund selling of Indian equities hit a two-month high on Dec 8; crypto equities jumped 8.8% before BTC gave back $50k",
+   "summary": "Saxo flags the stepped-up foreign selling of Indian stocks even as the Nifty rallied. Strategy and Coinbase each rose 8.8% on Wednesday, but bitcoin slipped back below $49k overnight after the Nscale news.",
+   "source": "Saxo",
+   "url": "https://www.home.saxo/en-sg/content/articles/macro/asia-market-quick-take-10-december-2026-10122026",
+   "date": "2026-12-10"
+  },
+  {
+   "feed": "markets",
+   "category": "Policy / trade",
+   "region": "US",
+   "importance": 1,
+   "tickers": [],
+   "headline": "US House passes a ban on Chinese vehicles until at least 2042 and a ban on government officials buying stocks",
+   "summary": "Both measures still need Senate action, per the overnight wrap.",
+   "source": "Newsquawk (via StockNow)",
+   "url": "https://stocknow.ai/en/breaking-news/n774ghs3a5wkene9zjaqtrv9/newsquawk-daily-european-opening-news-10th-december-2026",
+   "date": "2026-12-10"
+  },
+  {
+   "feed": "markets",
+   "category": "Market move",
+   "region": "Europe",
+   "importance": 1,
+   "tickers": [
+    "^STOXX50E",
+    "^STOXX",
+    "^FTSE"
+   ],
+   "headline": "Europe set for a softer open with Euro Stoxx 50 futures down 0.4% after Wednesday's gains and a record FTSE 100 close",
+   "summary": "The STOXX 600 rose 0.4% on Wednesday and the FTSE 100 closed at a record 10,978, helped by Melrose's bid; this morning's caution reflects US CPI and AI-financing jitters.",
+   "source": "Finanzen.ch (RTTNews)",
+   "url": "https://finanzen.ch/nachrichten/aktien/european-shares-likely-to-drift-lower-ahead-of-us-inflation-test-1036835689",
+   "date": "2026-12-10"
+  },
+  {
+   "feed": "markets",
+   "category": "IPO / capital markets",
+   "region": "India",
+   "importance": 1,
+   "tickers": [],
+   "headline": "Social Worth Technologies opens its Rs 1,418.81 crore IPO today; InCred Holdings and Veritas Finance enter day two",
+   "summary": "Mehta Hitech Industries, Milestone Gears and Mother Agri Food close their offers today.",
+   "source": "Business Standard",
+   "url": "https://www.business-standard.com/markets/news/stock-market-live-december-10-nse-bse-sensex-today-nifty50-gift-nifty-crude-oil-prices-us-fed-rate-hike-ipo-today-126121000027_1.html",
+   "date": "2026-12-10"
+  },
+  {
+   "feed": "markets",
+   "category": "Week ahead",
+   "region": "Global",
+   "importance": 2,
+   "tickers": [],
+   "headline": "Calendar (UTC): today SNB 08:30, CBRT, US CPI and jobless claims 13:30, Ciena pre-market, Huang closed hearing; Fri UK GDP 07:00 and US funding deadline; Mon Oracle; Dec 16 InCred listing; Dec 17 ECB; Dec 17-18 BoJ",
+   "summary": "CPI is the main risk event; the SNB is expected to hold at 0%, and Oracle's results on Dec 14 will be read for AI-capex financing after the Nscale pause.",
+   "source": "MLQ.ai",
+   "url": "https://mlq.ai/news/what-to-watch-thursday-dec-10-us-cpi-huangs-hearing-snb-ciena/",
+   "date": "2026-12-10"
+  },
+  {
+   "feed": "ai",
+   "category": "Capital markets",
+   "region": "Exa",
+   "importance": 2,
+   "tickers": [],
+   "headline": "Exa, a search engine built for AI agents, raises $500m Series D at a $7bn valuation led by Menlo Ventures",
+   "summary": "The valuation is up from $2.2bn at its Series C about seven months ago; TCV, Tiger Global and Sapphire joined, and Exa says it serves more than 7,000 customers.",
+   "source": "Fortune",
+   "url": "https://fortune.com/2026/12/09/exclusive-exa-search-engine-built-for-ai-agents-raises-500-million-series-d/",
+   "date": "2026-12-09"
+  },
+  {
+   "feed": "ai",
+   "category": "Industry",
+   "region": "Anthropic",
+   "importance": 2,
+   "tickers": [
+    "ANT"
+   ],
+   "headline": "Anthropic launches Explore (beta), a directory for finding, sharing and remixing Claude artifacts inside companies",
+   "summary": "Team and Enterprise workspaces get private company pages for colleagues' dashboards and mini-apps, alongside a public showcase; it is on web and desktop, excluding the EU and UK.",
+   "source": "NewsBytes",
+   "url": "https://www.newsbytesapp.com/news/science/anthropic-introduces-claude-explore-page-for-internal-artifact-sharing/story",
+   "date": "2026-12-10"
+  },
+  {
+   "feed": "ai",
+   "category": "Industry",
+   "region": "Anthropic / Nscale",
+   "importance": 2,
+   "tickers": [
+    "NSCL",
+    "ANT",
+    "NVDA"
+   ],
+   "headline": "AI-capex financing strain: Nscale pauses the Anthropic Monarch campus while it negotiates Nvidia-backed bridge-loan guarantees",
+   "summary": "Bloomberg estimates the West Virginia site needs at least $30bn to finish; Nscale expects financing in Q1 2027. The pause follows Nvidia's 10-Q warning that neocloud customers face financing delays.",
+   "source": "StockAnalysis",
+   "url": "https://stockanalysis.com/news/nscale-pauses-anthropic-data-center-west-virginia/",
+   "date": "2026-12-10"
+  },
+  {
+   "feed": "ai",
+   "category": "Policy & safety",
+   "region": "OpenAI",
+   "importance": 2,
+   "tickers": [],
+   "headline": "OpenAI routes likely minors to a teen version of ChatGPT and adds escalating interventions for sustained violent intent",
+   "summary": "Measures run from warnings to ended chats and 24-hour pauses; OpenAI says protected accounts sent 43% fewer risky messages in testing and it made over 200 law-enforcement referrals in Q3.",
+   "source": "Particle",
+   "url": "https://particle.news/story/openai-expands-chatgpt-teen-protections-and-automated-violence-interventions",
+   "date": "2026-12-09"
+  },
+  {
+   "feed": "ai",
+   "category": "Policy & safety",
+   "region": "OpenAI",
+   "importance": 1,
+   "tickers": [],
+   "headline": "OpenAI publishes per-query energy and water figures: a median ChatGPT/Codex query uses about 0.33 Wh",
+   "summary": "The report covers roughly a quarter of July 2026 inference capacity and excludes training and API traffic; OpenAI says software changes cut mean electricity use 27% between March and July.",
+   "source": "Particle",
+   "url": "https://particle.news/story/openai-publishes-querylevel-report-on-chatgpt-and-codex-energy-water-and-emissions",
+   "date": "2026-12-09"
+  },
+  {
+   "feed": "ai",
+   "category": "Model launch",
+   "region": "Midjourney / Ideogram",
+   "importance": 1,
+   "tickers": [],
+   "headline": "Image models: Midjourney ships V9 with live previews and 4K upscaling; Ideogram open-sources the 9B Ideogram 4.6 Dev",
+   "summary": "Per company X posts, V9 adds a thinking mode and sharper text rendering, while Ideogram's model handles generation and multi-turn editing, fits a 24 GB GPU when quantised, and is free commercially for firms under $1m revenue.",
+   "source": "Midjourney on X",
+   "url": "https://x.com/midjourney/status/2130759354194518145",
+   "date": "2026-12-09"
+  },
+  {
+   "feed": "ai",
+   "category": "Industry",
+   "region": "Google",
+   "importance": 1,
+   "tickers": [
+    "GOOGL"
+   ],
+   "headline": "Google pilots letting AI Ultra subscribers use Gemini 4 inside seven third-party coding agents without an API key",
+   "summary": "The 30-day pilot runs until Jan 9, 2027 with a separate monthly quota, reportedly for individual subscribers aged 18 and over.",
+   "source": "Google blog",
+   "url": "https://blog.google/innovation-and-ai/technology/developers-tools/google-ai-ultra-eligible-coding-agents/",
+   "date": "2026-12-09"
+  },
+  {
+   "feed": "ai",
+   "category": "Industry",
+   "region": "Vercel",
+   "importance": 1,
+   "tickers": [],
+   "headline": "Vercel's production-AI report: open-weight models hit 62% of gateway token volume as teams diversify away from one vendor",
+   "summary": "Based on a year of AI Gateway traffic, Anthropic's spend-share lead narrowed by 51%, and US hosts captured 96% of developer spend on Chinese open-weight models.",
+   "source": "Vercel",
+   "url": "https://vercel.com/blog/the-state-of-production-ai-in-2026",
+   "date": "2026-12-09"
+  },
+  {
+   "feed": "ai",
+   "category": "GitHub / open source",
+   "region": "Hugging Face / Cloudflare",
+   "importance": 1,
+   "tickers": [],
+   "headline": "Trending: Qwen4-35B-A3B and its GGUF builds dominate Hugging Face; Cloudflare open-sources a deterministic security-audit skill",
+   "summary": "Lightricks' LTX-2.5 video model and Thinking Machines' Inkling-2-Mini also trend. Cloudflare says its revamped audit skill found 7 of 10 previously patched bugs in blind tests at $15-100 per run.",
+   "source": "Cloudflare blog",
+   "url": "https://blog.cloudflare.com/new-security-audit-skill/",
+   "date": "2026-12-09"
+  },
+  {
+   "feed": "ai",
+   "category": "Industry",
+   "region": "Research",
+   "importance": 1,
+   "tickers": [],
+   "headline": "HarnessTax study: the choice of coding-agent harness can swing costs up to 5x at similar accuracy",
+   "summary": "UC Berkeley and Arena.ai analysed 11,887 runs across Claude Code, Codex, Pi and Cursor; unused tool definitions made up as much as 31% of Claude Code's cost on short tasks.",
+   "source": "arXiv",
+   "url": "https://arxiv.org/abs/2612.05657",
+   "date": "2026-12-09"
+  },
+  {
+   "feed": "ai",
+   "category": "Robotics",
+   "region": "Overland AI",
+   "importance": 1,
+   "tickers": [],
+   "headline": "Autonomous ground-vehicle maker Overland AI raises $360m Series B at a $1.5bn valuation led by Benchmark",
+   "summary": "Paradigm, NEA and Sands Capital joined, plus $60m of venture debt; the company plans to scale to thousands of military resupply and ISR vehicles.",
+   "source": "PANews",
+   "url": "https://panews.io/articles/01a25da8-3250-722a-97ef-52522b8e0570",
+   "date": "2026-12-10"
+  }
+ ]
+}
