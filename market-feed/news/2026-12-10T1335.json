@@ -1,0 +1,402 @@
+{
+ "run_at": "2026-12-10T13:35:00Z",
+ "market_brief": "November US CPI just printed in line to slightly soft: headline -0.1% m/m (3.7% y/y) on an 8.6% drop in gasoline, and core +0.2% m/m (2.9% y/y). That tests the 66% odds of a January Fed hike after Wednesday's hawkish dots. Before the data, risk appetite had faded: US futures were down 0.6-0.9% on AI-financing worries (Nscale pause, Fitch contagion warning), giving back Wednesday's chip rebound (SOX +3.3%, S&P 500 +0.01% at 7,258 in our snapshot, now about 10.5h old). India closed at the day's lows (Nifty -0.94% to 25,719, all sectors red), Europe slipped with tech, and the SNB and Turkey held rates while markets price a BoE hike next week. The snapshot shows the 10Y at 4.94% (-6.7bp) and DXY at 104.7; since then gold has fallen about 1.7% to roughly $3,770, Brent is near $89 for February, and bitcoin is below $49k despite $809m of ETF inflows.",
+ "ai_brief": "AI-capex financing is still the main market story: neocloud stocks fell pre-market and Fitch warned of rising contagion risk through SPVs and private credit. Funding for finance and enterprise AI continues, with Rogo reportedly raising $400m at $3.75bn and Conduct $100m at $1.35bn. In safety research, Anthropic linked some misalignment to pretraining data, and OpenAI described how Codex helped trace the critical NemesIIS .NET flaw. X chatter expects a busy December of launches (Claude 5.6, Gemini 4 Krypton, Grok 4.8, DeepSeek V5), most of it unconfirmed.",
+ "items": [
+  {
+   "feed": "markets",
+   "category": "Macro data",
+   "region": "US",
+   "importance": 3,
+   "tickers": [
+    "^TNX",
+    "DX-Y.NYB",
+    "^GSPC"
+   ],
+   "headline": "US November CPI: headline -0.1% m/m (3.7% y/y) and core +0.2% m/m (2.9% y/y), at or slightly below forecasts",
+   "summary": "An 8.6% drop in gasoline pulled headline CPI lower, while shelter rose 0.4% and food 0.5%. Core matched or came in a tenth below estimates (forecasts ranged from 0.2% to 0.3%). Before the release, Polymarket put a January Fed hike at 66%, so watch whether that pricing fades.",
+   "source": "US Bureau of Labor Statistics",
+   "url": "https://www.bls.gov/news.release/cpi.nr0.htm",
+   "date": "2026-12-10"
+  },
+  {
+   "feed": "markets",
+   "category": "Market move",
+   "region": "US",
+   "importance": 3,
+   "tickers": [
+    "ES=F",
+    "NQ=F",
+    "YM=F"
+   ],
+   "headline": "US futures slide ahead of November CPI: S&P 500 -0.6%, Nasdaq 100 -0.9%, Dow -0.8%",
+   "summary": "Stock futures fell before the 13:30 UTC CPI print as worries about financing for AI infrastructure added to Wednesday's hawkish Fed dots. VIX futures rose to about 21, and Jensen Huang returns to Congress today for a closed-door session.",
+   "source": "Yahoo Finance",
+   "url": "https://finance.yahoo.com/markets/live/stock-market-today-dow-sp-500-nasdaq-futures-slide-ahead-of-cpi-report-jensen-huangs-congressional-hearing-124534215.html",
+   "date": "2026-12-10"
+  },
+  {
+   "feed": "markets",
+   "category": "Central bank",
+   "region": "Switzerland",
+   "importance": 2,
+   "tickers": [
+    "CHF=X"
+   ],
+   "headline": "SNB holds at 0% for a sixth straight meeting but says it sees 'initial signs of broader inflation dynamics'",
+   "summary": "The Swiss National Bank kept its policy rate at zero, raised its 2027-28 inflation forecasts by 0.1pt to 0.9%, and repeated that it is ready to intervene in FX. The franc weakened to its lowest since mid-October; some economists now see a hike around June.",
+   "source": "Swissinfo / Bloomberg",
+   "url": "https://www.swissinfo.ch/eng/snb-steps-up-inflation-vigilance-but-keeps-rate-at-zero-again/92518388",
+   "date": "2026-12-10"
+  },
+  {
+   "feed": "markets",
+   "category": "Central bank",
+   "region": "Turkey",
+   "importance": 1,
+   "tickers": [
+    "TRY=X"
+   ],
+   "headline": "Turkey's central bank holds its one-week repo rate at 36% in its final 2026 meeting",
+   "summary": "The CBRT kept rates unchanged and said it will keep a tight stance until price stability is reached, and will tighten again if the inflation outlook deteriorates significantly. It noted slower underlying inflation and weaker domestic demand.",
+   "source": "Türkiye Today",
+   "url": "https://www.turkiyetoday.com/business/turkiyes-central-bank-keeps-policy-rate-unchanged-at-36-3234243",
+   "date": "2026-12-10"
+  },
+  {
+   "feed": "markets",
+   "category": "Market move",
+   "region": "India",
+   "importance": 3,
+   "tickers": [
+    "^NSEI",
+    "^BSESN",
+    "RELIANCE.NS"
+   ],
+   "headline": "India close: Nifty falls 0.94% to 25,719 and Sensex drops 673 points as all 16 sectors end lower",
+   "summary": "This updates our mid-session note: losses deepened into the close, ending a four-day rally, with Reliance, JSW Steel, HCL Tech and Bharti Airtel the biggest drags and Nifty IT down 1.9%. Mid- and small-caps each fell about 0.9% after the Fed signalled more hikes in 2027.",
+   "source": "HDFC Sky",
+   "url": "https://hdfcsky.com/news/market-close-report-today-december-10-2026-nifty-sensex-slide-as-fed-fear-grips-markets",
+   "date": "2026-12-10"
+  },
+  {
+   "feed": "markets",
+   "category": "Market move",
+   "region": "Europe",
+   "importance": 2,
+   "tickers": [
+    "^STOXX",
+    "ASML"
+   ],
+   "headline": "European shares slip as tech falls 1.1%; ASML warns of 'unintended consequences' from a US China-equipment bill",
+   "summary": "The STOXX 600 eased about 0.3% early, led by technology, banks and healthcare, after the Fed signalled more hikes. ASML fell about 1.2% after warning that a bill in Congress could further restrict its China sales; German November inflation eased to 2.7%.",
+   "source": "Business Recorder / Reuters",
+   "url": "https://www.brecorder.com/news/40452981/european-shares-slip-as-fed-signals-more-hikes-tech-weighs",
+   "date": "2026-12-10"
+  },
+  {
+   "feed": "markets",
+   "category": "Central bank",
+   "region": "UK",
+   "importance": 2,
+   "tickers": [
+    "^FTSE",
+    "GBPUSD=X"
+   ],
+   "headline": "FTSE 100 retreats from a record; traders price about 89% odds that the BoE hikes next week",
+   "summary": "The FTSE 100 fell about 0.4% by late morning as banks and energy lagged, with LSEG data showing markets expect the Bank of England to follow the Fed. Frasers rose 4.6% on its profit outlook, while NCC Group fell almost 18% after results. UK October GDP is due Friday.",
+   "source": "Yahoo Finance / Reuters",
+   "url": "https://finance.yahoo.com/markets/world-indices/articles/ftse-100-slips-financials-energy-111645374.html",
+   "date": "2026-12-10"
+  },
+  {
+   "feed": "markets",
+   "category": "Earnings / analyst",
+   "region": "US",
+   "importance": 2,
+   "tickers": [
+    "CIEN"
+   ],
+   "headline": "Ciena misses on EPS due to an inventory charge but guides FY27 revenue above consensus and adds a $5bn buyback; shares down about 6% pre-market",
+   "summary": "Adjusted Q4 EPS of $1.89 missed the $2.08 estimate, while revenue of $1.80bn (+33% y/y) beat. FY2027 revenue guidance of $8.4-8.8bn is above the $8.43bn consensus.",
+   "source": "Yahoo Finance",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/ciena-stock-drops-q4-earnings-124030417.html",
+   "date": "2026-12-10"
+  },
+  {
+   "feed": "markets",
+   "category": "Company action",
+   "region": "Taiwan",
+   "importance": 2,
+   "tickers": [
+    "TSM",
+    "2330.TW"
+   ],
+   "headline": "TSMC's November revenue rises 63.5% y/y to NT$561.9bn, down 4.3% from October",
+   "summary": "Revenue for January to November reached NT$5.05tn, up 45.3% from a year earlier, according to TSMC's monthly filing. The data comes as investors weigh AI-chip demand against strains in financing for data centres.",
+   "source": "TSMC Form 6-K (SEC)",
+   "url": "https://www.sec.gov/Archives/edgar/data/0001046179/000104617926000870/tsm-revenue20261210.htm",
+   "date": "2026-12-10"
+  },
+  {
+   "feed": "markets",
+   "category": "Company action",
+   "region": "US",
+   "importance": 1,
+   "tickers": [
+    "BMY"
+   ],
+   "headline": "Bristol Myers agrees to buy Halia Therapeutics for $1.8bn in cash plus contingent payments",
+   "summary": "The deal, BMS's first biotech acquisition this year, adds an experimental drug for a bone-marrow disorder as the company prepares for patent expiries on Eliquis and Opdivo later this decade.",
+   "source": "Yahoo Finance / Reuters",
+   "url": "https://finance.yahoo.com/healthcare/articles/bristol-myers-strikes-2-billion-112043670.html",
+   "date": "2026-12-10"
+  },
+  {
+   "feed": "markets",
+   "category": "Analyst calls",
+   "region": "Global",
+   "importance": 2,
+   "tickers": [
+    "CRWV",
+    "NBIS",
+    "ORCL"
+   ],
+   "headline": "Fitch says AI overbuild risk is contained for credit 'for now' but contagion risk is rising; neocloud stocks drop pre-market",
+   "summary": "Fitch compares the buildout more to the dot-com cycle than to 2008 and flags off-balance-sheet guarantees, SPVs and private credit as ways losses could spread. CoreWeave, Nebius and Iren reportedly fell over 2% before the open after the Nscale pause.",
+   "source": "Let's Data Science",
+   "url": "https://letsdatascience.com/news/fitch-warns-ai-financing-complexity-is-raising-contagion-ris-5eedfc8e",
+   "date": "2026-12-10"
+  },
+  {
+   "feed": "markets",
+   "category": "Commodities",
+   "region": "Global",
+   "importance": 2,
+   "tickers": [
+    "GC=F",
+    "SI=F",
+    "BZ=F"
+   ],
+   "headline": "Gold drops about 1.7% to roughly $3,770 and silver falls 3.6% as yields and the Fed outlook weigh",
+   "summary": "Precious metals reversed Wednesday's gains after the hawkish Fed hike. Brent held near $89 (February) as bigger US inventory builds offset Gulf shipping risk.",
+   "source": "Profile News",
+   "url": "https://www.profilenews.com/en/gold-and-oil-prices-today-december-10-2026/",
+   "date": "2026-12-10"
+  },
+  {
+   "feed": "markets",
+   "category": "Hidden / social",
+   "region": "Crypto",
+   "importance": 2,
+   "tickers": [
+    "BTC-USD",
+    "IBIT"
+   ],
+   "headline": "Bitcoin slips back below $49k before CPI even as spot ETFs log $809m of inflows in three days",
+   "summary": "BTC fell back from Wednesday's $51k high. Per CryptoQuant's CEO, a Satoshi-era miner moved 19,800 BTC (about $950m) to new wallets this week, none to exchanges. Analysts quoted flag $48.8k as near-term support.",
+   "source": "crypto.news",
+   "url": "https://crypto.news/bitcoin-price-us-cpi-etf-inflows-price-prediction/",
+   "date": "2026-12-10"
+  },
+  {
+   "feed": "markets",
+   "category": "Policy / trade",
+   "region": "India",
+   "importance": 1,
+   "tickers": [],
+   "headline": "SEBI proposes lighter ESG-rating rules, including a single category, lower net-worth needs and entry for foreign providers",
+   "summary": "A consultation paper would move ESG rating providers to their own regulations, cut the minimum net worth to Rs 50 lakh (rising to Rs 1 crore), and let global firms operate through subsidiaries, branches or tie-ups.",
+   "source": "Business Standard",
+   "url": "https://www.business-standard.com/markets/news/sebi-proposes-easing-esg-rating-norms-allowing-entry-of-global-players-126121001035_1.html",
+   "date": "2026-12-10"
+  },
+  {
+   "feed": "markets",
+   "category": "Analyst calls",
+   "region": "US",
+   "importance": 1,
+   "tickers": [
+    "MRVL",
+    "NVDA",
+    "MCD",
+    "GOOG"
+   ],
+   "headline": "Rating changes: Marvell upgraded to Buy after a ~30% slide; McDonald's cut to Sell; Nvidia upgraded and Alphabet downgraded",
+   "summary": "This is a Seeking Alpha round-up of Wednesday's sell-side moves. Marvell's upgrade follows its sharp drawdown, and the McDonald's downgrade adds to caution on consumer names.",
+   "source": "Seeking Alpha",
+   "url": "https://seekingalpha.com/news/4680899-sa-analyst-upgrades-downgrades-nvda-mrvl-mcd-goog",
+   "date": "2026-12-09"
+  },
+  {
+   "feed": "markets",
+   "category": "Macro data",
+   "region": "China",
+   "importance": 1,
+   "tickers": [
+    "ASHR",
+    "CNY=X"
+   ],
+   "headline": "China's November CPI eases to 0.6% y/y while PPI rises 5.3%, slightly above expectations",
+   "summary": "Consumer inflation cooled to its weakest since July, while producer prices stayed high, driven by tech-hardware items such as data-storage devices.",
+   "source": "BigGo Finance",
+   "url": "https://finance.biggo.com/news/e1654205-71e8-4814-98fe-23c8f1c73b06",
+   "date": "2026-12-09"
+  },
+  {
+   "feed": "markets",
+   "category": "Week ahead",
+   "region": "Global",
+   "importance": 2,
+   "tickers": [],
+   "headline": "Calendar (UTC): today US CPI and jobless claims 13:30, Fed open meeting on bank capital 16:00, Costco after the close; Fri UK GDP 07:00 and US funding deadline; Mon Oracle; Dec 16 InCred listing; Dec 17 ECB and BoE; Dec 17-18 BoJ",
+   "summary": "Jensen Huang also faces a closed-door House Intelligence Committee hearing today. Next week brings the ECB, BoE and BoJ decisions, and markets lean toward hikes from the BoE and BoJ.",
+   "source": "House Intelligence Committee",
+   "url": "https://intelligence.house.gov/2026/12/04/nvidias-jensen-huang-set-to-appear-for-classified-hearing-before-house-intel-committee-on-december-10/",
+   "date": "2026-12-10"
+  },
+  {
+   "feed": "ai",
+   "category": "Capital markets",
+   "region": "Rogo",
+   "importance": 2,
+   "tickers": [],
+   "headline": "Rogo, an AI platform for Wall Street, reportedly raises $400m at a $3.75bn valuation",
+   "summary": "Bessemer and General Catalyst co-led the Series E, reportedly. Rogo says its ARR has passed $100m and that it serves seven of the eight largest investment banks; its president says some clients are shrinking analyst classes.",
+   "source": "PiQ Markets",
+   "url": "https://piqmarkets.com/story/rogo-raises-400m-at-3-75b-valuation-as-ai-revenue-passes-100m",
+   "date": "2026-12-10"
+  },
+  {
+   "feed": "ai",
+   "category": "Capital markets",
+   "region": "Conduct",
+   "importance": 1,
+   "tickers": [],
+   "headline": "Conduct, started by former Palantir staff, raises $100m at a $1.35bn valuation for AI-led ERP modernization planning",
+   "summary": "ICONIQ led the round, a 4.5x step-up in under six months. Conduct maps legacy SAP, Oracle and Salesforce estates before code changes and counts Rio Tinto, DHL and Daimler Truck as customers.",
+   "source": "TechCrunch",
+   "url": "https://techcrunch.com/2026/12/10/palantir-alums-hit-1-35b-valuation-betting-on-what-ai-coding-tools-miss/",
+   "date": "2026-12-10"
+  },
+  {
+   "feed": "ai",
+   "category": "Industry",
+   "region": "Neoclouds",
+   "importance": 2,
+   "tickers": [
+    "CRWV",
+    "NBIS",
+    "IREN",
+    "NVDA"
+   ],
+   "headline": "Update on AI-capex financing: neocloud shares fall pre-market and Fitch flags rising contagion risk",
+   "summary": "This updates the Nscale/Anthropic pause story: CoreWeave, Nebius and Iren fell over 2% before the open, reportedly. Fitch said hyperscalers absorb most AI credit risk, but SPVs and private credit could spread losses.",
+   "source": "KuCoin News (Zhitong)",
+   "url": "https://www.kucoin.com/news/flash/u-s-stock-futures-drop-ahead-of-cpi-release-ai-infrastructure-financing-concerns-rise",
+   "date": "2026-12-10"
+  },
+  {
+   "feed": "ai",
+   "category": "Policy & safety",
+   "region": "Anthropic",
+   "importance": 2,
+   "tickers": [],
+   "headline": "Anthropic research links some model misalignment to pretraining data and recommends filtering high-risk text",
+   "summary": "In research models, filtering about 3% of tokens reduced spontaneous misalignment without hurting coding scores, but it did not eliminate it, and agentic evals showed no consistent gain. Anthropic has set up a pretraining alignment team.",
+   "source": "Crypto Briefing",
+   "url": "https://cryptobriefing.com/anthropic-pretraining-data-model-misalignment/",
+   "date": "2026-12-09"
+  },
+  {
+   "feed": "ai",
+   "category": "Policy & safety",
+   "region": "OpenAI",
+   "importance": 2,
+   "tickers": [
+    "MSFT"
+   ],
+   "headline": "OpenAI details how Codex helped trace 'NemesIIS', a critical .NET flaw affecting Exchange and SharePoint, before Microsoft patched it",
+   "summary": "A Searchlight Cyber researcher found the chained flaw using Codex and OpenAI's Daybreak model. OpenAI then used Codex to reproduce it and design interim mitigations. Microsoft's advisory extended the issue to .NET Framework broadly.",
+   "source": "Sulat AI & Tech News",
+   "url": "https://news.sulat.com/2026/12/09/nemesiis-dotnet-flaw/",
+   "date": "2026-12-09"
+  },
+  {
+   "feed": "ai",
+   "category": "Open source",
+   "region": "Proton",
+   "importance": 1,
+   "tickers": [],
+   "headline": "Proton launches Lumo Code, a free open-source terminal coding agent focused on privacy, plus a Lumo API",
+   "summary": "The agent stays inside the project folder, asks for diff approval by default and produces signed activity logs. It works with Proton's models, OpenAI or Anthropic endpoints, or local inference.",
+   "source": "CyberInsider",
+   "url": "https://cyberinsider.com/proton-lumo-code-private-ai-coding-agent/",
+   "date": "2026-12-10"
+  },
+  {
+   "feed": "ai",
+   "category": "Hidden / social",
+   "region": "Multiple labs",
+   "importance": 2,
+   "tickers": [],
+   "headline": "X rumor mill: Claude 5.6, Gemini 4 'Krypton', Grok 4.8, DeepSeek V5 and GLM-5.5 are all tipped for December",
+   "summary": "Most of this is unconfirmed: code strings and tester reports point to Claude Sonnet/Opus 5.6 with 2M context, a higher Gemini thinking tier and a GPT-6.3 'Astra' backend. Zhipu denied a reported delay to GLM-5.5.",
+   "source": "KuCoin News (BlockBeats)",
+   "url": "https://www.kucoin.com/news/flash/december-ai-model-race-anthropic-google-xai-deepseek-openai-and-zhipu-to-launch-new-models",
+   "date": "2026-12-07"
+  },
+  {
+   "feed": "ai",
+   "category": "GitHub / open source",
+   "region": "GitHub",
+   "importance": 1,
+   "tickers": [],
+   "headline": "Trending on GitHub: stablyai/orca agent fleet runtime (+3k stars/day), magnitude's Rust inference across GPU/RAM/SSD, and openui",
+   "summary": "Agent harnesses and on-device inference lead the daily charts, along with ECC for Claude Code and Cursor, the Decepticon red-team agent and Genspark's open-source AI office suite.",
+   "source": "gittok (GitHub)",
+   "url": "https://github.com/Chestnuts-Sisyphus/gittok/issues/2257",
+   "date": "2026-12-10"
+  },
+  {
+   "feed": "ai",
+   "category": "Model launch",
+   "region": "Google",
+   "importance": 1,
+   "tickers": [
+    "GOOGL"
+   ],
+   "headline": "Gemini 4 Live reaches smart glasses today in the US and Korea, following its app and Translate rollout",
+   "summary": "Google said Gemini 4 Live starts speaking in about 0.39s, versus 1.18s for its predecessor. Live Translate covers 70+ languages through any headphones.",
+   "source": "The Rundown AI",
+   "url": "https://www.therundown.ai/news/google-gemini-4-live-translate-voice-rollout",
+   "date": "2026-12-03"
+  },
+  {
+   "feed": "ai",
+   "category": "Policy & safety",
+   "region": "Netherlands / EU",
+   "importance": 1,
+   "tickers": [],
+   "headline": "The Netherlands opens an AI Regulatory Sandbox so developers can get supervisory guidance on EU AI Act compliance",
+   "summary": "The Dutch digital-infrastructure inspectorate and the data protection authority will advise developers on applying the EU AI rules while they build innovative systems.",
+   "source": "RDI",
+   "url": "https://www.rdi.nl/actueel/nieuws/2026/12/09/dutch-ai-regulatory-sandbox-biedt-ontwikkelaars-duidelijkheid-over-ai-regels",
+   "date": "2026-12-09"
+  },
+  {
+   "feed": "ai",
+   "category": "Robotics",
+   "region": "Research",
+   "importance": 1,
+   "tickers": [
+    "NVDA"
+   ],
+   "headline": "BRIDGE post-training recipe lifts robot-policy success on LIBERO from 40% to 62% using Nvidia's GR00T N1.7",
+   "summary": "Researchers at Seoul National University and Georgia Tech report gains on a real UR10e arm as well (60% to 78%). The results have not yet been replicated independently.",
+   "source": "DEV Community (AI Daily Digest)",
+   "url": "https://dev.to/hiroki-ii-ai/ai-daily-digest-december-10-2026-google-ships-agent-coworkers-nvidias-damaging-10-q-codex-gec",
+   "date": "2026-12-10"
+  }
+ ]
+}
