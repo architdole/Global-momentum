@@ -1,0 +1,327 @@
+{
+ "run_at": "2026-12-11T13:20:00Z",
+ "market_brief": "The AI-financing sell-off reached Europe on Friday. By mid-morning the STOXX 600 was down about 1.9% at 636, the DAX 2.6% lower and Milan's FTSE MIB 2.7% lower. Energy, Siemens Energy and Deutsche Bank led the decline, and the index is heading for a weekly loss of nearly 3%. Brent fell about 4.6% to $86 (our snapshot shows $87.6, -2.9%) after the US House passed an Iran war-powers resolution and Israel's new government was sworn in. Cheaper oil helped India: the Sensex rose 765 points to 84,605 and the Nifty 0.8% to 25,922, so India finished higher after the gap-down open shown in our snapshot (Nifty -0.2%). US futures turned slightly positive with Nvidia recovering, after Thursday's 2.9% S&P 500 drop and a VIX of 26. Bitcoin remains under pressure near $46.7k, with a sentiment gauge at 'extreme fear'. The dollar is near 21-month highs (DXY 105.6), while the euro edged up to about 1.084 and the US 10Y is 4.93%. The Senate votes today on the stopgap funding bill before the midnight ET deadline.",
+ "ai_brief": "Price competition in coding models picked up: Microsoft's MAI Code 2.1 scored about the same as GPT-6.2 Astra on Artificial Analysis's coding-agent index at roughly a tenth of the cost per task. Google released dedicated speech-to-text models (Gemini Transcribe 1 and Live 1), and Perplexity gave its Agent API a full browser. OpenAI switched off GPT-5, o3 and four other legacy API snapshots today and expanded its Lockheed Martin rollout to ChatGPT Desktop and Codex.",
+ "items": [
+  {
+   "feed": "markets",
+   "category": "Market move",
+   "region": "Europe",
+   "importance": 3,
+   "tickers": [
+    "^STOXX",
+    "^GDAXI",
+    "ENR.DE",
+    "DBK.DE",
+    "BP.L",
+    "SHEL.L"
+   ],
+   "headline": "European stocks slide further: STOXX 600 down about 1.9% and DAX 2.6% by midday as the AI-funding sell-off spreads",
+   "summary": "European indices are at two-week lows and the STOXX 600 is set for a weekly loss of nearly 3%. Siemens Energy, BP, Deutsche Bank, Siemens and Shell each fell 4-5%, and Aker lost another 4% after the Nscale pause on an Anthropic site. SAP and ASML were also lower.",
+   "source": "MLQ.ai (citing Reuters)",
+   "url": "https://mlq.ai/news/european-stocks-deepen-losses-by-midday-as-dax-falls-26-and-oil-slides/",
+   "date": "2026-12-11"
+  },
+  {
+   "feed": "markets",
+   "category": "Market move",
+   "region": "India",
+   "importance": 3,
+   "tickers": [
+    "^BSESN",
+    "^NSEI",
+    "AXISBANK.NS",
+    "M&M.NS",
+    "INFY.NS"
+   ],
+   "headline": "Update: India recovers from its gap-down open to close higher. Sensex +765 to 84,605, Nifty +0.8% to 25,922",
+   "summary": "Banks, autos and realty led the rebound, and lower crude oil helped. Axis Bank, Tata Motors PV, IndiGo, Bajaj Auto and M&M were the top gainers. IT fell again, with Infosys and HCL Tech lagging, and smallcaps slipped 0.4%. Earlier today the Nifty was only around 25,750.",
+   "source": "HDFC Sky",
+   "url": "https://hdfcsky.com/news/market-close-report-today-december-11-2026-sensex-nifty-stage-strong-recovery-amid-ai-rotation-oil-slide",
+   "date": "2026-12-11"
+  },
+  {
+   "feed": "markets",
+   "category": "Commodities",
+   "region": "Global",
+   "importance": 3,
+   "tickers": [
+    "BZ=F",
+    "CL=F"
+   ],
+   "headline": "Update: Brent falls about 4.6% to $86 and WTI to about $78 on Middle East de-escalation hopes",
+   "summary": "Crude losses widened in European trading after the US House passed a non-binding resolution to halt unauthorised military operations against Iran, and Gadi Eisenkot replaced Netanyahu as Israel's prime minister. Lower oil is easing inflation worries a day after the Fed hiked.",
+   "source": "Invezz",
+   "url": "https://invezz.com/news/2026/12/11/us-stock-futures-jump-today-5-things-to-know-before-wall-street-opens/",
+   "date": "2026-12-11"
+  },
+  {
+   "feed": "markets",
+   "category": "Policy / trade",
+   "region": "US",
+   "importance": 3,
+   "tickers": [],
+   "headline": "Update: Senate holds a procedural vote late Friday morning on the stopgap funding bill to March 19, with final passage possible later today",
+   "summary": "Reuters reports that leaders of both parties expect strong bipartisan support for the House bill, which keeps funding broadly flat and adds money for Navy shipbuilding and military cyber/AI work. Trump has urged the Senate to pass it. Funding lapses at midnight ET.",
+   "source": "Reuters via KRRO",
+   "url": "https://krro.com/2026/12/11/us-senate-poised-to-pass-spending-bill-to-avert-government-shutdown/",
+   "date": "2026-12-11"
+  },
+  {
+   "feed": "markets",
+   "category": "Market move",
+   "region": "US",
+   "importance": 2,
+   "tickers": [
+    "ES=F",
+    "NQ=F",
+    "NVDA",
+    "AMD",
+    "MU"
+   ],
+   "headline": "US futures edge higher after Thursday's rout as Nvidia rebounds before the open",
+   "summary": "Nasdaq 100 futures were up about 0.2% and S&P futures up 0.1% early in the US morning. Nvidia's premarket gains lifted AMD and Micron after Nvidia fell about 5.5% Thursday. Fed Governor Waller speaks on payments at 2pm ET.",
+   "source": "Investing.com",
+   "url": "https://www.investing.com/news/stock-market-news/premarket-movers-planet-labs-rh-slide-on-weak-outlooks-nvidia-rebounds-5081755",
+   "date": "2026-12-11"
+  },
+  {
+   "feed": "markets",
+   "category": "Earnings / analyst",
+   "region": "US",
+   "importance": 2,
+   "tickers": [
+    "RH",
+    "PL",
+    "GME"
+   ],
+   "headline": "RH down about 13.5% and Planet Labs down about 17% before the open after weak outlooks",
+   "summary": "RH reported a wider-than-expected loss, missed on revenue and sharply cut its full-year forecast. Planet Labs beat on revenue but guided Q4 and FY2027 below estimates. GameStop is still under pressure after filing an at-the-market offering of up to 600m shares.",
+   "source": "Investing.com",
+   "url": "https://www.investing.com/news/stock-market-news/premarket-movers-planet-labs-rh-slide-on-weak-outlooks-nvidia-rebounds-5081755",
+   "date": "2026-12-11"
+  },
+  {
+   "feed": "markets",
+   "category": "Analyst calls",
+   "region": "US",
+   "importance": 2,
+   "tickers": [
+    "DUOL",
+    "RBLX",
+    "RH"
+   ],
+   "headline": "Rating changes: JPMorgan upgrades Duolingo (target $200); Piper Sandler and JPMorgan upgrade Roblox; Morgan Stanley cuts RH to Equalweight",
+   "summary": "Duolingo and Roblox rose about 3% before the open on the upgrades to Overweight. RH was downgraded after its guidance cut.",
+   "source": "StreetInsider",
+   "url": "https://www.streetinsider.com/Analyst+Comments/Morgan+Stanley+Downgrades+Restoration+Hardware+(RH)+to+Equalweight/27464309.html",
+   "date": "2026-12-11"
+  },
+  {
+   "feed": "markets",
+   "category": "Company action",
+   "region": "US",
+   "importance": 1,
+   "tickers": [
+    "IMXI",
+    "WU"
+   ],
+   "headline": "Intermex up 12% after a Delaware court temporarily stops Western Union from ending their merger agreement",
+   "summary": "The court's temporary block keeps Western Union's acquisition of International Money Express alive for now, and Intermex shares jumped before the open.",
+   "source": "Investing.com",
+   "url": "https://www.investing.com/news/stock-market-news/premarket-movers-planet-labs-rh-slide-on-weak-outlooks-nvidia-rebounds-5081755",
+   "date": "2026-12-11"
+  },
+  {
+   "feed": "markets",
+   "category": "Earnings / analyst",
+   "region": "US",
+   "importance": 2,
+   "tickers": [
+    "ADBE"
+   ],
+   "headline": "Adobe guides FY27 ARR growth to about 3% and revenue below consensus; shares down more than 40% this year",
+   "summary": "Q4 revenue rose 11% to $6.87bn, a beat, but FY27 revenue guidance of $27.9-28.1bn came in below the roughly $29bn consensus, and Creative Cloud is expected to be flat. Adobe's EPS guidance was above estimates. It was new CEO Anil Chakravarthy's first report.",
+   "source": "StockAnalysis",
+   "url": "https://stockanalysis.com/news/adbe-q4-fy2026-earnings-weak-outlook/",
+   "date": "2026-12-09"
+  },
+  {
+   "feed": "markets",
+   "category": "Company action",
+   "region": "US",
+   "importance": 1,
+   "tickers": [
+    "LULU"
+   ],
+   "headline": "Lululemon will exit footwear in H1 2027 as Q3 comparable sales fall 13%; it cuts its revenue outlook",
+   "summary": "Adjusted EPS of $1.18 beat estimates, helped by $85.5m of tariff refunds, but FY revenue guidance was lowered to $10.26-10.36bn. The company expects $30-35m of Q4 charges for the footwear exit.",
+   "source": "Benzinga",
+   "url": "https://www.benzinga.com/markets/earnings/26/12/63978530/lulu-reports-q3-26-earnings",
+   "date": "2026-12-08"
+  },
+  {
+   "feed": "markets",
+   "category": "IPO / capital markets",
+   "region": "India",
+   "importance": 2,
+   "tickers": [],
+   "headline": "OYO parent's ₹3,350cr IPO opens at ₹12-13, valuing it at about ₹23,000cr; listing expected Dec 18",
+   "summary": "The issue is all fresh shares and runs from Dec 11 to Dec 15, after anchor bidding on Dec 10. Svatantra Microfin has set a ₹104-110 band for its ₹2,115cr IPO, and InCred's issue closes today.",
+   "source": "Inc42",
+   "url": "https://inc42.com/buzz/oyo-parent-prism-sets-₹12-13-ipo-price-band-eyes-₹23000-cr-valuation/",
+   "date": "2026-12-07"
+  },
+  {
+   "feed": "markets",
+   "category": "Hidden / social",
+   "region": "Crypto",
+   "importance": 2,
+   "tickers": [
+    "BTC-USD",
+    "IBIT",
+    "FBTC"
+   ],
+   "headline": "Crypto Fear & Greed index falls to 4 ('extreme fear') as spot bitcoin ETFs end a three-day inflow streak",
+   "summary": "Spot BTC ETFs had net outflows of about $41m on Dec 10, led by Fidelity's FBTC, while IBIT took in about $41m. Roughly $404m of BTC futures positions were liquidated in 24 hours. Daily RSI near 30 suggests oversold conditions, per the report.",
+   "source": "crypto.news",
+   "url": "https://crypto.news/bitcoin-price-prediction-cpi-etf-outflows-42k/",
+   "date": "2026-12-11"
+  },
+  {
+   "feed": "markets",
+   "category": "Market move",
+   "region": "FX",
+   "importance": 1,
+   "tickers": [
+    "EURUSD=X",
+    "DX-Y.NYB"
+   ],
+   "headline": "Euro edges up to about $1.084 as oil falls, while the dollar index stays near 21-month highs",
+   "summary": "The euro gained about 0.6% in European trading after Thursday's 1% drop. Traders are looking to next week's ECB, BoE and BoJ decisions after the Fed's hike.",
+   "source": "MLQ.ai (citing Reuters)",
+   "url": "https://mlq.ai/news/european-stocks-deepen-losses-by-midday-as-dax-falls-26-and-oil-slides/",
+   "date": "2026-12-11"
+  },
+  {
+   "feed": "markets",
+   "category": "Week ahead",
+   "region": "Global",
+   "importance": 2,
+   "tickers": [
+    "ORCL",
+    "MU"
+   ],
+   "headline": "Calendar (UTC): tonight US funding deadline (05:00 Sat); Mon Oracle; Tue US PPI; Wed-Thu Micron, ECB and BoE (Dec 17); Fri BoJ (Dec 18) and OYO listing",
+   "summary": "Next week brings three major central-bank decisions after the Fed's hike, and Goldman expects the BoJ to raise rates to 1.5%. Oracle's results, with its credit spreads stressed, and Micron's are tests for AI-capex sentiment.",
+   "source": "Thrive in Markets calendar",
+   "url": "https://thriveinmarkets.com/calendar/2026-12-14/",
+   "date": "2026-12-11"
+  },
+  {
+   "feed": "ai",
+   "category": "Model launch",
+   "region": "Microsoft",
+   "importance": 3,
+   "tickers": [
+    "MSFT"
+   ],
+   "headline": "Microsoft's MAI Code 2.1 matches GPT-6.2 Astra on a coding-agent index at about a tenth of the cost per task",
+   "summary": "It scores 53 on Artificial Analysis's Coding Agent Index, up from 39 for its predecessor, at about $0.52 per task versus about $5 for Astra. It still trails on Terminal-Bench. Microsoft plans to offer it through GitHub Copilot and Foundry.",
+   "source": "Techzine Global",
+   "url": "https://www.techzine.eu/news/applications/146516/microsoft-mai-code-2-1-codes-just-like-astra-but-at-one-tenth-the-price/",
+   "date": "2026-12-11"
+  },
+  {
+   "feed": "ai",
+   "category": "Model launch",
+   "region": "Google",
+   "importance": 2,
+   "tickers": [
+    "GOOGL"
+   ],
+   "headline": "Google launches Gemini Transcribe 1 and Transcribe Live 1 speech-to-text models",
+   "summary": "The batch model handles up to 8 hours of audio in 93 languages with word-level timestamps, 1,000 custom terms and separation of up to 8 speakers. The live model streams in 88 languages, including 8kHz phone audio. Both are available in the Gemini API, AI Studio and Gemini for business.",
+   "source": "Google blog",
+   "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-transcribe-1/",
+   "date": "2026-12-10"
+  },
+  {
+   "feed": "ai",
+   "category": "Industry",
+   "region": "OpenAI",
+   "importance": 2,
+   "tickers": [],
+   "headline": "OpenAI switches off GPT-5, o3 and four other legacy snapshots in its API today",
+   "summary": "Developers still calling the retired snapshots have to move to newer models. The shutdown follows OpenAI's earlier retirement of Agent Builder on Nov 30.",
+   "source": "OpenAI API docs",
+   "url": "https://developers.openai.com/api/docs/deprecations",
+   "date": "2026-12-11"
+  },
+  {
+   "feed": "ai",
+   "category": "Industry",
+   "region": "OpenAI",
+   "importance": 2,
+   "tickers": [
+    "LMT"
+   ],
+   "headline": "Lockheed Martin expands its OpenAI deal to roll out ChatGPT Desktop across its workforce and Codex to software teams",
+   "summary": "OpenAI already works with the F-35 team on sensor-related maths and physics problems. Codex output will still go through human review and existing assurance processes. Financial terms and seat counts were not disclosed.",
+   "source": "MLQ.ai",
+   "url": "https://mlq.ai/news/lockheed-martin-expands-openai-deal-to-roll-out-chatgpt-desktop-and-codex/",
+   "date": "2026-12-10"
+  },
+  {
+   "feed": "ai",
+   "category": "Agents / tooling",
+   "region": "Perplexity",
+   "importance": 2,
+   "tickers": [],
+   "headline": "Perplexity adds a full browser to its Agent API with 23 functions",
+   "summary": "Agents can now navigate and act on web pages through the API, and the browser integrates with Code Mode. In one benchmark task the browser took 106 actions and cost about $0.14.",
+   "source": "Futurum Group",
+   "url": "https://futurumgroup.com/insights/perplexity-adds-browser-to-agent-api-closing-the-web-interaction-gap/",
+   "date": "2026-12-11"
+  },
+  {
+   "feed": "ai",
+   "category": "Hidden / social",
+   "region": "Multiple",
+   "importance": 1,
+   "tickers": [],
+   "headline": "Per TestingCatalog on X: OpenAI tests a simpler ChatGPT design, GitHub Copilot adds image generation and Grok arrives on Apple Watch",
+   "summary": "Today's widely shared roundup also lists the global Claude Duet launch, Gemini glasses reaching stores and Meta's brain-decoding demo. The product changes listed are as reported in the X post.",
+   "source": "TestingCatalog (X)",
+   "url": "https://x.com/testingcatalog/status/2131307700126445958",
+   "date": "2026-12-11"
+  },
+  {
+   "feed": "ai",
+   "category": "Hardware",
+   "region": "Google",
+   "importance": 1,
+   "tickers": [
+    "GOOGL",
+    "WRBY"
+   ],
+   "headline": "Google's Gemini-powered glasses with Samsung and Warby Parker reportedly start shipping from $395",
+   "summary": "Gemini is the assistant in the eyewear, which follows a November pre-order period. Reports say India availability has not been confirmed.",
+   "source": "FourWeekMBA",
+   "url": "https://fourweekmba.com/ai-google-ai-glasses-ship-dec-10-from-395-with-warby-samsung/",
+   "date": "2026-12-10"
+  },
+  {
+   "feed": "ai",
+   "category": "Capital markets",
+   "region": "DatologyAI",
+   "importance": 1,
+   "tickers": [],
+   "headline": "DatologyAI raises a $100m Series B at a $1bn valuation for its training-data curation software",
+   "summary": "Bain Capital Ventures and NEA co-led the round. The software selects and generates training data inside a customer's own cloud, so companies can train models they control instead of renting them.",
+   "source": "Dealroom",
+   "url": "https://dealroom.co/news/179397-datologyai-raises-100m-series-b-at-1b-valuation-on-ai-data-bet/",
+   "date": "2026-12-07"
+  }
+ ]
+}
