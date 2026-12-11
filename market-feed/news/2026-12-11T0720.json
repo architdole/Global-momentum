@@ -1,0 +1,388 @@
+{
+ "run_at": "2026-12-11T07:20:00Z",
+ "market_brief": "Asia took the full hit from Wall Street's 2.9% S&P 500 slide. Taiwan's Taiex fell 5.1% and the Kospi 4.9%, with SK Hynix down more than 7% and a sidecar triggered. The Nikkei lost 3.3% and the ASX 2.4%, while China and Hong Kong fell only about 1%, partly because Trump said the US will extend the China trade truce before meeting Xi next week. Most of the damage is again in AI hardware: the SOX is down 12% on the week, Nscale's Anthropic site remains paused, and Nvidia faced a hostile closed-door hearing in the House. Commodities and crypto are still being sold. Brent is down about 2.9% to $87.6 even after Netanyahu was replaced by Gadi Eisenkot in Israel, gold is off about 2% to $3,671 and bitcoin is down about 7% to $46.7k. The dollar is holding near 21-month highs (DXY 105.6, USD/JPY 161.6), and the US 10Y yield is 4.93%. India is coping better: the Nifty opened near 25,590 and recovered to about 25,700–25,750, though IT is lagging. UK GDP was flat in October against a forecast of +0.1%. The US funding deadline is midnight tonight, ET.",
+ "ai_brief": "Anthropic's updated risk report raised its misalignment rating from 'very low' to 'low' and changed automated AI R&D risk from 'low' to 'uncertain'. It also pushed next-generation pre-training to January 2027, a day after TIME named Dario Amodei its Person of the Year. Nvidia told the House Intelligence Committee it will keep ownership of some AI chips shipped abroad and inspect them, but members of both parties stayed critical. Security news continues to build: Group-IB reported AI-agent intrusions at 54 financial firms, and China said it is 'seriously concerned' about reports that the CIA shares China-AI intelligence with US labs.",
+ "items": [
+  {
+   "feed": "markets",
+   "category": "Market move",
+   "region": "Asia",
+   "importance": 3,
+   "tickers": [
+    "^TWII",
+    "^KS11",
+    "^N225",
+    "000660.KS",
+    "005930.KS"
+   ],
+   "headline": "Update: Asia closes deep in the red. Taiex -5.1%, Kospi -4.9%, Nikkei -3.3% as chip stocks crack",
+   "summary": "Since the previous run, the falls in Asian tech deepened. Korea's sidecar paused program selling after KOSPI 200 futures slid 5%, and SK Hynix fell more than 7% and Samsung about 5%. In Tokyo, Kioxia, Advantest, Tokyo Electron and SoftBank Group led the losses. Hong Kong and Shanghai each fell about 1%.",
+   "source": "investingLive / FinScans",
+   "url": "https://investinglive.com/news/investinglive-asia-pacific-market-news-asia-catches-wall-street-s-perfect-storm/",
+   "date": "2026-12-11"
+  },
+  {
+   "feed": "markets",
+   "category": "Market move",
+   "region": "India",
+   "importance": 2,
+   "tickers": [
+    "^NSEI",
+    "^BSESN",
+    "^CNXIT"
+   ],
+   "headline": "India holds up: Nifty recovers from a gap-down open to around 25,750 while IT lags",
+   "summary": "The Nifty opened at 25,590 and dipped to 25,550, then recovered to about 25,751 by 10am IST. India VIX rose about 3% to 15. Nifty IT was down about 0.6% on the US AI sell-off and PSU banks were weak. TMC Transformers listed at a 9% premium.",
+   "source": "Univest",
+   "url": "https://univest.in/blogs/stock-market-today-sensex-nifty-recover-gap-down-dow-crash-december-11-2026",
+   "date": "2026-12-11"
+  },
+  {
+   "feed": "markets",
+   "category": "Macro data",
+   "region": "UK",
+   "importance": 2,
+   "tickers": [
+    "GBPUSD=X",
+    "^FTSE"
+   ],
+   "headline": "UK GDP flat in October, missing a +0.1% forecast; manufacturing falls 0.4%",
+   "summary": "Monthly GDP was unchanged in October after +0.2% in September. Industrial production rose 0.3% while manufacturing slipped 0.4%. Sterling barely reacted and traded near $1.291 after hitting a more-than-one-year low overnight. The BoE decides next Thursday.",
+   "source": "FXStreet",
+   "url": "https://www.fxstreet.com/news/united-kingdom-gdp-arrives-at-0-mom-in-october-misses-01-expected-202612110702",
+   "date": "2026-12-11"
+  },
+  {
+   "feed": "markets",
+   "category": "Policy / trade",
+   "region": "US / China",
+   "importance": 3,
+   "tickers": [
+    "ASHR",
+    "^HSI"
+   ],
+   "headline": "Trump says the US will extend the China trade truce expiring Jan 10, ahead of his fourth meeting with Xi this year",
+   "summary": "Trump said 'we'll extend it' before meeting Xi at next week's G20 in Florida. The US still plans to raise new China tariffs to the truce ceiling of 20%. The two sides are also working on lower tariffs for $30bn of non-strategic imports.",
+   "source": "Quartz (Reuters)",
+   "url": "https://qz.com/trump-us-extend-china-trade-truce-january-10-121026",
+   "date": "2026-12-10"
+  },
+  {
+   "feed": "markets",
+   "category": "Policy / trade",
+   "region": "Middle East",
+   "importance": 2,
+   "tickers": [
+    "BZ=F",
+    "CL=F"
+   ],
+   "headline": "Netanyahu ousted: Knesset approves Gadi Eisenkot's minority government 58-50",
+   "summary": "Former army chief Eisenkot became Israel's prime minister immediately, leading a fragile coalition, and Likud moved into opposition. He is expected to take a softer line on the Palestinian issue and may step back from calls to renew strikes on Iran. Brent fell nearly 3% to about $87.6 in Asian trade.",
+   "source": "The New Daily",
+   "url": "https://www.thenewdaily.com.au/news/world/middle-east-news/2026/12/11/israel-vote-netanyahu",
+   "date": "2026-12-11"
+  },
+  {
+   "feed": "markets",
+   "category": "Policy / trade",
+   "region": "US",
+   "importance": 3,
+   "tickers": [
+    "^GSPC",
+    "^IRX"
+   ],
+   "headline": "Shutdown deadline is tonight: Senate set to vote Friday on the House stopgap (344-74) funding government to March 19",
+   "summary": "Senate leaders had not agreed on a strategy as of Thursday evening. Thune now plans to take bills up 'piecemeal', and Pentagon funding levels are still disputed. A lapse begins at midnight ET if the Senate does not pass the bill.",
+   "source": "Newsroom America",
+   "url": "https://newsroomamerica.com/a/YBCB3Dy6ZxgJjxeBWi1f5zexdDL/the_house_passed_the_measure_344_74_to_fund_most_of_the_government_through_march_19_but_senate_leaders_have_yet_to_agree_on_a_strategy_as_the_deadline_nears.html",
+   "date": "2026-12-10"
+  },
+  {
+   "feed": "markets",
+   "category": "Central bank",
+   "region": "Japan",
+   "importance": 2,
+   "tickers": [
+    "JPY=X",
+    "^N225"
+   ],
+   "headline": "Japan steps up verbal warnings as USD/JPY sits near 161.7; Goldman expects a BoJ hike to 1.5% next week",
+   "summary": "Finance Minister Katayama said Japan and the US agree an undervalued currency is undesirable and that Tokyo will act when needed. State Street suggested intervention could be funded through the Fed's FIMA repo facility. The 10Y JGB yield fell about 8bp to 2.56% in the risk-off move.",
+   "source": "investingLive",
+   "url": "https://investinglive.com/news/investinglive-asia-pacific-market-news-asia-catches-wall-street-s-perfect-storm/",
+   "date": "2026-12-11"
+  },
+  {
+   "feed": "markets",
+   "category": "Central bank",
+   "region": "Australia",
+   "importance": 1,
+   "tickers": [
+    "^AXJO",
+    "AUDUSD=X"
+   ],
+   "headline": "RBA research asks how exposed Australian household wealth is to an AI stock correction",
+   "summary": "An RBA Insight note published as the ASX fell 2.4% describes channels such as super-fund global equity holdings and the data-centre pipeline. AUD/USD slipped below 0.65.",
+   "source": "Reserve Bank of Australia",
+   "url": "https://www.rba.gov.au/publications/insights/financial-markets/2026/how-exposed-is-household-wealth-to-ai.html",
+   "date": "2026-12-11"
+  },
+  {
+   "feed": "markets",
+   "category": "Company action",
+   "region": "US",
+   "importance": 3,
+   "tickers": [
+    "NVDA"
+   ],
+   "headline": "Nvidia will keep ownership of some exported AI chips and inspect them; lawmakers call the diversion a 'counterintelligence catastrophe'",
+   "summary": "Jensen Huang told a closed House Intelligence Committee hearing that Nvidia would retain title to chips at some foreign cloud firms. Members of both parties remained critical. Nvidia also faces an SEC probe and possible export fines, and its shares slipped back toward recent lows.",
+   "source": "investingLive",
+   "url": "https://investinglive.com/stocks/nvidia-to-keep-ownership-of-some-exported-ai-chips-as-lawmakers-criticism-continues/",
+   "date": "2026-12-11"
+  },
+  {
+   "feed": "markets",
+   "category": "IPO / capital markets",
+   "region": "US",
+   "importance": 2,
+   "tickers": [
+    "GME",
+    "EBAY"
+   ],
+   "headline": "GameStop files to sell up to 600 million new shares, more than it has outstanding; stock -13% after hours",
+   "summary": "The at-the-market programme runs through Jefferies, with no minimum size. It follows GameStop's rejected May bid for eBay, in which it holds about a 9.9% stake. GameStop had about $5.2bn of cash and securities at Oct 31.",
+   "source": "StockAnalysis",
+   "url": "https://stockanalysis.com/news/gamestop-600-million-share-offering-ebay-bid",
+   "date": "2026-12-11"
+  },
+  {
+   "feed": "markets",
+   "category": "Analyst calls",
+   "region": "US",
+   "importance": 2,
+   "tickers": [
+    "MU"
+   ],
+   "headline": "Deutsche Bank cuts its Micron target 35% to $1,000 but keeps Buy ahead of next week's results",
+   "summary": "The cut comes amid the memory-chip sell-off: SK Hynix fell more than 7% and Samsung about 5% in Seoul today. Micron reports next Thursday.",
+   "source": "investingLive",
+   "url": "https://investinglive.com/news/investinglive-asia-pacific-market-news-asia-catches-wall-street-s-perfect-storm/",
+   "date": "2026-12-11"
+  },
+  {
+   "feed": "markets",
+   "category": "Company action",
+   "region": "US",
+   "importance": 2,
+   "tickers": [
+    "ORCL"
+   ],
+   "headline": "Oracle reports Monday with its stock down 49% YTD and 5Y CDS implying about a 29% default probability",
+   "summary": "Consensus is revenue of $21.3bn (+33%) and adjusted EPS of $1.89 (-16%). Debt-funded build-outs tied to OpenAI are the main concern. Stocktwits retail sentiment is reportedly 'bullish' despite the slide.",
+   "source": "Stocktwits",
+   "url": "https://stocktwits.com/news-articles/markets/equity/orcl-dips-to-over-3-year-low-debt-fears-rise-ahead-of-q2-results-as-open-ai-growth-concerns-rattle-investors/cN5WRvSR9ta",
+   "date": "2026-12-06"
+  },
+  {
+   "feed": "markets",
+   "category": "Market move",
+   "region": "Europe",
+   "importance": 2,
+   "tickers": [
+    "^STOXX",
+    "^GDAXI"
+   ],
+   "headline": "Europe set to open lower again after Thursday's 1.3% STOXX 600 drop; AI-linked names in focus",
+   "summary": "A softer open was flagged after Wall Street's rout. Nscale's pause of its Anthropic site and the dropped $1.65bn Anyscale deal weigh on AI-exposed stocks. Brent was near $87.8 and spot gold near $3,654.",
+   "source": "finanzen.at (RTTNews)",
+   "url": "https://finanzen.at/nachrichten/aktien/european-shares-seen-lower-amid-ai-jitters-interest-rate-concerns-1036837304",
+   "date": "2026-12-11"
+  },
+  {
+   "feed": "markets",
+   "category": "Commodities",
+   "region": "Global",
+   "importance": 2,
+   "tickers": [
+    "GC=F",
+    "BZ=F",
+    "BTC-USD"
+   ],
+   "headline": "Update: gold slips below $3,660 and bitcoin trades near $46.9k as the dollar holds near 21-month highs",
+   "summary": "Gold extended its drop after a near-4% fall in the previous session, and silver and platinum also fell. WTI slipped below $80. Texas reportedly bought nearly $500m of gold bars for its rainy-day fund.",
+   "source": "investingLive",
+   "url": "https://investinglive.com/news/investinglive-asia-pacific-market-news-asia-catches-wall-street-s-perfect-storm/",
+   "date": "2026-12-11"
+  },
+  {
+   "feed": "markets",
+   "category": "Hidden / social",
+   "region": "US",
+   "importance": 1,
+   "tickers": [
+    "OWL",
+    "MS"
+   ],
+   "headline": "Private-credit watch: Morgan Stanley's North Haven fund sees Q4 redemption requests fall about 20%",
+   "summary": "Lower redemption requests at a big non-traded private-credit vehicle cut against fears of a run while AI-infrastructure financing is under strain. Blue Owl's Stack also reportedly scrapped a sale of Asia-Pacific data-centre assets.",
+   "source": "investingLive / FinScans",
+   "url": "https://investinglive.com/news/investinglive-asia-pacific-market-news-asia-catches-wall-street-s-perfect-storm/",
+   "date": "2026-12-11"
+  },
+  {
+   "feed": "markets",
+   "category": "Week ahead",
+   "region": "Global",
+   "importance": 2,
+   "tickers": [],
+   "headline": "Calendar (UTC): today US shutdown deadline (05:00 Sat UTC); Mon Oracle; Tue US PPI; Wed/Thu ECB, BoE and Micron; Fri BoJ; Trump-Xi at G20",
+   "summary": "The BoE is about 89% priced to hike, Goldman sees the BoJ at 1.5%, and Oracle and Micron results will test the AI-capex debate. The Trump-Xi meeting could formalise the truce extension. InCred Holdings lists in India on Dec 16.",
+   "source": "investingLive",
+   "url": "https://investinglive.com/news/investinglive-asia-pacific-market-news-asia-catches-wall-street-s-perfect-storm/",
+   "date": "2026-12-11"
+  },
+  {
+   "feed": "ai",
+   "category": "Policy & safety",
+   "region": "Anthropic",
+   "importance": 3,
+   "tickers": [],
+   "headline": "Anthropic raises two risk ratings and delays next-gen pre-training to January 2027",
+   "summary": "The updated risk report moves misalignment risk from 'very low' to 'low' and automated AI R&D risk from 'low' to 'uncertain', citing gains in an internal model. Anthropic says no incident triggered the change. It is also piloting a 14-day wait before new frontier models are used for capability research.",
+   "source": "Longbridge (citing Bloomberg)",
+   "url": "https://longbridge.com/en/news/308407944",
+   "date": "2026-12-10"
+  },
+  {
+   "feed": "ai",
+   "category": "Industry",
+   "region": "Anthropic",
+   "importance": 2,
+   "tickers": [],
+   "headline": "TIME names Anthropic CEO Dario Amodei its 2026 Person of the Year",
+   "summary": "TIME's editor called him 'the author of this dizzying moment'. Anthropic listed on Nasdaq on Nov 19 at $111.50 and the stock is up about 24% since, per ABC.",
+   "source": "ABC News",
+   "url": "https://abcnews.com/US/anthropics-dario-amodei-named-times-2026-person-year/story?id=138815382",
+   "date": "2026-12-10"
+  },
+  {
+   "feed": "ai",
+   "category": "Policy & safety",
+   "region": "Nvidia",
+   "importance": 3,
+   "tickers": [
+    "NVDA"
+   ],
+   "headline": "Huang tells House intelligence panel Nvidia will retain title to some exported chips; Megaspeed probe continues",
+   "summary": "Nvidia says it will have visibility into where every system sits and who uses it. US and Singapore authorities are investigating ex-customer Megaspeed over possible smuggling, and Congress is drafting tighter export rules in a defense package.",
+   "source": "Bloomberg",
+   "url": "https://www.bloomberg.com/news/articles/2026-12-10/nvidia-says-it-will-control-where-chips-are-used-keep-ownership",
+   "date": "2026-12-10"
+  },
+  {
+   "feed": "ai",
+   "category": "Policy & safety",
+   "region": "US / China",
+   "importance": 2,
+   "tickers": [],
+   "headline": "China voices 'serious concern' over reports the CIA shares China-AI intelligence with US labs",
+   "summary": "The Washington Post reported that the CIA briefs Anthropic, OpenAI, Google, Meta and xAI on China's AI progress, breaking with a long-standing ban on sharing with private firms. Beijing's foreign ministry responded on Wednesday.",
+   "source": "SCMP",
+   "url": "https://scmp.com/news/china/diplomacy/article/3377451/china-expresses-serious-concern-over-reports-cia-sharing-intelligence-ai-firms",
+   "date": "2026-12-09"
+  },
+  {
+   "feed": "ai",
+   "category": "Policy & safety",
+   "region": "Global",
+   "importance": 2,
+   "tickers": [],
+   "headline": "Group-IB reports autonomous AI-agent attacks hit 54 financial firms, one exposing 15.6m records",
+   "summary": "The report, titled 'heist on autopilot', describes agents automating intrusion steps against financial-sector targets. The same day, AP reported attacks on 17+ US state unemployment systems. Attribution in both is still partly unverified.",
+   "source": "explainx.ai digest",
+   "url": "https://explainx.ai/blog/group-ib-heist-on-autopilot-ai-agents-54-financial-firms-15-6-million-records-december-2026",
+   "date": "2026-12-10"
+  },
+  {
+   "feed": "ai",
+   "category": "Industry",
+   "region": "Nscale",
+   "importance": 2,
+   "tickers": [],
+   "headline": "Update: Nscale also drops its $1.65bn Anyscale acquisition as the Anthropic Monarch build waits for Q1 financing",
+   "summary": "New since the earlier reports of the Monarch pause, Nscale has abandoned the Anyscale deal. The fallout reached Seoul, where AI-infrastructure exposure helped drive the Kospi's sidecar-triggering drop.",
+   "source": "finanzen.at (RTTNews)",
+   "url": "https://finanzen.at/nachrichten/aktien/european-shares-seen-lower-amid-ai-jitters-interest-rate-concerns-1036837304",
+   "date": "2026-12-11"
+  },
+  {
+   "feed": "ai",
+   "category": "Industry",
+   "region": "Google",
+   "importance": 1,
+   "tickers": [
+    "GOOGL"
+   ],
+   "headline": "Google Research posts a Lean 4-verified proof of the symmetric q-stability conjecture",
+   "summary": "The arXiv paper is a formally checked math result. Social posts attribute large-scale Gemini 4 involvement, but that is unverified.",
+   "source": "explainx.ai digest",
+   "url": "https://explainx.ai/blog/google-research-q-stability-conjecture-lean-proof-gemini-4-1-78-billion-lines-claimed-vs-verified-december-2026",
+   "date": "2026-12-10"
+  },
+  {
+   "feed": "ai",
+   "category": "Model launch",
+   "region": "Meta",
+   "importance": 1,
+   "tickers": [
+    "META"
+   ],
+   "headline": "Meta shows a Brain Perception Decoder that reconstructs video, sound and dialogue gist from fMRI",
+   "summary": "The research model decodes up to 30 seconds of brain activity into approximations of what a subject watched and heard. Code is withheld until the paper is accepted.",
+   "source": "explainx.ai digest",
+   "url": "https://explainx.ai/blog/meta-brain-perception-decoder-fmri-videos-sounds-language-github-december-2026",
+   "date": "2026-12-10"
+  },
+  {
+   "feed": "ai",
+   "category": "Industry",
+   "region": "US / China",
+   "importance": 1,
+   "tickers": [
+    "NVDA"
+   ],
+   "headline": "WSJ: Chinese firms explore renting Nvidia chips in US data centres via a remote-access gap",
+   "summary": "Reportedly, some Chinese companies are looking at cloud rentals rather than chip purchases. No specific deal is confirmed. A related claim says China black-market prices for Nvidia servers are up about 30%.",
+   "source": "explainx.ai digest",
+   "url": "https://explainx.ai/blog/chinese-firms-rent-nvidia-chips-us-data-centers-wsj-bis-remote-access-rule-gap-claimed-vs-verified-december-2026",
+   "date": "2026-12-10"
+  },
+  {
+   "feed": "ai",
+   "category": "Industry",
+   "region": "Amazon",
+   "importance": 1,
+   "tickers": [
+    "AMZN"
+   ],
+   "headline": "Amazon's Panos Panay says mobile AI devices begin in 2027",
+   "summary": "Speaking on a Bloomberg podcast, Panay signalled portable agentic Alexa hardware but gave no names, prices or dates.",
+   "source": "explainx.ai digest",
+   "url": "https://explainx.ai/blog/amazon-panay-mobile-ai-devices-2027-agentic-alexa-pocket-bloomberg-power-on-december-2026",
+   "date": "2026-12-10"
+  },
+  {
+   "feed": "ai",
+   "category": "GitHub / open source",
+   "region": "Open source",
+   "importance": 1,
+   "tickers": [],
+   "headline": "Trending: fastsh, an MIT-licensed Rust MCP shell server for Windows coding agents",
+   "summary": "The repo claims coding agents run 2.9x faster on Windows. The benchmarks are the author's own and unverified.",
+   "source": "explainx.ai digest",
+   "url": "https://explainx.ai/blog/fastsh-rust-mcp-server-windows-ai-coding-agents-faster-shell-claimed-vs-verified-december-2026",
+   "date": "2026-12-10"
+  }
+ ]
+}
