@@ -1,0 +1,361 @@
+{
+ "run_at": "2026-12-12T07:35:00Z",
+ "market_brief": "It is the weekend, so the snapshot (generated 05:52 UTC) is Friday's close. Washington removed one risk late Friday, when the Senate passed the stopgap that funds the government to March 19. The S&P 500 finished at 7,066, down 3.2% for the week and about 29 points above correction territory. The US 10Y fell 14bp on the week to 4.88% as Brent (-6% on the day to $84.8) and WTI ($77.2) sank to four-month lows, while the DXY held near 105.5. Asia carried the worst of the AI-financing sell-off: Taiex -5.3%, Kospi -5.4% and Nikkei -3.8% on Friday. India rose for a second week (Nifty +0.9% to 25,922), helped by cheaper oil and strong DII buying, though FIIs sold. The coming week is busy: Oracle on Monday is the next test of AI-debt worries, US PPI and retail sales follow, Thursday brings an expected ECB hike to 2.75%, a likely BoE move to 4.25% and Micron, and a BoJ hike is expected Friday. Gold is about $3,744, and bitcoin is around $47.5k, up about 10% on the week.",
+ "ai_brief": "OpenAI launched GPT-6.3 Astra, a quick follow-up to a poorly received 6.2. It adds native audio and video perception and a 24-hour Persistent agent mode at unchanged prices. Independent tests put it a point behind Claude Fable 5.2, and its system card shows a large jump in exploit-writing ability. Elsewhere, the focus was on policy and jobs: an Anthropic economics paper sees a capability surge by 2029 in most scenarios, Axios reports talk of 'soft nationalization' of frontier labs, and Goldman is reportedly weighing a 10% cut in junior hiring because of AI.",
+ "items": [
+  {
+   "feed": "markets",
+   "category": "Policy / trade",
+   "region": "US",
+   "importance": 3,
+   "tickers": [],
+   "headline": "Update: Shutdown averted. The Senate passes the stopgap funding most agencies to March 19, and it goes to Trump to sign",
+   "summary": "The Senate cleared the House-passed continuing resolution late Friday, before the midnight deadline. VA, military construction and the legislative branch get full-year funding, and Trump has said he will sign. The next funding fight comes before March 19, when Democrats will control both chambers.",
+   "source": "Yahoo News",
+   "url": "https://www.yahoo.com/news/politics/articles/senate-passes-stopgap-bill-avoid-020234966.html",
+   "date": "2026-12-11"
+  },
+  {
+   "feed": "markets",
+   "category": "Market move",
+   "region": "India",
+   "importance": 2,
+   "tickers": [
+    "^NSEI",
+    "^BSESN"
+   ],
+   "headline": "India posts a second weekly gain: Nifty +0.9% to 25,922 and Sensex +0.96% to 84,605, led by IT (+4%) and autos",
+   "summary": "Cheaper crude and heavy domestic buying offset the Fed's hawkish signal. Nifty IT rose about 4% for the week and Auto 2.7%, while metals and realty lagged. India VIX is 14.8, and 25,550 (Friday's intraday low) is the support level traders are watching.",
+   "source": "HDFC Sky",
+   "url": "https://hdfcsky.com/news/sensex-gains-808-points-to-84605-as-5percent-crude-crash-and-rs18000-crore-dii-buying-offset-feds-hawkish-2027-rate-signal",
+   "date": "2026-12-12"
+  },
+  {
+   "feed": "markets",
+   "category": "Hidden / social",
+   "region": "India",
+   "importance": 2,
+   "tickers": [],
+   "headline": "Flows: FIIs net sellers for the week while DIIs extend a three-week buying streak; tallies vary by source",
+   "summary": "IANS puts weekly FII selling at about ₹15,900cr against DII buying of about ₹22,790cr; HDFC Sky's tally is smaller (FII -₹2,277cr, DII +₹19,442cr). Citi Research is cited as seeing the Nifty at 28,000 by end-2027 on lower oil and slower global AI capex.",
+   "source": "IANS via SocialNews.XYZ",
+   "url": "https://www.socialnews.xyz/2026/12/12/fiis-turn-sellers-this-week-offloading-equities-worth-rs-15900-crore/",
+   "date": "2026-12-12"
+  },
+  {
+   "feed": "markets",
+   "category": "Central bank",
+   "region": "Euro area / UK",
+   "importance": 3,
+   "tickers": [
+    "EURUSD=X",
+    "GBPUSD=X"
+   ],
+   "headline": "Thursday's ECB and BoE meetings: all 73 economists in a Reuters poll see an ECB hike to 2.75%; most now see the BoE moving to 4.25%",
+   "summary": "The ECB hike would be its third this year, with euro-area November inflation at 3.7%. A Reuters poll found 34 of 60 economists now expect the BoE to hike, up from one a month ago, with a 6-3 vote the likeliest split. Markets price more than 80% odds, and UK November CPI comes out the day before.",
+   "source": "Investing.com (Reuters)",
+   "url": "https://www.investing.com/news/economy-news/boe-to-hike-rates-to-425-on-december-17-majority-view-flips-from-hold-reuters-poll-5081891",
+   "date": "2026-12-11"
+  },
+  {
+   "feed": "markets",
+   "category": "Earnings / analyst",
+   "region": "US",
+   "importance": 3,
+   "tickers": [
+    "ORCL"
+   ],
+   "headline": "Oracle reports Monday after the close; Morningstar says the quarter will test whether the $20bn AI-capacity financing plan holds",
+   "summary": "Oracle says it needs about $10bn of new debt and $10bn of equity for its buildout, a plan Morningstar calls questionable. Morningstar models cloud-infrastructure revenue growth of about 122% to more than $9bn and keeps a $195 fair value. Any capacity delays would widen the cash-flow gap.",
+   "source": "Morningstar",
+   "url": "https://www.morningstar.com/stocks/what-watch-oracle-earnings-amid-ai-financing-worries",
+   "date": "2026-12-11"
+  },
+  {
+   "feed": "markets",
+   "category": "Commodities",
+   "region": "Middle East",
+   "importance": 2,
+   "tickers": [
+    "BZ=F",
+    "CL=F"
+   ],
+   "headline": "Oil's slide has limits: IAEA says Iran nuclear-material talks have stalled, and Trump reportedly expects no big Iran decisions before January",
+   "summary": "Brent fell to a four-month low on hopes of de-escalation, but Grossi says talks on removing Iran's nuclear material have stalled. The IEA cut its 2027 oil-surplus forecast to 2.5m bpd from 3.8m, citing Middle East supply risk and restocking. Shipping through the region has not normalized.",
+   "source": "Unishka (newsletter)",
+   "url": "https://unishka.substack.com/p/iran-nuclear-talks-stall-as-tehran",
+   "date": "2026-12-11"
+  },
+  {
+   "feed": "markets",
+   "category": "Analyst calls",
+   "region": "US",
+   "importance": 2,
+   "tickers": [
+    "META",
+    "AMZN",
+    "SHOP"
+   ],
+   "headline": "JPMorgan names Meta and Amazon top 2027 internet picks; Meta closes about 5% higher and Shopify gains about 6%",
+   "summary": "Meta rose about 5% after JPMorgan named it a top pick for 2027, and Amazon also made the list. Shopify rose about 6%, a move linked to Meta's AI agent topping EU iPhone free-app charts. Anthropic shares rose about 4.7% to $121.64 ahead of joining the Nasdaq-100.",
+   "source": "Vista Partners",
+   "url": "https://vistapglobal.com/weekly-market-summary-wall-street-ends-a-turbulent-week-as-the-feds-rate-hike-ai-funding-worries-and-an-oil-plunge-dominate-friday-december-11-2026-aglt-amzn-ant-eprx-gme-googl-meta/",
+   "date": "2026-12-11"
+  },
+  {
+   "feed": "markets",
+   "category": "Analyst calls",
+   "region": "Global",
+   "importance": 2,
+   "tickers": [
+    "ABNB",
+    "NET",
+    "BHP",
+    "RIO",
+    "HWM",
+    "AXON"
+   ],
+   "headline": "More rating changes: Airbnb upgraded by JPMorgan and Piper; Jefferies upgrades Cloudflare, BHP and Rio; Canaccord starts Axon at Buy",
+   "summary": "Other upgrades include Wells Fargo on Howmet (to Overweight). Wells Fargo also initiated on Canadian banks: Overweight on RBC and CIBC, Underweight on BMO and Scotiabank. Kepler Cheuvreux cut Hermès to Hold.",
+   "source": "Daily Trade Alert",
+   "url": "https://dailytradealert.com/2026/12/11/analyst-upgrades-and-downgrades-for-friday-12-11/",
+   "date": "2026-12-11"
+  },
+  {
+   "feed": "markets",
+   "category": "Company action",
+   "region": "US",
+   "importance": 2,
+   "tickers": [
+    "DELL",
+    "TDW",
+    "RCL",
+    "NCLH"
+   ],
+   "headline": "Friday movers: Dell -7% as an Nscale data-centre project stalls; Tidewater -7% on CEO succession; Royal Caribbean +3% after raising its dividend",
+   "summary": "Dell's drop came after an Nscale AI data-centre project stalled over financing, in line with the week's pressure on neocloud stocks. The energy ETF XLE fell 4.5% as crude slid. Cruise lines gained, with Norwegian up 3.7% and Royal Caribbean up 3.1%.",
+   "source": "Everhint",
+   "url": "https://www.everhint.com/stock-market-news-december-11-2026-friday-evening-last-10-hours-pacific-time/",
+   "date": "2026-12-11"
+  },
+  {
+   "feed": "markets",
+   "category": "Earnings / analyst",
+   "region": "US",
+   "importance": 1,
+   "tickers": [
+    "COST"
+   ],
+   "headline": "Costco Q1: revenue $75.8bn beats; underlying EPS $4.93 is in line once $0.73 of tax and IEEPA tariff refunds is stripped out",
+   "summary": "US comparable sales rose 12.2%, or 8.3% excluding gas and currency. Reported EPS was $5.66, but one-time tax benefits and IEEPA tariff refunds added $0.73. Shares fell 1.4% on Thursday, less than the S&P 500's 2.9% drop.",
+   "source": "StockAnalysis",
+   "url": "https://stockanalysis.com/news/costco-q1-fy2027-earnings/",
+   "date": "2026-12-10"
+  },
+  {
+   "feed": "markets",
+   "category": "Market move",
+   "region": "Asia",
+   "importance": 2,
+   "tickers": [
+    "^TWII",
+    "^KS11",
+    "^N225"
+   ],
+   "headline": "Asia's chip-led rout is now in the snapshot: Taiex -5.3%, Kospi -5.4% and Nikkei -3.8% on Friday; SK Hynix -8.1%",
+   "summary": "Asian markets fell on AI-financing doubts and expectations of more Fed hikes. Samsung fell 5.9% and TSMC 4.7%, and the ASX 200 lost 2.4%. Taiwan finished the week down about 10%. Al Jazeera also cites worries about tighter regulation after the Nvidia scandal.",
+   "source": "Al Jazeera",
+   "url": "https://www.aljazeera.com/economy/2026/12/11/asias-stock-markets-plunge-as-ai-interest-rate-fears-rattle-investors",
+   "date": "2026-12-11"
+  },
+  {
+   "feed": "markets",
+   "category": "Policy / trade",
+   "region": "US",
+   "importance": 2,
+   "tickers": [
+    "NVDA"
+   ],
+   "headline": "Nvidia scrutiny continues: Commerce Secretary Lutnick sits a sworn Senate Banking interview on chip exports Thursday",
+   "summary": "After Huang's closed-door House briefing on chips diverted to China, the Senate Banking Committee has scheduled Lutnick's sworn interview for Dec 17. Lawmakers from both parties are still critical despite Nvidia's new safeguards for chip sales.",
+   "source": "MLQ.ai",
+   "url": "https://mlq.ai/news/week-ahead-oracle-micron-us-retail-sales-and-three-rate-decisions/",
+   "date": "2026-12-11"
+  },
+  {
+   "feed": "markets",
+   "category": "Hidden / social",
+   "region": "Crypto",
+   "importance": 1,
+   "tickers": [
+    "BTC-USD",
+    "ETH-USD"
+   ],
+   "headline": "Bitcoin edges up to about $47.5k at the weekend, about 16% above last weekend's low near $41k",
+   "summary": "Our snapshot shows BTC +1.4% on the day and about +10% on the week, after a capitulation that briefly took it near $40.8k, its lowest since January 2024. It is still down more than 45% for 2026, and Standard Chartered has cut its end-2027 target to $100k.",
+   "source": "Crypto Briefing",
+   "url": "https://cryptobriefing.com/bitcoin-rebounds-47400-after-selloff/",
+   "date": "2026-12-07"
+  },
+  {
+   "feed": "markets",
+   "category": "IPO / capital markets",
+   "region": "India",
+   "importance": 1,
+   "tickers": [],
+   "headline": "India's primary market stays busy: nine IPOs, four of them mainboard, open next week, with OYO due to list on Dec 18",
+   "summary": "SME issues continue alongside the mainboard deals. Traders also note Gift Nifty points to a higher open on Monday after crude's slide.",
+   "source": "HDFC Sky",
+   "url": "https://hdfcsky.com/news/sensex-gains-808-points-to-84605-as-5percent-crude-crash-and-rs18000-crore-dii-buying-offset-feds-hawkish-2027-rate-signal",
+   "date": "2026-12-12"
+  },
+  {
+   "feed": "markets",
+   "category": "Week ahead",
+   "region": "Global",
+   "importance": 3,
+   "tickers": [],
+   "headline": "Week ahead (ET): Mon Oracle; Tue US PPI and Empire State; Wed retail sales (flat expected), Lennar and Jabil; Thu ECB, BoE, Micron, Nike, Accenture; Fri BoJ and UMich",
+   "summary": "All three central banks (ECB, BoE and BoJ) are expected to raise rates. Micron guided to revenue of about $61.5bn and EPS of about $38.15. Anthropic joins the Nasdaq-100 before the open on Dec 21.",
+   "source": "MLQ.ai",
+   "url": "https://mlq.ai/news/week-ahead-oracle-micron-us-retail-sales-and-three-rate-decisions/",
+   "date": "2026-12-11"
+  },
+  {
+   "feed": "ai",
+   "category": "Model launch",
+   "region": "OpenAI",
+   "importance": 3,
+   "tickers": [],
+   "headline": "OpenAI launches GPT-6.3 Astra with native audio and video understanding and a 'Persistent' mode that can run agents for 24+ hours",
+   "summary": "It is rolling out in ChatGPT, Codex and the API (gpt-6.3-astra) at the same $8/$40 per million token rates as 6.2, with about 25% faster responses. Persistent mode is live in Codex and the Responses API. The launch comes about 24 days after GPT-6.2 Astra received a lukewarm reception.",
+   "source": "VentureBeat",
+   "url": "https://venturebeat.com/technology/openai-launches-gpt-6-3-astra-with-native-audio-video-perception-and-24-hour-persistent-mode",
+   "date": "2026-12-11"
+  },
+  {
+   "feed": "ai",
+   "category": "Model launch",
+   "region": "OpenAI",
+   "importance": 2,
+   "tickers": [],
+   "headline": "Benchmarks: GPT-6.3 Astra Max ranks second on Artificial Analysis, a point behind Claude Fable 5.2, and costs about four times the median",
+   "summary": "In OpenAI's own figures, Astra leads on the Vals Index, Terminal-Bench 4.1 and Harvey's legal-agent test. Claude Fable 5.2 edges it on the AA Intelligence Index and FrontierCode. Independently, it scored 64 against Fable 5.2's 65, at about $18.50 per task.",
+   "source": "Trending Topics",
+   "url": "https://www.trendingtopics.eu/gpt-6-3-astra-openai-model/",
+   "date": "2026-12-11"
+  },
+  {
+   "feed": "ai",
+   "category": "Policy & safety",
+   "region": "OpenAI",
+   "importance": 2,
+   "tickers": [],
+   "headline": "GPT-6.3 Astra's system card shows sharper offensive-cyber skills: Chrome renderer exploits succeed in 90% of tests, up from 60% for 6.2",
+   "summary": "OpenAI's system card shows a large jump in exploit-writing capability from the previous version. This lands in a week of heightened scrutiny of AI cyber risk in financial services.",
+   "source": "TNW",
+   "url": "https://thenextweb.com/news/openai-gpt-6-3-astra-system-card-chrome-exploits",
+   "date": "2026-12-11"
+  },
+  {
+   "feed": "ai",
+   "category": "Policy & safety",
+   "region": "Anthropic",
+   "importance": 2,
+   "tickers": [],
+   "headline": "Anthropic economics paper: nearly every modelled scenario ends in an AI capability explosion by 2029 unless deliberately slowed",
+   "summary": "Per The Decoder, Anthropic's new economic model suggests AI could far exceed human experts by late 2028 in most scenarios, absent targeted slowdown measures. It adds to the lab's recent warnings on recursive self-improvement.",
+   "source": "The Decoder",
+   "url": "https://the-decoder.com/nearly-every-scenario-in-anthropics-new-paper-ends-in-an-ai-explosion-by-2029/",
+   "date": "2026-12-11"
+  },
+  {
+   "feed": "ai",
+   "category": "Policy & safety",
+   "region": "US",
+   "importance": 2,
+   "tickers": [],
+   "headline": "Axios: US officials and AI labs privately discuss 'soft nationalization', meaning more federal control of frontier AI",
+   "summary": "Per Axios as summarized by Unite AI, officials and companies are discussing more federal oversight of frontier labs as security-clearance problems slow formal partnerships. Nothing has been decided.",
+   "source": "Unite AI",
+   "url": "https://www.unite.ai/us-officials-discuss-ai-soft-nationalization-amid-clearance-hurdles/",
+   "date": "2026-12-11"
+  },
+  {
+   "feed": "ai",
+   "category": "Industry",
+   "region": "Goldman Sachs",
+   "importance": 2,
+   "tickers": [
+    "GS"
+   ],
+   "headline": "Goldman is reportedly weighing a cut of at least 10% in junior banker hiring as AI takes over modelling and deal work",
+   "summary": "Bloomberg reports the bank is considering trimming analyst intake as AI tools handle more entry-level financial modelling. It is a signal for finance back-office and junior roles more broadly.",
+   "source": "Bloomberg",
+   "url": "https://www.bloomberg.com/news/videos/2026-12-11/goldman-eyes-10-cut-in-jr-hiring-as-ai-takes-over-tasks-video",
+   "date": "2026-12-11"
+  },
+  {
+   "feed": "ai",
+   "category": "Industry",
+   "region": "Oura",
+   "importance": 1,
+   "tickers": [],
+   "headline": "Oura completes its $625m cash purchase of AI primary-care service Counsel Health",
+   "summary": "The deal adds Counsel's AI guidance, backed by licensed physicians, to the Oura app, a move by the ring maker into AI-assisted medical care.",
+   "source": "TNW",
+   "url": "https://thenextweb.com/news/oura-completes-counsel-health-acquisition",
+   "date": "2026-12-11"
+  },
+  {
+   "feed": "ai",
+   "category": "Industry",
+   "region": "Hitachi / Sakana AI",
+   "importance": 1,
+   "tickers": [],
+   "headline": "Hitachi and Sakana AI team up on AI that finds infrastructure security flaws and drafts fixes for experts to approve",
+   "summary": "The partnership targets cyber defence and sovereign AI for Japanese critical infrastructure, with human sign-off before any fix is deployed.",
+   "source": "TNW",
+   "url": "https://thenextweb.com/news/hitachi-sakana-ai-alliance-cyber-defence-sovereign-ai",
+   "date": "2026-12-11"
+  },
+  {
+   "feed": "ai",
+   "category": "Capital markets",
+   "region": "Japan",
+   "importance": 1,
+   "tickers": [],
+   "headline": "AI boom pushes Japan's pipeline of unicorn candidates to a record 19 companies",
+   "summary": "Nikkei Asia counts 19 startups nearing $1bn valuations, driven largely by AI. Separately, Sakana-style sovereign-AI deals are drawing domestic corporate capital.",
+   "source": "Nikkei Asia",
+   "url": "https://asia.nikkei.com/business/technology/artificial-intelligence/ai-boom-lifts-japan-s-unicorn-pipeline-to-record-19-companies",
+   "date": "2026-12-11"
+  },
+  {
+   "feed": "ai",
+   "category": "GitHub / open source",
+   "region": "GitHub",
+   "importance": 1,
+   "tickers": [],
+   "headline": "GitHub weekly trending: local inference dominates, with Strata, magnitude and basalt, while stablyai/orca adds about 18k stars",
+   "summary": "Seven of the top ten weekly repos are AI-related. Orca runs fleets of bots on users' existing Claude Code or Codex subscriptions, Strata offers one-click large models on consumer hardware, and thesysdev/openui proposes a generative-UI standard.",
+   "source": "GitStock",
+   "url": "https://gitstock.org/trending/weekly/2026-12-10",
+   "date": "2026-12-10"
+  },
+  {
+   "feed": "ai",
+   "category": "Industry",
+   "region": "Google",
+   "importance": 1,
+   "tickers": [
+    "GOOGL"
+   ],
+   "headline": "Gemini adds visa and passport checks, trip booking and competitor price comparison",
+   "summary": "Google is expanding Gemini's agentic travel and shopping features, deepening its push into task-completing assistants.",
+   "source": "ProPakistani",
+   "url": "https://propakistani.pk/2026/12/12/googles-gemini-can-now-check-visa-rules-book-trips-and-compare-your-prices-with-rivals/",
+   "date": "2026-12-12"
+  }
+ ]
+}
