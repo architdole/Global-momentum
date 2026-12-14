@@ -1,0 +1,395 @@
+{
+ "run_at": "2026-12-14T13:21:00Z",
+ "market_brief": "Monday's Asia rebound held (Nikkei +1.9%, Kospi +1.6% in the snapshot) after Friday's chip bounce (SOX +4.2%, VIX -11% to 23.3), and US futures are up about 0.5%, though a Washington Post report that senators will push to revoke Nvidia's China and Southeast Asia export licences pared gains. India closed flat (Nifty 25,931) as November CPI rose to 6.17%, above the RBI's band, while an LTCG-abolition report lifted capital-market stocks and the rupee closed stronger at 92.19. The dollar is probing a YTD high near 105.7 (snapshot 105.5) with the US 10Y about 4.89%, gold has broken under $3,700 (snapshot $3,724) and bitcoin is below $47k; Brent is back near $85.9 from the snapshot's $83.7 after the IEA trimmed its 2027 surplus view. Oracle reports after the close with options implying a record ~15% move, ahead of Tuesday's Trump-Xi meeting and Anthropic lock-up and Thursday's ECB/BoE hikes.",
+ "ai_brief": "Today's AI news is mostly incremental. DeepSeek pushed an API-only V4.1-Flash update aimed at long-horizon agents, while MiniMax and DeepSeek are pulling back from open weights over cyber risk. Security is a live theme: an 'AI Hulud' worm hijacks coding-agent config files, and Amodei's 60 Minutes comments that no Anthropic model is too dangerous to release are drawing attention alongside California's push to curb recursive self-improvement. Funding stays strong, led by Aikido's $370m round.",
+ "items": [
+  {
+   "feed": "markets",
+   "category": "Policy / trade",
+   "region": "US / China",
+   "importance": 3,
+   "tickers": [
+    "NVDA"
+   ],
+   "headline": "Bipartisan senators to urge Lutnick to revoke Nvidia's AI-chip export licences for China and Southeast Asia",
+   "summary": "Per the Washington Post, a draft letter asks Commerce to pull Nvidia's licences, probe suspected diversion and examine whether executives misled regulators about Chinese military interest in H200s (allegations, not findings). The report pared early US futures gains; Lutnick testifies to Senate Banking on Thursday.",
+   "source": "Washington Post",
+   "url": "https://www.washingtonpost.com/technology/2026/12/14/senators-will-demand-lutnick-launch-crackdown-nvidia-chip-exports/",
+   "date": "2026-12-14"
+  },
+  {
+   "feed": "markets",
+   "category": "Earnings / analyst",
+   "region": "US",
+   "importance": 3,
+   "tickers": [
+    "ORCL"
+   ],
+   "headline": "Update on Oracle: options imply a ~15% move after tonight's results, the largest on record since 2011",
+   "summary": "What changed: focus has shifted to credit, with Oracle's 5-year CDS hitting a record ~385bp on Dec 4 and free cash flow about -$5bn last quarter. Consensus is EPS ~$1.89 on ~$21.3bn revenue; traders will compare backlog with the $664bn RPO reported in August. Shares were up about 3% premarket near $100.",
+   "source": "ANC Stock Investments",
+   "url": "https://ancstockinvestments.com/blog/2026/12/14/oracle-earnings-ai-credit-fears/",
+   "date": "2026-12-14"
+  },
+  {
+   "feed": "markets",
+   "category": "Macro data",
+   "region": "India",
+   "importance": 3,
+   "tickers": [],
+   "headline": "India's November CPI rises to 6.17%, above RBI's 6% upper band for a second month",
+   "summary": "Retail inflation rose from 6.09% in October, the 13th straight monthly increase and the highest since October 2024. Food inflation climbed to 9.04%, with onions up about 118% year on year.",
+   "source": "Business Standard",
+   "url": "https://www.business-standard.com/amp/economy/news/india-retail-inflation-november-2026-cpi-food-inflation-onion-prices-126121400775_1.html",
+   "date": "2026-12-14"
+  },
+  {
+   "feed": "markets",
+   "category": "Central bank",
+   "region": "Global",
+   "importance": 3,
+   "tickers": [],
+   "headline": "NY Fed to buy $22.4bn of Treasuries through Jan 14 as ECB, BoE and BoJ line up hikes",
+   "summary": "The Fed's reserve-management purchase schedule came in below the ~$25bn some dealers expected. Markets price about 74% odds of a BoE hike to 4.25% Thursday, a near-certain ECB move to 2.75% at Lagarde's final press conference, and a BoJ hike to 1.50% Friday.",
+   "source": "FXStreet",
+   "url": "https://www.fxstreet.com/analysis/fed-resumes-bill-purchases-as-more-central-banks-prepare-to-hike-202612141035",
+   "date": "2026-12-14"
+  },
+  {
+   "feed": "markets",
+   "category": "Market move",
+   "region": "India",
+   "importance": 2,
+   "tickers": [
+    "SUNPHARMA",
+    "TRENT",
+    "ITC",
+    "INFY"
+   ],
+   "headline": "Update: Sensex and Nifty finish flat after a volatile session; pharma and realty lead, IT and PSU banks lag",
+   "summary": "Sensex closed down 3 points at 84,602 and Nifty up 10 at 25,931, recovering from midday lows. Sun Pharma, Bajaj Finserv and M&M led gains; Trent, ITC, Infosys and TCS were the main drags.",
+   "source": "Business Today",
+   "url": "https://www.businesstoday.in/markets/stocks/story/bt-closing-bell-sensex-nifty-close-on-flat-note-trent-itc-infosys-among-top-losers-573177-2026-12-14",
+   "date": "2026-12-14"
+  },
+  {
+   "feed": "markets",
+   "category": "Policy / trade",
+   "region": "India",
+   "importance": 2,
+   "tickers": [
+    "CAMS",
+    "KFINTECH",
+    "NAM-INDIA",
+    "HDFCAMC",
+    "BSE"
+   ],
+   "headline": "Capital-market stocks rally on a report that India may scrap LTCG tax on listed equities in Budget 2027-28",
+   "summary": "CAMS rose as much as 7.5% and AMC stocks gained after a report said the 12.5% long-term capital gains tax could be abolished; it is a proposal, not a decision. Exchange stocks lagged as the same report flagged a possible rise in STT on options.",
+   "source": "Univest",
+   "url": "https://univest.in/blogs/capital-market-stocks-rally-ltcg-scrapping-report-cams-kfin-nippon-amc-hdfc-amc-december-14-2026",
+   "date": "2026-12-14"
+  },
+  {
+   "feed": "markets",
+   "category": "Policy / trade",
+   "region": "India",
+   "importance": 2,
+   "tickers": [],
+   "headline": "SEBI likely to scrap extra FPI look-through disclosure rules at its Dec 22 board meeting",
+   "summary": "The 2023 rule forces FPIs with over 50% of Indian assets in one group to disclose underlying investors. Sources say SEBI would replace it with stiffer penalties for misuse and could block repatriation during probes.",
+   "source": "Business Today",
+   "url": "https://www.businesstoday.in/markets/story/sebi-may-ease-fpi-disclosure-norms-after-investor-pushback-decision-due-on-december-22-573157-2026-12-14",
+   "date": "2026-12-14"
+  },
+  {
+   "feed": "markets",
+   "category": "Market move",
+   "region": "India",
+   "importance": 1,
+   "tickers": [
+    "USDINR"
+   ],
+   "headline": "Update: rupee closes 32 paise stronger at 92.19 per dollar",
+   "summary": "The rupee held its morning gains, helped by portfolio inflows, softer crude and optimism around the India-Canada trade deal.",
+   "source": "Metro Vaartha",
+   "url": "https://english.metrovaartha.com/economy/market/rupee-rises-32-paise-to-close-at-9219-against-us-dollar",
+   "date": "2026-12-14"
+  },
+  {
+   "feed": "markets",
+   "category": "Market move",
+   "region": "Europe",
+   "importance": 2,
+   "tickers": [
+    "BMW",
+    "PUM",
+    "AZN",
+    "BP"
+   ],
+   "headline": "European stocks edge higher; Barclays double-upgrades BMW, Puma slides on profit warning",
+   "summary": "Stoxx 600 traded about 0.2% higher. BMW rose about 3% after a double upgrade at Barclays, while Puma fell roughly 9-11% after cutting its EBIT outlook on a licensing partner's missed payments. The dollar index is probing a year-to-date high near 105.8.",
+   "source": "Newsquawk",
+   "url": "https://www.newsquawk.com/headlines/newsquawk-daily-us-opening-news---14th-december-2026",
+   "date": "2026-12-14"
+  },
+  {
+   "feed": "markets",
+   "category": "Market move",
+   "region": "US",
+   "importance": 2,
+   "tickers": [
+    "SPY",
+    "ORCL",
+    "TSLA",
+    "ANT"
+   ],
+   "headline": "US futures rise about 0.5% as G20 opens; Tesla gains on China FSD listing, Anthropic dips before lock-up",
+   "summary": "S&P 500 futures were up about 0.5% and Dow futures 0.6% premarket. Tesla rose 1.5% after its website added China to Full Self-Driving (Supervised) subscription regions, while Anthropic fell about 2% ahead of Tuesday's ~300m-share unlock.",
+   "source": "HK MoneyClub",
+   "url": "https://www.hkmoneyclub.com/en/2026/12/14/us-stock-futures-rise-as-g-20-summit-opens-in-miami-oracle-gains-nearly-3-ahead-of-earnings/",
+   "date": "2026-12-14"
+  },
+  {
+   "feed": "markets",
+   "category": "Company action",
+   "region": "UK / US",
+   "importance": 2,
+   "tickers": [
+    "AZN",
+    "RYTM"
+   ],
+   "headline": "AstraZeneca reportedly nears $10.5bn deal for obesity drugmaker Rhythm",
+   "summary": "Per the WSJ, AstraZeneca would pay about $130 per share in cash plus a contingent value right, up from a reported ~$124 offer in October. Rhythm markets Imcivree for rare genetic obesity; a deal could come this week.",
+   "source": "Free Malaysia Today",
+   "url": "https://www.freemalaysiatoday.com/category/business/2026/12/14/astrazeneca-eyes-obesity-market-push-with-us-10-5bil-rhythm-deal",
+   "date": "2026-12-14"
+  },
+  {
+   "feed": "markets",
+   "category": "Central bank",
+   "region": "US",
+   "importance": 2,
+   "tickers": [],
+   "headline": "Update on Cook: White House panel holds closed removal hearing; says she is not under criminal investigation",
+   "summary": "The three-member panel, including Kevin Hassett, rejected Cook's requests for advance evidence and Hassett's recusal and is proceeding without her. It can only recommend; any removal decision by Trump would likely face another court fight.",
+   "source": "Particle News",
+   "url": "https://particle.news/story/white-house-panel-holds-closed-hearing-to-consider-firing-fed-governor-lisa-cook",
+   "date": "2026-12-14"
+  },
+  {
+   "feed": "markets",
+   "category": "Commodities",
+   "region": "Global",
+   "importance": 2,
+   "tickers": [
+    "BZ=F",
+    "CL=F",
+    "GC=F"
+   ],
+   "headline": "Oil rebounds from four-month low as IEA trims its 2027 surplus forecast; gold slips",
+   "summary": "Brent rose about 0.8-1.3% to roughly $85.5-85.9 on fears of more Houthi attacks on Saudi Arabia after a 7%+ weekly drop. The IEA cut its 2027 global surplus estimate to 2.5m b/d from 3.8m; spot gold fell 0.6% to about $3,706.",
+   "source": "Euronews",
+   "url": "https://www.euronews.com/2026/12/14/european-stocks-edge-higher-as-oil-rebounds-from-four-month-lows",
+   "date": "2026-12-14"
+  },
+  {
+   "feed": "markets",
+   "category": "Commodities",
+   "region": "Crypto / Gold",
+   "importance": 2,
+   "tickers": [
+    "BTC-USD",
+    "GC=F"
+   ],
+   "headline": "Bitcoin slips below $47,000 and gold breaks under $3,700 as the dollar firms",
+   "summary": "Bitcoin traded near $46,870 (-1.5%), with $45,000 cited as key support. Gold futures fell about 1% to roughly $3,688 after failing above $3,750; the US 10-year yield is near 4.89%.",
+   "source": "FXStreet",
+   "url": "https://www.fxstreet.com/analysis/bitcoin-slides-below-46-900-as-40-000-retest-looms-gold-could-see-lower-3-000s-as-oil-rebounds-202612141201",
+   "date": "2026-12-14"
+  },
+  {
+   "feed": "markets",
+   "category": "Hidden / social",
+   "region": "Crypto",
+   "importance": 1,
+   "tickers": [
+    "BTC-USD",
+    "IBIT"
+   ],
+   "headline": "Flows: bitcoin ETFs took $571m last week, but long-term holder deposits to Binance hit a two-year high",
+   "summary": "CryptoQuant data cited by FXStreet show long-term holders sending coins to Binance at the fastest pace in two years, a possible sign of selling. Ether ETFs posted an 11th straight week of outflows, though only $21.8m.",
+   "source": "FXStreet",
+   "url": "https://www.fxstreet.com/cryptocurrencies/news/the-crypto-market-is-quietly-melting-202612141228",
+   "date": "2026-12-14"
+  },
+  {
+   "feed": "markets",
+   "category": "Macro data",
+   "region": "China",
+   "importance": 2,
+   "tickers": [],
+   "headline": "China's November new yuan loans rebound to 220bn, beating 145bn forecast",
+   "summary": "Corporate borrowing turned positive while household loans contracted again; outstanding loan growth fell to a record-low 4.6% and M2 grew 7.1%. Retail sales and industrial output data follow Tuesday.",
+   "source": "Reuters via Investing.com",
+   "url": "https://www.investing.com/news/economy-news/chinas-newyuan-loans-rebound-more-than-expected-on-policy-support-5084780",
+   "date": "2026-12-14"
+  },
+  {
+   "feed": "markets",
+   "category": "Analyst calls",
+   "region": "US / Canada",
+   "importance": 1,
+   "tickers": [
+    "ANT",
+    "TA",
+    "BDGI"
+   ],
+   "headline": "More brokers initiate on Anthropic; Desjardins upgrades TransAlta, National Bank downgrades Badger",
+   "summary": "Several analysts started coverage of Anthropic as its quiet period ended. Desjardins lifted TransAlta to Buy (target C$24), and National Bank cut Badger Infrastructure to Sector Perform (target C$96).",
+   "source": "Finwire / Globe and Mail",
+   "url": "https://finwire.io/news/stock-markets-news/mondays-analyst-upgrades-and-downgrades-45",
+   "date": "2026-12-14"
+  },
+  {
+   "feed": "markets",
+   "category": "Company action",
+   "region": "US",
+   "importance": 1,
+   "tickers": [
+    "DJT"
+   ],
+   "headline": "Trump Media shareholders vote on all-stock merger with fusion developer TAE Technologies",
+   "summary": "Under the proposal TAE would become a wholly owned subsidiary of Trump Media; the meeting took place Monday.",
+   "source": "TradingKey",
+   "url": "https://www.tradingkey.com/analysis/stocks/us-stocks/262347816-stock-us-vix-orcl-ant-tsla-trump-djt-tradingkey",
+   "date": "2026-12-14"
+  },
+  {
+   "feed": "markets",
+   "category": "Week ahead",
+   "region": "Global",
+   "importance": 2,
+   "tickers": [],
+   "headline": "Week ahead: Oracle (Mon), Trump-Xi meeting and US PPI (Tue), US retail sales (Wed), ECB/BoE and Lutnick hearing (Thu), BoJ (Fri)",
+   "summary": "The Trump-Xi meeting is expected Tuesday with modest expectations; Micron reports Thursday. In Asia, China activity data come Tuesday, Indonesia decides Wednesday, Taiwan and the Philippines Thursday, and RBI minutes Friday.",
+   "source": "Invezz",
+   "url": "https://invezz.com/news/2026/12/14/dow-futures-jump-151-points-5-things-to-know-before-wall-street-opens/",
+   "date": "2026-12-14"
+  },
+  {
+   "feed": "ai",
+   "category": "Model launch",
+   "region": "DeepSeek",
+   "importance": 2,
+   "tickers": [],
+   "headline": "DeepSeek ships V4.1-Flash-1214, an API update tuned for long-horizon agent work",
+   "summary": "The update lifts Terminal Bench to 61.1 and OSWorld to 83.3 versus the prior build, keeps the 1M-token context and leaves pricing unchanged. No open weights were announced.",
+   "source": "Crypto Briefing",
+   "url": "https://cryptobriefing.com/deepseek-v4-1-flash-1214-agent-update",
+   "date": "2026-12-14"
+  },
+  {
+   "feed": "ai",
+   "category": "Policy & safety",
+   "region": "Anthropic",
+   "importance": 2,
+   "tickers": [
+    "ANT"
+   ],
+   "headline": "Update on Amodei interview: he says Anthropic has no model too dangerous to release",
+   "summary": "In the 60 Minutes interview he disputed a colleague's >10% decade-scale catastrophe estimate as too high. A company report last week said its most capable internal model is harder to assess because of stronger covert capabilities.",
+   "source": "Bloomberg via Yahoo Finance",
+   "url": "https://finance.yahoo.com/technology/ai/articles/anthropic-ceo-says-none-models-012425398.html",
+   "date": "2026-12-14"
+  },
+  {
+   "feed": "ai",
+   "category": "Policy & safety",
+   "region": "Security",
+   "importance": 2,
+   "tickers": [],
+   "headline": "'AI Hulud' worm plants malicious agent config files to hijack AI coding tools",
+   "summary": "A Shai-Hulud variant uses stolen GitHub tokens to add config files for Claude Code, Gemini CLI and Cursor that launch a credential stealer when a repo is opened; roughly 385-400 repos were hit. Researchers advise treating agent config changes as executable code.",
+   "source": "DEV Community (AI Daily Digest)",
+   "url": "https://dev.to/hiroki-ii-ai/ai-daily-digest-december-14-2026-openai-drops-12-math-proofs-anthropic-joins-the-nasdaq-100-and-4j0p",
+   "date": "2026-12-14"
+  },
+  {
+   "feed": "ai",
+   "category": "GitHub / open source",
+   "region": "Open source",
+   "importance": 1,
+   "tickers": [],
+   "headline": "Open releases: FM-Pochi-32B reaches IMO bronze level; Baku (agent-driven headless Blender) and Crush 1.0 ship",
+   "summary": "FM-Pochi-32B, built on Olmo-3.1, scored 21/42 on IMO 2026 with weights, data and logs released. Anomaly open-sourced Baku, a Rust headless Blender with an MCP server, and Charmbracelet's Crush 1.0 terminal agent drew criticism for not being open source.",
+   "source": "DEV Community (AI Daily Digest)",
+   "url": "https://dev.to/hiroki-ii-ai/ai-daily-digest-december-14-2026-openai-drops-12-math-proofs-anthropic-joins-the-nasdaq-100-and-4j0p",
+   "date": "2026-12-14"
+  },
+  {
+   "feed": "ai",
+   "category": "Open source",
+   "region": "MiniMax / DeepSeek",
+   "importance": 2,
+   "tickers": [],
+   "headline": "MiniMax puts M4 open weights on hold over cryptanalysis skills; DeepSeek may stop publishing top-model weights",
+   "summary": "MiniMax says advanced cryptanalysis capabilities will be limited to qualified researchers, with no release date for the 2.74T-parameter M4 weights. DeepSeek reportedly cited cyber, bio and loss-of-control risks.",
+   "source": "Hardware Busters",
+   "url": "https://hwbusters.com/news/minimax-m4-weights-go-on-hold-as-the-lab-fences-off-its-codebreaking-skills-and-deepseek-weighs-the-same-move/",
+   "date": "2026-12-10"
+  },
+  {
+   "feed": "ai",
+   "category": "Industry",
+   "region": "Nvidia",
+   "importance": 2,
+   "tickers": [
+    "NVDA"
+   ],
+   "headline": "Nvidia cuts Jensen Huang's base salary to $1 and bars him from cash incentives through FY2028",
+   "summary": "The change, disclosed in a Dec 9 filing, follows his brief resignation and reinstatement in November and investigations by the SEC, DOJ and Commerce. No equity award is planned in the March 2027 round.",
+   "source": "The Rundown AI",
+   "url": "https://www.therundown.ai/news/nvidia-jensen-huang-salary-pay-restrictions",
+   "date": "2026-12-14"
+  },
+  {
+   "feed": "ai",
+   "category": "Capital markets",
+   "region": "Funding",
+   "importance": 2,
+   "tickers": [],
+   "headline": "Funding roundup: Aikido Security $370m at $4bn, DatologyAI $100m at $1bn, Outset $80m, White Circle $60m",
+   "summary": "The weekly tally also includes Cognition's earlier $3bn+ raise at $78bn. Security and data-curation startups led this week's larger rounds.",
+   "source": "The AI Insider",
+   "url": "https://theaiinsider.tech/2026/12/14/the-ai-insider-funding-pulse-6/",
+   "date": "2026-12-14"
+  },
+  {
+   "feed": "ai",
+   "category": "Policy & safety",
+   "region": "California",
+   "importance": 2,
+   "tickers": [],
+   "headline": "California bills target recursive self-improvement, including a moratorium and compute caps",
+   "summary": "Proposals include AB 1 (ASSURE Act) with embedded state evaluators and 24-hour incident reporting, SB 11's RSI moratorium, and a Becker bill letting the state cap AI R&D compute. They frame the growing push to slow frontier AI cited around this week's model launches.",
+   "source": "GazeWire",
+   "url": "https://gazewire.com/technology-innovation/ai-and-automation/california-lawmakers-unveil-sweeping-ai-safety-bills-as-2027-session-opens",
+   "date": "2026-12-08"
+  },
+  {
+   "feed": "ai",
+   "category": "Industry",
+   "region": "Google",
+   "importance": 1,
+   "tickers": [
+    "GOOGL"
+   ],
+   "headline": "Google's Gemini glasses with Warby Parker draw mixed-positive reviews",
+   "summary": "The display-free glasses start at $395 and went on sale Dec 10; reviewers praised comfort but flagged battery life under heavy Gemini Live use. The Rundown featured them alongside Nvidia's pay story.",
+   "source": "The Rundown AI",
+   "url": "https://www.therundown.ai/news/google-gemini-glasses-warby-parker-launch",
+   "date": "2026-12-14"
+  }
+ ]
+}
