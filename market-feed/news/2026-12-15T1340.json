@@ -1,0 +1,425 @@
+{
+ "run_at": "2026-12-15T13:40:00Z",
+ "market_brief": "US November producer prices fell 0.1% on cheaper energy, but core PPI rose 0.4%, twice the forecast, so the report gives the Fed little reason to soften after last week's hike. US futures were up about 0.8% before the data, following Monday's S&P 500 close at 6,984.58 (-1.15%); the snapshot has the US 10Y at 4.86% and DXY near 106. Europe is weaker (STOXX 600 -0.2% in the 10:04 UTC snapshot) after a poor German ZEW, while Asia fell harder (Taiex -2.5%, KOSPI -2.4%). Brent is the weak spot in commodities at $82.7 (-2.5%), gold has recovered to about $3,726 (+1.0%) and bitcoin is near $45,100 after $289m of ETF outflows on Monday. India gave up its trade-deal gains (Nifty 25,901, -0.12%) as a record $49.6bn trade deficit and 6%-plus inflation offset the rupee's best close since March, at 92 per dollar.",
+ "ai_brief": "DeepSeek's latest Flash model is out under an MIT licence and leads open-weight models in a web-development ranking. Financing is the other theme: Nvidia is reportedly in talks to guarantee Nscale's funding, and Anthropic has reportedly agreed to cover part of TeraWulf's interest bill. OpenAI confirmed ad partnerships with three Chinese agencies and signed a cybersecurity memorandum with Japan, while newsletters focus on its Skydive computer-control tool.",
+ "items": [
+  {
+   "feed": "markets",
+   "category": "Macro data",
+   "region": "United States",
+   "importance": 3,
+   "tickers": [
+    "SPX",
+    "TLT",
+    "DXY"
+   ],
+   "headline": "US November PPI falls 0.1%, but core rises 0.4%, double the forecast",
+   "summary": "Cheaper energy produced the first monthly fall in five months and cut annual PPI inflation to 5.7%, while core was expected to rise only 0.2%. The annual core rate eased to 4.9%. Consensus for the headline was -0.2%, per Trading Economics.",
+   "source": "Trading Economics",
+   "url": "https://tradingeconomics.com/united-states/producer-price-inflation-mom",
+   "date": "2026-12-15"
+  },
+  {
+   "feed": "markets",
+   "category": "Company action",
+   "region": "United Kingdom / United States",
+   "importance": 3,
+   "tickers": [
+    "AZN",
+    "RYTM"
+   ],
+   "headline": "Update: AstraZeneca signs its Rhythm Pharmaceuticals deal at $128 a share plus a CVR, about $10.1bn",
+   "summary": "Monday's reported talks are now a signed merger agreement. Holders also get a contingent right worth up to $14 a share on regulatory milestones; closing is expected in the first half of 2027, funded with new debt.",
+   "source": "InsideArbitrage",
+   "url": "https://www.insidearbitrage.com/2026/12/astrazeneca-to-acquire-rhythm-pharmaceuticals-for-10-10-billion/",
+   "date": "2026-12-15"
+  },
+  {
+   "feed": "markets",
+   "category": "Market move",
+   "region": "United States",
+   "importance": 2,
+   "tickers": [
+    "ORCL",
+    "NET",
+    "TSLA",
+    "ABSI",
+    "KMTS"
+   ],
+   "headline": "US futures extend gains before the open; Oracle and Cloudflare rise, AbSci plunges 41%",
+   "summary": "Ahead of the PPI release, S&P 500 futures were up about 0.8% and Nasdaq futures about 1%, after the cash index closed in correction territory. Tesla gained about 2% on an EU assisted-driving approval, and Kestra Medical fell 18% on its cost guidance.",
+   "source": "ZeroHedge",
+   "url": "https://www.zerohedge.com/markets/futures-rise-after-oracle-beat-masks-24-billion-cash-bonfire-nvidia-halts-china-shipments",
+   "date": "2026-12-15"
+  },
+  {
+   "feed": "markets",
+   "category": "Hidden / social",
+   "region": "Global",
+   "importance": 3,
+   "tickers": [
+    "SPX",
+    "GLD"
+   ],
+   "headline": "BofA fund manager survey: cash falls to 3.5% and 59% expect a soft landing, with AI the top two tail risks",
+   "summary": "Investors added to equities in the December 4-10 survey, but 35% named an AI bubble and 34% a hyperscaler credit event as the biggest risk. Only 14% want more corporate capex, the fewest since April 2020, and a record net 33% call gold undervalued.",
+   "source": "Reuters via WHBL",
+   "url": "https://whbl.com/2026/12/15/global-investors-stay-bullish-in-december-despite-ai-fears-bofa-survey-shows/",
+   "date": "2026-12-15"
+  },
+  {
+   "feed": "markets",
+   "category": "Market move",
+   "region": "Europe",
+   "importance": 2,
+   "tickers": [
+    "STOXX",
+    "SOI.PA",
+    "PUM.DE",
+    "CAP.PA"
+   ],
+   "headline": "European shares slip again as chips and banks fall; Soitec -6.7%, Puma -4.9%",
+   "summary": "The STOXX 600 was down about 0.4% at 639.6 at 10:06 GMT. Oracle's smaller backlog and the report of halted Nvidia China shipments hurt chip names, and banks lost 1.1%; autos and healthcare rose.",
+   "source": "Reuters via Yahoo Finance",
+   "url": "https://finance.yahoo.com/markets/world-indices/articles/european-shares-open-lower-tech-082326480.html",
+   "date": "2026-12-15"
+  },
+  {
+   "feed": "markets",
+   "category": "Macro data",
+   "region": "Germany / Eurozone",
+   "importance": 2,
+   "tickers": [
+    "DAX",
+    "EURUSD"
+   ],
+   "headline": "German ZEW sentiment drops to 24.0 from 35.6, well below the 31.0 forecast",
+   "summary": "The current-conditions index also missed, at -38.1, and the eurozone gauge slipped to 21.6. The figures land two days before an expected ECB hike; EUR/USD was little changed near 1.074.",
+   "source": "FinScans",
+   "url": "https://finscans.com/news/2026/12/15/german-zew-economic-sentiment-slips-to-240-in-december-miss",
+   "date": "2026-12-15"
+  },
+  {
+   "feed": "markets",
+   "category": "Company action",
+   "region": "United Kingdom",
+   "importance": 2,
+   "tickers": [
+    "BP"
+   ],
+   "headline": "BP sets a path back to buybacks: at least $2bn a year once gearing is in range, likely by end-2027",
+   "summary": "In CEO Meg O'Neill's first strategy update, BP also targeted roughly 30% lower costs (to about $16bn) and 2% annual output growth from 2027 to 2030. Buybacks were suspended in February.",
+   "source": "Reuters via WTAQ",
+   "url": "https://wtaq.com/2026/12/15/bp-flags-return-to-share-buybacks-possibly-from-end-2027/",
+   "date": "2026-12-15"
+  },
+  {
+   "feed": "markets",
+   "category": "Market move",
+   "region": "India",
+   "importance": 3,
+   "tickers": [
+    "NIFTY",
+    "SENSEX",
+    "SUNPHARMA",
+    "INFY",
+    "POWERGRID"
+   ],
+   "headline": "Update: Sensex closes down 143 points at 84,460 and Nifty at 25,901, giving up trade-deal gains",
+   "summary": "The Nifty had briefly topped 26,000. Oil & gas (-1.26%) led losses while pharma (+1.21%) and autos (+0.81%) rose; inflation above the RBI's 6% ceiling weighed on sentiment. India VIX fell 4.8%.",
+   "source": "HDFC Sky",
+   "url": "https://hdfcsky.com/news/market-close-report-today-december-15-2026-nifty-sensex-edge-lower-as-inflation-offsets-us-trade-deal-ai-rotation",
+   "date": "2026-12-15"
+  },
+  {
+   "feed": "markets",
+   "category": "Market move",
+   "region": "India",
+   "importance": 2,
+   "tickers": [
+    "USDINR"
+   ],
+   "headline": "Update: Rupee closes at 92 per dollar, its strongest since March 10; dealers report RBI dollar buying at 91.87",
+   "summary": "The trade deal and softer crude helped, while a firm dollar capped gains. BofA estimates India's effective US tariff rate could fall from 11.6% to 8-9% by early 2027, but warns the trade gap could weigh on the rupee.",
+   "source": "Business Standard",
+   "url": "https://www.business-standard.com/amp/finance/news/rupee-settles-at-92-highest-since-march-10-on-india-us-interim-deal-126121501142_1.html",
+   "date": "2026-12-15"
+  },
+  {
+   "feed": "markets",
+   "category": "Macro data",
+   "region": "India",
+   "importance": 3,
+   "tickers": [
+    "USDINR"
+   ],
+   "headline": "India's goods trade deficit widens to a record $49.6bn in November, against a $33.5bn forecast",
+   "summary": "Exports fell to $42.1bn from $49.5bn in October while imports rose to $91.7bn. Higher energy costs raised the import bill.",
+   "source": "The Statesman",
+   "url": "https://www.thestatesman.com/business/indias-trade-deficit-widens-to-49-6-billion-in-november-1503674373.html",
+   "date": "2026-12-14"
+  },
+  {
+   "feed": "markets",
+   "category": "Policy / trade",
+   "region": "India",
+   "importance": 3,
+   "tickers": [
+    "BSE",
+    "CDSL"
+   ],
+   "headline": "Update on SEBI's Dec 22 board: likely agenda adds SME IPO, market-infrastructure and use-of-proceeds rules",
+   "summary": "Beyond dropping the 2023 look-through disclosures for high-risk FPIs, SEBI may back a 25% beneficial-ownership threshold for financial institutions (now 10-15%). It may also halve the minimum SME IPO application to ₹1 lakh and make monitoring agencies file use-of-proceeds reports. The agenda is unconfirmed.",
+   "source": "Business Today",
+   "url": "https://www.businesstoday.in/markets/trending-stocks/story/sebi-board-to-meet-on-december-22-fpi-disclosures-sme-ipo-rules-among-key-proposals-573268-2026-12-15",
+   "date": "2026-12-15"
+  },
+  {
+   "feed": "markets",
+   "category": "IPO / capital markets",
+   "region": "India",
+   "importance": 2,
+   "tickers": [
+    "OYO"
+   ],
+   "headline": "Update on OYO: the IPO closes 1.89x subscribed as of 5:08pm, with every main category covered",
+   "summary": "Retail reached 2.88x, institutions 1.71x and non-institutional investors 1.58x, up from 1.15x overall at midday. The figures are a late-day snapshot rather than the final exchange tally.",
+   "source": "HDFC Sky",
+   "url": "https://hdfcsky.com/news/oravel-stays-ipo-subscription-status-day-3",
+   "date": "2026-12-15"
+  },
+  {
+   "feed": "markets",
+   "category": "Policy / trade",
+   "region": "US / China",
+   "importance": 3,
+   "tickers": [
+    "NVDA",
+    "FXI"
+   ],
+   "headline": "Trump-Xi dinner is tonight at Doral; the White House expects no announcement afterwards",
+   "summary": "A US official said the truce could be extended if China buys more farm goods and keeps critical minerals flowing, but a broad deal is ruled out for now. US officials call the Nvidia controversy a domestic matter that is not on the agenda.",
+   "source": "Alhurra",
+   "url": "https://alhurra.com/en/62043",
+   "date": "2026-12-15"
+  },
+  {
+   "feed": "markets",
+   "category": "Central bank",
+   "region": "Chile",
+   "importance": 1,
+   "tickers": [
+    "USDCLP"
+   ],
+   "headline": "Chile decides on rates tonight: a hold at 4.5% is favoured, with about a 25% chance of a hike",
+   "summary": "The decision is due at 4pm ET. November inflation was 4.8%, but October activity fell 1.7% from a year earlier; the odds come from a thin Polymarket contract.",
+   "source": "Rio Times",
+   "url": "https://www.riotimesonline.com/chile-central-bank-rate-decision-btg-hike-2026",
+   "date": "2026-12-15"
+  },
+  {
+   "feed": "markets",
+   "category": "Market move",
+   "region": "Japan",
+   "importance": 2,
+   "tickers": [
+    "JGB",
+    "USDJPY"
+   ],
+   "headline": "Foreigners buy a record net ¥17.3tn of long-term Japanese bonds this year",
+   "summary": "It is the highest annual total in data back to 2005 and includes a 10-week buying streak to December 5. The 10-year yield has eased below 2.6% from September's 3.115% peak, with the BoJ expected to hike to 1.5% on Friday.",
+   "source": "Reuters via KRRO",
+   "url": "https://krro.com/2026/12/15/analysis-foreigners-are-bringing-japans-bonds-in-from-the-cold/",
+   "date": "2026-12-15"
+  },
+  {
+   "feed": "markets",
+   "category": "Commodities",
+   "region": "Global",
+   "importance": 2,
+   "tickers": [
+    "BZ=F",
+    "CL=F"
+   ],
+   "headline": "Update: Brent falls as low as $83.26, the weakest since early August, as funds turn net short",
+   "summary": "Surplus expectations for 2027 outweighed tanker attacks and Saudi output cuts. Brent open interest is at its lowest since September 2024, and trend-following funds are net short for the first time since July.",
+   "source": "Invezz",
+   "url": "https://invezz.com/news/2026/12/15/oil-price-today-brent-hits-lowest-since-early-august-surplus-fears/",
+   "date": "2026-12-15"
+  },
+  {
+   "feed": "markets",
+   "category": "Hidden / social",
+   "region": "Crypto",
+   "importance": 2,
+   "tickers": [
+    "BTC",
+    "IBIT",
+    "FBTC"
+   ],
+   "headline": "Flows: spot bitcoin ETFs lose $289m on Monday and about $527m in three sessions",
+   "summary": "BlackRock's IBIT (-$153.9m) and Fidelity's FBTC (-$115.4m) led the withdrawals. Bitcoin touched about $43,700 before recovering to around $45,000.",
+   "source": "CoinTurk",
+   "url": "https://en.coin-turk.com/us-bitcoin-etfs-see-289-million-withdrawn-as-btc-price-slides-below-45000/",
+   "date": "2026-12-15"
+  },
+  {
+   "feed": "markets",
+   "category": "Analyst calls",
+   "region": "United States",
+   "importance": 2,
+   "tickers": [
+    "CMCSA",
+    "TSN",
+    "LII",
+    "SRPT",
+    "TS"
+   ],
+   "headline": "Upgrades: JPMorgan lifts Comcast to Overweight; Bernstein raises Tyson; Wells Fargo raises Lennox",
+   "summary": "New targets are $34 for Comcast, $78 for Tyson and $410 for Lennox. Citi moved Sarepta to Neutral and Piper Sandler took Tenaris to Overweight. In Europe, Jefferies cut Capgemini and RBC cut Puma to Underperform.",
+   "source": "Benzinga",
+   "url": "https://www.benzinga.com/analyst-stock-ratings/upgrades/26/12/64154060/this-lennox-international-analyst-turns-bullish-here-are-top-5-upgrades-for-tuesday",
+   "date": "2026-12-15"
+  },
+  {
+   "feed": "markets",
+   "category": "Week ahead",
+   "region": "Global",
+   "importance": 2,
+   "tickers": [
+    "MU"
+   ],
+   "headline": "Next up: Trump-Xi dinner and Chile tonight, US retail sales Wednesday, ECB, BoE and Micron Thursday, BoJ Friday",
+   "summary": "Retail sales are forecast flat after a 0.2% gain. Up to 303 million Anthropic shares also became eligible for sale today.",
+   "source": "The Company Chronicle",
+   "url": "https://thecompanychronicle.com/story/before-the-bell-december-15-2026",
+   "date": "2026-12-15"
+  },
+  {
+   "feed": "ai",
+   "category": "Model launch",
+   "region": "DeepSeek",
+   "importance": 3,
+   "tickers": [],
+   "headline": "Update: DeepSeek's V4.1-Flash-1214 ships with MIT-licensed open weights and tops open models for web development",
+   "summary": "It scored 1,701 on Code Arena: WebDev, 19 points ahead of Kimi K3.1 Pro, and adds desktop computer use. The 748B-parameter model costs $0.30/$1.20 per million input/output tokens; self-hosting needs about 614GB of VRAM.",
+   "source": "AlphaSignal",
+   "url": "https://alphasignal.ai/news/deepseek-s-v4-1-flash-1214-tops-open-weight-web-dev-rankings-at-1-701-points",
+   "date": "2026-12-15"
+  },
+  {
+   "feed": "ai",
+   "category": "Capital markets",
+   "region": "Nvidia / Anthropic",
+   "importance": 3,
+   "tickers": [
+    "NVDA",
+    "ANT",
+    "WULF"
+   ],
+   "headline": "AI suppliers and customers take on data-centre credit risk: Nvidia-Nscale guarantee talks, Anthropic-TeraWulf interest support",
+   "summary": "Nvidia is reportedly negotiating a guarantee so Nscale can restart its paused West Virginia campus, per the New York Times. Bloomberg reports Anthropic will cover interest above 8.6% on $5.25bn of TeraWulf notes for Kentucky sites it would lease.",
+   "source": "Wallstreetcn via Longbridge",
+   "url": "https://longbridge.com/en/news/308766406",
+   "date": "2026-12-15"
+  },
+  {
+   "feed": "ai",
+   "category": "Industry",
+   "region": "OpenAI",
+   "importance": 2,
+   "tickers": [],
+   "headline": "Update: OpenAI confirms ChatGPT ad partnerships with China's BlueMedia, Meetsocial and Tec-Do",
+   "summary": "The firms buy ads for Chinese brands outside mainland China, where ChatGPT Ads is not available. Adweek put the ad run rate at about $3bn, per the article, and said total revenue had stalled near $50bn annualized; an IPO is expected in 2027.",
+   "source": "Startup Fortune",
+   "url": "https://startupfortune.com/openai-turns-to-chinese-ad-firms-to-lift-chatgpt-revenue-before-its-ipo/",
+   "date": "2026-12-15"
+  },
+  {
+   "feed": "ai",
+   "category": "Policy & safety",
+   "region": "Japan / OpenAI",
+   "importance": 2,
+   "tickers": [],
+   "headline": "Japan's National Cyber Office signs a cybersecurity memorandum with OpenAI",
+   "summary": "The non-binding agreement covers threat intelligence, expert exchanges and passing technology to government and critical-infrastructure operators. Hitachi and Fujitsu executives attended, but any formal role for them is unclear.",
+   "source": "Crypto Briefing",
+   "url": "https://cryptobriefing.com/japan-signs-cybersecurity-mou-with-openai/",
+   "date": "2026-12-15"
+  },
+  {
+   "feed": "ai",
+   "category": "Model launch",
+   "region": "ElevenLabs",
+   "importance": 2,
+   "tickers": [],
+   "headline": "ElevenLabs releases Dubbing v2.5, which it says is the first dubbing model that can sing",
+   "summary": "It translates voices in more than 90 languages while leaving the music unchanged. Claimed gains, including 60% fewer word errors than v2, come from internal tests only.",
+   "source": "AI Matter",
+   "url": "https://aimatter.in/2026/12/15/elevenlabs-launches-a-dubbing-model-that-can-sing/",
+   "date": "2026-12-15"
+  },
+  {
+   "feed": "ai",
+   "category": "Industry",
+   "region": "Perplexity",
+   "importance": 2,
+   "tickers": [],
+   "headline": "Perplexity test: a strong model delegating to a cheap one beats automatic model routers",
+   "summary": "Gemini 4 Neon paired with DeepSeek V4.1-Flash scored 53.1% at $3.32 a task, against about 41% at roughly $7 for two routers. Gemini alone scored 53% at $6.32. The company ran each of the 158 tasks once.",
+   "source": "The Decoder",
+   "url": "https://the-decoder.com/perplexity-says-pairing-a-strong-ai-with-a-cheap-one-beats-automatic-model-routers-on-agent-tasks/",
+   "date": "2026-12-15"
+  },
+  {
+   "feed": "ai",
+   "category": "Model launch",
+   "region": "ByteDance",
+   "importance": 1,
+   "tickers": [],
+   "headline": "ByteDance's Seed3D 3.0 generates 3D objects with 4K geometry and 8K textures",
+   "summary": "The model is aimed at industrial design and robot simulation. ByteDance says it outperformed the rivals it tested.",
+   "source": "The Decoder",
+   "url": "https://the-decoder.com/bytedances-seed3d-3-0-generates-3d-objects-with-4k-geometry-and-8k-textures/",
+   "date": "2026-12-14"
+  },
+  {
+   "feed": "ai",
+   "category": "Model launch",
+   "region": "Anthropic",
+   "importance": 1,
+   "tickers": [
+    "ANT"
+   ],
+   "headline": "Anthropic's Claude Plugins API leaves beta",
+   "summary": "Enterprise customers can inventory plugins, publish versions from their own pipelines and control access. Some response values changed format, which could break code that matches them exactly.",
+   "source": "ihacloud",
+   "url": "https://ihacloud.co/blog/ai-model-news-15-december-2026",
+   "date": "2026-12-15"
+  },
+  {
+   "feed": "ai",
+   "category": "GitHub / open source",
+   "region": "GitHub",
+   "importance": 2,
+   "tickers": [],
+   "headline": "Trending: context-mode adds about 1,500 stars in a day as agent tooling fills the AI charts",
+   "summary": "A daily digest also highlights the ECC agent harness, hermes-agent and the Graphify code-to-knowledge-graph tool among the largest projects. The counts come from an automated report.",
+   "source": "agents-radar (GitHub)",
+   "url": "https://github.com/duanyytop/agents-radar/issues/4744",
+   "date": "2026-12-15"
+  },
+  {
+   "feed": "ai",
+   "category": "Industry",
+   "region": "Newsletters",
+   "importance": 2,
+   "tickers": [],
+   "headline": "What newsletters are covering: Skydive leads The Neuron, which measures about a 5x speed-up rather than 10x",
+   "summary": "The newsletter says average desktop-task time fell from about 11 minutes to 2, with accuracy roughly unchanged. The Rundown's latest listed issue also leads with Skydive. The Neuron adds that OpenAI says it would accept slower progress to keep humans in charge.",
+   "source": "The Neuron",
+   "url": "https://www.theneuron.ai/newsletter/openai-s-new-skydive-runs-your-mac/",
+   "date": "2026-12-15"
+  }
+ ]
+}
