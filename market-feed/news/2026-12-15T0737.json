@@ -1,0 +1,462 @@
+{
+ "run_at": "2026-12-15T07:37:00Z",
+ "market_brief": "Asia extended Wall Street's slide (S&P 500 -1.15% to 6,984.58, SOX -3.1%, VIX 24.6): the KOSPI closed down 2.4% at 5,010 on 2.8tn won of foreign selling, and China's November output, retail sales and investment all missed forecasts. Reuters reports Nvidia has paused China shipments of export-compliant chips, hours before the Trump-Xi talks, while the FT says it is giving Amazon up to a year to pay. India and the US announced an interim trade deal with a 17% tariff; the rupee opened at 91.99 per dollar, but early equity gains faded and the Nifty was near 25,877 at midday. The dollar index is about 106 (105.95 in the snapshot) with the US 10Y at 4.86%; Brent is near $84.9, gold is back above $3,700 (snapshot $3,694) and bitcoin has dropped to about $44,500 (snapshot $45,566). US futures were up about 0.7% early on, ahead of PPI, the Anthropic lock-up release, and the ECB and BoE on Thursday and BoJ on Friday.",
+ "ai_brief": "Policy and security lead: a bipartisan Senate bill would let the Commerce Department temporarily halt risky closed frontier models, and AI-assisted attackers hit at least 80 US government systems through a Microsoft flaw. Perplexity closed a round at $35bn with Nvidia's backing, and Cloudflare signed an $8.6bn compute deal with an unnamed AI company. The UK ordered Meta to reopen WhatsApp to rival AI agents, while product news was lighter, with Claude-built phone widgets and OpenAI merging its Work mode into chat.",
+ "items": [
+  {
+   "feed": "markets",
+   "category": "Policy / trade",
+   "region": "India / US",
+   "importance": 3,
+   "tickers": [
+    "^NSEI",
+    "INR=X"
+   ],
+   "headline": "India and US sign a joint statement on an interim trade deal: 17% tariff and 1,850+ exempt categories",
+   "summary": "Goyal and Greer said talks are substantially concluded at the Miami G20, but the legal text still has to be signed and no start date was given. Generic drugs keep duty-free access, and the $500bn US purchase figure is a commitment per Greer but only an intention per India.",
+   "source": "Indian Republic",
+   "url": "https://www.indianrepublic.in/2026/12/india-us-interim-trade-agreement-17-percent-tariff-miami-g20.html",
+   "date": "2026-12-15"
+  },
+  {
+   "feed": "markets",
+   "category": "Policy / trade",
+   "region": "US / China",
+   "importance": 3,
+   "tickers": [
+    "NVDA",
+    "BABA",
+    "0700.HK"
+   ],
+   "headline": "Nvidia halts China shipments of AI chips that comply with US export rules, Reuters reports",
+   "summary": "The pause reportedly covers the L20, RTX Pro 5000 and RTX Pro 6000D, and December RTX Pro 5500 deliveries were cancelled. ByteDance, Alibaba and Tencent had reportedly ordered over 3 million of the cards worth more than $35bn; the reason and duration are unclear.",
+   "source": "StockAnalysis / Reuters",
+   "url": "https://stockanalysis.com/news/nvidia-halts-china-shipments-export-compliant-chips/",
+   "date": "2026-12-15"
+  },
+  {
+   "feed": "markets",
+   "category": "Market move",
+   "region": "South Korea",
+   "importance": 3,
+   "tickers": [
+    "^KS11",
+    "000660.KS",
+    "005930.KS"
+   ],
+   "headline": "KOSPI closes down 2.4% at 5,010 after falling as low as the 4,910s as foreigners sell a net 2.8tn won",
+   "summary": "SK hynix lost 3.0% and Samsung 2.2%, while financials fell harder: Hana dropped 7.8% and KB 7.1%. The won weakened 17.2 to 1,342.7 per dollar.",
+   "source": "Aju Press",
+   "url": "https://www.ajupress.com/view/20261215154145639",
+   "date": "2026-12-15"
+  },
+  {
+   "feed": "markets",
+   "category": "Macro data",
+   "region": "China",
+   "importance": 3,
+   "tickers": [
+    "000001.SS",
+    "^HSI"
+   ],
+   "headline": "China's November data misses: output +4.6%, retail sales +0.5%, investment -8.9%",
+   "summary": "Forecasts were +5.0%, +0.7% and -8.3%. Output slowed from 4.8% in October and the year-to-date investment decline deepened from 8.1%, although retail sales edged up from 0.4%.",
+   "source": "Yahoo Finance / Reuters",
+   "url": "https://finance.yahoo.com/economy/articles/chinas-factory-output-slows-november-020351500.html",
+   "date": "2026-12-15"
+  },
+  {
+   "feed": "markets",
+   "category": "Market move",
+   "region": "Asia",
+   "importance": 2,
+   "tickers": [
+    "^N225",
+    "^HSI",
+    "^TWII"
+   ],
+   "headline": "Asian stocks track Wall Street lower as AI shares are sold again",
+   "summary": "In early trade the Nikkei fell 1.1%, the Hang Seng 1.2% and the Taiex 2.5%, with Advantest down 3.9% and SoftBank 2%. Concern over further Fed hikes in 2027 added to the pressure.",
+   "source": "AP via WSLS",
+   "url": "https://www.wsls.com/business/2026/12/15/asian-stocks-drop-after-wall-street-ends-lower-in-a-shaky-day-of-trading/",
+   "date": "2026-12-15"
+  },
+  {
+   "feed": "markets",
+   "category": "Market move",
+   "region": "India",
+   "importance": 2,
+   "tickers": [
+    "^NSEI",
+    "^BSESN"
+   ],
+   "headline": "Sensex down about 250 points and Nifty near 25,877 at midday as trade-deal gains fade",
+   "summary": "Realty and FMCG lag while autos and private banks hold up; Tech Mahindra and Titan lead Nifty gainers. Mid- and small-cap indices are down about 0.3-0.4%.",
+   "source": "Business Standard",
+   "url": "https://www.business-standard.com/markets/news/stock-market-live-december-15-nse-bse-sensex-today-nifty50-gift-nifty-india-us-trade-deal-ipo-today-126121500116_1.html",
+   "date": "2026-12-15"
+  },
+  {
+   "feed": "markets",
+   "category": "Market move",
+   "region": "India",
+   "importance": 2,
+   "tickers": [
+    "INR=X"
+   ],
+   "headline": "Rupee opens 20 paise stronger at 91.99 per dollar on the US trade deal",
+   "summary": "That extends Monday's nine-month closing high near 92.19, even as the dollar index trades around 106.",
+   "source": "Squawk News",
+   "url": "https://squawknews.com/news/1060150-rupee-surges-20-paise-to-open-at-91-99-against-dollar-on-india-us-interim-trade-deal",
+   "date": "2026-12-15"
+  },
+  {
+   "feed": "markets",
+   "category": "Company action",
+   "region": "India",
+   "importance": 2,
+   "tickers": [
+    "IXIGO.NS",
+    "YATRA.NS",
+    "ULTRACEMCO.NS",
+    "LT.NS"
+   ],
+   "headline": "India movers: ixigo to buy control of Yatra, UltraTech plans ₹13,779 crore capex, Nvidia takes 14% of an L&T unit",
+   "summary": "ixigo will acquire 55.59% of Yatra Online at ₹110 a share, triggering an open offer. UltraTech will add 30 mtpa by FY31, and Nvidia paid ₹218.6 crore for 14.04% of LTN Compute.",
+   "source": "Upstox",
+   "url": "https://upstox.com/news/market-news/stocks/yatra-ixigo-ultra-tech-cement-l-and-t-among-buzzing-stocks-as-sensex-drops-200-pts-nifty-below-25-900/article-205057/",
+   "date": "2026-12-15"
+  },
+  {
+   "feed": "markets",
+   "category": "Company action",
+   "region": "India / Qatar",
+   "importance": 2,
+   "tickers": [
+    "PETRONET.NS",
+    "GAIL.NS"
+   ],
+   "headline": "Petronet LNG and GAIL fall about 4-5% as QatarEnergy cuts 2027 contracted LNG supply by a third",
+   "summary": "The cut follows damage to Qatari facilities and Hormuz disruption. GAIL also faced a broker downgrade on the day.",
+   "source": "Univest",
+   "url": "https://univest.in/blogs/qatarenergy-lng-supply-cut-petronet-lng-shares-fall-2027-contract-volumes-one-third-gail-slides-december-15-2026",
+   "date": "2026-12-15"
+  },
+  {
+   "feed": "markets",
+   "category": "Hidden / social",
+   "region": "India",
+   "importance": 2,
+   "tickers": [
+    "GMRAIRPORT.NS",
+    "DELHIVERY.NS",
+    "TIPSMUSIC.NS"
+   ],
+   "headline": "Block-deal tape: GQG sells ₹1,095 crore of GMR Airports; Tips Music promoters sell 7.6%",
+   "summary": "Nexus sold ₹254 crore of Delhivery at ₹475.05, and ITC Infotech bought an 11% stake in Happiest Minds from a promoter entity. Vijay Kedia trimmed TAC Infosec by 2.85%.",
+   "source": "Kotak Neo",
+   "url": "https://www.kotakneo.com/news/market-news/stocks-to-watch-today-december-15-l-and-t-ultratech-cement-tata-steel-m-and-m-petronet-lng-apollo-hospitals-gmr-airports-and-more/",
+   "date": "2026-12-15"
+  },
+  {
+   "feed": "markets",
+   "category": "IPO / capital markets",
+   "region": "India",
+   "importance": 2,
+   "tickers": [],
+   "headline": "Update on OYO: IPO crosses 1x on the final day, at 1.15x by 12:20pm",
+   "summary": "Retail was covered 1.80x and institutions 1.18x, but non-institutional investors only 0.64x; it stood at 0.51x after day two. Milestone Gears listed about 2% above issue and Mehta Hitech 12.5% above.",
+   "source": "Business Standard",
+   "url": "https://www.business-standard.com/markets/news/stock-market-live-december-15-nse-bse-sensex-today-nifty50-gift-nifty-india-us-trade-deal-ipo-today-126121500116_1.html",
+   "date": "2026-12-15"
+  },
+  {
+   "feed": "markets",
+   "category": "Company action",
+   "region": "US",
+   "importance": 3,
+   "tickers": [
+    "NVDA",
+    "AMZN",
+    "META"
+   ],
+   "headline": "Nvidia gives Amazon up to 364 days to pay for tens of billions of dollars of AI chips, FT reports",
+   "summary": "Meta reportedly got 90 days in a separate deal. Nvidia's receivables more than doubled between January and October and days sales outstanding rose to 64 from 51, per the FT; Reuters could not verify the report.",
+   "source": "Reuters via Lufkin Daily News",
+   "url": "https://lufkindailynews.com/news_reuters/business/nvidia-offers-amazon-up-to-a-year-to-pay-for-ai-chips-ft-reports/article_69b52b50-192f-5c2d-8108-f63b9d1cf0c5.html",
+   "date": "2026-12-15"
+  },
+  {
+   "feed": "markets",
+   "category": "Company action",
+   "region": "US",
+   "importance": 2,
+   "tickers": [
+    "NET"
+   ],
+   "headline": "Cloudflare signs a seven-year, $8.6bn deal with an unnamed US AI company and lifts guidance",
+   "summary": "It includes $7.9bn of CPU compute, with full deployment due by end-2027 and about $2.3bn of equipment spending. Q4 revenue guidance rose to $875-876m and shares gained about 3% after hours.",
+   "source": "Investing.com / Reuters",
+   "url": "https://www.investing.com/news/stock-market-news/cloudflare-signs-86-billion-ai-deal-raises-revenue-forecasts-5086044",
+   "date": "2026-12-14"
+  },
+  {
+   "feed": "markets",
+   "category": "Policy / trade",
+   "region": "US / Vietnam",
+   "importance": 2,
+   "tickers": [
+    "BA"
+   ],
+   "headline": "US and Vietnam sign a trade deal with Boeing orders and near-zero tariffs on US goods",
+   "summary": "Hanoi will cut tariffs on US industrial goods to zero and on nearly all farm products. The White House says the 20% US tariff on Vietnamese goods stays, per Newsquawk.",
+   "source": "AP via Yahoo Finance",
+   "url": "https://finance.yahoo.com/economy/policy/articles/trump-says-us-vietnam-sign-204526018.html",
+   "date": "2026-12-14"
+  },
+  {
+   "feed": "markets",
+   "category": "Macro data",
+   "region": "UK",
+   "importance": 2,
+   "tickers": [
+    "GBPUSD=X",
+    "^FTSE"
+   ],
+   "headline": "UK unemployment rises to 4.7% and pay growth slows to 3.4% two days before the BoE",
+   "summary": "Both figures point to a cooler labour market (previously 4.6% and 3.6%). A quarter-point hike from 4.00% is still the most-priced outcome on Polymarket, per the report.",
+   "source": "Crypto Briefing",
+   "url": "https://cryptobriefing.com/uk-jobless-rate-rises-wages-slow-ahead-of-boe-rates-decision/",
+   "date": "2026-12-15"
+  },
+  {
+   "feed": "markets",
+   "category": "Market move",
+   "region": "US",
+   "importance": 2,
+   "tickers": [
+    "JPM",
+    "KRE"
+   ],
+   "headline": "JPMorgan falls 2.9% and regional banks extend a record eight-session losing streak",
+   "summary": "JPMorgan is now almost 19% below its August record. Investors worry that higher rates will hurt growth and loan quality more than they help margins.",
+   "source": "BBN Times",
+   "url": "https://www.bbntimes.com/financial/dow-jones-today-djia-drops-494-points-to-48-499-55-as-jpmorgan-and-bank-stocks-sink",
+   "date": "2026-12-14"
+  },
+  {
+   "feed": "markets",
+   "category": "Analyst calls",
+   "region": "US",
+   "importance": 2,
+   "tickers": [
+    "ANT",
+    "CRWV"
+   ],
+   "headline": "Update on Anthropic coverage: more than 20 brokers start at Buy-type ratings, with targets from $140 to $185",
+   "summary": "Citi is highest at $185; JPMorgan, Morgan Stanley and TD Cowen are at $175 and Goldman at $164. Many of the starts came as the IPO quiet period ended, and the first lock-up release is today. Separately, New Street started CoreWeave at Buy with a $75 target.",
+   "source": "Price-Target.com",
+   "url": "https://price-target.com/weekly/2026-12-14/",
+   "date": "2026-12-14"
+  },
+  {
+   "feed": "markets",
+   "category": "Market move",
+   "region": "Crypto",
+   "importance": 2,
+   "tickers": [
+    "BTC-USD"
+   ],
+   "headline": "Bitcoin slides to about $44,500, down almost 6% in 24 hours",
+   "summary": "About $334m of futures were liquidated, some $318m of it longs. The article cites dollar strength, weak equities and soft China data, with the December 5 low of $41,334 as the next support.",
+   "source": "crypto.news",
+   "url": "https://crypto.news/why-bitcoin-price-down-today-below-45000/",
+   "date": "2026-12-15"
+  },
+  {
+   "feed": "markets",
+   "category": "Commodities",
+   "region": "Global",
+   "importance": 2,
+   "tickers": [
+    "BZ=F",
+    "CL=F"
+   ],
+   "headline": "Oil holds near four-month lows: Brent $84.89 despite tanker fires near Hormuz",
+   "summary": "Saudi output fell more than 10% in November, per OPEC, and the Houthis claimed five more operations. Forecasts of a 2027 surplus, which drove last week's 7% fall, are capping the rebound.",
+   "source": "Business Recorder",
+   "url": "https://www.brecorder.com/news/40453659/oil-edges-higher-from-4-month-lows",
+   "date": "2026-12-15"
+  },
+  {
+   "feed": "markets",
+   "category": "Week ahead",
+   "region": "Global",
+   "importance": 2,
+   "tickers": [],
+   "headline": "Next up: Trump-Xi talks, ADP and PPI, German ZEW and the Anthropic lock-up today; ECB and BoE on Thursday, BoJ on Friday",
+   "summary": "US retail sales are due Wednesday and Micron reports Thursday. US futures were up about 0.7% at 06:15 GMT while DAX and Euro Stoxx futures were down 0.5-0.6%; spot gold was back above $3,700.",
+   "source": "Newsquawk",
+   "url": "https://www.newsquawk.com/headlines/newsquawk-daily-european-opening-news---15th-december-2026",
+   "date": "2026-12-15"
+  },
+  {
+   "feed": "ai",
+   "category": "Policy & safety",
+   "region": "US",
+   "importance": 3,
+   "tickers": [],
+   "headline": "Bipartisan Senate bill would let Commerce temporarily halt risky frontier AI models",
+   "summary": "The Frontier Model Visibility Act from Senators Banks and Kim requires regular security reporting and 72-hour notice of material events. It covers closed-source developers with $500m+ revenue or $1bn+ training costs and excludes open-source models.",
+   "source": "We Are The Frontier",
+   "url": "https://wearethefrontier.org/world/us/2026/12/14/frontier-model-visibility-act-commerce-oversight",
+   "date": "2026-12-14"
+  },
+  {
+   "feed": "ai",
+   "category": "Policy & safety",
+   "region": "US",
+   "importance": 3,
+   "tickers": [
+    "MSFT"
+   ],
+   "headline": "AI-assisted hackers hit at least 80 US government systems through a Microsoft web-server flaw",
+   "summary": "Attackers used the AI-powered Artex tool to exploit NemesIIS (CVE-2026-142748), patched on December 8. Reuters named NASA and the Energy Department among breached domains, and the Patent Office confirmed a 'very limited' breach.",
+   "source": "TechCrunch",
+   "url": "https://techcrunch.com/2026/12/14/a-fresh-wave-of-ai-led-hacks-hit-dozens-of-u-s-government-websites/",
+   "date": "2026-12-14"
+  },
+  {
+   "feed": "ai",
+   "category": "Capital markets",
+   "region": "Perplexity",
+   "importance": 2,
+   "tickers": [
+    "NVDA"
+   ],
+   "headline": "Perplexity closes a round at a $35bn valuation with substantial Nvidia backing",
+   "summary": "Its CEO says revenue is up 4.5x year on year and 48% comes from enterprises, with about 74% of tokens used for agent tasks. An IPO is planned for 2028; the round size was not given.",
+   "source": "Parameter",
+   "url": "https://parameter.io/nvidia-backed-perplexity-hits-35-billion-value-as-revenue-jumps-4-5-times/",
+   "date": "2026-12-14"
+  },
+  {
+   "feed": "ai",
+   "category": "Policy & safety",
+   "region": "UK / Meta",
+   "importance": 2,
+   "tickers": [
+    "META"
+   ],
+   "headline": "UK regulator orders Meta to restore rival AI agents' access to WhatsApp during its probe",
+   "summary": "The CMA's interim measures follow an abuse-of-dominance investigation opened on December 9. Meta calls the intervention unnecessary; the order is not a final ruling.",
+   "source": "Crypto Briefing",
+   "url": "https://cryptobriefing.com/cma-orders-meta-whatsapp-rival-ai-agents/",
+   "date": "2026-12-14"
+  },
+  {
+   "feed": "ai",
+   "category": "Industry",
+   "region": "Anthropic",
+   "importance": 2,
+   "tickers": [
+    "ANT"
+   ],
+   "headline": "Update on the Claude maths claims: an MIT mathematician says all 41 proofs pass machine checking",
+   "summary": "Andrew Sutherland says he checked the proofs in the Lean system and has published the files. The coverage does not say whether the formal statements were matched to the original claims, and some mathematicians are uneasy about the rivalry with OpenAI.",
+   "source": "Positron Today",
+   "url": "https://positron.today/posts/2026-12-14-anthropics-math-proofs-pass-independent-verification/",
+   "date": "2026-12-14"
+  },
+  {
+   "feed": "ai",
+   "category": "Model launch",
+   "region": "Anthropic",
+   "importance": 2,
+   "tickers": [
+    "ANT"
+   ],
+   "headline": "Claude can now build custom home-screen widgets on iOS and Android",
+   "summary": "The beta is open to Pro, Max and Ultra users. Widgets are made from a text description, can pull from one connected app and refresh every 15-60 minutes, and count toward usage limits.",
+   "source": "TestingCatalog",
+   "url": "https://www.testingcatalog.com/claude-builds-custom-home-screen-widgets-on-ios-and-android/",
+   "date": "2026-12-14"
+  },
+  {
+   "feed": "ai",
+   "category": "Model launch",
+   "region": "OpenAI",
+   "importance": 1,
+   "tickers": [],
+   "headline": "OpenAI folds ChatGPT's 'Work' agent mode into regular chat",
+   "summary": "Per The Decoder, users will no longer need a separate tab for agent tasks. The change landed alongside the Skydive computer-control launch.",
+   "source": "The Decoder",
+   "url": "https://the-decoder.com/openai-is-folding-chatgpts-work-agent-mode-into-regular-chatopenai-merges-chatgpts-work-agent-features-into-regular-chat/",
+   "date": "2026-12-14"
+  },
+  {
+   "feed": "ai",
+   "category": "Industry",
+   "region": "OpenAI",
+   "importance": 2,
+   "tickers": [],
+   "headline": "OpenAI reportedly taps Chinese ad firms to lift revenue ahead of its IPO",
+   "summary": "Bloomberg reported the move on Tuesday. Only the headline was accessible for this run, so terms are not confirmed here.",
+   "source": "Bloomberg",
+   "url": "https://www.bloomberg.com/news/articles/2026-12-15/openai-taps-chinese-ad-firms-to-boost-revenue-ahead-of-ipo",
+   "date": "2026-12-15"
+  },
+  {
+   "feed": "ai",
+   "category": "Industry",
+   "region": "Apple",
+   "importance": 2,
+   "tickers": [
+    "AAPL"
+   ],
+   "headline": "Apple delays Siri Recap and Live Rewind, the Apple Watch features that listen to conversations",
+   "summary": "Reports describe the delay as indefinite. The features were left out of the iOS 27.3 update released this week.",
+   "source": "CNBC",
+   "url": "https://www.cnbc.com/2026/12/14/apple-delays-siri-recap-live-rewind-apple-watch.html",
+   "date": "2026-12-14"
+  },
+  {
+   "feed": "ai",
+   "category": "Industry",
+   "region": "China / Hygon",
+   "importance": 2,
+   "tickers": [
+    "688041.SS"
+   ],
+   "headline": "Hygon launches its DCU-4G AI accelerator and begins sampling, per Pandaily",
+   "summary": "The launch adds a domestic option for Chinese buyers on the day Reuters reported Nvidia's pause in compliant-chip shipments. Performance claims have not been independently verified here.",
+   "source": "Pandaily",
+   "url": "https://pandaily.com/hygon-dcu-4g-ai-accelerator-supernode-sampling",
+   "date": "2026-12-15"
+  },
+  {
+   "feed": "ai",
+   "category": "GitHub / open source",
+   "region": "Global",
+   "importance": 1,
+   "tickers": [],
+   "headline": "Trending on GitHub: context-mode, HeyGen's hyperframes, Nous Research's hermes-agent and llmfit",
+   "summary": "Agent tooling again fills the top of the daily AI digest. On Hacker News, Google's new Gemini agent and GPT-6.3 Astra drew the most attention.",
+   "source": "ai-trending-hub (GitHub)",
+   "url": "https://github.com/huiyishalou/ai-trending-hub/issues/249",
+   "date": "2026-12-15"
+  },
+  {
+   "feed": "ai",
+   "category": "Industry",
+   "region": "Newsletters",
+   "importance": 1,
+   "tickers": [],
+   "headline": "What newsletters are covering: The Rundown leads with 'OpenAI wins back the crowd'",
+   "summary": "Its other recent issues cover Nvidia cutting Jensen Huang's salary to $1, Dario Amodei as TIME's Person of the Year and Apple's 2027 home-robot target.",
+   "source": "The Rundown AI",
+   "url": "https://www.therundown.ai/",
+   "date": "2026-12-14"
+  }
+ ]
+}
