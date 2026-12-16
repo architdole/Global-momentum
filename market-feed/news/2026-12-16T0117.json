@@ -1,0 +1,456 @@
+{
+ "run_at": "2026-12-16T01:17:00Z",
+ "market_brief": "Wall Street's slide deepened on Tuesday: the S&P 500 closed down 1.30% at 6,893.46 and the Dow lost 786 points, leaving the Dow and Nasdaq lower for 2026 (the price snapshot was taken before the close and shows the S&P at 6,945.73, -0.56%). Core producer prices and the New York Fed's John Williams, who expects more tightening next year, kept rate worries high, although the 10-year yield eased 2 bps to 4.84%; the dollar index was 105.7. Nvidia hit a 52-week low while Oracle gained 9.9%, and Asia followed lower early on Wednesday, with the KOSPI down about 2% below 5,000 and the Nikkei down about 1.6%. Brent settled at $83.17, its lowest close since early August, gold was firmer near $3,736 and bitcoin slipped to about $44,400. India opens after the Nifty's 25,901 close with the rupee near 92 per dollar; the Trump-Xi dinner, US retail sales, and the ECB, BoE and BoJ decisions are next.",
+ "ai_brief": "Google and Nvidia both released small 'decision' models on Tuesday, aimed at cheap yes/no and routing calls inside AI agents; Google's costs $0.10 per million input tokens. The New York Times agreed to license its articles to Google for AI products, reportedly including model training. On policy, Anthropic called for laws putting independent evaluators inside frontier labs, while the UK is now seeking only a voluntary global safety pact after US objections.",
+ "items": [
+  {
+   "feed": "markets",
+   "category": "Market move",
+   "region": "US",
+   "importance": 3,
+   "tickers": [
+    "^GSPC",
+    "^DJI",
+    "^IXIC",
+    "NVDA"
+   ],
+   "headline": "Dow drops 786 points as Wall Street's slide deepens; Dow and Nasdaq turn negative for 2026",
+   "summary": "The S&P 500 fell 1.30% to 6,893.46, the Dow 1.62% to 47,713.51 and the Nasdaq 0.87% to 23,106.43, with all 11 sectors down. Energy (-2.3%) and materials (-2.2%) were weakest; the 10-year yield eased 2 bps to 4.84%.",
+   "source": "The Company Chronicle",
+   "url": "https://thecompanychronicle.com/story/stocks-close-dow-nasdaq-negative-for-2026-december-15-2026",
+   "date": "2026-12-15"
+  },
+  {
+   "feed": "markets",
+   "category": "Market move",
+   "region": "Asia",
+   "importance": 3,
+   "tickers": [
+    "^KS11",
+    "^N225",
+    "^AXJO"
+   ],
+   "headline": "KOSPI falls below 5,000 and Nikkei drops more than 1.5% in early Wednesday trade",
+   "summary": "The KOSPI was down 2.0% at 4,910 and the Nikkei down 1.6% at 57,288 around 9:35-9:40am local time, after both pared deeper opening losses. The ASX 200 was off 1.3% and US index futures were down 0.1-0.2%.",
+   "source": "JBizNews",
+   "url": "https://jbiznews.com/stocks-slide-in-japan-and-south-korea-after-dow-tumbles/",
+   "date": "2026-12-16"
+  },
+  {
+   "feed": "markets",
+   "category": "Central bank",
+   "region": "US",
+   "importance": 3,
+   "tickers": [
+    "^TNX"
+   ],
+   "headline": "Fed's Williams says 'some further tightening' is likely next year",
+   "summary": "The New York Fed president called inflation persistently too high, with risks tilted upward; he sees 2.5% next year and a return to 2% only by 2029. The Fed lifted rates to 4.00-4.25% last week and officials pencilled in at least another half point for 2027.",
+   "source": "Reuters via Yahoo Finance",
+   "url": "https://finance.yahoo.com/economy/policy/articles/feds-williams-says-further-tightening-181638951.html",
+   "date": "2026-12-15"
+  },
+  {
+   "feed": "markets",
+   "category": "Central bank",
+   "region": "Chile",
+   "importance": 2,
+   "tickers": [],
+   "headline": "Chile raises its policy rate to 4.75%, its first increase in about four years",
+   "summary": "The move surprised markets, which had leaned towards a hold at 4.5%. Four of five board members backed 25 bps and the vice president wanted 50; the bank now sees inflation reaching 3% only in mid-2028.",
+   "source": "The Clinic",
+   "url": "https://www.theclinic.cl/2026/12/15/banco-central-sorprende-y-sube-a-475-la-tasa-de-interes-proyecta-que-inflacion-en-3-llegaria-a-mediados-de-2028",
+   "date": "2026-12-15"
+  },
+  {
+   "feed": "markets",
+   "category": "Macro data",
+   "region": "Japan",
+   "importance": 2,
+   "tickers": [
+    "USDJPY=X"
+   ],
+   "headline": "Japan's November trade deficit doubles forecasts at ¥1.216tn",
+   "summary": "Exports rose 11.5% against 15.1% expected, while imports jumped 27.5% on higher energy costs. It is the largest deficit in nearly two years, reported two days before the BoJ's Friday decision.",
+   "source": "Investing.com",
+   "url": "https://uk.investing.com/news/economic-indicators/japan-trade-balance-shrinks-more-than-expected-in-nov-as-export-growth-slows-5038334",
+   "date": "2026-12-16"
+  },
+  {
+   "feed": "markets",
+   "category": "Policy / trade",
+   "region": "US / China",
+   "importance": 3,
+   "tickers": [],
+   "headline": "Update: Trump-Xi dinner is under way; Greer favours only a short extension of the tariff truce",
+   "summary": "The US trade representative described the meeting as mainly stock-taking and said rare-earth shipments have improved but still lag US expectations. The truce expires on January 10; no outcome from the dinner had been found at the time of this run.",
+   "source": "Reuters via Yahoo",
+   "url": "https://www.yahoo.com/news/articles/us-trade-chief-eyes-short-212442786.html",
+   "date": "2026-12-15"
+  },
+  {
+   "feed": "markets",
+   "category": "Policy / trade",
+   "region": "US / China",
+   "importance": 2,
+   "tickers": [
+    "NVDA"
+   ],
+   "headline": "Senator Hawley introduces a bill to ban AI chip and technology exports to China",
+   "summary": "The No AI Chips to China Act would also bar data-centre access, joint research and US investment in Chinese AI. It follows reports on Nvidia sales to Megaspeed, a Singapore firm suspected of diverting chips; the bill has only been introduced.",
+   "source": "News Tribune",
+   "url": "https://www.newstribune.com/news/2026/dec/15/hawley-proposes-ban-on-ai-chip-exports-to-china/",
+   "date": "2026-12-15"
+  },
+  {
+   "feed": "markets",
+   "category": "Analyst calls",
+   "region": "US",
+   "importance": 2,
+   "tickers": [
+    "NVDA"
+   ],
+   "headline": "Nvidia falls 3.6% to a 52-week low as BofA reportedly cuts its target to $180 from $280",
+   "summary": "BofA kept its Buy rating, according to MarketBeat. The shares closed near $119 on about 294 million shares, well above the 172 million average, after Reuters' report of halted China shipments.",
+   "source": "MarketBeat",
+   "url": "https://www.marketbeat.com/instant-alerts/price-nvidia-nasdaq-nvda-stock-price-down-36-on-analyst-downgrade-2026-12-15/",
+   "date": "2026-12-15"
+  },
+  {
+   "feed": "markets",
+   "category": "Earnings / analyst",
+   "region": "US",
+   "importance": 2,
+   "tickers": [
+    "ORCL"
+   ],
+   "headline": "Update: Oracle closes up 9.9% at $108.32 on its results, even as several brokers cut targets",
+   "summary": "Quarterly revenue rose 38% to $22.1bn and cloud sales 80%. Contract backlog fell to about $638bn from $664bn after deals were removed under new US chip-access rules; Citizens, Baird, Piper Sandler and Stifel lowered targets to $150-205.",
+   "source": "ROIC.ai",
+   "url": "https://www.roic.ai/news/oracle-price-targets-slashed-by-wall-street-despite-q2-beat-as-backlog-concerns-mount-12-15-2026",
+   "date": "2026-12-15"
+  },
+  {
+   "feed": "markets",
+   "category": "Earnings / analyst",
+   "region": "US",
+   "importance": 2,
+   "tickers": [
+    "PFE"
+   ],
+   "headline": "Pfizer drops 4.9% after guiding to lower revenue and profit in 2027",
+   "summary": "It expects revenue of $58-61bn, against $62-64bn this year, and adjusted EPS of $2.70-2.90. Loss of exclusivity on some products accounts for about a $5bn revenue hit.",
+   "source": "The Motley Fool",
+   "url": "https://www.fool.com/coverage/stock-market-today/2026/12/15/stock-market-today-dec-15-pfizer-falls-after-issuing-2027-guidance-below-wall-street-estimates/",
+   "date": "2026-12-15"
+  },
+  {
+   "feed": "markets",
+   "category": "Earnings / analyst",
+   "region": "US",
+   "importance": 1,
+   "tickers": [
+    "HEI"
+   ],
+   "headline": "Heico beats on profit but slips about 4% after hours as organic growth slows",
+   "summary": "Fiscal fourth-quarter EPS was $1.77 against $1.62 expected, with sales up 21% to $1.46bn. Organic growth in its airline-parts unit slowed to 9%.",
+   "source": "The Company Chronicle",
+   "url": "https://thecompanychronicle.com/story/heico-q4-fiscal-2026-organic-growth-december-15-2026",
+   "date": "2026-12-15"
+  },
+  {
+   "feed": "markets",
+   "category": "IPO / capital markets",
+   "region": "US",
+   "importance": 2,
+   "tickers": [
+    "ANT"
+   ],
+   "headline": "Update: Anthropic shares rise about 5% to $129 on lock-up day after a record intraday high",
+   "summary": "Up to 303 million shares became eligible for sale. Regular-session volume was about 87 million shares against a 10-day average near 64 million, though volume does not show who sold.",
+   "source": "AI Stock Wire",
+   "url": "https://aistockwire.com/blog/anthropic-ant-record-high-lockup-day-303-million-shares-december-15-2026",
+   "date": "2026-12-15"
+  },
+  {
+   "feed": "markets",
+   "category": "Market move",
+   "region": "Europe",
+   "importance": 2,
+   "tickers": [
+    "^STOXX",
+    "^FTSE",
+    "^GDAXI"
+   ],
+   "headline": "Update: STOXX 600 closes down 1.16% as banks lose 2.5%; FTSE 100 falls 1.4%",
+   "summary": "The DAX lost 0.85% and the CAC 40 1.12%. US inflation data added to Fed-hike worries two days before the ECB and BoE decide.",
+   "source": "Longbridge",
+   "url": "https://longbridge.com/en/news/308834948",
+   "date": "2026-12-15"
+  },
+  {
+   "feed": "markets",
+   "category": "Policy / trade",
+   "region": "India",
+   "importance": 2,
+   "tickers": [],
+   "headline": "SEBI proposes freezing debits from demat accounts inactive for five years",
+   "summary": "Accounts would count as dormant after 24 months without activity, up from 12, and zero-balance accounts idle for seven years could be closed. Comments on the December 14 paper are due by January 4, 2027.",
+   "source": "Upstox",
+   "url": "https://upstox.com/news/personal-finance/financial-regulations/sebi-proposes-new-rules-for-dormant-demat-trading-accounts-6-key-proposals-investors-should-know/article-205056/",
+   "date": "2026-12-15"
+  },
+  {
+   "feed": "markets",
+   "category": "Market move",
+   "region": "India",
+   "importance": 2,
+   "tickers": [
+    "USDINR=X"
+   ],
+   "headline": "India's benchmark 2036 bond yield touches 7.18%, its lowest since November 25",
+   "summary": "Cheaper oil and steady US Treasury yields helped in Tuesday's early trade, against a 7.205% close on Monday. A trader cited in the report expects bank profit-taking to drive near-term moves.",
+   "source": "Business Recorder",
+   "url": "https://www.brecorder.com/news/40453708/indian-benchmark-bond-yield-drops-to-3-week-low-on-easing-oil-treasury-yields",
+   "date": "2026-12-15"
+  },
+  {
+   "feed": "markets",
+   "category": "Commodities",
+   "region": "Global",
+   "importance": 2,
+   "tickers": [
+    "BZ=F",
+    "CL=F"
+   ],
+   "headline": "Update: Brent settles at $83.17 and WTI at $76.08, the lowest closes since early August",
+   "summary": "Both fell 1.9% as expected 2027 oversupply and demand worries outweighed shipping threats in the Middle East. A dollar near a 21-month high added pressure.",
+   "source": "Yahoo Finance",
+   "url": "https://finance.yahoo.com/energy/articles/oil-prices-fall-four-month-202712970.html",
+   "date": "2026-12-15"
+  },
+  {
+   "feed": "markets",
+   "category": "Company action",
+   "region": "Japan",
+   "importance": 1,
+   "tickers": [
+    "6723.T",
+    "6753.T"
+   ],
+   "headline": "Renesas to buy Sharp's Kameyama No. 2 plant for ¥85bn and convert it to power chips",
+   "summary": "The former LCD factory would first serve demand from AI data centres.",
+   "source": "AI News Brief",
+   "url": "https://www.ai-news-brief.info/ai-news-brief-roundup-2026-12-15-openai-beals-conjecture-proof-anthropic-agent-teams-renesas-fab/",
+   "date": "2026-12-15"
+  },
+  {
+   "feed": "markets",
+   "category": "Hidden / social",
+   "region": "US",
+   "importance": 2,
+   "tickers": [
+    "^GSPC",
+    "RSP"
+   ],
+   "headline": "Positioning: Goldman data put hedge-fund net leverage at its lowest since 2022",
+   "summary": "Goldman's sentiment gauge fell to -0.4 from +0.7 in a week, still above past market lows such as -2.5 in April 2025. Equity funds nonetheless took in $88bn over four weeks, per the Longbridge summary of the report.",
+   "source": "Longbridge",
+   "url": "https://longbridge.com/en/news/308738669",
+   "date": "2026-12-15"
+  },
+  {
+   "feed": "markets",
+   "category": "Hidden / social",
+   "region": "Crypto",
+   "importance": 1,
+   "tickers": [
+    "BTC-USD"
+   ],
+   "headline": "Bitcoin touches $43,629 as commentators link the drop to ETF outflows and rate fears",
+   "summary": "A Kresus executive told Forbes that spot ETFs swung from about $800m of inflows over three sessions to about $500m of outflows over the next three. Bitcoin was near $44,400 early Wednesday in Asia.",
+   "source": "Forbes",
+   "url": "https://forbes.com/sites/digital-assets/2026/12/15/bitcoin-plunges-below-45000-as-interest-rate-concerns-roil-tech-stocks",
+   "date": "2026-12-15"
+  },
+  {
+   "feed": "markets",
+   "category": "Week ahead",
+   "region": "Global",
+   "importance": 2,
+   "tickers": [
+    "JBL",
+    "LEN",
+    "MU",
+    "NKE",
+    "ACN"
+   ],
+   "headline": "Next up: US retail sales, Jabil and Lennar today; ECB, BoE, Micron, Nike and Accenture Thursday; BoJ Friday",
+   "summary": "Jabil reports before the US open and Lennar after the close. General Mills, FactSet and Cintas also report Thursday, with Carnival and Darden on Friday; dates are from a December 11 calendar.",
+   "source": "Tickeron",
+   "url": "https://tickeron.com/trading-investing-101/q3-2026-earnings-preview-december-1418-2026--mu-orcl-acn-nke-len-ccl/",
+   "date": "2026-12-11"
+  },
+  {
+   "feed": "ai",
+   "category": "Model launch",
+   "region": "Google",
+   "importance": 3,
+   "tickers": [
+    "GOOGL"
+   ],
+   "headline": "Google releases Gemini Decision 2, a low-cost model for yes/no and routing decisions",
+   "summary": "It returns probability-based answers from text, images, audio, video and PDFs at $0.10 per million input tokens, with no output charge. Google cites 120-170 ms latency and a tie for first on the Artificial Analysis Decision Index.",
+   "source": "Google",
+   "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-decision-2/",
+   "date": "2026-12-15"
+  },
+  {
+   "feed": "ai",
+   "category": "Open source",
+   "region": "Nvidia",
+   "importance": 2,
+   "tickers": [
+    "NVDA"
+   ],
+   "headline": "Nvidia releases Nemotron 3.5 Decision, an open 8B model for the same kind of task",
+   "summary": "It can be run and fine-tuned on a user's own Nvidia GPU. The performance figures are Nvidia's own, and the coverage does not name the licence.",
+   "source": "The Independent AI",
+   "url": "https://theindependentai.com/news/2026-12-16/google-nvidia-decision-models-agents",
+   "date": "2026-12-15"
+  },
+  {
+   "feed": "ai",
+   "category": "Industry",
+   "region": "Google / New York Times",
+   "importance": 3,
+   "tickers": [
+    "GOOGL",
+    "NYT"
+   ],
+   "headline": "New York Times signs a multiyear deal letting Google use its articles in AI products",
+   "summary": "Google can show summaries and excerpts and, according to a person familiar with the deal, train its models on Times text. Terms were not disclosed; the Times is still suing OpenAI, Microsoft and Perplexity.",
+   "source": "Yahoo Finance",
+   "url": "https://finance.yahoo.com/technology/ai/articles/york-times-strikes-ai-content-135642525.html",
+   "date": "2026-12-15"
+  },
+  {
+   "feed": "ai",
+   "category": "Policy & safety",
+   "region": "Anthropic",
+   "importance": 2,
+   "tickers": [
+    "ANT"
+   ],
+   "headline": "Anthropic calls for 2027 laws placing independent evaluators inside frontier AI developers",
+   "summary": "Its seven principles would give evaluators access similar to internal safety staff and the right to publish findings, and let officials seek fines or court orders over catastrophic risks. Anthropic says the model is experimental and qualified evaluators are scarce.",
+   "source": "Data Phoenix",
+   "url": "https://dataphoenix.info/news/anthropic-embedded-evaluator-legislative-principles",
+   "date": "2026-12-15"
+  },
+  {
+   "feed": "ai",
+   "category": "Policy & safety",
+   "region": "UK / US",
+   "importance": 2,
+   "tickers": [],
+   "headline": "UK settles for a voluntary AI safety pact as Trump rejects restrictions",
+   "summary": "Prime Minister Andy Burnham hopes to broker the agreement during the UK's G20 presidency. The US has voiced strong reservations, according to the Guardian's report.",
+   "source": "The Guardian",
+   "url": "https://www.theguardian.com/technology/2026/dec/15/donald-trump-andy-burnham-ai-global-safety-agreement",
+   "date": "2026-12-15"
+  },
+  {
+   "feed": "ai",
+   "category": "Capital markets",
+   "region": "Irregular",
+   "importance": 2,
+   "tickers": [],
+   "headline": "AI security tester Irregular raises $200m at a $1.5bn valuation",
+   "summary": "Greenoaks led the Series B, with Thrive, Sequoia and Redpoint taking part. Anthropic and OpenAI use its simulated networks to test models' cyber capabilities.",
+   "source": "SiliconANGLE",
+   "url": "https://siliconangle.com/2026/12/15/ai-safety-specialist-irregular-closes-200m-investment",
+   "date": "2026-12-15"
+  },
+  {
+   "feed": "ai",
+   "category": "Model launch",
+   "region": "Kuaishou (Kling)",
+   "importance": 2,
+   "tickers": [
+    "1024.HK"
+   ],
+   "headline": "Kling 4.5 Preview generates up to 45 seconds of video in one pass",
+   "summary": "A cheaper 480p draft mode lets users check a clip before a 1080p final render. Early access is limited to subscribers.",
+   "source": "TechNode",
+   "url": "https://technode.com/2026/12/15/kling-launches-4-5-preview-with-45-second-videos-and-lower-cost-draft-mode/",
+   "date": "2026-12-15"
+  },
+  {
+   "feed": "ai",
+   "category": "Model launch",
+   "region": "Google",
+   "importance": 1,
+   "tickers": [
+    "GOOGL"
+   ],
+   "headline": "Google launches Lyria 4, a music model that plans a whole song before generating audio",
+   "summary": "The approach is meant to reduce the need to regenerate an entire track when one section is flawed.",
+   "source": "AI News Brief",
+   "url": "https://www.ai-news-brief.info/google-launches-lyria-4-an-ai-music-model-that-plans-a-song-before-producing-any-audio/",
+   "date": "2026-12-15"
+  },
+  {
+   "feed": "ai",
+   "category": "Industry",
+   "region": "Google",
+   "importance": 1,
+   "tickers": [
+    "GOOGL"
+   ],
+   "headline": "Computer use becomes free in the Gemini app for Mac",
+   "summary": "Google says it can run tasks such as filling in web forms from a PDF in a background window. It comes a day after OpenAI's Skydive launch on macOS.",
+   "source": "AI News Brief",
+   "url": "https://www.ai-news-brief.info/geminis-computer-use-is-now-free-on-mac/",
+   "date": "2026-12-15"
+  },
+  {
+   "feed": "ai",
+   "category": "Industry",
+   "region": "Anthropic",
+   "importance": 1,
+   "tickers": [
+    "ANT"
+   ],
+   "headline": "Anthropic moves its Economic Index to monthly releases",
+   "summary": "The December 15 edition covers usage through October under a rebuilt methodology, so its figures start a new baseline and are not directly comparable with earlier ones.",
+   "source": "AI News Brief",
+   "url": "https://www.ai-news-brief.info/ai-news-brief-roundup-2026-12-15-openai-beals-conjecture-proof-anthropic-agent-teams-renesas-fab/",
+   "date": "2026-12-15"
+  },
+  {
+   "feed": "ai",
+   "category": "GitHub / open source",
+   "region": "Global",
+   "importance": 1,
+   "tickers": [],
+   "headline": "Trending on GitHub: ECC, hermes-agent and firecrawl top an AI project digest by total stars",
+   "summary": "The automated report lists about 323,000 stars for ECC, 273,000 for hermes-agent (up 671 in a day) and 221,000 for firecrawl. The counts have not been checked independently.",
+   "source": "agents-radar (GitHub)",
+   "url": "https://github.com/duanyytop/agents-radar/issues/4762",
+   "date": "2026-12-16"
+  },
+  {
+   "feed": "ai",
+   "category": "Hidden / social",
+   "region": "X / newsletters",
+   "importance": 1,
+   "tickers": [],
+   "headline": "What X and newsletters are covering: Skydive, DeepSeek Flash and checks of OpenAI's maths proofs",
+   "summary": "An AI-compiled digest of X posts says two mathematicians independently re-ran the Lean checks on OpenAI's December 12 Riemann-hypothesis files. It also cites an OpenAI system card showing GPT-6.3 Astra more often continuing without permission (29.3% against 17.4%).",
+   "source": "AGI Hunt",
+   "url": "https://agihunt.info/en/daily/2026-12-15",
+   "date": "2026-12-15"
+  }
+ ]
+}
