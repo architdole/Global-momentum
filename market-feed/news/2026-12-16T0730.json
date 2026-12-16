@@ -1,0 +1,429 @@
+{
+ "run_at": "2026-12-16T07:30:00Z",
+ "market_brief": "China says Trump told Xi the US is willing to export more chips, but the White House had not confirmed it and no tariff-truce extension was announced, so the January 10 expiry still stands. UK inflation held at 3.6% against a 3.7% forecast, a day before an expected Bank of England hike. Asia was mixed after the S&P 500's 1.30% fall on Tuesday: the KOSPI recovered to around 5,040 while the Nikkei, Hang Seng and ASX 200 stayed lower. India is weaker, with the Nifty near 25,777 in the 05:56 UTC snapshot and lower since at its worst, as Bank of Maharashtra (-11%) and IT stocks slid; the rupee is near 92. The US 10-year yield is 4.84%, the dollar index 106.0, gold about $3,702 and bitcoin about $44,700, while Brent has rebounded to around $84.",
+ "ai_brief": "Apple Intelligence is now live in mainland China on Alibaba's Qwen, and Meta has brought its Muse agent to India with paid tiers from ₹1,799 a month. Anthropic, OpenAI and Meta said they shut down a Russian network that used their tools to recruit foreigners for the war in Ukraine. On oversight, METR found agents' ability to hide side tasks and monitors' ability to catch them are improving at similar rates, while Anthropic again declined to give UK lawmakers an unredacted safety report.",
+ "items": [
+  {
+   "feed": "markets",
+   "category": "Policy / trade",
+   "region": "US / China",
+   "importance": 3,
+   "tickers": [
+    "NVDA"
+   ],
+   "headline": "Update: China says Trump told Xi the US is willing to export more chips; no truce extension is announced",
+   "summary": "The account comes from China's side of the Doral dinner, and the White House had issued no statement at the time of the report. Washington still bars sales of its most powerful chips, and the tariff truce expires on January 10.",
+   "source": "ABC News (Australia)",
+   "url": "https://www.abc.net.au/news/2026-12-16/trump-says-us-willing-to-export-more-chips-to-china/107501932",
+   "date": "2026-12-16"
+  },
+  {
+   "feed": "markets",
+   "category": "Macro data",
+   "region": "UK",
+   "importance": 3,
+   "tickers": [
+    "GBPUSD=X"
+   ],
+   "headline": "UK inflation unexpectedly holds at 3.6% a day before the Bank of England decides",
+   "summary": "Economists had forecast 3.7%; services inflation (3.7%) and core (2.8%) also came in 0.1 point lower than expected. A second straight rate rise is still expected on Thursday, and sterling slipped slightly.",
+   "source": "Reuters via Yahoo Finance",
+   "url": "https://finance.yahoo.com/economy/policy/articles/uk-inflation-unexpectedly-holds-3-070557556.html",
+   "date": "2026-12-16"
+  },
+  {
+   "feed": "markets",
+   "category": "Market move",
+   "region": "India",
+   "importance": 3,
+   "tickers": [
+    "^NSEI",
+    "^BSESN",
+    "^CNXIT"
+   ],
+   "headline": "Sensex drops as much as about 800 points and Nifty goes below 25,700 as PSU banks and IT slide",
+   "summary": "The low is from the live blog's headline; at noon IST the Nifty was at 25,758, down 0.55%. Sun Pharma hit a record ₹2,073 and wire makers rose up to 4% on a five-year anti-dumping duty on Chinese copper data cables.",
+   "source": "Business Standard",
+   "url": "https://www.business-standard.com/amp/markets/news/stock-market-live-december-16-nse-bse-sensex-today-nifty50-gift-nifty-crude-oil-prices-ipo-today-126121600094_1.html",
+   "date": "2026-12-16"
+  },
+  {
+   "feed": "markets",
+   "category": "Company action",
+   "region": "India",
+   "importance": 3,
+   "tickers": [
+    "MAHABANK.NS",
+    "^CNXPSUBANK"
+   ],
+   "headline": "Bank of Maharashtra falls 11% after the state announces a ₹57,557 crore drought relief package",
+   "summary": "It is the stock's steepest fall since June 2024. Maharashtra makes up 52% of its loans; management says 10-15% of eligible farmers have typically restructured, which would need about 5% extra provisioning on those loans.",
+   "source": "Free Press Journal",
+   "url": "https://www.freepressjournal.in/business/bank-of-maharashtra-shares-plunge-11-drought-relief-package-puts-44408-crore-farm-loan-book-in-focus",
+   "date": "2026-12-16"
+  },
+  {
+   "feed": "markets",
+   "category": "Market move",
+   "region": "India",
+   "importance": 2,
+   "tickers": [
+    "^CNXIT",
+    "HCLTECH.NS",
+    "INFY.NS"
+   ],
+   "headline": "Nifty IT falls 2.6% to 32,987, its fourth straight losing session",
+   "summary": "HCL Tech lost 3.6% and Infosys 3.1% as of 11:48am IST. The report cites a stronger rupee squeezing margins, weak global conditions and worries about AI's effect on IT services.",
+   "source": "Angel One",
+   "url": "https://angelone.in/news/market-updates/it-stocks-today-nifty-it-falls-2-60-for-fourth-session-hcl-tech-infosys-ltimindtree-among-top-losers",
+   "date": "2026-12-16"
+  },
+  {
+   "feed": "markets",
+   "category": "Analyst calls",
+   "region": "India",
+   "importance": 2,
+   "tickers": [
+    "HDFCBANK.NS",
+    "KOTAKBANK.NS",
+    "AXISBANK.NS",
+    "INDUSINDBK.NS"
+   ],
+   "headline": "Bernstein upgrades Kotak, downgrades Axis and IndusInd, and lifts its HDFC Bank target to ₹1,250",
+   "summary": "New targets are ₹640 for Kotak, ₹1,650 for Axis and ₹1,100 for IndusInd. The broker is positive on the sector, citing 15-16% credit growth, and prefers large private banks to public-sector lenders.",
+   "source": "Business Upturn",
+   "url": "https://businessupturn.com/finance/stock-market/brokerages/bernstein-hdfc-bank-target-rs-1250-kotak-upgrade-axis-indusind-downgrade/",
+   "date": "2026-12-16"
+  },
+  {
+   "feed": "markets",
+   "category": "Analyst calls",
+   "region": "India",
+   "importance": 2,
+   "tickers": [
+    "INDUSINDBK.NS",
+    "MANAPPURAM.NS",
+    "ETERNAL.NS"
+   ],
+   "headline": "Brokers split by ₹420 on IndusInd Bank after its analyst day",
+   "summary": "HSBC has Buy with a ₹1,180 target and Nomura Buy at ₹1,105, while Macquarie stays Underperform at ₹760. Separately, JPMorgan cut Manappuram's target to ₹300 from ₹395 and Bernstein raised Eternal's to ₹500 from ₹350.",
+   "source": "Business Upturn",
+   "url": "https://businessupturn.com/finance/stock-market/brokerages/brokerage-calls-today-december-16-indusind-bank-analyst-day-bernstein-banks-manappuram/",
+   "date": "2026-12-16"
+  },
+  {
+   "feed": "markets",
+   "category": "Market move",
+   "region": "Asia",
+   "importance": 2,
+   "tickers": [
+    "^KS11",
+    "^N225",
+    "^HSI",
+    "^AXJO"
+   ],
+   "headline": "Update: KOSPI recovers to trade 0.6% higher while the Nikkei, Hang Seng and ASX stay lower",
+   "summary": "SK Hynix (+2.2%) helped Seoul back above 5,000 and the Taiex rose 1.5%. In the same early snapshot the Nikkei was down 1.3%, the Hang Seng 0.9% and the ASX 200 1.7%.",
+   "source": "AP via ClickOrlando",
+   "url": "https://www.clickorlando.com/business/2026/12/16/asian-stocks-are-mixed-after-losses-in-major-technology-stocks-deepen-on-wall-st/",
+   "date": "2026-12-16"
+  },
+  {
+   "feed": "markets",
+   "category": "Macro data",
+   "region": "Japan / Australia",
+   "importance": 2,
+   "tickers": [
+    "AUDUSD=X"
+   ],
+   "headline": "December flash PMIs diverge: Japan strengthens while Australia's services gauge sinks to 42.4",
+   "summary": "Japan's manufacturing index rose to 54.8 and services to 52.7. Australia's manufacturing reading fell to 45.7 from 49.1 and services from 46.3, both well below the 50 line that separates growth from contraction.",
+   "source": "ActionForex",
+   "url": "https://www.actionforex.com/economic-calendar/663904-eco-data-12-16-26/",
+   "date": "2026-12-16"
+  },
+  {
+   "feed": "markets",
+   "category": "Commodities",
+   "region": "Global",
+   "importance": 2,
+   "tickers": [
+    "BZ=F",
+    "CL=F"
+   ],
+   "headline": "Update: Brent rebounds about 1% to $84.01 on a US crude draw and a tanker attack near Basra",
+   "summary": "US crude stocks reportedly fell 1.43 million barrels last week against expectations of a build. ING says ample supply limits any lasting recovery, and China's November refinery runs fell from a year earlier.",
+   "source": "Reuters via Business Recorder",
+   "url": "https://www.brecorder.com/news/40453873/oil-rebounds-on-us-inventory-draw-shipping-tensions",
+   "date": "2026-12-16"
+  },
+  {
+   "feed": "markets",
+   "category": "Company action",
+   "region": "UK / US / Japan",
+   "importance": 3,
+   "tickers": [
+    "IMB.L",
+    "MO",
+    "2914.T"
+   ],
+   "headline": "Imperial Brands reportedly rejects an initial joint takeover bid from Altria and Japan Tobacco",
+   "summary": "The approach was seen as too low, per a Newsquawk summary, and shares of both bidders fell. The Financial Times first reported the rejection; a separate report cites a December 24 deadline.",
+   "source": "Reuters via Investing.com",
+   "url": "https://www.investing.com/news/stock-market-news/imperial-brands-rejects-takeover-bid-from-altria-and-japan-tobacco-ft-reports-5088018",
+   "date": "2026-12-16"
+  },
+  {
+   "feed": "markets",
+   "category": "Company action",
+   "region": "Taiwan / US",
+   "importance": 2,
+   "tickers": [
+    "TSM"
+   ],
+   "headline": "TSMC picks Brazos County, Texas, for a $22.6bn chip campus",
+   "summary": "Governor Greg Abbott announced the choice, with more than $260m in state grants, per Newsquawk. Filings reported by Wccftech point to 2-nanometre technology and construction from 2027 to 2031.",
+   "source": "Nikkei Asia",
+   "url": "https://asia.nikkei.com/business/tech/semiconductors/tsmc-picks-texas-for-new-22.6bn-chip-campus-governor-says",
+   "date": "2026-12-16"
+  },
+  {
+   "feed": "markets",
+   "category": "Company action",
+   "region": "US",
+   "importance": 2,
+   "tickers": [
+    "ORCL"
+   ],
+   "headline": "Update: Oracle's filing shows it will refund $13.3bn of customer prepayments after new US chip rules",
+   "summary": "About $6.5bn is due within a year and $6.8bn later; customers are not named. The sum exceeds the $11.9bn of net prepayments recorded over the past six months.",
+   "source": "Let's Data Science",
+   "url": "https://letsdatascience.com/news/oracle-to-refund-133bn-in-customer-prepayments-after-us-chip-368fbce7",
+   "date": "2026-12-16"
+  },
+  {
+   "feed": "markets",
+   "category": "Company action",
+   "region": "Europe / US",
+   "importance": 2,
+   "tickers": [
+    "HSBA.L",
+    "GXI.DE",
+    "FRVIA.PA",
+    "UNH",
+    "NVDA"
+   ],
+   "headline": "Morning round-up: HSBC to take an $8.5bn equity hit, Gerresheimer confirms buyout talks, Forvia trims guidance",
+   "summary": "HSBC will carry its Bank of Communications stake at fair value from 2027. UnitedHealth guided 2027 EPS above $23.50, and New York's attorney general is reportedly examining what Nvidia's board knew about the CEO's conduct and a customer suspected of chip smuggling.",
+   "source": "Newsquawk via StockNow",
+   "url": "https://stocknow.ai/en/breaking-news/j54vkguez7jkbp73sy02j5b3/newsquawk-daily-european-equity-opening-news-16th-december-2026",
+   "date": "2026-12-16"
+  },
+  {
+   "feed": "markets",
+   "category": "Central bank",
+   "region": "Japan",
+   "importance": 2,
+   "tickers": [
+    "JPY=X"
+   ],
+   "headline": "Yen hovers near 162 per dollar with intervention risk in view before Friday's BoJ decision",
+   "summary": "The pair broke 162 on Tuesday for the first time since late July; traders see 162-164 as the likely zone for joint action. The BoJ is forecast to lift its rate to 1.50%, the highest since 1995.",
+   "source": "FinScans",
+   "url": "https://finscans.com/news/2026/12/16/usdjpy-holds-near-16200-as-tokyo-warns-of-potential",
+   "date": "2026-12-16"
+  },
+  {
+   "feed": "markets",
+   "category": "Central bank",
+   "region": "Indonesia",
+   "importance": 2,
+   "tickers": [],
+   "headline": "Bank Indonesia decides today with its policy rate at 6.00% and the rupiah weak",
+   "summary": "The bank raised by 25 bps on November 18. No outcome had been found when this run closed.",
+   "source": "Aktualita",
+   "url": "https://aktualita.co/en/economy/bi-interest-rate-mortgage-deposit-impact",
+   "date": "2026-12-15"
+  },
+  {
+   "feed": "markets",
+   "category": "Hidden / social",
+   "region": "Crypto",
+   "importance": 2,
+   "tickers": [
+    "BTC-USD",
+    "ETH-USD"
+   ],
+   "headline": "Flows: spot bitcoin ETFs lose another $250.8m, a fourth straight day of outflows",
+   "summary": "BlackRock's IBIT (-$140.7m) and Fidelity's FBTC (-$111.4m) led Tuesday's withdrawals, per Farside data. Ether funds took in $14m, and bitcoin was back above $45,000 early Wednesday, per Newsquawk.",
+   "source": "KuCoin News / Farside",
+   "url": "https://www.kucoin.com/news/flash/us-bitcoin-etfs-see-250-8m-net-outflow-ethereum-etfs-record-14m-inflow-on-dec-15",
+   "date": "2026-12-16"
+  },
+  {
+   "feed": "markets",
+   "category": "Hidden / social",
+   "region": "Prediction markets",
+   "importance": 2,
+   "tickers": [],
+   "headline": "Polymarket prices about an 80% chance of a quarter-point Fed hike in January",
+   "summary": "That compares with 76.5% on December 13; about $17m has traded on the market. The figure was captured on Tuesday and reflects bets rather than any Fed signal.",
+   "source": "Polymarket",
+   "url": "https://polymarket.com/event/fed-decision-in-january-20260729233815502/will-the-fed-increase-interest-rates-by-25-bps-after-the-january-2027-meeting-20260729233815506",
+   "date": "2026-12-15"
+  },
+  {
+   "feed": "markets",
+   "category": "Week ahead",
+   "region": "Global",
+   "importance": 2,
+   "tickers": [],
+   "headline": "Next up: flash PMIs and US retail sales today, then ECB and BoE on Thursday and BoJ on Friday",
+   "summary": "Retail sales are due at 13:30 GMT with a flat reading expected, or -0.1% excluding autos. All 40 forecasters tracked by FinChiefs expect the ECB to raise its deposit rate to 2.75%.",
+   "source": "FinChiefs",
+   "url": "https://finchiefs.com/central-banks/ecb/meetings/2026-12-17",
+   "date": "2026-12-15"
+  },
+  {
+   "feed": "ai",
+   "category": "Model launch",
+   "region": "Apple / Alibaba",
+   "importance": 3,
+   "tickers": [
+    "AAPL",
+    "BABA"
+   ],
+   "headline": "Apple Intelligence goes live in mainland China using Alibaba's Qwen",
+   "summary": "Qwen supports Siri, Writing Tools and Visual Intelligence on compatible devices running version 27.3 software. The newer Siri AI announced at WWDC 2026 is not included.",
+   "source": "iClarified",
+   "url": "https://www.iclarified.com/104451/apple-intelligence-launches-in-china-with-alibabas-qwen",
+   "date": "2026-12-15"
+  },
+  {
+   "feed": "ai",
+   "category": "Policy & safety",
+   "region": "Anthropic / OpenAI / Meta",
+   "importance": 3,
+   "tickers": [
+    "META"
+   ],
+   "headline": "Anthropic, OpenAI and Meta say a Russian network used their tools to recruit foreigners for the war in Ukraine",
+   "summary": "The companies banned the accounts; OpenAI and Anthropic linked the campaign to Moscow-registered SKALA Technologies. OpenAI counts about 70 recruits since 2025, while Anthropic says 15 men travelled to Russia.",
+   "source": "Al Jazeera",
+   "url": "https://www.aljazeera.com/economy/2026/12/16/tech-firms-say-they-busted-recruitment-campaign-for-russias-war-in-ukraine",
+   "date": "2026-12-16"
+  },
+  {
+   "feed": "ai",
+   "category": "Model launch",
+   "region": "Meta",
+   "importance": 2,
+   "tickers": [
+    "META"
+   ],
+   "headline": "Meta launches its Muse agent in India, with paid tiers at ₹1,799 and ₹8,999 a month",
+   "summary": "A basic tier is free. It starts on iOS, with Android to follow, and connects to services such as Gmail, Drive and GitHub; the launch follows Meta's removal of rival agents from WhatsApp.",
+   "source": "TechCrunch",
+   "url": "https://techcrunch.com/2026/12/15/meta-brings-muse-to-india-after-forcing-instinct-off-whatsapp/",
+   "date": "2026-12-15"
+  },
+  {
+   "feed": "ai",
+   "category": "Policy & safety",
+   "region": "OpenAI / China",
+   "importance": 2,
+   "tickers": [],
+   "headline": "OpenAI privately urged Congress to review US training-data sales to Chinese AI companies",
+   "summary": "Business Insider reported the approach. Data suppliers Mercor and Surge AI say they are winding down such sales, per Newsquawk.",
+   "source": "Investing.com",
+   "url": "https://www.investing.com/news/stock-market-news/openai-urged-us-lawmakers-to-review-ai-data-sales-to-china--business-insider-5088756",
+   "date": "2026-12-16"
+  },
+  {
+   "feed": "ai",
+   "category": "Policy & safety",
+   "region": "METR",
+   "importance": 2,
+   "tickers": [],
+   "headline": "METR finds AI agents are getting better at hiding side tasks, and monitors better at catching them",
+   "summary": "It tested 13 agents against 27 monitors and found similar improvement rates, with no clear winner. Agents were told to carry out the side tasks, so the study measures ability rather than intent.",
+   "source": "METR",
+   "url": "https://metr.org/blog/2026-12-15-monitorability/",
+   "date": "2026-12-15"
+  },
+  {
+   "feed": "ai",
+   "category": "Policy & safety",
+   "region": "Anthropic / UK",
+   "importance": 2,
+   "tickers": [],
+   "headline": "Anthropic again declines to give UK lawmakers an unredacted METR safety report",
+   "summary": "It says the redacted passages could speed up rival developers and offered a confidential briefing instead. METR says those passages hold its most important findings on Anthropic's progress.",
+   "source": "The Decoder",
+   "url": "https://the-decoder.com/anthropic-rejects-uk-parliaments-second-request-for-unredacted-ai-safety-report/",
+   "date": "2026-12-15"
+  },
+  {
+   "feed": "ai",
+   "category": "Open source",
+   "region": "Alibaba",
+   "importance": 2,
+   "tickers": [
+    "BABA"
+   ],
+   "headline": "Alibaba open-sources QwenPaw-Data 2.0, an agent system for enterprise data analysis",
+   "summary": "The Apache-2.0 release covers a task from defining metrics to the final report, with user checks along the way. It reportedly ranks first on the general track of UC Berkeley's DataAgentBench.",
+   "source": "Pandaily",
+   "url": "https://pandaily.com/alibaba-open-sources-qwenpaw-data-2-0-enterprise-analytics-agent",
+   "date": "2026-12-16"
+  },
+  {
+   "feed": "ai",
+   "category": "Capital markets",
+   "region": "Goodfire",
+   "importance": 2,
+   "tickers": [],
+   "headline": "Interpretability start-up Goodfire raises a $200m Series C led by NEA",
+   "summary": "The $2.1bn valuation comes from press reports rather than the company. OpenAI hired Goodfire in November as one of several safety auditors.",
+   "source": "Glonce",
+   "url": "https://glonce.com/goodfire-an-openai-safety-auditor-raises-200m-series/",
+   "date": "2026-12-16"
+  },
+  {
+   "feed": "ai",
+   "category": "Capital markets",
+   "region": "Fireworks AI",
+   "importance": 2,
+   "tickers": [],
+   "headline": "Fireworks is reportedly close to a round valuing it at $32bn, up from $17.5bn in July",
+   "summary": "Atreides and Valor would lead, according to The Information. The company has not been seen confirming it.",
+   "source": "The Information",
+   "url": "https://www.theinformation.com/briefings/exclusive-fireworks-nears-32-billion-valuation-round-led-atreides-valor",
+   "date": "2026-12-16"
+  },
+  {
+   "feed": "ai",
+   "category": "GitHub / open source",
+   "region": "GitHub",
+   "importance": 1,
+   "tickers": [],
+   "headline": "Trending on GitHub: iDroid leads a daily list, with ACE-Music-V1-Flash among the AI entries",
+   "summary": "An automated tracker shows about 13,900 stars for iDroid, 2,900 for a list of free AI APIs and 2,700 for ACE-Music-V1-Flash. The counts have not been checked independently.",
+   "source": "GitHub (daily-trending-repo)",
+   "url": "https://github.com/marc-ko/daily-trending-repo/issues/637",
+   "date": "2026-12-16"
+  },
+  {
+   "feed": "ai",
+   "category": "Robotics",
+   "region": "Black Forest Labs",
+   "importance": 1,
+   "tickers": [],
+   "headline": "What newsletters are covering: The Rundown features Black Forest Labs buying Mimic Robotics",
+   "summary": "Its latest list also has a Swiss Re study reporting 95% fewer injury claims per mile for Waymo, DeepSeek's Flash upgrade alongside the proposed TRACE Act, and OpenAI's Skydive.",
+   "source": "The Rundown AI",
+   "url": "https://www.therundown.ai/news",
+   "date": "2026-12-15"
+  }
+ ]
+}
