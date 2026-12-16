@@ -1,0 +1,421 @@
+{
+ "run_at": "2026-12-16T13:41:00Z",
+ "market_brief": "US retail sales were flat in November as forecast, but sales excluding cars and petrol rose 0.7%, which points to steady underlying demand while futures price about an 80% chance of a January Fed hike. US futures had rebounded before the data, led by chips, after Tuesday's 1.30% fall in the S&P 500. India closed lower, with the Nifty down 0.90% at 25,667 on PSU banks and IT, and the STOXX 600 touched a three-week low as euro zone growth slowed. Bank Indonesia surprised with a rise to 6.25% before the ECB and BoE decide on Thursday and the BoJ on Friday. The dollar index is at 106.3 and USD/JPY at 162.0, while gold is near $3,679, Brent $82.7 and bitcoin $43,900 in the 11:46 UTC snapshot; the US 10-year yield was just below 4.84% this morning, per Saxo.",
+ "ai_brief": "Four US states sued OpenAI, Anthropic, Google, Meta, SpaceX and four Chinese labs, asking a court to halt frontier-model training until safety is independently shown. OpenAI is separately pitching a federal AI agency and a global oversight body, while G20 leaders left Doral without a common approach to AI rules. In funding, Jeff Dean's Discovery Loop is reportedly seeking a valuation of about $22bn, and agent start-up All Purpose raised $180m.",
+ "items": [
+  {
+   "feed": "markets",
+   "category": "Macro data",
+   "region": "US",
+   "importance": 3,
+   "tickers": [
+    "^GSPC",
+    "^TNX"
+   ],
+   "headline": "US retail sales are flat in November as forecast, but spending outside cars and petrol rises 0.7%",
+   "summary": "Petrol station sales fell 5.3%, masking gains in clothing, electronics and online. October was revised up to 0.3%; the report's author estimates the control group also rose about 0.7%, against a 0.4% forecast.",
+   "source": "Ecommerce Paradise (Census data)",
+   "url": "https://ecommerceparadise.com/retail-sales-stall-online-jumps/",
+   "date": "2026-12-16"
+  },
+  {
+   "feed": "markets",
+   "category": "Market move",
+   "region": "US",
+   "importance": 3,
+   "tickers": [
+    "^NDX",
+    "^GSPC",
+    "NVDA",
+    "MU",
+    "AMD"
+   ],
+   "headline": "US futures rebound before the open, led by chips, after Tuesday's 786-point Dow fall",
+   "summary": "At 5:30am ET Nasdaq 100 futures were up 1.06%, the S&P 500 0.7% and the Dow 0.29%. Nvidia gained 1.5% premarket after a 3.6% fall on Tuesday. These levels predate the retail sales report.",
+   "source": "TipRanks",
+   "url": "https://www.tipranks.com/news/stock-market-today-dec-16-futures-rise-as-chip-stocks-rally-ahead-of-retail-sales",
+   "date": "2026-12-16"
+  },
+  {
+   "feed": "markets",
+   "category": "Market move",
+   "region": "India",
+   "importance": 3,
+   "tickers": [
+    "^BSESN",
+    "^NSEI",
+    "^CNXIT",
+    "^CNXPSUBANK"
+   ],
+   "headline": "Update: Sensex closes down 923 points at 83,537 and Nifty at 25,667 as PSU banks and IT slide",
+   "summary": "The falls were 1.09% and 0.90%. PSU banks lost 3.7% and IT 2.6%, with HCL Tech down 4.1%, SBI 4.1% and Reliance 2.4%; Sun Pharma and Tata Steel rose. FIIs had been net buyers of ₹1,068 crore on Tuesday.",
+   "source": "ThePrint",
+   "url": "https://theprint.in/economy/sensex-tanks-922-59-points-nifty-drops-to-25666-70-dragged-by-it-bank-stocks/3128385/",
+   "date": "2026-12-16"
+  },
+  {
+   "feed": "markets",
+   "category": "Central bank",
+   "region": "Indonesia",
+   "importance": 3,
+   "tickers": [],
+   "headline": "Bank Indonesia unexpectedly raises its rate to 6.25% to defend the rupiah",
+   "summary": "More than 60% of economists polled by Reuters had expected a hold. Rates are up 150 bps since May; the rupiah hit a record low of 18,440 per dollar on Tuesday and gained 0.19% after the decision.",
+   "source": "Reuters via WHBL",
+   "url": "https://whbl.com/2026/12/16/indonesia-central-bank-hikes-rates-again-to-defend-rupiah/",
+   "date": "2026-12-16"
+  },
+  {
+   "feed": "markets",
+   "category": "Macro data",
+   "region": "Euro zone",
+   "importance": 3,
+   "tickers": [
+    "EURUSD=X",
+    "^STOXX50E"
+   ],
+   "headline": "Euro zone business growth slows to a six-month low a day before the ECB decides",
+   "summary": "The flash composite PMI fell to 51.3 from 51.9, against a 52.0 forecast, with services at 50.9 and manufacturing at 52.1. Selling-price inflation eased for a third month to its lowest since March.",
+   "source": "Reuters via Yahoo Finance",
+   "url": "https://finance.yahoo.com/economy/articles/euro-zone-growth-slows-six-103004657.html",
+   "date": "2026-12-16"
+  },
+  {
+   "feed": "markets",
+   "category": "Market move",
+   "region": "Europe",
+   "importance": 2,
+   "tickers": [
+    "^STOXX",
+    "VWS.CO"
+   ],
+   "headline": "STOXX 600 falls to its lowest since November 26 as defence, media and luxury shares drop",
+   "summary": "The index was down 0.55% at 631.2 by 09:35 GMT. Luxury lost 2%, with Brunello Cucinelli down 6.8%, while Vestas rose 7.2% after saying a broken blade was not a manufacturing defect.",
+   "source": "Reuters via WTAQ",
+   "url": "https://wtaq.com/2026/12/16/european-shares-at-three-week-low-as-business-activity-data-rate-outlook-weigh/",
+   "date": "2026-12-16"
+  },
+  {
+   "feed": "markets",
+   "category": "Company action",
+   "region": "Europe / US",
+   "importance": 3,
+   "tickers": [
+    "STM",
+    "AMZN"
+   ],
+   "headline": "STMicro signs a second multibillion-dollar Amazon deal, this time for AI data-centre lasers",
+   "summary": "AWS receives warrants for up to 13.6m ST shares at $40.80, about 1.5% of the company. ST is also taking over laser technology and capacity from France's Almae and will invest over $250m at its Tours plant.",
+   "source": "Stock Analysis",
+   "url": "https://stockanalysis.com/news/stmicro-amazon-laser-chip-deal-warrants/",
+   "date": "2026-12-16"
+  },
+  {
+   "feed": "markets",
+   "category": "Earnings / analyst",
+   "region": "US",
+   "importance": 3,
+   "tickers": [
+    "JBL"
+   ],
+   "headline": "Jabil raises its fiscal 2027 outlook to $50.4bn of revenue and $22.25 of core EPS",
+   "summary": "First-quarter revenue rose to $12.5bn from $8.3bn and core EPS to $4.96 from $2.85. The shares were up 12.8% premarket, per Unusual Whales.",
+   "source": "Business Wire via Yahoo Finance",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/jabil-posts-first-quarter-results-123000632.html",
+   "date": "2026-12-16"
+  },
+  {
+   "feed": "markets",
+   "category": "Company action",
+   "region": "Canada / Mexico",
+   "importance": 2,
+   "tickers": [
+    "AG",
+    "EXK",
+    "SI=F"
+   ],
+   "headline": "First Majestic agrees to buy Endeavour Silver in a $2.6bn all-share deal",
+   "summary": "Holders get 0.752 First Majestic shares each, a 32% premium at Tuesday's close that had shrunk to about 24% by early Wednesday. Closing is expected in the second quarter of 2027.",
+   "source": "The Company Chronicle",
+   "url": "https://thecompanychronicle.com/story/first-majestic-buys-endeavour-silver-2-6-billion-december-16-2026",
+   "date": "2026-12-16"
+  },
+  {
+   "feed": "markets",
+   "category": "Company action",
+   "region": "US",
+   "importance": 2,
+   "tickers": [
+    "PRAX",
+    "HRMY",
+    "CSTE",
+    "XENE"
+   ],
+   "headline": "Premarket round-up: Praxis falls 19% on an FDA rejection, Harmony buys Neurelis, Caesarstone files for Chapter 11",
+   "summary": "Harmony will pay $585m in cash plus up to $550m in milestones. Xenon's azetukalner met its goal in a Phase 3 depression trial.",
+   "source": "Wiseek",
+   "url": "https://wiseek.ai/daily/2026-12-16/",
+   "date": "2026-12-16"
+  },
+  {
+   "feed": "markets",
+   "category": "Analyst calls",
+   "region": "Europe",
+   "importance": 2,
+   "tickers": [
+    "TKMS.DE",
+    "PUB.PA",
+    "WPP.L"
+   ],
+   "headline": "Citi cuts TKMS to neutral and BofA downgrades Publicis, hitting defence and media shares",
+   "summary": "TKMS fell 4.7% and Publicis 3.4%. WPP lost nearly 4% after BofA repeated its underperform rating.",
+   "source": "Reuters via WTAQ",
+   "url": "https://wtaq.com/2026/12/16/european-shares-at-three-week-low-as-business-activity-data-rate-outlook-weigh/",
+   "date": "2026-12-16"
+  },
+  {
+   "feed": "markets",
+   "category": "Policy / trade",
+   "region": "US / China",
+   "importance": 3,
+   "tickers": [
+    "NVDA"
+   ],
+   "headline": "Trump says he backed Nvidia's Huang to avert a 2008-style market crisis",
+   "summary": "He compared the turmoil after Huang's resignation to the fall of Lehman Brothers. Nvidia trades about 50% below its peak, and Commerce Secretary Lutnick faces senators on its export licences on Thursday.",
+   "source": "Al Arabiya",
+   "url": "https://english.alarabiya.net/News/united-states/2026/12/16/trump-says-had-to-back-nvidia-ceo-to-avoid-financial-crisis",
+   "date": "2026-12-16"
+  },
+  {
+   "feed": "markets",
+   "category": "Policy / trade",
+   "region": "Global",
+   "importance": 2,
+   "tickers": [
+    "BA"
+   ],
+   "headline": "G20 ends with Russia announcing three 48-hour ceasefires and no US-China truce extension",
+   "summary": "Russia's first pause runs December 24-26. The US-China tariff truce still expires on January 10, and Trump's statement that Xi ordered 250 Boeing aircraft is his own claim.",
+   "source": "GSM Global News",
+   "url": "https://gsmglobalnews.com/article/d20261216-g20finale1.html",
+   "date": "2026-12-16"
+  },
+  {
+   "feed": "markets",
+   "category": "Policy / trade",
+   "region": "EU / China",
+   "importance": 2,
+   "tickers": [
+    "NVDA"
+   ],
+   "headline": "EU and US in contact over reports that Nvidia chips are reaching China through Europe",
+   "summary": "The Financial Times reported buyers using suppliers in the UK, France, Germany and Denmark, often via Hong Kong. Chinese vendors say RTX 5090 prices there rose from about $3,000 to $7,000 in five months.",
+   "source": "VOA",
+   "url": "https://www.voanews.com/a/eu-and-us-in-contact-as-nvidia-chips-reportedly-reach-china-via-europe-20261215/8235421.html",
+   "date": "2026-12-15"
+  },
+  {
+   "feed": "markets",
+   "category": "Hidden / social",
+   "region": "Options / credit",
+   "importance": 2,
+   "tickers": [
+    "^VIX",
+    "HYG"
+   ],
+   "headline": "Positioning: traders pay less for crash protection even as the VIX rises and junk spreads hit a cycle high",
+   "summary": "Saxo puts the VIX at 25.4 with January futures lower, near 23.5, which implies stress is expected to ease. US high-yield spreads widened 4 bps to 382 bps, the widest since early 2025.",
+   "source": "Saxo",
+   "url": "https://home.saxo/en-gb/content/articles/macro/market-quick-take---asian-tech-stocks-try-to-lift-the-mood---16-december-2026-16122026",
+   "date": "2026-12-16"
+  },
+  {
+   "feed": "markets",
+   "category": "Hidden / social",
+   "region": "Crypto",
+   "importance": 2,
+   "tickers": [
+    "BTC-USD"
+   ],
+   "headline": "Crypto Fear & Greed index reads 6, and about 61% of bitcoin supply is reportedly held at a loss",
+   "summary": "The gauge was 5 a day earlier. The same report says Strategy bought only 500 BTC last week, against more than 34,000 in a single week earlier.",
+   "source": "KuCoin",
+   "url": "https://www.kucoin.com/news/articles/crypto-daily-market-report-december-16-2026",
+   "date": "2026-12-16"
+  },
+  {
+   "feed": "markets",
+   "category": "IPO / capital markets",
+   "region": "India",
+   "importance": 2,
+   "tickers": [],
+   "headline": "Svatantra Microfin's ₹2,115 crore IPO opens at ₹104-110; InCred was due to list today at a ₹130 issue price",
+   "summary": "The microlender's issue is ₹1,365 crore of new shares and ₹750 crore from sellers. Carlsberg India opens on Thursday. InCred's listing price was not found in this run.",
+   "source": "Particle",
+   "url": "https://particle.news/story/eight-ipos-to-open-dec-1618-in-india-led-by-svatantra-microfin-and-carlsberg-india",
+   "date": "2026-12-16"
+  },
+  {
+   "feed": "markets",
+   "category": "Week ahead",
+   "region": "Global",
+   "importance": 3,
+   "tickers": [
+    "MU",
+    "NKE",
+    "ACN",
+    "LEN"
+   ],
+   "headline": "Next up: ECB, BoE, Norges Bank, Micron, Nike and Accenture on Thursday; BoJ on Friday",
+   "summary": "Markets price an ECB rise to 2.75% almost fully, a BoE rise to 4.25% at about 80% and a BoJ rise to 1.50% fully. US industrial production and flash PMIs are due later today, then Lennar after the close.",
+   "source": "Saxo",
+   "url": "https://home.saxo/en-gb/content/articles/macro/market-quick-take---asian-tech-stocks-try-to-lift-the-mood---16-december-2026-16122026",
+   "date": "2026-12-16"
+  },
+  {
+   "feed": "ai",
+   "category": "Policy & safety",
+   "region": "US states",
+   "importance": 3,
+   "tickers": [
+    "META",
+    "GOOGL",
+    "BABA"
+   ],
+   "headline": "Four US states sue OpenAI, Anthropic, Google, Meta and others to halt training of frontier models",
+   "summary": "Rhode Island, Kentucky, New Mexico and New Hampshire want a court to bar new frontier models until safety is independently shown; they seek no financial penalties. SpaceX, DeepSeek, Alibaba, Moonshot and Z.ai are also named, and no company had commented.",
+   "source": "Quartz",
+   "url": "https://qz.com/states-sue-openai-anthropic-halt-ai-training-121626",
+   "date": "2026-12-16"
+  },
+  {
+   "feed": "ai",
+   "category": "Policy & safety",
+   "region": "G20",
+   "importance": 2,
+   "tickers": [],
+   "headline": "Trump, Xi and European leaders set out different approaches to AI rules at the G20",
+   "summary": "Trump said the US might regulate alone, with a few partners or in a wider group. Xi invited members to join a Beijing-led AI body launched in July with 29 countries.",
+   "source": "The Korea Times",
+   "url": "https://www.koreatimes.co.kr/world/20261216/trump-xi-and-europeans-differ-over-global-ai-rules",
+   "date": "2026-12-16"
+  },
+  {
+   "feed": "ai",
+   "category": "Policy & safety",
+   "region": "OpenAI",
+   "importance": 3,
+   "tickers": [],
+   "headline": "OpenAI pitches a US federal AI agency and a global oversight body",
+   "summary": "The proposals would set capability limits and allow inspection of frontier models, per a digest of the Axios report, which was not opened in this run.",
+   "source": "Axios",
+   "url": "https://www.axios.com/2026/12/15/exclusive-openai-pitches-new-federal-global-ai-agencies",
+   "date": "2026-12-15"
+  },
+  {
+   "feed": "ai",
+   "category": "Capital markets",
+   "region": "Discovery Loop",
+   "importance": 2,
+   "tickers": [
+    "GOOGL"
+   ],
+   "headline": "Jeff Dean's Discovery Loop is reportedly seeking a valuation of about $22bn",
+   "summary": "That is below the roughly $50bn reportedly sought in September. The start-up announced a $1.2bn seed round on December 2, has no product yet and declined to comment on the valuation.",
+   "source": "AI Affairs",
+   "url": "https://www.aiaffairs.com/markets/jeff-dean-discovery-loop-22-billion-valuation-funding-talks/",
+   "date": "2026-12-16"
+  },
+  {
+   "feed": "ai",
+   "category": "Capital markets",
+   "region": "All Purpose",
+   "importance": 2,
+   "tickers": [],
+   "headline": "Agent-swarm start-up All Purpose raises $180m at a valuation above $1bn",
+   "summary": "NEA, Mozilla Ventures and Databricks are among the backers, per a digest of the report.",
+   "source": "SiliconANGLE",
+   "url": "https://siliconangle.com/2026/12/15/ai-agent-swarm-startup-all-purpose-raises-180m-from-prominent-investors/",
+   "date": "2026-12-15"
+  },
+  {
+   "feed": "ai",
+   "category": "Policy & safety",
+   "region": "OpenAI",
+   "importance": 2,
+   "tickers": [],
+   "headline": "OpenAI publishes research showing GPT-6 Cyber adapting an exploit to a live server",
+   "summary": "The test reportedly gained code execution on a busy NGINX server. Details come from a digest of OpenAI's post.",
+   "source": "OpenAI",
+   "url": "https://openai.com/index/dynamic-weird-machine-programming",
+   "date": "2026-12-15"
+  },
+  {
+   "feed": "ai",
+   "category": "Open source",
+   "region": "Alibaba",
+   "importance": 2,
+   "tickers": [
+    "BABA"
+   ],
+   "headline": "Alibaba releases OpenGuardrail, a set of guardrails for AI agents",
+   "summary": "It was listed among Tuesday's research releases. Licence and benchmark details were not checked in this run.",
+   "source": "MarkTechPost",
+   "url": "https://www.marktechpost.com/2026/12/15/alibaba-openguardrail-ai-agent-guardrails/",
+   "date": "2026-12-15"
+  },
+  {
+   "feed": "ai",
+   "category": "Model launch",
+   "region": "Base Labs",
+   "importance": 1,
+   "tickers": [],
+   "headline": "Base Labs' Nibbling model reportedly uses 35% fewer output tokens than its base",
+   "summary": "It is a further-trained version of Inkling 2 Small. The figure comes from a digest and has not been checked independently.",
+   "source": "MarkTechPost",
+   "url": "https://www.marktechpost.com/2026/12/15/base-labs-nibbling-inkling-2-small-post-trained-model/",
+   "date": "2026-12-15"
+  },
+  {
+   "feed": "ai",
+   "category": "Industry",
+   "region": "Allstate",
+   "importance": 2,
+   "tickers": [
+    "ALL"
+   ],
+   "headline": "Allstate attributes a major technology outage to AI-driven cyberattacks",
+   "summary": "TechCrunch reported the insurer's admission. The scale and cost of the outage were not checked in this run.",
+   "source": "TechCrunch",
+   "url": "https://techcrunch.com/2026/12/15/allstate-finally-admits-massive-tech-outage-was-caused-by-ai-driven-cyberattacks/",
+   "date": "2026-12-15"
+  },
+  {
+   "feed": "ai",
+   "category": "GitHub / open source",
+   "region": "GitHub",
+   "importance": 2,
+   "tickers": [],
+   "headline": "Trending on GitHub: hyperframes adds about 3,200 stars, with agent-context tools close behind",
+   "summary": "The AI video editor leads an automated daily digest, followed by red-team agent Decepticon (+1,685) and context-mode (+968). The digest sees attention on tools around coding agents rather than new models.",
+   "source": "GitHub (ai-radar)",
+   "url": "https://github.com/HuggerHustle/ai-radar/issues/491",
+   "date": "2026-12-16"
+  },
+  {
+   "feed": "ai",
+   "category": "Industry",
+   "region": "Newsletters",
+   "importance": 1,
+   "tickers": [
+    "GOOGL"
+   ],
+   "headline": "What newsletters are covering: Google's quantum computer at MIT, Gemini glasses and household robots",
+   "summary": "The Rundown's list also has Matic's Droid clutter robot and Hyprlabs' delivery robot, which targets a 20-cent cost. It showed no December 16 stories when checked.",
+   "source": "The Rundown AI",
+   "url": "https://www.therundown.ai/news",
+   "date": "2026-12-15"
+  }
+ ]
+}
