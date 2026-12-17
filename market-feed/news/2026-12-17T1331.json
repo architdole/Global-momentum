@@ -1,0 +1,417 @@
+{
+ "run_at": "2026-12-17T13:31:00Z",
+ "market_brief": "The two big European decisions split: the ECB raised its deposit rate to 2.75% and lifted its 2027 inflation forecast to 3.1%, while the Bank of England surprised by holding at 4.0% in a 5-4 vote. Sterling slipped to about $1.2765 before the ECB announcement, and the STOXX 600 was up 1.1% as chip shares rebounded. Nasdaq 100 futures were up about 1.9% early in New York, with Nvidia about 5% higher, after Taiwan gained 3.8% and the Nikkei 3.0%. India was flat, with the Nifty at 25,660 as IT shares fell before Accenture beat estimates. The US 10-year yield closed at 4.90% on Wednesday, the dollar index is at 106.2, Brent $86.6, gold about $3,704 and bitcoin about $45,600; Micron reports tonight, after a Wells Fargo downgrade, and the BoJ decides on Friday.",
+ "ai_brief": "OpenAI is reportedly discussing an IPO filing as early as late February for a spring listing, while it still tries to close a $20bn round. The US Justice Department confirmed a breach during a wave of AI-powered attacks on a Microsoft flaw. House Democrats published an 'AI Bill of Rights', and a court approved the $24.7m sale of Character.AI's app.",
+ "items": [
+  {
+   "feed": "markets",
+   "category": "Central bank",
+   "region": "Euro zone",
+   "importance": 3,
+   "tickers": [
+    "EURUSD=X",
+    "^STOXX50E"
+   ],
+   "headline": "ECB raises its deposit rate to 2.75% and lifts its 2027 inflation forecast to 3.1% from 2.5%",
+   "summary": "It is the third rise this year and takes effect on December 23. The ECB says the energy shock has been more persistent than expected but gives no signal on further moves; 2026 growth is now seen at 1.1%, up from 0.9%.",
+   "source": "StockAnalysis",
+   "url": "https://stockanalysis.com/news/ecb-raises-rates-december-2026",
+   "date": "2026-12-17"
+  },
+  {
+   "feed": "markets",
+   "category": "Central bank",
+   "region": "UK",
+   "importance": 3,
+   "tickers": [
+    "GBPUSD=X",
+    "^FTSE"
+   ],
+   "headline": "Bank of England unexpectedly holds at 4.0% in a 5-4 vote",
+   "summary": "Four members wanted 4.25%. The Bank now sees inflation peaking near 4%, lower than it expected in November, and says a rise as soon as February is possible. Inflation was 3.6% in November.",
+   "source": "StockAnalysis",
+   "url": "https://stockanalysis.com/news/bank-of-england-holds-rates-december-2026/",
+   "date": "2026-12-17"
+  },
+  {
+   "feed": "markets",
+   "category": "Hidden / social",
+   "region": "UK",
+   "importance": 2,
+   "tickers": [
+    "GBPUSD=X"
+   ],
+   "headline": "Prediction markets missed the BoE: Polymarket had a rise at 91% and Kalshi at 90% hours before the hold",
+   "summary": "The Polymarket odds had jumped 14 points in a day. Euronews put market pricing nearer 74% after Wednesday's inflation data, while economists were split 34 to 26 in a Reuters poll.",
+   "source": "Unusual Whales",
+   "url": "https://unusualwhales.com/news/bank-of-england-december-hike-odds-polymarket-2026-12-17",
+   "date": "2026-12-17"
+  },
+  {
+   "feed": "markets",
+   "category": "Market move",
+   "region": "UK / Euro zone",
+   "importance": 1,
+   "tickers": [
+    "EURGBP=X",
+    "GBPUSD=X"
+   ],
+   "headline": "Sterling weakens after the surprise hold, with EUR/GBP up about 0.4% to 0.8396",
+   "summary": "The move was recorded before the ECB announcement. In this run's 12:58 UTC price snapshot GBP/USD was 0.6% lower at about 1.2765.",
+   "source": "FXStreet",
+   "url": "https://fxstreet.com/news/euro-climbs-against-british-pound-after-surprise-boe-hold-ecb-decision-looms-202612171234",
+   "date": "2026-12-17"
+  },
+  {
+   "feed": "markets",
+   "category": "Market move",
+   "region": "US",
+   "importance": 3,
+   "tickers": [
+    "NQ=F",
+    "ES=F",
+    "NVDA",
+    "AMD"
+   ],
+   "headline": "US futures extend the chip rally: Nasdaq 100 +1.9% and S&P 500 +1.2%, with Nvidia up about 5% before the open",
+   "summary": "The figures are from about 6:25am New York time. The 10-year Treasury yield was also higher, at about 4.93%, and futures price roughly an 80% chance of a January Fed rise.",
+   "source": "The Company Chronicle",
+   "url": "https://thecompanychronicle.com/story/before-the-bell-december-17-2026",
+   "date": "2026-12-17"
+  },
+  {
+   "feed": "markets",
+   "category": "Market move",
+   "region": "Europe",
+   "importance": 2,
+   "tickers": [
+    "^STOXX",
+    "STMPA.PA",
+    "IFX.DE",
+    "ASML.AS"
+   ],
+   "headline": "European shares rebound from a three-week low as chip stocks jump: STMicro +6.3%, Infineon +4.8%",
+   "summary": "The STOXX 600 had lost nearly 4% over five sessions and was up 0.75% in early trade. Resources rose 2.5% and energy 2%, while L'Oréal and EssilorLuxottica each fell about 1.5%.",
+   "source": "Reuters via WTBX",
+   "url": "https://wtbx.com/2026/12/17/european-shares-rebound-on-tech-boost-ahead-of-ecb-decision/",
+   "date": "2026-12-17"
+  },
+  {
+   "feed": "markets",
+   "category": "Analyst calls",
+   "region": "US",
+   "importance": 3,
+   "tickers": [
+    "MU"
+   ],
+   "headline": "Wells Fargo downgrades Micron to Equal Weight hours before results, cutting its target to $860 from $1,400",
+   "summary": "The bank sees margin expectations peaking and new memory supply arriving in the second half of 2027. Bernstein downgraded the stock on December 7; consensus for tonight is EPS of about $38.2-38.4.",
+   "source": "Crypto Briefing",
+   "url": "https://cryptobriefing.com/wells-fargo-downgrades-micron-equal-weight/",
+   "date": "2026-12-17"
+  },
+  {
+   "feed": "markets",
+   "category": "Earnings / analyst",
+   "region": "US / India IT",
+   "importance": 3,
+   "tickers": [
+    "ACN",
+    "TCS.NS",
+    "INFY.NS"
+   ],
+   "headline": "Accenture beats: revenue $19.4bn and EPS $4.06, with shares up about 7.5% before the open",
+   "summary": "Bookings rose 2% to $21.45bn and the 3-6% local-currency growth outlook is unchanged. Reported EPS guidance was lowered to $14.11-14.53, mainly on currency. Results came after Indian IT shares had closed lower.",
+   "source": "Startup Fortune",
+   "url": "https://startupfortune.com/accenture-beats-on-bookings-and-holds-its-2027-outlook-as-shares-jump-premarket/",
+   "date": "2026-12-17"
+  },
+  {
+   "feed": "markets",
+   "category": "Market move",
+   "region": "India",
+   "importance": 2,
+   "tickers": [
+    "^BSESN",
+    "^NSEI",
+    "TCS.NS",
+    "INFY.NS"
+   ],
+   "headline": "Update: Sensex closes up 49 points at 83,587 and Nifty flat at 25,660, recovering from early losses",
+   "summary": "Nifty IT fell 2%, with TCS down 2.7% and Infosys 2.5%, after CLSA's downgrades. Pharma rose 1.4%, small caps 0.9% and ICICI Bank 1.6%.",
+   "source": "HDFC Sky",
+   "url": "https://hdfcsky.com/news/market-close-report-today-december-17-2026-nifty-sensex-flatline-on-crude-fed",
+   "date": "2026-12-17"
+  },
+  {
+   "feed": "markets",
+   "category": "Market move",
+   "region": "India",
+   "importance": 2,
+   "tickers": [
+    "INR=X",
+    "BZ=F"
+   ],
+   "headline": "Rupee closes 15 paise weaker at 92.28 per dollar as oil climbs",
+   "summary": "The level is provisional. Brent was up 1.6% at $87.57 after the tanker attacks, while foreign buying and hopes for trade deals limited the fall.",
+   "source": "PTI via The Sen Times",
+   "url": "https://thesentimes.com/rupee-settles-15-paise-lower-at-92-28-against-us-dollar/",
+   "date": "2026-12-17"
+  },
+  {
+   "feed": "markets",
+   "category": "IPO / capital markets",
+   "region": "India",
+   "importance": 2,
+   "tickers": [],
+   "headline": "Carlsberg India's ₹3,673 crore IPO is 62% subscribed by 3:30pm on day one",
+   "summary": "Non-institutional investors had bid for 97% of their portion, retail 70% and institutions 22%. Later trackers showed about 0.8 times; the issue closes on December 21.",
+   "source": "Business Today",
+   "url": "https://www.businesstoday.in/markets/ipo-corner/story/carlsberg-india-ipo-receives-62-subscription-on-day-1-check-lot-size-price-band-and-other-key-details-574032-2026-12-17",
+   "date": "2026-12-17"
+  },
+  {
+   "feed": "markets",
+   "category": "Policy / trade",
+   "region": "EU",
+   "importance": 2,
+   "tickers": [],
+   "headline": "EU fines TikTok a record €1.91bn under the Digital Services Act over addictive design",
+   "summary": "TikTok must disable features such as infinite scroll and has until the end of May 2027 to submit a plan. It will appeal. Meta faces a similar case over Instagram and Facebook.",
+   "source": "StockAnalysis",
+   "url": "https://stockanalysis.com/news/eu-fines-tiktok-addictive-design/",
+   "date": "2026-12-17"
+  },
+  {
+   "feed": "markets",
+   "category": "Policy / trade",
+   "region": "US / China",
+   "importance": 2,
+   "tickers": [
+    "NVDA"
+   ],
+   "headline": "Bessent says the US will not sell China AI chips more advanced than Nvidia's H200",
+   "summary": "The comment tempers reports that President Trump offered more chip exports. Commerce Secretary Lutnick was due before the Senate Banking Committee at 9am New York time, after this run's cut-off.",
+   "source": "Reuters via WKZO",
+   "url": "https://wkzo.com/2026/12/17/wall-st-futures-rise-as-chips-extend-rally-micron-results-awaited/",
+   "date": "2026-12-17"
+  },
+  {
+   "feed": "markets",
+   "category": "Policy / trade",
+   "region": "US / South Korea",
+   "importance": 2,
+   "tickers": [
+    "005930.KS"
+   ],
+   "headline": "Lutnick and Seoul deny a Financial Times report that Washington sought a 15% stake in Samsung",
+   "summary": "Lutnick reportedly demanded a retraction and an apology. The report and denials are as summarised by Oninvest; the FT article was not opened.",
+   "source": "Oninvest",
+   "url": "https://en.oninvest.com/article/top-stories-this-morning-openai-is-targeting-a-spring-ipo-anthropic-is-seeking-17-billion",
+   "date": "2026-12-17"
+  },
+  {
+   "feed": "markets",
+   "category": "Earnings / analyst",
+   "region": "US",
+   "importance": 2,
+   "tickers": [
+    "KMX"
+   ],
+   "headline": "CarMax rises about 5% before the open as EPS of $0.76 beats and used-car sales jump",
+   "summary": "Revenue rose 15.3% to $6.7bn and comparable used-unit sales 13.5%. Its finance arm funded 23% of lower-credit Tier 2 volume, up from 11% a year earlier.",
+   "source": "The Company Chronicle",
+   "url": "https://thecompanychronicle.com/story/before-the-bell-december-17-2026",
+   "date": "2026-12-17"
+  },
+  {
+   "feed": "markets",
+   "category": "Earnings / analyst",
+   "region": "US",
+   "importance": 1,
+   "tickers": [
+    "STLD"
+   ],
+   "headline": "Steel Dynamics guides fourth-quarter EPS to $5.51-5.55, below the $5.98 consensus",
+   "summary": "The midpoint is about 7.5% under the average analyst estimate.",
+   "source": "Daily Political",
+   "url": "https://www.dailypolitical.com/2026/12/17/steel-dynamics-nasdaqstld-announces-q4-2026-earnings-guidance.html",
+   "date": "2026-12-17"
+  },
+  {
+   "feed": "markets",
+   "category": "Central bank",
+   "region": "Norway",
+   "importance": 1,
+   "tickers": [
+    "NOK=X"
+   ],
+   "headline": "Norges Bank keeps its rate at 4.50%, as forecast",
+   "summary": "A separate headline from Tilt says the bank indicated further rises may be needed. The next decision is on January 21.",
+   "source": "Forex Fundamentals",
+   "url": "https://forexfundamentals.com/economic-calendar/norges-bank/2026-12-17",
+   "date": "2026-12-17"
+  },
+  {
+   "feed": "markets",
+   "category": "Company action",
+   "region": "Italy / France",
+   "importance": 1,
+   "tickers": [
+    "OR.PA",
+    "EL.PA"
+   ],
+   "headline": "Armani's foundation sells 15% of the fashion house, including 10% to L'Oréal and 2% to EssilorLuxottica",
+   "summary": "The founder's heirs take the other 3%, following instructions in his will. The price was not disclosed; L'Oréal gets a board seat and completion is expected early in 2027.",
+   "source": "GlobeNewswire",
+   "url": "https://www.globenewswire.com/news-release/2026/12/16/3422985/0/en/essilorluxottica-fondazione-giorgio-armani-announces-the-sale-of-a-15-stake-in-giorgio-armani-s-p-a-to-l-or%C3%A9al-essilorluxottica-and-the-armani-family.html",
+   "date": "2026-12-16"
+  },
+  {
+   "feed": "markets",
+   "category": "Week ahead",
+   "region": "Global",
+   "importance": 2,
+   "tickers": [
+    "MU",
+    "NKE",
+    "^N225"
+   ],
+   "headline": "Next up: Micron and Nike after the US close, then the BoJ on Friday, with 1.50% expected",
+   "summary": "All 70 economists in a Reuters poll expect the BoJ to move from 1.25%. Micron consensus is about $62.2bn of revenue. US jobless claims and housing data were due at 8:30am New York time and were not yet confirmed in this run.",
+   "source": "Eurasia Business News",
+   "url": "https://eurasiabusinessnews.com/2026/12/17/stock-market-futures-today-december-17-nasdaq-100-jumps-nearly-2-ahead-of-micron-earnings-and-ecb-decision/",
+   "date": "2026-12-17"
+  },
+  {
+   "feed": "ai",
+   "category": "Capital markets",
+   "region": "OpenAI",
+   "importance": 3,
+   "tickers": [],
+   "headline": "OpenAI is reportedly discussing an IPO filing as early as late February for a spring 2027 listing",
+   "summary": "The Information's report, as summarised by Oninvest, says OpenAI expects $35bn of revenue and $45bn of cash spending in 2026. It is still trying to close a $20bn round at a $1.25tn valuation.",
+   "source": "Oninvest",
+   "url": "https://en.oninvest.com/article/top-stories-this-morning-openai-is-targeting-a-spring-ipo-anthropic-is-seeking-17-billion",
+   "date": "2026-12-17"
+  },
+  {
+   "feed": "ai",
+   "category": "Policy & safety",
+   "region": "US",
+   "importance": 3,
+   "tickers": [
+    "MSFT"
+   ],
+   "headline": "US Justice Department confirms a breach during a wave of AI-powered attacks on a Microsoft flaw",
+   "summary": "The department says a legacy system due for retirement was hit and taken offline. Microsoft patched the flaw on December 8, but nearly 80 government agencies have reportedly been targeted.",
+   "source": "Silicon Republic",
+   "url": "https://www.siliconrepublic.com/enterprise/us-justice-department-hit-in-swarm-of-ai-powered-hacks",
+   "date": "2026-12-17"
+  },
+  {
+   "feed": "ai",
+   "category": "Policy & safety",
+   "region": "US Congress",
+   "importance": 2,
+   "tickers": [],
+   "headline": "House Democrats publish an 'AI Bill of Rights' to guide regulation in the next Congress",
+   "summary": "It was released by Speaker-designate Jeffries and the party's AI commission, and the Washington Times reports an early vote is planned. Only the announcements were seen in this run, not the full text.",
+   "source": "House Democratic Leader",
+   "url": "https://democraticleader.house.gov/media/press-releases/speaker-designate-jeffries-house-democratic-commission-ai-and-innovation",
+   "date": "2026-12-16"
+  },
+  {
+   "feed": "ai",
+   "category": "Capital markets",
+   "region": "Character.AI",
+   "importance": 2,
+   "tickers": [
+    "DIS"
+   ],
+   "headline": "Court approves Character.AI's $24.7m sale to Smirks and Pangs after a $40m bid is disqualified",
+   "summary": "The judge accepted concerns that the higher bid, backed by Justin Sun, could be blocked over data rules. The deal cannot close until concerns about children's data are settled, and a $20m Disney licence awaits a ruling.",
+   "source": "Reuters via WHTC",
+   "url": "https://whtc.com/2026/12/16/character-ai-gets-court-approval-to-sell-its-business-for-25-million/",
+   "date": "2026-12-16"
+  },
+  {
+   "feed": "ai",
+   "category": "Capital markets",
+   "region": "Replit / Cline",
+   "importance": 2,
+   "tickers": [],
+   "headline": "Replit buys Cline, the open-source coding agent",
+   "summary": "The deal is aimed at giving Replit more enterprise deployment options, according to a daily digest. Terms were not seen in this run.",
+   "source": "AI News digest",
+   "url": "https://aienews.org/digest/2026-12-17/",
+   "date": "2026-12-17"
+  },
+  {
+   "feed": "ai",
+   "category": "Model launch",
+   "region": "Google",
+   "importance": 2,
+   "tickers": [
+    "GOOGL"
+   ],
+   "headline": "Update on Titanium: Google's cyber model reportedly found 140 unknown Chrome flaws, about five times rival models",
+   "summary": "It is also said to have finished a penetration test in 15 minutes that earlier took over 370 agent-hours. These are Google's claims, and access is limited to vetted partners.",
+   "source": "wpnews",
+   "url": "https://wpnews.pro/news/ai-news-december-17-2026-ags-sue-six-labs-to-freeze-training-google-s-cyber-140",
+   "date": "2026-12-17"
+  },
+  {
+   "feed": "ai",
+   "category": "Industry",
+   "region": "Global",
+   "importance": 2,
+   "tickers": [
+    "NVDA"
+   ],
+   "headline": "MIT Technology Review's year in charts: frontier training compute is growing about fivefold a year",
+   "summary": "It puts Chinese open-weight models three to six months behind US ones, and cites a Pew poll in which 72% of Americans say AI is moving too fast. Nvidia's value fell from $5.8tn in October to just under $3tn.",
+   "source": "MIT Technology Review",
+   "url": "https://www.technologyreview.com/2026/12/17/1153367/charts-ai-2026/",
+   "date": "2026-12-17"
+  },
+  {
+   "feed": "ai",
+   "category": "Industry",
+   "region": "Nvidia",
+   "importance": 1,
+   "tickers": [
+    "NVDA"
+   ],
+   "headline": "About $200m of stolen Nvidia chips are reportedly found in tractor-trailers in California",
+   "summary": "The CNBC story was seen through a daily digest and the original was not opened.",
+   "source": "AI News digest",
+   "url": "https://aienews.org/digest/2026-12-17/",
+   "date": "2026-12-16"
+  },
+  {
+   "feed": "ai",
+   "category": "GitHub / open source",
+   "region": "GitHub",
+   "importance": 1,
+   "tickers": [],
+   "headline": "Opensky, an open-source agent that controls a desktop by voice or text, draws attention on Hacker News",
+   "summary": "It runs on Mac, Windows and Linux with ChatGPT or Gemini Live, or fully offline through Ollama. Commenters noted that the demo video is sped up.",
+   "source": "GitHub",
+   "url": "https://github.com/saadkamal/opensky",
+   "date": "2026-12-17"
+  },
+  {
+   "feed": "ai",
+   "category": "Hidden / social",
+   "region": "OpenAI",
+   "importance": 1,
+   "tickers": [],
+   "headline": "Forum talk: a ChatGPT Plus user cancels after chat and Codex are put on the same usage limit",
+   "summary": "The post on OpenAI's developer forum lists Google, Anthropic, OpenRouter and xAI as services the author still pays for. It is one user's account, not evidence of a wider trend.",
+   "source": "OpenAI Developer Community",
+   "url": "https://community.openai.com/t/december-who-got-paid-who-didnt-and-why/1435053",
+   "date": "2026-12-17"
+  }
+ ]
+}
