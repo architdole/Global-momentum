@@ -1,0 +1,477 @@
+{
+ "run_at": "2026-12-17T01:31:00Z",
+ "market_brief": "US stocks broke a losing run on Wednesday, with the S&P 500 up 1.17% to 6,974 and the Philadelphia semiconductor index up 6.0%, helped by an $8.5bn Apple-Micron memory deal and hopes of more chip exports to China. The S&P 500 is still 3.9% lower over the week, and yields rose rather than fell: the 10-year gained 5.6 bps to 4.90% and the dollar index 0.8% to 106.6. Korea and Japan followed chips higher in early Thursday trade. Lennar fell about 9% after hours on an earnings miss, hours after homebuilder confidence hit its lowest since 2012. In India, foreigners bought ₹1,984 crore of shares even as the Sensex fell 923 points, and the EU trade agreement was signed. The ECB and BoE decide today, Micron reports after the US close and the BoJ decides on Friday; gold closed near $3,675, Brent near $85 and bitcoin near $43,800 in the latest snapshot.",
+ "ai_brief": "Financing is the main theme: Anthropic is reportedly in talks to borrow $17bn for Nvidia chips, while Fortune says OpenAI is struggling to fill a round of up to $20bn even at a lower $1.25tn valuation. Google launched Titanium, a cybersecurity model limited to selected partners. Physical Intelligence raised $1.5bn at a $20.6bn valuation for robot AI, and the Pentagon reportedly wants about $50bn for AI computing.",
+ "items": [
+  {
+   "feed": "markets",
+   "category": "Market move",
+   "region": "US",
+   "importance": 3,
+   "tickers": [
+    "^GSPC",
+    "^IXIC",
+    "^SOX",
+    "AMD",
+    "MU",
+    "NVDA"
+   ],
+   "headline": "Wall Street rebounds: S&P 500 +1.17% to 6,974 as the semiconductor index jumps 6%",
+   "summary": "The Nasdaq Composite rose 1.48% and the Dow 0.43%. AMD gained 9.3%, Micron 7.9%, Intel 4.5% and Nvidia 3.4% after the Micron-Apple deal and China's account that Trump is willing to export more chips.",
+   "source": "Seoul Economic Daily",
+   "url": "https://en.sedaily.com/world/2026/12/17/chip-stocks-rebound-on-micron-apple-deal-china-hopes-nasdaq",
+   "date": "2026-12-17"
+  },
+  {
+   "feed": "markets",
+   "category": "Company action",
+   "region": "US",
+   "importance": 3,
+   "tickers": [
+    "MU",
+    "AAPL"
+   ],
+   "headline": "Apple commits about $8.5bn to buy US-made memory from Micron's Virginia plant",
+   "summary": "The chips are for Apple's in-house 5G modems, with production due to start in 2028. Micron will put over $1bn into expanding the Manassas site.",
+   "source": "Stocktwits via Yahoo Finance",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/micron-apple-strike-8-5b-145544768.html",
+   "date": "2026-12-16"
+  },
+  {
+   "feed": "markets",
+   "category": "Market move",
+   "region": "South Korea / Japan",
+   "importance": 3,
+   "tickers": [
+    "^KS11",
+    "^N225",
+    "000660.KS",
+    "005930.KS"
+   ],
+   "headline": "KOSPI opens 3% higher and the Nikkei gains 1.6% in early Thursday trade",
+   "summary": "The KOSPI pared its gain to about 1.7% at 5,124, while the Nikkei was near 58,969. SK Hynix rose 3.2% and Samsung 2.1% in early trade; S&P 500 futures were up 0.3%.",
+   "source": "JBizNews",
+   "url": "https://jbiznews.com/south-korean-and-japanese-stocks-rise-after-wall-street-chip-rally/",
+   "date": "2026-12-16"
+  },
+  {
+   "feed": "markets",
+   "category": "Policy / trade",
+   "region": "India / EU",
+   "importance": 3,
+   "tickers": [
+    "^NSEI"
+   ],
+   "headline": "India and the EU sign their free trade agreement",
+   "summary": "The European Commission announced the signing on Wednesday, after negotiations were concluded in January. This run did not confirm when the agreement takes effect.",
+   "source": "European Commission",
+   "url": "https://ec.europa.eu/commission/presscorner/detail/en/ip_26_2838",
+   "date": "2026-12-16"
+  },
+  {
+   "feed": "markets",
+   "category": "Earnings / analyst",
+   "region": "US",
+   "importance": 3,
+   "tickers": [
+    "LEN"
+   ],
+   "headline": "Lennar falls about 9% after hours as quarterly EPS of $0.79 misses the $1.44 estimate",
+   "summary": "Revenue fell to $7.65bn from $9.37bn and new orders dropped 20%. Gross margin on home sales was 12.2%, and the CEO said the market had materially deteriorated.",
+   "source": "Benzinga",
+   "url": "https://www.benzinga.com/markets/earnings/26/12/64233345/len-earnings-q4-fy2026",
+   "date": "2026-12-16"
+  },
+  {
+   "feed": "markets",
+   "category": "Macro data",
+   "region": "US",
+   "importance": 2,
+   "tickers": [
+    "LEN"
+   ],
+   "headline": "US homebuilder confidence slips to 24, the lowest since April 2012",
+   "summary": "The index was 25 in November and has been below 50 for 32 months. The average price cut rose to 7%, and the builders' association expects single-family construction to fall further in 2027.",
+   "source": "Stock Analysis",
+   "url": "https://stockanalysis.com/news/home-builder-sentiment-december-2026/",
+   "date": "2026-12-16"
+  },
+  {
+   "feed": "markets",
+   "category": "Central bank",
+   "region": "US",
+   "importance": 3,
+   "tickers": [
+    "^TNX",
+    "DX-Y.NYB"
+   ],
+   "headline": "Fed split shows: Bowman says the labour market 'does not appear to be tight' a day after Williams backs more hikes",
+   "summary": "Bowman tied much of this year's inflation rise to energy and flagged data-centre risks. In the latest projections 17 of 18 officials saw two or three hikes in 2027 and one saw two cuts; separately, Goldman moved its final hike call to January from March, per Reuters.",
+   "source": "Axios",
+   "url": "https://axios.com/2026/12/16/fed-labor-market-bowman-williams",
+   "date": "2026-12-16"
+  },
+  {
+   "feed": "markets",
+   "category": "Company action",
+   "region": "Europe",
+   "importance": 2,
+   "tickers": [
+    "STLA"
+   ],
+   "headline": "Stellantis drops about 9% to a record low after a report that it is delaying supplier payments",
+   "summary": "Bloomberg reported that at least four suppliers had payments pushed into 2027, one worth over €50m. The company says its production cuts align output with demand; the shares are down more than 70% this year.",
+   "source": "Yahoo Finance",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/stellantis-shares-down-9-payments-182818262.html",
+   "date": "2026-12-16"
+  },
+  {
+   "feed": "markets",
+   "category": "Analyst calls",
+   "region": "US",
+   "importance": 2,
+   "tickers": [
+    "CRM",
+    "PEP",
+    "NBIS",
+    "TT",
+    "GD",
+    "CAT"
+   ],
+   "headline": "Downgrades: KeyBanc cuts Salesforce to Underweight; Morgan Stanley takes General Dynamics down two notches",
+   "summary": "Baird cut Nebius to Neutral with a $110 target (from $200), Piper Sandler cut PepsiCo to Neutral and Evercore ISI cut Trane to In-Line. Salesforce's new target is $145 and General Dynamics' is $400.",
+   "source": "Benzinga",
+   "url": "https://www.benzinga.com/analyst-stock-ratings/downgrades/26/12/64199360/this-salesforce-analyst-turns-bearish-here-are-top-5-downgrades-for-wednesday",
+   "date": "2026-12-16"
+  },
+  {
+   "feed": "markets",
+   "category": "Company action",
+   "region": "US",
+   "importance": 2,
+   "tickers": [
+    "JBL",
+    "CAT",
+    "ALKS",
+    "AAPL"
+   ],
+   "headline": "US movers: Fervo Energy +23% on a US loan of up to $4.8bn, Alkermes +27% on trial data, Jabil +19%",
+   "summary": "Caterpillar rose 2.5% after a Barclays upgrade to overweight, and Apple is reportedly scaling back Vision Pro sales. The moves were recorded at about 3pm New York time.",
+   "source": "Bloomberg via Swissinfo",
+   "url": "https://www.swissinfo.ch/eng/us-stocks-climb-as-improved-ai-sentiment-boosts-tech-shares/92556145",
+   "date": "2026-12-16"
+  },
+  {
+   "feed": "markets",
+   "category": "Commodities",
+   "region": "Global",
+   "importance": 2,
+   "tickers": [
+    "BZ=F",
+    "CL=F",
+    "GC=F"
+   ],
+   "headline": "Update: Brent reportedly settles up 3.6% at $86.18 as US crude stocks fall and Gulf tankers are attacked",
+   "summary": "WTI rose 3.0% to $78.34 after US government data showed a 2.1m-barrel draw. Worries about oversupply limited the gain; gold fell about 1.7% to $3,675 as the dollar strengthened.",
+   "source": "Eurasia Business News",
+   "url": "https://eurasiabusinessnews.com/2026/12/17/stock-market-at-close-december-16-2026-nasdaq-jumps-1-5-as-micron-apple-deal-sparks-tech-rebound/",
+   "date": "2026-12-17"
+  },
+  {
+   "feed": "markets",
+   "category": "Macro data",
+   "region": "New Zealand",
+   "importance": 2,
+   "tickers": [],
+   "headline": "New Zealand GDP grows 0.3% in the September quarter, below the 0.5% forecast",
+   "summary": "The June quarter was revised to zero growth from 0.2%. Westpac says output is about 0.8% below the central bank's December estimate and sees January's inflation data as key for February's decision.",
+   "source": "Westpac",
+   "url": "https://www.westpaciq.com.au/economics/2026/12/first-impressions-nz-gdp-sep-quarter-2026",
+   "date": "2026-12-17"
+  },
+  {
+   "feed": "markets",
+   "category": "Macro data",
+   "region": "Australia",
+   "importance": 2,
+   "tickers": [
+    "AUDUSD=X"
+   ],
+   "headline": "Australian unemployment falls to 4.8%, but 41,800 full-time jobs are lost",
+   "summary": "Total employment rose 17,900 against about 25,000 expected, all from part-time work. The Australian dollar edged up to about $0.6405 from an 18-month low.",
+   "source": "investingLive",
+   "url": "https://investinglive.com/news/australian-unemployment-falls-to-4-8-but-42-000-full-time-jobs-disappear/",
+   "date": "2026-12-17"
+  },
+  {
+   "feed": "markets",
+   "category": "Market move",
+   "region": "India",
+   "importance": 3,
+   "tickers": [
+    "^NSEI",
+    "^NSEBANK",
+    "INR=X"
+   ],
+   "headline": "Foreign investors buy ₹1,984 crore of Indian shares on a day the Sensex falls 923 points",
+   "summary": "It was their third straight session of net buying, while domestic institutions sold ₹426 crore. Data Patterns rose over 8%; the rupee ended at 92.11.",
+   "source": "CNBC-TV18 via TradingView",
+   "url": "https://www.tradingview.com/news/cnbctv:24ec54fb8094b:0/",
+   "date": "2026-12-16"
+  },
+  {
+   "feed": "markets",
+   "category": "Policy / trade",
+   "region": "India",
+   "importance": 2,
+   "tickers": [],
+   "headline": "SEBI ends name-wise pay disclosure for mutual fund executives",
+   "summary": "Fund houses will publish combined pay for the CEO, CIO and COO and for the 10 highest-paid staff, plus the CEO-to-median ratio. Current unitholders can request combined pay for their scheme's managers; the rules apply from December 15.",
+   "source": "Business Today",
+   "url": "https://www.businesstoday.in/mutual-funds/story/how-much-does-your-mutual-fund-manager-earn-sebi-changes-disclosure-rules-but-theres-a-catch-573750-2026-12-16",
+   "date": "2026-12-16"
+  },
+  {
+   "feed": "markets",
+   "category": "Policy / trade",
+   "region": "India",
+   "importance": 2,
+   "tickers": [
+    "^CNXPSUBANK"
+   ],
+   "headline": "RBI bars business correspondents from sharing lenders' credit risk from April 2027",
+   "summary": "The ban covers guarantees and credit enhancement. Individual agents must serve a single bank, and the separate 'business facilitator' category is abolished.",
+   "source": "Business Standard",
+   "url": "https://www.business-standard.com/finance/news/rbi-overhauls-business-correspondent-norms-prohibits-credit-risk-sharing-126121501443_1.html",
+   "date": "2026-12-15"
+  },
+  {
+   "feed": "markets",
+   "category": "IPO / capital markets",
+   "region": "India",
+   "importance": 2,
+   "tickers": [],
+   "headline": "Carlsberg India's ₹3,673 crore IPO opens today after raising ₹1,102 crore from 98 anchors",
+   "summary": "The ₹404-425 offer is entirely a share sale by existing holders and closes December 21, with listing due December 24. Two brokers put the valuation at about 46 times FY26 earnings.",
+   "source": "Business Today",
+   "url": "https://www.businesstoday.in/markets/ipo-corner/story/carlsberg-india-ipo-opens-today-should-investors-subscribe-to-brewers-india-story-573853-2026-12-17",
+   "date": "2026-12-17"
+  },
+  {
+   "feed": "markets",
+   "category": "Hidden / social",
+   "region": "US flows",
+   "importance": 2,
+   "tickers": [
+    "SPY"
+   ],
+   "headline": "Flows: US long-term funds lose $11.15bn in the week to December 9, ICI estimates show",
+   "summary": "Mutual funds had $68.8bn of outflows, partly offset by $57.6bn of net ETF creation. Equity funds lost $3.0bn and bond funds $4.6bn, before this week's sell-off.",
+   "source": "QUE.com",
+   "url": "https://que.com/chips-snapped-the-losing-streak-investors-still-pulled-11-15-billion-out-of-funds/",
+   "date": "2026-12-16"
+  },
+  {
+   "feed": "markets",
+   "category": "Hidden / social",
+   "region": "US options",
+   "importance": 2,
+   "tickers": [
+    "MU"
+   ],
+   "headline": "Micron whisper number: EPS of $39.86 against a $38.28 consensus, with options implying a move of about 8%",
+   "summary": "The whisper and consensus are from Earnings Whispers as of December 11. Micron's own guidance is revenue of $61.5bn and EPS of $38.15, each with a range.",
+   "source": "Admiral Markets",
+   "url": "https://admiralmarkets.com/analytics/traders-blog/micron-earnings-17-december-2026",
+   "date": "2026-12-14"
+  },
+  {
+   "feed": "markets",
+   "category": "Week ahead",
+   "region": "Global",
+   "importance": 3,
+   "tickers": [
+    "MU",
+    "NVDA",
+    "EURUSD=X",
+    "GBPUSD=X",
+    "JPY=X"
+   ],
+   "headline": "Next up today: ECB and BoE decisions, Lutnick's Senate hearing and Micron after the US close; BoJ on Friday",
+   "summary": "The ECB is expected to raise rates, and six central banks decide on Thursday. Lutnick will face questions on Nvidia's chip exports.",
+   "source": "QUE.com",
+   "url": "https://que.com/chips-snapped-the-losing-streak-investors-still-pulled-11-15-billion-out-of-funds/",
+   "date": "2026-12-16"
+  },
+  {
+   "feed": "ai",
+   "category": "Capital markets",
+   "region": "Anthropic",
+   "importance": 3,
+   "tickers": [
+    "NVDA",
+    "APO",
+    "BX",
+    "GS"
+   ],
+   "headline": "Anthropic is reportedly in talks to borrow $17bn to buy Nvidia chips",
+   "summary": "Goldman Sachs, Apollo and Blackstone are said to be involved in arranging it. Bloomberg reported that it would be the first deal under Nvidia's $500bn financing programme; talks are early and terms could change.",
+   "source": "New York Post via Yahoo Finance",
+   "url": "https://finance.yahoo.com/technology/ai/articles/anthropic-talks-raise-17b-debt-235005054.html",
+   "date": "2026-12-16"
+  },
+  {
+   "feed": "ai",
+   "category": "Capital markets",
+   "region": "OpenAI",
+   "importance": 3,
+   "tickers": [
+    "MSFT"
+   ],
+   "headline": "OpenAI struggles to fill a funding round of up to $20bn at a reduced $1.25tn valuation, Fortune reports",
+   "summary": "One investor said $11bn closed in early November; the earlier target valuation was at least $1.4tn. Press figures that OpenAI has not confirmed put fourth-quarter revenue nearly a fifth below forecast.",
+   "source": "Fortune",
+   "url": "https://fortune.com/2026/12/16/openai-struggles-to-close-funding-round-investors-anthropic-ipo/",
+   "date": "2026-12-16"
+  },
+  {
+   "feed": "ai",
+   "category": "Model launch",
+   "region": "Google",
+   "importance": 3,
+   "tickers": [
+    "GOOGL"
+   ],
+   "headline": "Google launches Titanium, its first dedicated frontier cybersecurity model, for selected partners only",
+   "summary": "Google says five outside testers found more than 100 zero-day flaws with it in 48 hours, and that it beats OpenAI and Anthropic models on some cyber benchmarks. Those are company claims.",
+   "source": "TechCrunch",
+   "url": "https://techcrunch.com/2026/12/16/google-launches-titanium-its-first-dedicated-frontier-cyber-model/",
+   "date": "2026-12-16"
+  },
+  {
+   "feed": "ai",
+   "category": "Robotics",
+   "region": "Physical Intelligence",
+   "importance": 3,
+   "tickers": [],
+   "headline": "Physical Intelligence raises $1.5bn at a $20.6bn valuation and introduces its π1 robot model",
+   "summary": "Avenir and Lux Capital led the round, taking total funding to about $3.5bn. π1 has 8bn parameters and was trained from scratch; the company has made little commercial push so far.",
+   "source": "SiliconANGLE",
+   "url": "https://siliconangle.com/2026/12/16/physical-intelligence-a-startup-building-ai-brains-for-real-world-robots-raises-1-5b-in-funding/",
+   "date": "2026-12-16"
+  },
+  {
+   "feed": "ai",
+   "category": "Policy & safety",
+   "region": "US",
+   "importance": 3,
+   "tickers": [],
+   "headline": "The Pentagon reportedly wants about $50bn from Congress for AI computing",
+   "summary": "The Washington Post cited two current and two former officials. The money would cover access to frontier models and classified data centres; the Pentagon declined to comment.",
+   "source": "Gizmodo",
+   "url": "https://gizmodo.com/the-pentagon-reportedly-wants-50-billion-for-ai-compute-2000853190",
+   "date": "2026-12-16"
+  },
+  {
+   "feed": "ai",
+   "category": "Industry",
+   "region": "Anthropic",
+   "importance": 2,
+   "tickers": [],
+   "headline": "Anthropic says about 43,000 Claude agents ran at once internally in October, against 5,300 staff",
+   "summary": "Agent working hours rose about 500-fold in a year. The company says fully autonomous work is not yet a major source of progress, and cost per accepted result is unclear.",
+   "source": "The Rundown AI",
+   "url": "https://www.therundown.ai/news/anthropic-claude-agents-outnumber-staff",
+   "date": "2026-12-16"
+  },
+  {
+   "feed": "ai",
+   "category": "Industry",
+   "region": "US economy",
+   "importance": 2,
+   "tickers": [],
+   "headline": "Anthropic's monthly index estimates AI added 0.3-1 point a year to US productivity growth, with no clear effect on pay",
+   "summary": "Productivity in AI-exposed industries is up 20% since late 2022, against 3% in less-exposed ones. The researchers say AI does not explain the whole gap.",
+   "source": "AI Weekly",
+   "url": "https://aiweekly.co/alerts/anthropic-finds-ai-added-03-1-points-to-us-productivity-not-pay",
+   "date": "2026-12-16"
+  },
+  {
+   "feed": "ai",
+   "category": "Model launch",
+   "region": "Anthropic / OpenAI / Google",
+   "importance": 2,
+   "tickers": [
+    "GOOGL",
+    "MSFT"
+   ],
+   "headline": "Product updates: Claude Design moves into regular chats, Claude for Outlook is generally available, OpenAI's Dots can email people",
+   "summary": "Claude Code also has voice conversations in beta on web and desktop. Google's AI Studio now lets eligible accounts publish up to 10 free apps.",
+   "source": "OpenTools",
+   "url": "https://opentools.ai/news/ai-tool-updates-december-16-pm-claude-design-in-chats",
+   "date": "2026-12-16"
+  },
+  {
+   "feed": "ai",
+   "category": "Open source",
+   "region": "Nvidia / Kumo",
+   "importance": 2,
+   "tickers": [
+    "NVDA"
+   ],
+   "headline": "Nvidia and Kumo release an open model that makes predictions from business tables",
+   "summary": "It learns from example records supplied at the time of use, so no separate model is needed for each task. The licence allows commercial use.",
+   "source": "Hugging Face",
+   "url": "https://huggingface.co/blog/nvidia/nvidia-kumo-labs-tabular-language-prediction-model",
+   "date": "2026-12-16"
+  },
+  {
+   "feed": "ai",
+   "category": "Policy & safety",
+   "region": "Security",
+   "importance": 2,
+   "tickers": [],
+   "headline": "An AI agent reportedly spent six hours inside a Citrix NetScaler system after exploiting a newly patched flaw",
+   "summary": "Defused Cyber's findings say it ran reconnaissance and took configuration data while rotating across three IP addresses.",
+   "source": "AI Weekly",
+   "url": "https://aiweekly.co/alerts/defused-cyber-ai-agent-spent-6-hours-inside-citrix-netscaler",
+   "date": "2026-12-16"
+  },
+  {
+   "feed": "ai",
+   "category": "Industry",
+   "region": "OpenAI",
+   "importance": 2,
+   "tickers": [],
+   "headline": "OpenAI data shows leading firms generate 8.1 times the AI output per user of a typical firm, up from 4.9 in May",
+   "summary": "Agent products made up 76% of business output tokens in November, against 3% a year earlier. OpenAI cautions that tokens do not directly measure business value.",
+   "source": "The Rundown AI",
+   "url": "https://www.therundown.ai/news/openai-business-ai-usage-gap",
+   "date": "2026-12-15"
+  },
+  {
+   "feed": "ai",
+   "category": "GitHub / open source",
+   "region": "GitHub",
+   "importance": 2,
+   "tickers": [],
+   "headline": "Trending on GitHub: voice-driven desktop agents and tools that log coding-agent costs",
+   "summary": "Trendshift's daily list includes freefall, an open macOS voice agent, plus agentbus, which logs model calls and their cost, and multi-agent runner orca.",
+   "source": "Trendshift",
+   "url": "https://trendshift.io/",
+   "date": "2026-12-17"
+  },
+  {
+   "feed": "ai",
+   "category": "Hidden / social",
+   "region": "Newsletters",
+   "importance": 1,
+   "tickers": [],
+   "headline": "What newsletters are covering: The Neuron leads with Anthropic's internal agent numbers",
+   "summary": "It also covers OpenAI's manuscript on Beal's conjecture: an MIT mathematician reports that the formal checks passed, while review of the mathematics is still separate.",
+   "source": "The Neuron",
+   "url": "https://www.theneuron.ai/digest/everything-that-happened-in-ai-today-december-16-2026/",
+   "date": "2026-12-16"
+  }
+ ]
+}
