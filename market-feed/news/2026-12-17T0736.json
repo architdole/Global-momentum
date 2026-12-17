@@ -1,0 +1,446 @@
+{
+ "run_at": "2026-12-17T07:36:00Z",
+ "market_brief": "Chip shares are driving the rebound: Taiwan rose 3.8%, the Nikkei 2.8% and the KOSPI 1.9% on Thursday, after the Philadelphia semiconductor index gained 6.0% on Wednesday. India is missing out, with the Nifty down 0.4% near 25,563 in the 05:58 UTC snapshot as IT shares weaken after CLSA downgrades and Brent trades between $86 and $88 on wider tanker attacks. Wider markets remain cautious: the S&P 500 is still down 3.9% over the week, the US 10-year yield is 4.90%, the dollar index is near a 21-month high at 106.5, and junk-bond yields are at a three-year high. Gold has recovered to about $3,700 and bitcoin to about $45,000. The BoE and ECB decide later today, Micron reports after the US close, and the BoJ is expected to raise its rate to 1.50% on Friday.",
+ "ai_brief": "Policy leads today: Amazon and Microsoft joined the White House's voluntary safety accord, Google agreed to a $1bn FTC settlement that lets schools switch off AI in Search, and former researchers made sworn claims that OpenAI and Anthropic loosened safety rules. Databricks raised $4bn at a $236bn valuation, and Google launched a voice model that can listen, watch and talk at once. Reuters reported that SpaceX is developing an AI chip with Broadcom, which Elon Musk denied.",
+ "items": [
+  {
+   "feed": "markets",
+   "category": "Market move",
+   "region": "Asia",
+   "importance": 3,
+   "tickers": [
+    "^TWII",
+    "^N225",
+    "^KS11",
+    "^HSI"
+   ],
+   "headline": "Update: Taiwan's Taiex closes up 3.8% and the Nikkei gains nearly 3% as the chip rebound spreads",
+   "summary": "SoftBank rose 9.9% and Kioxia 11.3%, while the KOSPI gave back part of a 3% opening gain. Hong Kong stayed slightly lower; KCM Trade's analyst called it premature to declare a lasting tech recovery.",
+   "source": "Al Jazeera",
+   "url": "https://www.aljazeera.com/economy/2026/12/17/asian-stock-markets-climb-amid-renewed-faith-in-ai-boom",
+   "date": "2026-12-17"
+  },
+  {
+   "feed": "markets",
+   "category": "Market move",
+   "region": "India",
+   "importance": 3,
+   "tickers": [
+    "^BSESN",
+    "^NSEI",
+    "INFY.NS",
+    "INDIGO.NS"
+   ],
+   "headline": "Sensex and Nifty open lower again as Brent nears $88; IT and FMCG lead the falls",
+   "summary": "At about 9:25am IST the Nifty was down 0.41% at 25,561 and the Sensex 0.45% at 83,158. Infosys lost 2.2% and IndiGo 2.5%, while energy, metal and PSU bank indices were slightly higher.",
+   "source": "HDFC Sky",
+   "url": "https://hdfcsky.com/news/bse-nse-sensex-december-17-2026-open-report-sensex-nifty-open-lower-as-oil-rises-and-funds-rotate-to-asias-ai-stocks",
+   "date": "2026-12-17"
+  },
+  {
+   "feed": "markets",
+   "category": "Commodities",
+   "region": "Middle East",
+   "importance": 3,
+   "tickers": [
+    "BZ=F",
+    "CL=F"
+   ],
+   "headline": "Update: Brent climbs a further 2% to about $88 as tanker attacks spread beyond the Strait of Hormuz",
+   "summary": "Tankers were hit near Iraq's Basra port and off Saudi Arabia, and one sank near Djibouti with four crew missing. Iran's Guards say four tankers are on fire in the strait, which is unverified. Brent is up about 5.5% in two sessions.",
+   "source": "The National",
+   "url": "https://www.thenationalnews.com/business/energy/2026/12/17/oil-prices-climb-for-a-second-day-as-tanker-attacks-spread-across-the-gulf/",
+   "date": "2026-12-17"
+  },
+  {
+   "feed": "markets",
+   "category": "Policy / trade",
+   "region": "US / China",
+   "importance": 3,
+   "tickers": [
+    "GM",
+    "F",
+    "MBG.DE"
+   ],
+   "headline": "US Senate unanimously passes a ban on Chinese cars until at least 2042",
+   "summary": "The House was expected to hold the final vote around 10am ET on Thursday before the bill goes to President Trump. The ownership threshold is 25% until 2029 and 20% after that, which leaves Mercedes-Benz, at just under 20%, below the limit.",
+   "source": "Reuters via WTAQ",
+   "url": "https://wtaq.com/2026/12/16/us-senate-passes-chinese-car-ban-through-at-least-2042/",
+   "date": "2026-12-16"
+  },
+  {
+   "feed": "markets",
+   "category": "Policy / trade",
+   "region": "US / Taiwan",
+   "importance": 3,
+   "tickers": [
+    "NVDA"
+   ],
+   "headline": "US cable reportedly warned in June of 'industrial-scale' chip smuggling to China through Taiwan",
+   "summary": "CBS News says the State Department cable cited at least $1.2bn of chips and hardware moved over 18 months. Commerce Secretary Lutnick, who testifies to the Senate Banking Committee today, called such reports false.",
+   "source": "Benzinga",
+   "url": "https://www.benzinga.com/markets/tech/26/12/64235370/state-department-cable-reportedly-warns-taiwan-epicenter-chip-diversion-china-nvidia",
+   "date": "2026-12-16"
+  },
+  {
+   "feed": "markets",
+   "category": "Central bank",
+   "region": "Euro zone / UK",
+   "importance": 3,
+   "tickers": [
+    "EURUSD=X",
+    "GBPUSD=X"
+   ],
+   "headline": "Decision day: all 73 economists polled expect an ECB rise to 2.75%; the BoE call is much closer",
+   "summary": "In the Reuters poll, 34 of 60 economists expect a BoE rise to 4.25%, and UK inflation came in below forecasts on Wednesday. The decisions are due at 5:30pm IST (BoE) and 6:45pm IST (ECB).",
+   "source": "MLQ",
+   "url": "https://mlq.ai/news/what-to-watch-thursday-dec-17-boe-and-ecb-decisions-micron-nike/",
+   "date": "2026-12-17"
+  },
+  {
+   "feed": "markets",
+   "category": "Central bank",
+   "region": "Japan",
+   "importance": 3,
+   "tickers": [
+    "JPY=X"
+   ],
+   "headline": "Yen near 162 per dollar as Japan's finance minister repeats a readiness to step in before the BoJ",
+   "summary": "Satsuki Katayama said authorities would support the yen again if needed. The BoJ is widely expected to raise its rate from 1.25% to 1.50% on Friday, which would be its third rise this year.",
+   "source": "FXStreet",
+   "url": "https://www.fxstreet.com/news/japanese-yen-strengthens-as-intervention-fears-persist-ahead-of-boj-rate-decision-202612170249",
+   "date": "2026-12-17"
+  },
+  {
+   "feed": "markets",
+   "category": "Central bank",
+   "region": "Sweden",
+   "importance": 1,
+   "tickers": [
+    "SEK=X"
+   ],
+   "headline": "Riksbank holds its rate at 2.0% and plays down an early rise",
+   "summary": "The hold follows an increase in November. Rises remain possible in 2027, but underlying inflation has been softer than expected and the krona weakened.",
+   "source": "Saxo",
+   "url": "https://www.home.saxo/en-sg/content/articles/macro/asia-market-quick-take--17-december-2026-17122026",
+   "date": "2026-12-17"
+  },
+  {
+   "feed": "markets",
+   "category": "Market move",
+   "region": "India",
+   "importance": 2,
+   "tickers": [
+    "INR=X",
+    "DX-Y.NYB"
+   ],
+   "headline": "Rupee slips from a nine-month high as the dollar index reaches a 21-month peak near 106.65",
+   "summary": "USD/INR rose about 0.3% to near 92.40 in early trade, from a low of 91.88 on December 15. Costlier oil is also weighing on the rupee.",
+   "source": "FXStreet via TMGM",
+   "url": "https://www.tmgm.com/en-eu/analysis/market-news/article/indian-rupee-corrects-further-as-usd-index-rallies-further-202612170550",
+   "date": "2026-12-17"
+  },
+  {
+   "feed": "markets",
+   "category": "Analyst calls",
+   "region": "India",
+   "importance": 3,
+   "tickers": [
+    "TCS.NS",
+    "INFY.NS",
+    "HCLTECH.NS",
+    "TECHM.NS",
+    "ACN"
+   ],
+   "headline": "CLSA cuts TCS, Infosys, HCL Tech and Tech Mahindra to underperform before Accenture reports",
+   "summary": "CLSA cited stretched valuations and no real change in demand. The Nifty IT index is up nearly 19% this quarter against a 28% fall for its Asia-Pacific peer index, despite a five-day, 6.2% slide.",
+   "source": "Business Standard",
+   "url": "https://www.business-standard.com/amp/markets/news/indian-tech-stocks-lead-over-asian-peers-faces-accenture-earnings-test-126121700120_1.html",
+   "date": "2026-12-17"
+  },
+  {
+   "feed": "markets",
+   "category": "Analyst calls",
+   "region": "India",
+   "importance": 2,
+   "tickers": [
+    "ICICIBANK.NS",
+    "CHALET.NS",
+    "BANKBARODA.NS",
+    "YESBANK.NS"
+   ],
+   "headline": "India broker calls: Nomura upgrades Chalet Hotels to buy; Goldman has a ₹2,100 target on ICICI Bank",
+   "summary": "Nomura's Chalet target is ₹1,100. Citi rates Bank of Baroda buy at ₹310 and Yes Bank sell at ₹16.50, and Morgan Stanley is underweight Bank of India at ₹119.",
+   "source": "Business Upturn",
+   "url": "https://businessupturn.com/finance/stock-market/brokerages/brokerage-calls-today-december-17-goldman-sachs-icici-bank-morgan-stanley-extremes/",
+   "date": "2026-12-17"
+  },
+  {
+   "feed": "markets",
+   "category": "Company action",
+   "region": "India",
+   "importance": 3,
+   "tickers": [
+    "JIOFIN.NS",
+    "BAC"
+   ],
+   "headline": "RBI and competition regulator clear Bank of America's ₹18,268 crore investment in Jio Credit",
+   "summary": "The deal gives a Bank of America unit up to 49.9% of the Jio Financial lender. The same digest reports that SEBI told exchanges and other market institutions not to publish or share grey-market premiums.",
+   "source": "Groww Digest",
+   "url": "https://digest.groww.in/p/sebi-asks-to-stop-publishing-gmp",
+   "date": "2026-12-16"
+  },
+  {
+   "feed": "markets",
+   "category": "Company action",
+   "region": "India",
+   "importance": 2,
+   "tickers": [
+    "PATANJALI.NS",
+    "HONASA.NS",
+    "HINDALCO.NS",
+    "SANSERA.NS",
+    "APARINDS.NS"
+   ],
+   "headline": "India stocks in focus: Patanjali Foods buyback of up to ₹965 crore and a reported ₹1,600 crore Honasa block sale",
+   "summary": "Patanjali will pay up to ₹400 a share. Peak XV and others are reportedly selling 9.9% of Honasa at a ₹501 floor, Sansera promoters sold 4.9% for ₹1,660 crore, and Apar is buying control of Lessius for €60m.",
+   "source": "Angel One",
+   "url": "https://www.angelone.in/news/market-updates/stocks-to-watch-today-honasa-consumer-apar-industries-relaxo-footwears-and-others-december-17-2026",
+   "date": "2026-12-17"
+  },
+  {
+   "feed": "markets",
+   "category": "IPO / capital markets",
+   "region": "India",
+   "importance": 2,
+   "tickers": [
+    "INCRED.NS",
+    "VERITAS.NS"
+   ],
+   "headline": "Update: InCred closes its first day up 8.5% after a flat listing, while Veritas Finance ends about 11% lower",
+   "summary": "InCred listed at ₹129.80 against a ₹130 issue price, and Veritas at ₹325, 7.4% below issue. Svatantra Microfin's IPO was 0.37 times subscribed on day one.",
+   "source": "Groww Digest",
+   "url": "https://digest.groww.in/p/sebi-asks-to-stop-publishing-gmp",
+   "date": "2026-12-16"
+  },
+  {
+   "feed": "markets",
+   "category": "IPO / capital markets",
+   "region": "US credit",
+   "importance": 3,
+   "tickers": [
+    "WULF",
+    "GOOGL",
+    "ANT"
+   ],
+   "headline": "TeraWulf unit sells $5.25bn of junk notes at a yield near 10.9%, with Anthropic paying part of the interest",
+   "summary": "The 10.25% notes due 2031 priced at 97.5 to fund a Kentucky data centre leased to Anthropic. The tenant covers 1.69 points of the coupon, or about $89m a year, and Google provides credit support.",
+   "source": "The Inference",
+   "url": "https://theinference.org/article/terawulf-prices-5-25-billion-of-10-25-notes-anthropic-pays-part-of-the-interest",
+   "date": "2026-12-17"
+  },
+  {
+   "feed": "markets",
+   "category": "Company action",
+   "region": "US",
+   "importance": 2,
+   "tickers": [
+    "SPCX",
+    "AVGO",
+    "NVDA",
+    "TSM"
+   ],
+   "headline": "SpaceX is reportedly developing an AI chip with Broadcom; Musk replies 'Not true'",
+   "summary": "Reuters cited two sources saying production could start from mid-2028 at TSMC. Broadcom closed up 3% on Wednesday, and SpaceX traded nearly 7% higher overnight after a 1.4% fall.",
+   "source": "Stock Analysis",
+   "url": "https://stockanalysis.com/news/musk-denies-spacex-broadcom-chip-report/",
+   "date": "2026-12-17"
+  },
+  {
+   "feed": "markets",
+   "category": "Hidden / social",
+   "region": "Crypto",
+   "importance": 2,
+   "tickers": [
+    "BTC-USD",
+    "IBIT"
+   ],
+   "headline": "Flows: bitcoin recovers to about $45,000 even as spot ETFs lose more than $1bn in recent sessions",
+   "summary": "December 15 saw net outflows of about $251m, led by the BlackRock and Fidelity funds, after a record $6bn left in November. Crypto Fear & Greed readings range from 5 to 8, and bitcoin still trades about 9.9% higher in India than abroad.",
+   "source": "Crypto Times",
+   "url": "https://www.cryptotimes.io/2026/12/17/bitcoin-price-today-btc-near-45k-with-96-of-supply-mined-and-outflows-rising/",
+   "date": "2026-12-17"
+  },
+  {
+   "feed": "markets",
+   "category": "Hidden / social",
+   "region": "US credit / FX",
+   "importance": 2,
+   "tickers": [
+    "HYG",
+    "JPY=X"
+   ],
+   "headline": "Positioning: junk yields hit a three-year high even as shares rally",
+   "summary": "Saxo puts US high-yield yields at a three-year high after a fourth straight rise, with single-B yields near 9% and BB spreads at a 19-month peak. The equity rebound has not yet eased credit stress.",
+   "source": "Saxo",
+   "url": "https://www.home.saxo/en-sg/content/articles/macro/asia-market-quick-take--17-december-2026-17122026",
+   "date": "2026-12-17"
+  },
+  {
+   "feed": "markets",
+   "category": "Week ahead",
+   "region": "Global",
+   "importance": 3,
+   "tickers": [
+    "MU",
+    "NKE",
+    "ACN",
+    "CCL"
+   ],
+   "headline": "Next up: BoE 5:30pm IST, ECB 6:45pm, Lutnick 7:30pm, then Micron and Nike after the US close",
+   "summary": "US housing starts are due at 7pm IST. Micron guided in September to revenue of about $61.5bn and EPS of $38.15. Japan's inflation data and the BoJ decision follow early on Friday, and Carnival also reports.",
+   "source": "MLQ",
+   "url": "https://mlq.ai/news/what-to-watch-thursday-dec-17-boe-and-ecb-decisions-micron-nike/",
+   "date": "2026-12-17"
+  },
+  {
+   "feed": "ai",
+   "category": "Policy & safety",
+   "region": "US",
+   "importance": 3,
+   "tickers": [
+    "AMZN",
+    "MSFT"
+   ],
+   "headline": "Amazon and Microsoft join the White House's voluntary AI safety accord",
+   "summary": "President Trump announced it on Truth Social. The September accord, already signed by Alphabet, Anthropic, Meta, OpenAI, xAI and Nvidia, calls for internal monitoring, safety teams, outside audits and board oversight, but is not legally binding.",
+   "source": "Benzinga",
+   "url": "https://www.benzinga.com/markets/tech/26/12/64234734/trump-amazon-microsoft-ai-accord",
+   "date": "2026-12-16"
+  },
+  {
+   "feed": "ai",
+   "category": "Policy & safety",
+   "region": "OpenAI / Anthropic",
+   "importance": 3,
+   "tickers": [
+    "ANT"
+   ],
+   "headline": "Update: former researchers allege in the states' lawsuit that OpenAI and Anthropic loosened safety rules",
+   "summary": "A former Anthropic safeguards head says security requirements were eased eight days before Claude Opus 4 launched in May 2025. A former OpenAI employee says launch teams approved their own safety cases. These are sworn claims that have not been tested in court.",
+   "source": "Crypto Briefing, citing TechCrunch",
+   "url": "https://cryptobriefing.com/former-researchers-allege-openai-anthropic-safety/",
+   "date": "2026-12-16"
+  },
+  {
+   "feed": "ai",
+   "category": "Policy & safety",
+   "region": "Google",
+   "importance": 3,
+   "tickers": [
+    "GOOGL"
+   ],
+   "headline": "Google agrees to pay $1bn in an FTC settlement and let schools and parents switch off AI in Search",
+   "summary": "Schools and parents must be able to choose a version of Search without AI features, and parents can also disable Gemini. An FTC official gave the terms to Reuters.",
+   "source": "Reuters via Yahoo Finance",
+   "url": "https://finance.yahoo.com/technology/ai/articles/exclusive-google-pay-1-billion-154453529.html",
+   "date": "2026-12-16"
+  },
+  {
+   "feed": "ai",
+   "category": "Model launch",
+   "region": "Google",
+   "importance": 3,
+   "tickers": [
+    "GOOGL"
+   ],
+   "headline": "Google launches Gemini Live Duplex 1, a voice model that listens, watches and talks at the same time",
+   "summary": "It came with Gemini Live 1, which is aimed at production voice agents and replaces an audio model announced only 14 days earlier. They rank first and third on Artificial Analysis's speech index.",
+   "source": "9to5Google",
+   "url": "https://9to5google.com/2026/12/16/gemini-live-duplex-1/",
+   "date": "2026-12-16"
+  },
+  {
+   "feed": "ai",
+   "category": "Capital markets",
+   "region": "Databricks",
+   "importance": 3,
+   "tickers": [],
+   "headline": "Databricks raises $4bn at a $236bn valuation as annualised revenue passes $8bn",
+   "summary": "TPG led the round and growth is above 70% a year. The CEO told the Wall Street Journal that some of the money may fund acquisitions, with cybersecurity a priority.",
+   "source": "SiliconANGLE",
+   "url": "https://siliconangle.com/2026/12/16/databricks-raises-4b-following-latest-revenue-growth-milestone",
+   "date": "2026-12-16"
+  },
+  {
+   "feed": "ai",
+   "category": "Industry",
+   "region": "SpaceX / Broadcom",
+   "importance": 2,
+   "tickers": [
+    "SPCX",
+    "AVGO",
+    "NVDA"
+   ],
+   "headline": "SpaceX's reported in-house AI chip would be for data centres on Earth and made by TSMC",
+   "summary": "The two sources told Reuters that the plan is at an early stage and the design may not be ready for fabrication until 2029. Musk denies the report; in August he said SpaceX would build only with Nvidia.",
+   "source": "Reuters via The Star",
+   "url": "https://www.thestar.com.my/tech/tech-news/2026/12/17/exclusive-spacex-developing-in-house-ai-chip-with-broadcom-sources-say",
+   "date": "2026-12-17"
+  },
+  {
+   "feed": "ai",
+   "category": "Model launch",
+   "region": "Google",
+   "importance": 1,
+   "tickers": [
+    "GOOGL"
+   ],
+   "headline": "Google and Perplexity release low-cost specialist models for decisions and security checks",
+   "summary": "Gemini Decision 2 is listed at $0.10 per million input tokens and Perplexity's Guardian 1 Decider at $0.02. Details come from a daily digest; the original posts were not opened.",
+   "source": "AI News digest",
+   "url": "https://aienews.org/digest/2026-12-17/",
+   "date": "2026-12-17"
+  },
+  {
+   "feed": "ai",
+   "category": "Industry",
+   "region": "Apple",
+   "importance": 2,
+   "tickers": [
+    "AAPL"
+   ],
+   "headline": "Apple reportedly delays Watch AI features that capture nearby conversations",
+   "summary": "The Rundown's headline ties the delay to the Siri Recap and Live Rewind features. The full article was not opened in this run.",
+   "source": "The Rundown AI",
+   "url": "https://www.therundown.ai/news/apple-watch-siri-recap-live-rewind-delay",
+   "date": "2026-12-16"
+  },
+  {
+   "feed": "ai",
+   "category": "Open source",
+   "region": "LangChain / Meta",
+   "importance": 1,
+   "tickers": [
+    "META"
+   ],
+   "headline": "Also released: LangChain's raven-1 for scoring agent runs, and Meta's Muse Image 2 and Muse Video 2",
+   "summary": "Raven-1 evaluates the steps an agent took. Meta is also rolling out its Muse agent on smart glasses in beta in the US. Details come from a daily digest.",
+   "source": "AI News digest",
+   "url": "https://aienews.org/digest/2026-12-17/",
+   "date": "2026-12-17"
+  },
+  {
+   "feed": "ai",
+   "category": "GitHub / open source",
+   "region": "GitHub",
+   "importance": 2,
+   "tickers": [],
+   "headline": "Trending on GitHub: Decepticon overtakes hyperframes with about 2,600 stars in a day",
+   "summary": "The autonomous red-team agent led an automated digest, ahead of HeyGen's HTML-to-video editor (+2,118), OpenAI's plugins repository (+620) and Passenger, an open .NET code editor for coding agents (+523).",
+   "source": "GitHub / ai-radar",
+   "url": "https://github.com/HuggerHustle/ai-radar/issues/500",
+   "date": "2026-12-17"
+  }
+ ]
+}
