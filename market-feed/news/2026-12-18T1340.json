@@ -1,0 +1,441 @@
+{
+ "run_at": "2026-12-18T13:40:00Z",
+ "market_brief": "Markets are pausing after Thursday's 3.2% jump in the S&P 500: Nasdaq 100 futures are about 0.5% lower and Micron is down roughly 5.5% before the open, on the day of a very large US options expiry. India closed slightly higher, with the Nifty at 25,729 and the Sensex officially at 83,654 after a sharp swing in the closing auction, while the rupee weakened to 92.35. The RBI's minutes show the governor ruling out rate cuts for now, ECB officials left another rise open, and Russia held at 14%. The US 10-year yield was 4.97% at Thursday's close and the dollar index is near 106.2. WTI has eased to about $80 but oil is still up on the week; gold is down 1.6% at about $3,673 and bitcoin is near $44,500.",
+ "ai_brief": "OpenAI's first public benefit report puts ChatGPT above 1.2 billion weekly users, more than 90% of them on the free tier. Alibaba, ByteDance and Tencent reportedly want smaller memory-chip contracts with Samsung and SK Hynix, a possible early sign of softer demand. New releases are mostly voice and specialist models, from Thinking Machines, Meta, Google and Tencent.",
+ "items": [
+  {
+   "feed": "markets",
+   "category": "Central bank",
+   "region": "India",
+   "importance": 3,
+   "tickers": [
+    "^NSEI",
+    "INR=X"
+   ],
+   "headline": "RBI minutes: Malhotra says rate cuts are off the table for now, with no preset path",
+   "summary": "The minutes cover the December 2-4 meeting that raised the repo rate by 50 bps to 6% by majority vote. The governor wants to keep the calibrated tightening stance and decide meeting by meeting as inflation stays elevated.",
+   "source": "Business Standard",
+   "url": "https://www.business-standard.com/finance/news/rate-cut-off-the-table-for-now-monetary-policy-has-no-preset-path-rbi-126121800972_1.html",
+   "date": "2026-12-18"
+  },
+  {
+   "feed": "markets",
+   "category": "Market move",
+   "region": "India",
+   "importance": 3,
+   "tickers": [
+    "^BSESN",
+    "^NSEI"
+   ],
+   "headline": "Sensex closes up 68 points at 83,654 and Nifty up 68 at 25,729 after a sharp swing in the closing auction",
+   "summary": "The Sensex fell more than 780 points during the auction and recovered about 482. That is why the dashboard's price feed shows 83,912 for the Sensex rather than the official close. PSU banks rose 3.1% and realty fell about 2%.",
+   "source": "Kotak Neo",
+   "url": "https://www.kotakneo.com/news/market-news/sensex-nifty-witness-sharp-closing-auction-volatility-as-sensex-swings-780-points-on-18-december/",
+   "date": "2026-12-18"
+  },
+  {
+   "feed": "markets",
+   "category": "Market move",
+   "region": "India",
+   "importance": 2,
+   "tickers": [
+    "INR=X"
+   ],
+   "headline": "Update: rupee reverses its early gain to close 8 paise weaker at 92.35 per dollar",
+   "summary": "It was the third daily fall in a row, on a provisional basis, with crude, a firmer dollar and high US yields cited. HDFC Securities expects a 92.10-92.50 range.",
+   "source": "Metro Vaartha",
+   "url": "https://english.metrovaartha.com/economy/market/rupee-falls-8-paise-to-close-at-9235-against-us-dollar",
+   "date": "2026-12-18"
+  },
+  {
+   "feed": "markets",
+   "category": "Market move",
+   "region": "US",
+   "importance": 3,
+   "tickers": [
+    "MU",
+    "NVDA",
+    "AMD",
+    "^NDX"
+   ],
+   "headline": "US futures dip as the chip rally pauses, with Micron down about 5.5% before the open",
+   "summary": "Nasdaq 100 futures were about 0.5% lower and S&P 500 futures 0.2% lower. Micron's second-quarter revenue guidance of $66.5-69.5bn fell short of high hopes; AMD and Intel also slipped.",
+   "source": "Reuters via KWSN",
+   "url": "https://kwsn.com/2026/12/18/us-stock-futures-dip-as-chip-rally-pauses-micron-nike-slide-after-results/",
+   "date": "2026-12-18"
+  },
+  {
+   "feed": "markets",
+   "category": "Central bank",
+   "region": "Eurozone",
+   "importance": 3,
+   "tickers": [
+    "EURUSD=X"
+   ],
+   "headline": "ECB officials leave another rate rise open, while some question the bank's inflation forecasts",
+   "summary": "Austria's Kocher sees room for another move in the coming year and Slovakia's Kazimir says more may be needed. Markets price a 60% chance of a rise by March and a full one by June.",
+   "source": "Reuters via Yahoo Finance",
+   "url": "https://finance.yahoo.com/economy/policy/articles/ecb-policymakers-put-further-rate-104703883.html",
+   "date": "2026-12-18"
+  },
+  {
+   "feed": "markets",
+   "category": "Central bank",
+   "region": "Russia",
+   "importance": 2,
+   "tickers": [],
+   "headline": "Bank of Russia holds at 14% and says it will consider rises at coming meetings",
+   "summary": "Annual inflation was 7.8% as of Monday, and the bank still forecasts a return to 4% in 2027. Expert RA's chief economist sees a possible peak of up to 16%; the next meeting is February 12.",
+   "source": "The Moscow Times",
+   "url": "https://www.themoscowtimes.com/2026/12/18/russian-central-bank-holds-key-rate-at-14-warns-of-possible-hikes-a812565",
+   "date": "2026-12-18"
+  },
+  {
+   "feed": "markets",
+   "category": "Market move",
+   "region": "Europe",
+   "importance": 2,
+   "tickers": [
+    "^STOXX",
+    "GLE.PA",
+    "NEX.PA"
+   ],
+   "headline": "European shares add about 0.4%, led by energy and banks, but head for a second weekly fall",
+   "summary": "The STOXX 600 was at 639.10 at 10:15 GMT. Société Générale rose 2%, and Nexans gained 2.1% after revising the financing of its $4.4bn Viakable purchase.",
+   "source": "Reuters via Yahoo Finance",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/european-shares-steady-investors-digest-082742082.html",
+   "date": "2026-12-18"
+  },
+  {
+   "feed": "markets",
+   "category": "Analyst calls",
+   "region": "Europe / US",
+   "importance": 2,
+   "tickers": [
+    "STLA",
+    "ACN"
+   ],
+   "headline": "JPMorgan cuts Stellantis to Underweight and the shares fall 5.3%",
+   "summary": "The bank cited a weaker North American outlook and limited earnings recovery in 2027. Separately, William Blair upgraded Accenture to Outperform, per Investing.com.",
+   "source": "Reuters via Yahoo Finance",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/european-shares-steady-investors-digest-082742082.html",
+   "date": "2026-12-18"
+  },
+  {
+   "feed": "markets",
+   "category": "Company action",
+   "region": "Denmark / US",
+   "importance": 2,
+   "tickers": [
+    "NVO",
+    "LLY"
+   ],
+   "headline": "Novo Nordisk wins US approval for Glemway, its next obesity injection",
+   "summary": "Patients lost about 20% of body weight over 68 weeks in the main trial, against 3% on placebo. A US launch is planned for January, with a cash price of $299 a month after an initial offer.",
+   "source": "Reuters via WHTC",
+   "url": "https://whtc.com/2026/12/17/novos-next-gen-obesity-drug-secures-fda-nod/",
+   "date": "2026-12-17"
+  },
+  {
+   "feed": "markets",
+   "category": "Earnings / analyst",
+   "region": "US",
+   "importance": 2,
+   "tickers": [
+    "DRI",
+    "CCL"
+   ],
+   "headline": "Darden rises before the open after sales grow 6.0% to $3.29bn",
+   "summary": "The restaurant group now guides fiscal 2027 EPS to $11.20-11.35. The shares were up 3.2% in early pre-market trading, and a later report put the gain at 8%.",
+   "source": "Unusual Whales",
+   "url": "https://unusualwhales.com/news/premarket-brief-stocks-micron-nike-darden-2026-12-18",
+   "date": "2026-12-18"
+  },
+  {
+   "feed": "markets",
+   "category": "Company action",
+   "region": "US / Canada",
+   "importance": 1,
+   "tickers": [
+    "RSVR"
+   ],
+   "headline": "Reservoir Media agrees to go private at an enterprise value of $1.2bn",
+   "summary": "Wesbild and Richmond Hill will pay $11.75 a share in cash for the music-rights company's shares they do not already own. Shareholder and regulatory approval is still needed.",
+   "source": "The Daily Scrum News",
+   "url": "https://www.thedailyscrumnews.com/reservoir-media-agrees-to-go-private-in-1-2-billion-dollar-deal-with-wesbild-and-richmond-hill/",
+   "date": "2026-12-18"
+  },
+  {
+   "feed": "markets",
+   "category": "IPO / capital markets",
+   "region": "India",
+   "importance": 2,
+   "tickers": [],
+   "headline": "Update: Carlsberg India's IPO is fully subscribed on day two",
+   "summary": "Bids came in for 94.5m shares against 60.5m on offer. Non-institutional investors bid for more than three times their portion and retail 1.61 times, but institutions only 0.23 times; it closes on December 21.",
+   "source": "Unique Times",
+   "url": "https://uniquetimes.org/carlsberg-india-ipo-fully-subscribed-on-second-day-led-by-non-institutional-investors/",
+   "date": "2026-12-18"
+  },
+  {
+   "feed": "markets",
+   "category": "Company action",
+   "region": "India",
+   "importance": 2,
+   "tickers": [
+    "LENSKART.NS"
+   ],
+   "headline": "Lenskart block deal: 0.7% of the company changes hands at ₹710 for about ₹901 crore",
+   "summary": "The buyers and sellers were not named. It is the second block deal this month, after an SVF (SoftBank Vision Fund) vehicle sold 1.5% on December 2.",
+   "source": "Kotak Neo",
+   "url": "https://www.kotakneo.com/news/stocks/lenskart-shares-in-focus-after-0-7-percent-equity-changes-hands-at-710-per-share-in-a-block-deal-worth-901-crore/",
+   "date": "2026-12-18"
+  },
+  {
+   "feed": "markets",
+   "category": "Company action",
+   "region": "India",
+   "importance": 2,
+   "tickers": [
+    "WAAREEENER.NS",
+    "PREMIERENE.NS",
+    "KEC.NS",
+    "AMBUJACEM.NS"
+   ],
+   "headline": "India movers: Premier Energies and Waaree fall 8-10% intraday; Vedanta Aluminium to weigh a buyback",
+   "summary": "Vedanta Aluminium Metal's board meets on December 22. The company law tribunal approved Ambuja's merger with Orient Cement, and KEC won ₹2,135 crore of orders.",
+   "source": "Trendlyne",
+   "url": "https://trendlyne.com/posts/5988007/market-trades-higher-juniper-green-inks-mou-for-6-gw-renewable-projects",
+   "date": "2026-12-18"
+  },
+  {
+   "feed": "markets",
+   "category": "Market move",
+   "region": "China / Hong Kong",
+   "importance": 2,
+   "tickers": [
+    "000300.SS",
+    "^HSI"
+   ],
+   "headline": "China shares end the week flat as the US chip rally fails to lift them",
+   "summary": "The CSI 300 slipped 0.1% on Friday, while the Hang Seng rose 0.6% but lost 1% on the week. Morgan Stanley stays neutral on Chinese equities for 2027 and prefers mainland A-shares.",
+   "source": "Reuters via Business Recorder",
+   "url": "https://www.brecorder.com/news/40454255/china-stocks-end-week-flat-as-wall-street-tech-rally-fails-to-lift-sentiment",
+   "date": "2026-12-18"
+  },
+  {
+   "feed": "markets",
+   "category": "Commodities",
+   "region": "Global",
+   "importance": 3,
+   "tickers": [
+    "BZ=F",
+    "CL=F"
+   ],
+   "headline": "Oil eases on Friday but both benchmarks are still up about 5% for the week",
+   "summary": "Brent was $89.49 and WTI $81.30 early in the day, and both have slipped further since. Russian refinery processing has also stayed near half of capacity in December after Ukrainian drone attacks.",
+   "source": "Reuters via TimesLIVE",
+   "url": "https://www.timeslive.co.za/news/business/2026-12-18-oil-heads-for-5-weekly-gain-as-middle-east-tanker-attacks-reboot-risk-premium/",
+   "date": "2026-12-18"
+  },
+  {
+   "feed": "markets",
+   "category": "Hidden / social",
+   "region": "US",
+   "importance": 2,
+   "tickers": [
+    "^GSPC",
+    "SPY"
+   ],
+   "headline": "Positioning: SpotGamma puts today's US expiry above $9 trillion, higher than the totals we cited earlier",
+   "summary": "Morgan Stanley estimates dealers are short about $8bn of S&P 500 gamma per 1% move, the most since 2010, which can enlarge swings. On Monday Anthropic replaces CoreWeave in the Nasdaq 100.",
+   "source": "Invezz",
+   "url": "https://invezz.com/news/2026/12/18/wall-street-today-9-trillion-options-expiry-december-18-2026/",
+   "date": "2026-12-18"
+  },
+  {
+   "feed": "markets",
+   "category": "Hidden / social",
+   "region": "US",
+   "importance": 2,
+   "tickers": [
+    "NVDA"
+   ],
+   "headline": "Prediction markets cut the odds of Lutnick leaving by March 1 to 44% on Kalshi, from 58%",
+   "summary": "Polymarket showed 40%. The fall followed his Senate hearing, where he said he expects indictments in the Megaspeed chip-smuggling case very soon.",
+   "source": "Unusual Whales",
+   "url": "https://unusualwhales.com/news/lutnick-commerce-secretary-exit-odds-fall-2026-12-17",
+   "date": "2026-12-17"
+  },
+  {
+   "feed": "markets",
+   "category": "Week ahead",
+   "region": "Global",
+   "importance": 2,
+   "tickers": [
+    "^GSPC"
+   ],
+   "headline": "Next up: US consumer sentiment at 8:30pm IST tonight, then US PCE inflation on Wednesday",
+   "summary": "The University of Michigan's early December reading was 55.7, up from 51.5. Carlsberg India's IPO closes on Monday, and SEBI's board meets on Tuesday.",
+   "source": "Invezz",
+   "url": "https://invezz.com/news/2026/12/18/wall-street-today-9-trillion-options-expiry-december-18-2026/",
+   "date": "2026-12-18"
+  },
+  {
+   "feed": "ai",
+   "category": "Industry",
+   "region": "OpenAI",
+   "importance": 3,
+   "tickers": [],
+   "headline": "OpenAI's first public benefit report puts ChatGPT above 1.2 billion weekly users",
+   "summary": "More than 90% of them use it for free, across 180 countries and territories. The figures and measures are the company's own, and it plans to publish a report each year.",
+   "source": "Crypto Briefing",
+   "url": "https://cryptobriefing.com/openai-first-public-benefit-impact-report/",
+   "date": "2026-12-17"
+  },
+  {
+   "feed": "ai",
+   "category": "Industry",
+   "region": "Alibaba / ByteDance / Tencent",
+   "importance": 3,
+   "tickers": [
+    "005930.KS",
+    "000660.KS",
+    "BABA"
+   ],
+   "headline": "Alibaba, ByteDance and Tencent reportedly seek smaller memory-chip deals with Samsung and SK Hynix",
+   "summary": "The Information says US limits on AI chips have cut their need for memory, and some also want lower prices. They are also renegotiating with China's YMTC and CXMT.",
+   "source": "AI Weekly",
+   "url": "https://aiweekly.co/alerts/alibaba-tencent-bytedance-seek-smaller-korean-memory-deals",
+   "date": "2026-12-17"
+  },
+  {
+   "feed": "ai",
+   "category": "Policy & safety",
+   "region": "OpenAI",
+   "importance": 2,
+   "tickers": [],
+   "headline": "Researcher uses GPT-6.3 Astra to devise a theoretical attack on the cryptography behind Bitcoin",
+   "summary": "The Tsinghua paper estimates about 2^151 steps to break a 256-bit key, slower than the best known method, so keys in use are not threatened. It has not been independently reviewed.",
+   "source": "StockAnalysis",
+   "url": "https://stockanalysis.com/news/openai-model-theoretical-attack-bitcoin-cryptography/",
+   "date": "2026-12-16"
+  },
+  {
+   "feed": "ai",
+   "category": "Model launch",
+   "region": "Thinking Machines",
+   "importance": 2,
+   "tickers": [],
+   "headline": "Thinking Machines introduces Inkling Interaction, a model that listens and replies in real time",
+   "summary": "It can follow a user's screen or video and pass tasks to other agents, per The Neuron's digest. We did not reach the company's own post.",
+   "source": "The Neuron",
+   "url": "https://www.theneuron.ai/digest/everything-that-happened-in-ai-today-december-18-2026/",
+   "date": "2026-12-18"
+  },
+  {
+   "feed": "ai",
+   "category": "Model launch",
+   "region": "Meta",
+   "importance": 2,
+   "tickers": [
+    "META"
+   ],
+   "headline": "Meta launches Muse Realtime Voice, a voice layer for existing AI agents",
+   "summary": "The Neuron's digest lists more than 200 voices, 11 languages and a price of $0.02 a minute plus reasoning charges.",
+   "source": "The Neuron",
+   "url": "https://www.theneuron.ai/digest/everything-that-happened-in-ai-today-december-18-2026/",
+   "date": "2026-12-18"
+  },
+  {
+   "feed": "ai",
+   "category": "Open source",
+   "region": "Google",
+   "importance": 2,
+   "tickers": [
+    "GOOGL"
+   ],
+   "headline": "Google releases EmbeddingGemma for Biomedicine, an open model for medical search",
+   "summary": "It reportedly beat Google's earlier MedSigLIP model on 26 of 27 benchmarks, per The Neuron's digest.",
+   "source": "The Neuron",
+   "url": "https://www.theneuron.ai/digest/everything-that-happened-in-ai-today-december-18-2026/",
+   "date": "2026-12-18"
+  },
+  {
+   "feed": "ai",
+   "category": "Model launch",
+   "region": "Tencent",
+   "importance": 1,
+   "tickers": [
+    "0700.HK"
+   ],
+   "headline": "Tencent launches Hy Image 3.5, making 2K images for about $0.03 each",
+   "summary": "It accepts up to five reference images, per The Neuron, which cites TechNode.",
+   "source": "The Neuron",
+   "url": "https://www.theneuron.ai/digest/everything-that-happened-in-ai-today-december-18-2026/",
+   "date": "2026-12-18"
+  },
+  {
+   "feed": "ai",
+   "category": "Industry",
+   "region": "Oracle / OpenAI",
+   "importance": 2,
+   "tickers": [
+    "ORCL"
+   ],
+   "headline": "US regulators reportedly approve the Green Chile gas pipeline for Oracle's OpenAI data centre",
+   "summary": "The unanimous decision helps Project Jupiter in New Mexico, valued at up to $165bn. An air permit is still pending, per The Neuron, which cites TNW.",
+   "source": "The Neuron",
+   "url": "https://www.theneuron.ai/digest/everything-that-happened-in-ai-today-december-18-2026/",
+   "date": "2026-12-18"
+  },
+  {
+   "feed": "ai",
+   "category": "Policy & safety",
+   "region": "AI agents",
+   "importance": 2,
+   "tickers": [],
+   "headline": "Security firm finds AI agents downloading placeholder packages more than 200,000 times in 48 hours",
+   "summary": "Bloom Security registered unclaimed package names that existing agent skills pointed to, and counted 10,185 skills with such dead references. An attacker could use the same gap.",
+   "source": "Kill The AI",
+   "url": "https://killtheai.com/news/top-10-ai-news-today-december-18-2026/",
+   "date": "2026-12-18"
+  },
+  {
+   "feed": "ai",
+   "category": "GitHub / open source",
+   "region": "Developer tools",
+   "importance": 1,
+   "tickers": [],
+   "headline": "Trending on GitHub: freefall, a macOS voice and screen agent, at about 27,700 stars in three days",
+   "summary": "An automated digest reports the count, which we have not checked. Also listed is opentv (about 1,300 stars), a short-video template tool for coding agents.",
+   "source": "GitHub (AI Updates Digest)",
+   "url": "https://github.com/sandeepmellimi298-web/AI/issues/170",
+   "date": "2026-12-18"
+  },
+  {
+   "feed": "ai",
+   "category": "Hidden / social",
+   "region": "Hacker News",
+   "importance": 2,
+   "tickers": [],
+   "headline": "Forum talk: an open letter asking Congress to protect open-weight AI tops 1,200 points on Hacker News",
+   "summary": "The most popular post, at about 1,800 points, complains about being sent raw Claude output. Comma.ai's openpilot 1.0 and Mistral 5 also rank highly.",
+   "source": "GitHub (agents-radar)",
+   "url": "https://github.com/kouweizhu/agents-radar/issues/1424",
+   "date": "2026-12-18"
+  },
+  {
+   "feed": "ai",
+   "category": "Industry",
+   "region": "Newsletters",
+   "importance": 1,
+   "tickers": [],
+   "headline": "Newsletter focus: The Neuron leads on Claude Conjectures, Inkling Interaction and Astra's privacy risks",
+   "summary": "It cites a small experiment in which GPT-6.3 Astra inferred some phone PINs from video of thumb movements; The Verge's own tests were mixed.",
+   "source": "The Neuron",
+   "url": "https://www.theneuron.ai/digest/everything-that-happened-in-ai-today-december-18-2026/",
+   "date": "2026-12-18"
+  }
+ ]
+}
