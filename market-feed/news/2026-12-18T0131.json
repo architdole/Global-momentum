@@ -1,0 +1,441 @@
+{
+ "run_at": "2026-12-18T01:31:00Z",
+ "market_brief": "US shares had a strong rebound on Thursday: the S&P 500 closed up 3.2% and the Nasdaq 4.1% as Nvidia jumped 11.8%, after Commerce Secretary Lutnick's Senate hearing eased investors' worries. Micron then beat estimates and guided to $68bn of revenue, yet fell about 8% after hours, and SK Hynix and Kioxia slipped early on Friday while the Nikkei rose 1.4%. Bonds did not join the relief: in the 17:55 UTC snapshot the US 10-year yield was up 8 basis points at 4.98%, with prediction markets putting a January Fed rise above 80%. Brent settled at $86.18 on tanker attacks, while gold was near $3,724, bitcoin $46,200 and the dollar index 106.2. Japan's core inflation rose to 2.6%, and the BoJ is expected to lift its rate to 1.50% this morning India time.",
+ "ai_brief": "Mistral released open weights for Mistral 5 Flash and Nano, with licence limits for hosting firms and large companies. Nvidia is reportedly asking non-US cloud firms to hand over the first $5 an hour of GPU rental income while it keeps ownership of the systems. Anthropic published several hundred unconfirmed biology findings with up to $100m in grants to test them, and Meta reportedly plans an enterprise version of Muse in the first half of 2027.",
+ "items": [
+  {
+   "feed": "markets",
+   "category": "Market move",
+   "region": "US",
+   "importance": 3,
+   "tickers": [
+    "^GSPC",
+    "^IXIC",
+    "NVDA",
+    "AMD",
+    "AVGO"
+   ],
+   "headline": "Wall Street closes sharply higher: S&P 500 +3.2%, Nasdaq +4.1%, Nvidia +11.8%",
+   "summary": "The semiconductor index rose 8.7% and the VIX fell 14% to 20.4. The S&P 500 closed at 7,196.60, still 8% below its October 6 record, and the equal-weight fund gained only about half as much.",
+   "source": "The Company Chronicle",
+   "url": "https://thecompanychronicle.com/story/stocks-close-sp500-up-3-2-percent-nasdaq-4-1-percent-chips-december-17-2026",
+   "date": "2026-12-17"
+  },
+  {
+   "feed": "markets",
+   "category": "Earnings / analyst",
+   "region": "US",
+   "importance": 3,
+   "tickers": [
+    "MU"
+   ],
+   "headline": "Micron beats with $63.6bn revenue and guides to $68bn, but shares fall after hours",
+   "summary": "Adjusted EPS was $39.93 against $38.44 expected, with an 87% gross margin and $36bn added to buybacks. The CEO said export licensing and data-centre financing have affected the demand outlook; Investing.com later quoted the shares about 8% lower.",
+   "source": "StockAnalysis",
+   "url": "https://stockanalysis.com/news/mu-q1-fy2027-earnings-beat/",
+   "date": "2026-12-17"
+  },
+  {
+   "feed": "markets",
+   "category": "Macro data",
+   "region": "Japan",
+   "importance": 3,
+   "tickers": [
+    "JPY=X",
+    "^N225"
+   ],
+   "headline": "Japan's core inflation jumps to 2.6% in November, hours before the BoJ decision",
+   "summary": "That is up from 2.2%, in line with forecasts and the fastest in a year, partly because utility subsidies ended. The measure that also excludes energy was unchanged at 2.2%.",
+   "source": "Reuters via Yahoo Finance",
+   "url": "https://finance.yahoo.com/economy/policy/articles/japans-core-consumer-inflation-jumps-001213560.html",
+   "date": "2026-12-18"
+  },
+  {
+   "feed": "markets",
+   "category": "Central bank",
+   "region": "Japan",
+   "importance": 3,
+   "tickers": [
+    "JPY=X"
+   ],
+   "headline": "BoJ is set to raise its rate to 1.50% today, the highest since 1995",
+   "summary": "The decision was not out when this run closed. Two members may dissent, as in September, and Governor Ueda is expected to signal more rises in 2027; a Reuters poll sees 1.75% by the end of March.",
+   "source": "Reuters via Investing.com",
+   "url": "https://www.investing.com/news/economy-news/bank-of-japan-to-raise-rates-to-31year-high-signal-more-hikes-5093498",
+   "date": "2026-12-17"
+  },
+  {
+   "feed": "markets",
+   "category": "Market move",
+   "region": "Japan / South Korea",
+   "importance": 2,
+   "tickers": [
+    "^N225",
+    "^KS11",
+    "000660.KS"
+   ],
+   "headline": "Nikkei rises 1.4% early on Friday while the KOSPI is little changed as memory stocks slip",
+   "summary": "The Nikkei was near 60,587 and the KOSPI up 0.2% at 5,163 in early trade. SK Hynix fell 1.2% and Kioxia 2.4% after Micron's after-hours drop.",
+   "source": "TradingKey",
+   "url": "https://www.tradingkey.com/analysis/stocks/us-stocks/262353550-japan-south-korea-stocks-kospi-nikkei-softbank-sk-hynix-samsung-kioxia-tradingkey",
+   "date": "2026-12-18"
+  },
+  {
+   "feed": "markets",
+   "category": "Policy / trade",
+   "region": "US / China",
+   "importance": 3,
+   "tickers": [
+    "NVDA"
+   ],
+   "headline": "Lutnick defends chip export controls in the Senate and agrees to share his messages with Nvidia's CEO",
+   "summary": "The Commerce Secretary said Jensen Huang had complained to him about $40bn of lost sales from licensing. Axios reports that the Attorney General said he had no knowledge of the chip-smuggling charges Lutnick told senators were coming 'very soon'.",
+   "source": "CBS News",
+   "url": "https://www.cbsnews.com/live-updates/howard-lutnick-senate-hearing-nvidia-chips-jensen-huang/",
+   "date": "2026-12-17"
+  },
+  {
+   "feed": "markets",
+   "category": "Policy / trade",
+   "region": "US / China",
+   "importance": 2,
+   "tickers": [
+    "MBG.DE"
+   ],
+   "headline": "Update: the House passes the ban on Chinese cars until at least 2042, sending it to Trump",
+   "summary": "Thursday's vote follows the Senate's on Wednesday. Yahoo Finance says the White House has not said whether the President will sign.",
+   "source": "CBS News",
+   "url": "https://www.cbsnews.com/news/congress-chinese-car-ban-connected-vehicle-security-act/",
+   "date": "2026-12-17"
+  },
+  {
+   "feed": "markets",
+   "category": "Commodities",
+   "region": "Global",
+   "importance": 3,
+   "tickers": [
+    "BZ=F",
+    "CL=F"
+   ],
+   "headline": "Update: oil settles 3-3.6% higher on tanker attacks, with Brent at $86.18 and WTI at $78.34",
+   "summary": "US crude stocks also fell by 2.1m barrels against an expected rise. The IEA still projects a surplus next year but cut it to 2.5m barrels a day from 3.8m.",
+   "source": "Business Recorder",
+   "url": "https://www.brecorder.com/news/40454008/oil-settles-3pc-higher-on-me-tanker-attacks",
+   "date": "2026-12-17"
+  },
+  {
+   "feed": "markets",
+   "category": "Macro data",
+   "region": "US",
+   "importance": 2,
+   "tickers": [
+    "^TNX"
+   ],
+   "headline": "US jobless claims fall to 181,000, below the 195,000 expected, as the 10-year yield nears 5%",
+   "summary": "Continuing claims rose by 30,000 to 1.65m. The 10-year Treasury yield was about 4.975%, up 8 basis points.",
+   "source": "Yahoo Finance",
+   "url": "https://finance.yahoo.com/markets/live/stock-market-today-thursday-december-17-dow-sp-500-nasdaq-lutnick-hearing-micron-earnings-on-deck-091548221.html",
+   "date": "2026-12-17"
+  },
+  {
+   "feed": "markets",
+   "category": "Analyst calls",
+   "region": "US",
+   "importance": 2,
+   "tickers": [
+    "^TNX"
+   ],
+   "headline": "UBS expects Fed rises in January and March but thinks the 10-year yield has probably peaked",
+   "summary": "That would take the target range to 4.50-4.75%. UBS sees the 10-year settling between 4.5% and 5% and prefers maturities of about two to ten years.",
+   "source": "investingLive",
+   "url": "https://investinglive.com/central-banks/ubs-sees-two-more-fed-hikes-but-says-10-year-treasury-yield-has-probably-peaked/",
+   "date": "2026-12-17"
+  },
+  {
+   "feed": "markets",
+   "category": "Central bank",
+   "region": "Mexico",
+   "importance": 2,
+   "tickers": [
+    "MXN=X"
+   ],
+   "headline": "Banxico holds at 6.25% in a 4-1 vote and signals an extended pause",
+   "summary": "Deputy Governor Heath wanted a rise to 6.50%. The bank called November's cut a one-off and lifted its fourth-quarter inflation forecast to 4.0% from 3.7%.",
+   "source": "Yahoo Finance",
+   "url": "https://finance.yahoo.com/economy/policy/articles/banxico-holds-key-rate-6-210923341.html",
+   "date": "2026-12-17"
+  },
+  {
+   "feed": "markets",
+   "category": "Earnings / analyst",
+   "region": "US",
+   "importance": 2,
+   "tickers": [
+    "NKE"
+   ],
+   "headline": "Nike misses as revenue falls 11% to $11.0bn and Greater China drops 29%",
+   "summary": "EPS was $0.37 against $0.39 expected. The full-year outlook is unchanged, and the shares slipped 2.2% after hours to $33.27.",
+   "source": "StockAnalysis",
+   "url": "https://stockanalysis.com/news/nke-q2-fy2027-earnings-miss/",
+   "date": "2026-12-17"
+  },
+  {
+   "feed": "markets",
+   "category": "Company action",
+   "region": "US",
+   "importance": 2,
+   "tickers": [
+    "MU",
+    "WOLF"
+   ],
+   "headline": "Micron plans a $25bn memory-packaging site in New York; partner Wolfspeed jumps about 30%",
+   "summary": "Production is due to start in 2031, with a pilot line at Wolfspeed's neighbouring plant in 2028. The Wolfspeed agreements total $600m, including $200m of stock bought at a 20% premium.",
+   "source": "StockAnalysis",
+   "url": "https://stockanalysis.com/news/micron-25b-hbm-packaging-plant-new-york/",
+   "date": "2026-12-17"
+  },
+  {
+   "feed": "markets",
+   "category": "Company action",
+   "region": "US",
+   "importance": 2,
+   "tickers": [
+    "MRNA",
+    "MRK"
+   ],
+   "headline": "Moderna rises more than 20% after its bladder cancer vaccine trial with Merck clears an interim bar",
+   "summary": "The Phase 2 study met its criteria to expand on disease-free survival. The interim check involved no formal statistical testing, and the trial continues to a final analysis.",
+   "source": "Benzinga",
+   "url": "https://www.benzinga.com/markets/biotech/26/12/64252906/merck-and-modernas-bladder-cancer-trial-meets-expansion-criteria",
+   "date": "2026-12-17"
+  },
+  {
+   "feed": "markets",
+   "category": "Analyst calls",
+   "region": "US",
+   "importance": 1,
+   "tickers": [
+    "DG",
+    "WOOF"
+   ],
+   "headline": "Citi upgrades Dollar General to Buy with a $165 target and cuts Petco to Sell",
+   "summary": "The bank cites steady small-basket trips and room for better margins at Dollar General. It is concerned about structural market-share losses at Petco.",
+   "source": "Yahoo Finance",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/citi-upgrades-dollar-general-buy-143217137.html",
+   "date": "2026-12-17"
+  },
+  {
+   "feed": "markets",
+   "category": "Market move",
+   "region": "India",
+   "importance": 2,
+   "tickers": [
+    "^NSEI",
+    "^BSESN"
+   ],
+   "headline": "GIFT Nifty near 25,702 points to a slightly higher open for Indian shares on Friday",
+   "summary": "The reading, taken on Thursday, was about 42 points above the Nifty's close. Nifty IT's 2.1% fall and firmer crude are the main drags noted.",
+   "source": "HDFC Sky",
+   "url": "https://hdfcsky.com/news/gift-nifty-points-to-higher-open-for-sensex-nifty-on-friday-3",
+   "date": "2026-12-17"
+  },
+  {
+   "feed": "markets",
+   "category": "Hidden / social",
+   "region": "India",
+   "importance": 2,
+   "tickers": [
+    "^NSEI"
+   ],
+   "headline": "Flows: foreign investors buy Indian shares for a fourth session, adding ₹1,473 crore",
+   "summary": "The figure for December 17 is provisional. Domestic institutions also turned net buyers.",
+   "source": "Squawk News",
+   "url": "https://squawknews.com/news/1084879-fiis-extend-buying-streak-to-4-sessions-diis-also-turn-net-buyers",
+   "date": "2026-12-17"
+  },
+  {
+   "feed": "markets",
+   "category": "Hidden / social",
+   "region": "US",
+   "importance": 2,
+   "tickers": [
+    "NVDA"
+   ],
+   "headline": "Michael Burry says he has closed his Nvidia puts and bought long-dated calls",
+   "summary": "He described the calls as a hedge against a strong rebound in AI shares during a longer downturn, not as support for Nvidia's fundamentals.",
+   "source": "GuruFocus",
+   "url": "https://www.gurufocus.com/news/9261439/nvidia-nvda-leads-ai-stock-rally-on-burry-bet-and-anthropic-deal",
+   "date": "2026-12-17"
+  },
+  {
+   "feed": "markets",
+   "category": "Hidden / social",
+   "region": "US",
+   "importance": 2,
+   "tickers": [
+    "^IRX"
+   ],
+   "headline": "Prediction markets put a January Fed rise at 82.5% on Polymarket and 85% on Kalshi",
+   "summary": "The Polymarket odds are up 18 points in a week. US inflation data arrives on January 13 and the Fed meets on January 26-27.",
+   "source": "The Rio Times",
+   "url": "https://www.riotimesonline.com/fed-january-hike-odds-82-5-percent-december-17",
+   "date": "2026-12-17"
+  },
+  {
+   "feed": "markets",
+   "category": "Week ahead",
+   "region": "Global",
+   "importance": 2,
+   "tickers": [
+    "JPY=X",
+    "^NSEI"
+   ],
+   "headline": "Next up: the BoJ at about 8:00-9:00am IST, then Ueda's press conference at 12 noon",
+   "summary": "The BoJ has no fixed release time. Also ahead: quarterly US options expiry today and, per Business Today, SEBI's December 22 board meeting on foreign-investor disclosure rules.",
+   "source": "investingLive",
+   "url": "https://investinglive.com/central-banks/economic-calendar-in-asia-december-18-2026-bank-of-japan-rate-hike-expected/",
+   "date": "2026-12-17"
+  },
+  {
+   "feed": "ai",
+   "category": "Open source",
+   "region": "Mistral",
+   "importance": 3,
+   "tickers": [],
+   "headline": "Mistral posts open weights for Mistral 5 Flash and Nano, both with 1m-token context",
+   "summary": "Flash has 422bn parameters (24bn active) and Nano 95bn (6.7bn active). Hosting companies and organisations with over $1bn in revenue need a separate licence.",
+   "source": "MLQ",
+   "url": "https://mlq.ai/news/mistral-releases-open-weight-mistral-5-flash-and-nano-with-1m-token-context/",
+   "date": "2026-12-17"
+  },
+  {
+   "feed": "ai",
+   "category": "Industry",
+   "region": "Nvidia",
+   "importance": 3,
+   "tickers": [
+    "NVDA"
+   ],
+   "headline": "Nvidia reportedly proposes keeping the first $5 an hour of GPU rentals from non-US cloud firms",
+   "summary": "Operators would keep the next $3 and the two would share anything above $8. Nvidia would still own the Vera Rubin systems, which it says makes diversion to China harder; terms may change.",
+   "source": "AI Weekly, citing Bloomberg",
+   "url": "https://aiweekly.co/alerts/nvidia-pitches-revenue-share-keeps-first-5hour-of-gpu-rentals",
+   "date": "2026-12-17"
+  },
+  {
+   "feed": "ai",
+   "category": "Industry",
+   "region": "Anthropic",
+   "importance": 2,
+   "tickers": [],
+   "headline": "Anthropic publishes several hundred unconfirmed biology findings and offers up to $100m to test them",
+   "summary": "Claude Conjectures was produced by teams of AI agents and reviewed by scientists. Anthropic says some will prove false; grants go to academic and non-profit labs.",
+   "source": "The Next Web",
+   "url": "https://thenextweb.com/news/anthropic-claude-conjectures-biology-100m-grants",
+   "date": "2026-12-17"
+  },
+  {
+   "feed": "ai",
+   "category": "Industry",
+   "region": "Meta",
+   "importance": 2,
+   "tickers": [
+    "META"
+   ],
+   "headline": "Meta reportedly plans an enterprise version of its Muse assistant in the first half of 2027",
+   "summary": "The Information cited an internal memo. Meta plans to work with Accenture, Deloitte and IBM to sell to large companies, and had not commented to Reuters.",
+   "source": "Reuters via KFGO",
+   "url": "https://kfgo.com/2026/12/17/meta-plans-enterprise-version-of-muse-ai-assistant-in-first-half-of-2027-the-information-reports/",
+   "date": "2026-12-17"
+  },
+  {
+   "feed": "ai",
+   "category": "Policy & safety",
+   "region": "China / US",
+   "importance": 2,
+   "tickers": [
+    "BABA",
+    "0700.HK"
+   ],
+   "headline": "Alibaba and Tencent reportedly explored renting AI chips located inside the US",
+   "summary": "US-based rentals fall outside the November rule on overseas data centres. It is not known whether either signed a deal, and a House committee chair says Congress is working on limits.",
+   "source": "WinBuzzer, citing Reuters",
+   "url": "https://winbuzzer.com/2026/12/17/alibaba-and-tencent-reportedly-explore-renting-time-on-ai-chips-in-the-us-xcxwbn/",
+   "date": "2026-12-17"
+  },
+  {
+   "feed": "ai",
+   "category": "Industry",
+   "region": "Microsoft",
+   "importance": 2,
+   "tickers": [
+    "MSFT"
+   ],
+   "headline": "Microsoft Copilot seats are reportedly near 38m, with quarterly growth slowing to 15%",
+   "summary": "The Information says Microsoft withheld the figure. This run saw it only in AI Weekly's summary.",
+   "source": "AI Weekly",
+   "url": "https://aiweekly.co/ai-news-today",
+   "date": "2026-12-17"
+  },
+  {
+   "feed": "ai",
+   "category": "Model launch",
+   "region": "OpenAI",
+   "importance": 2,
+   "tickers": [],
+   "headline": "Codex 0.178.0 makes GPT-6.3 Astra the default for new chats on eligible accounts",
+   "summary": "The release also adds a /goal command, a Persistent mode and monthly spending alerts at 70% and 85% of the limit.",
+   "source": "Releasebot",
+   "url": "https://releasebot.io/updates/openai",
+   "date": "2026-12-16"
+  },
+  {
+   "feed": "ai",
+   "category": "Open source",
+   "region": "Perplexity",
+   "importance": 2,
+   "tickers": [],
+   "headline": "Perplexity releases weights for Hydra 1 Flash, which trains research agents to check each other",
+   "summary": "Perplexity says a four-agent team beat GPT-6.2 Sol on its own WANDR test. That is the company's claim and has not been independently checked here.",
+   "source": "The Neuron",
+   "url": "https://www.theneuron.ai/digest/everything-that-happened-in-ai-today-december-17-2026/",
+   "date": "2026-12-17"
+  },
+  {
+   "feed": "ai",
+   "category": "GitHub / open source",
+   "region": "Open source",
+   "importance": 1,
+   "tickers": [],
+   "headline": "GCPU, an open-source system that runs AI agents inside GPU memory, draws attention",
+   "summary": "The project reports about 3.5 times faster short Python jobs under parallel load and 130 times on a tiny-command test. Some network tasks still need a helper on the host machine.",
+   "source": "GitHub",
+   "url": "https://github.com/Generated-Computers/GCPU",
+   "date": "2026-12-17"
+  },
+  {
+   "feed": "ai",
+   "category": "GitHub / open source",
+   "region": "GitHub",
+   "importance": 1,
+   "tickers": [],
+   "headline": "Trending on GitHub: Decepticon (+1,432 stars), mattpocock/skills (+1,341) and a Claude Code guide (+1,270)",
+   "summary": "OpenAI's plugins repository gained 1,238. Collections of reusable agent skills take several of the top places.",
+   "source": "GitStock",
+   "url": "https://gitstock.org/trending/2026-12-17",
+   "date": "2026-12-17"
+  },
+  {
+   "feed": "ai",
+   "category": "Hidden / social",
+   "region": "Newsletters",
+   "importance": 1,
+   "tickers": [],
+   "headline": "Newsletter focus: The Neuron leads on Google's Titanium cyber model and the $1bn FTC settlement",
+   "summary": "It also highlights an Anthropic study that finds no clear effect of AI on overall US unemployment so far, with weaker junior hiring as a warning sign.",
+   "source": "The Neuron",
+   "url": "https://www.theneuron.ai/digest/everything-that-happened-in-ai-today-december-17-2026/",
+   "date": "2026-12-17"
+  }
+ ]
+}
