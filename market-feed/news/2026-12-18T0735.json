@@ -1,0 +1,441 @@
+{
+ "run_at": "2026-12-18T07:35:00Z",
+ "market_brief": "The Bank of Japan raised its rate to 1.50% in a 7-2 vote and said more rises will follow, but Governor Ueda gave no timing, so the yen's gain faded and the dollar is near 161 yen. Asian shares mostly followed Wall Street's 3.2% rebound, with the Nikkei up 1.3% and the Hang Seng 0.7%, while Nasdaq futures were about 1% lower. The Nifty is up 0.2% at about 25,720 after an early drop, and the rupee is slightly firmer. The US 10-year yield remains close to 5% at 4.97%, the dollar index is 106.0, gold about $3,696 and bitcoin about $44,500. Oil eased after Thursday's 4% jump on tanker attacks, with WTI near $80.50, and a very large US options expiry is due today.",
+ "ai_brief": "Google will require outside AI tools to use its own connection methods for Gmail and Drive from February 1, which affects many agent products. Lenders are tightening terms on AI data-centre loans even as AI shares rebound. Perplexity launched a coding agent, Anthropic added dictation and live translation to Claude, and OpenAI's smart speaker has reportedly slipped to spring 2027.",
+ "items": [
+  {
+   "feed": "markets",
+   "category": "Central bank",
+   "region": "Japan",
+   "importance": 3,
+   "tickers": [
+    "JPY=X",
+    "^N225"
+   ],
+   "headline": "BoJ raises its rate to 1.50%, the highest in about 31 years, in a 7-2 vote",
+   "summary": "Members Asada and Sato wanted to stay at 1.25%. The bank says it will keep raising rates and now describes underlying inflation as generally at its 2% target; the change takes effect on December 21 and the next decision is on January 22.",
+   "source": "StockAnalysis",
+   "url": "https://stockanalysis.com/news/boj-raises-rates-december-2026/",
+   "date": "2026-12-18"
+  },
+  {
+   "feed": "markets",
+   "category": "Central bank",
+   "region": "Japan",
+   "importance": 3,
+   "tickers": [
+    "JPY=X"
+   ],
+   "headline": "Ueda gives no timing for the next rise; the yen gains briefly, then slips back past 161",
+   "summary": "He said there is no preset pace, that spring wage talks matter, and that currency moves now feed more into inflation. The dollar fell to 160.92 yen on the decision and later traded near 161.40.",
+   "source": "Babypips",
+   "url": "https://www.babypips.com/news/headline-boj-hiked-150-ueda-mum-future-tightening-2026-12-18",
+   "date": "2026-12-18"
+  },
+  {
+   "feed": "markets",
+   "category": "Analyst calls",
+   "region": "Japan",
+   "importance": 2,
+   "tickers": [
+    "JPY=X"
+   ],
+   "headline": "After the BoJ: most strategists see the next rise in March or April, and 1.75% as the usual end point",
+   "summary": "UBS flags a possible June move if the Fed stays hawkish, and Oxford Economics sees 2% by July if supply shocks worsen. State Street says a dollar in the mid-160s of yen would probably bring intervention.",
+   "source": "AOL / Reuters",
+   "url": "https://www.aol.com/articles/investors-react-bojs-decision-raise-031000000.html",
+   "date": "2026-12-18"
+  },
+  {
+   "feed": "markets",
+   "category": "Market move",
+   "region": "Asia",
+   "importance": 2,
+   "tickers": [
+    "^N225",
+    "^HSI",
+    "^AXJO",
+    "^KS11"
+   ],
+   "headline": "Asian shares mostly rise after Wall Street's jump, while US futures slip",
+   "summary": "Early on Friday the Nikkei was up 1.2%, the Hang Seng 0.8% and the ASX 200 0.5%, with Taiwan 0.1% lower. The S&P 500's 3.2% gain on Thursday was its second-best day of the year.",
+   "source": "AP / WSLS",
+   "url": "https://www.wsls.com/business/2026/12/18/asian-benchmarks-mostly-rise-after-an-ai-stock-rally-sent-wall-street-higher/",
+   "date": "2026-12-18"
+  },
+  {
+   "feed": "markets",
+   "category": "Commodities",
+   "region": "Global",
+   "importance": 3,
+   "tickers": [
+    "BZ=F",
+    "CL=F"
+   ],
+   "headline": "Correction on oil: Brent ended Thursday near $89.66, not the $86.18 in our last update",
+   "summary": "Brent was $89.54 early on Friday, 12 cents lower, after gains of about 3% on Wednesday and 4% on Thursday. At least eight tankers were reportedly hit on Thursday, the most in a day since the Iran war began; our 05:29 UTC price snapshot shows oil easing further.",
+   "source": "Angel One",
+   "url": "https://www.angelone.in/news/commodities/crude-oil-prices-slip-as-middle-east-tanker-attacks-renew-supply-concerns-december-18-2026",
+   "date": "2026-12-18"
+  },
+  {
+   "feed": "markets",
+   "category": "Macro data",
+   "region": "UK",
+   "importance": 2,
+   "tickers": [
+    "GBPUSD=X"
+   ],
+   "headline": "UK retail sales unexpectedly rise 0.3% in November, and sterling climbs to about $1.2820",
+   "summary": "Economists had expected a 0.3% fall, and October was revised up to a 0.6% gain. Sales were 2.7% higher than a year earlier.",
+   "source": "FXStreet",
+   "url": "https://www.fxstreet.com/news/british-pound-appreciates-above-12800-amid-unexpected-uk-retail-sales-growth-202612180726",
+   "date": "2026-12-18"
+  },
+  {
+   "feed": "markets",
+   "category": "Hidden / social",
+   "region": "US",
+   "importance": 2,
+   "tickers": [
+    "^GSPC",
+    "TLT"
+   ],
+   "headline": "Flows: JPMorgan reportedly estimates $140bn of quarter-end share buying and bond selling",
+   "summary": "That is up from $100bn projected last week, according to Newsquawk's summary. The same note says Goldman Sachs now expects a Bank of England rise in February, and the Atlanta Fed's fourth-quarter growth estimate is down to 1.5%.",
+   "source": "Newsquawk",
+   "url": "https://www.newsquawk.com/headlines/newsquawk-daily-european-opening-news---18th-december-2026",
+   "date": "2026-12-18"
+  },
+  {
+   "feed": "markets",
+   "category": "Market move",
+   "region": "US",
+   "importance": 2,
+   "tickers": [
+    "^GSPC",
+    "^VIX"
+   ],
+   "headline": "The year's biggest US options expiry is today, with an X post putting it at $7.8 trillion",
+   "summary": "Other reports say $7.6 trillion; neither total comes from an exchange. Saxo counted about 3.8m open S&P 500 monthly contracts as of Wednesday, with 7,000 the largest strike, below Thursday's 7,196.60 close.",
+   "source": "Global Eye 24",
+   "url": "https://globaleye24.com/news/record-7-8-trillion-of-options-expire-on-final-triple-witching-of-2026-5914",
+   "date": "2026-12-18"
+  },
+  {
+   "feed": "markets",
+   "category": "Market move",
+   "region": "India",
+   "importance": 3,
+   "tickers": [
+    "^NSEI",
+    "^BSESN"
+   ],
+   "headline": "Indian shares recover from an early drop: Sensex 83,728 and Nifty 25,729 at noon",
+   "summary": "The Sensex had been down more than 380 points. PSU banks gained about 2% earlier in the session, while ICICI Direct set a 30,000 Nifty target for the end of 2027.",
+   "source": "Business Standard",
+   "url": "https://www.business-standard.com/markets/news/stock-market-live-december-18-nse-bse-sensex-today-nifty50-gift-nifty-oyo-share-price-atomberg-technologies-share-126121800062_1.html",
+   "date": "2026-12-18"
+  },
+  {
+   "feed": "markets",
+   "category": "Market move",
+   "region": "India",
+   "importance": 2,
+   "tickers": [
+    "INR=X"
+   ],
+   "headline": "Rupee rises 12 paise to 92.15 per dollar in early trade",
+   "summary": "It opened at 92.23 after closing at 92.27 on Thursday. CR Forex sees support for the dollar at 91.80-92.00 and resistance at 93.20-93.50.",
+   "source": "Kashmir Observer",
+   "url": "https://kashmirobserver.net/2026/12/18/rupee-rises-12-paise-to-92-15-against-us-dollar-in-early-trade/",
+   "date": "2026-12-18"
+  },
+  {
+   "feed": "markets",
+   "category": "IPO / capital markets",
+   "region": "India",
+   "importance": 3,
+   "tickers": [
+    "OYO",
+    "ATOMBERG"
+   ],
+   "headline": "Atomberg lists at a 31% premium, while OYO's parent opens just 3.9% above its issue price",
+   "summary": "Atomberg opened at ₹166 on the NSE against ₹127, after being subscribed about 133 times. Oravel Stays opened at ₹13.50 against ₹13, having raised ₹3,350 crore on 1.89 times subscription.",
+   "source": "Business Today",
+   "url": "https://www.businesstoday.in/markets/trending-stocks/story/atomberg-technologies-shares-deliver-strong-listing-oyo-rooms-make-positive-debut-574170-2026-12-18",
+   "date": "2026-12-18"
+  },
+  {
+   "feed": "markets",
+   "category": "Policy / trade",
+   "region": "India",
+   "importance": 2,
+   "tickers": [
+    "RELIANCE.NS",
+    "ONGC.NS"
+   ],
+   "headline": "India cuts the diesel export tax to ₹0.5 a litre from ₹8 and removes the jet fuel levy",
+   "summary": "The change took effect on December 17. Jet fuel exports had been taxed at ₹7.5 a litre; petrol exports stay untaxed and domestic duty rates are unchanged.",
+   "source": "Business Today",
+   "url": "https://www.businesstoday.in/india/story/relief-for-fuel-exporters-govt-slashes-diesel-windfall-tax-to-rs0-5litre-cuts-atf-export-levy-to-0-574154-2026-12-18",
+   "date": "2026-12-18"
+  },
+  {
+   "feed": "markets",
+   "category": "Company action",
+   "region": "India",
+   "importance": 2,
+   "tickers": [
+    "BSE.NS"
+   ],
+   "headline": "BSE raises Sensex and Bankex options charges by 9.2% and cuts cash-market charges by 20%",
+   "summary": "From January 1, options will cost ₹3,550 per crore of premium turnover, matching the NSE, and equity cash trades ₹300 per crore. The shares rose about 7%.",
+   "source": "Trendlyne",
+   "url": "https://trendlyne.com/posts/5988007/market-trades-higher-bse-hikes-sensex-bse-options-charges-by-9-2",
+   "date": "2026-12-18"
+  },
+  {
+   "feed": "markets",
+   "category": "Company action",
+   "region": "India",
+   "importance": 2,
+   "tickers": [
+    "INDIGO.NS",
+    "GODREJCP.NS",
+    "NFL.NS"
+   ],
+   "headline": "India movers: IndiGo falls about 3.4% on reports of Adani airline talks with co-founder Gangwal",
+   "summary": "The talks are not confirmed by the companies. JPMorgan cut Godrej Consumer to Neutral with a ₹955 target, and National Fertilizers rose more than 11% on a ₹10,382 crore urea project.",
+   "source": "Trendlyne",
+   "url": "https://trendlyne.com/posts/5988007/market-trades-higher-bse-hikes-sensex-bse-options-charges-by-9-2",
+   "date": "2026-12-18"
+  },
+  {
+   "feed": "markets",
+   "category": "Company action",
+   "region": "US",
+   "importance": 2,
+   "tickers": [
+    "XYZ"
+   ],
+   "headline": "Block agrees to a $964m US settlement over money-laundering failures at Cash App",
+   "summary": "It includes $764m of forfeiture and a $200m penalty already credited from a 2025 settlement, under a three-year deferred prosecution agreement. Block admitted the conduct and will overhaul its compliance programme.",
+   "source": "Reuters / KFGO",
+   "url": "https://kfgo.com/2026/12/17/payments-firm-block-agrees-to-964-million-us-settlement-over-cash-app/",
+   "date": "2026-12-17"
+  },
+  {
+   "feed": "markets",
+   "category": "Company action",
+   "region": "Taiwan / Poland",
+   "importance": 1,
+   "tickers": [
+    "2317.TW"
+   ],
+   "headline": "Foxconn and Poland's state-backed EMP agree a €1.8bn electric-vehicle venture",
+   "summary": "The partners plan to develop and build electric vehicles in Poland.",
+   "source": "Evertiq",
+   "url": "https://evertiq.com/news/2026-12-17-foxconn-and-emp-sign-eur-18-billion-deal-to-build-ev-hub-in-poland",
+   "date": "2026-12-17"
+  },
+  {
+   "feed": "markets",
+   "category": "Company action",
+   "region": "Japan",
+   "importance": 1,
+   "tickers": [
+    "8031.T"
+   ],
+   "headline": "Mitsui & Co. announces a share buyback of up to ¥400bn",
+   "summary": "The trading house's plan was reported on the day of the BoJ decision.",
+   "source": "Newsquawk",
+   "url": "https://www.newsquawk.com/headlines/mitsui--co-8031-jt-announces-up-to-a-400billionyen-stock-buyback",
+   "date": "2026-12-18"
+  },
+  {
+   "feed": "markets",
+   "category": "Market move",
+   "region": "Crypto",
+   "importance": 2,
+   "tickers": [
+    "BTC-USD",
+    "ETH-USD"
+   ],
+   "headline": "Bitcoin slips to about $44,800 as US spot ETFs lose money for a sixth day",
+   "summary": "Thursday's outflow was $89m, taking the six-day total to about $1.15bn, while ether funds took in $49m. About $12bn of bitcoin options expire on December 25.",
+   "source": "CryptoTicker",
+   "url": "https://cryptoticker.io/en/etf-outflows-japan-rate-hike-bitcoin-price-44800/",
+   "date": "2026-12-18"
+  },
+  {
+   "feed": "markets",
+   "category": "Hidden / social",
+   "region": "US",
+   "importance": 1,
+   "tickers": [
+    "NVDA"
+   ],
+   "headline": "Prediction markets put the chance of Jensen Huang leaving as Nvidia CEO by end-2027 at 42-54%",
+   "summary": "Polymarket showed 42% and Kalshi 54% on Thursday, the day Commerce Secretary Lutnick testified on chip exports. These are traders' odds; nothing indicates a planned departure.",
+   "source": "Prediction News",
+   "url": "https://predictionnews.com/story/polymarket-traders-price-42-odds-jensen-huang-exits-as-nvidia-ceo-by-end-of-2027",
+   "date": "2026-12-17"
+  },
+  {
+   "feed": "markets",
+   "category": "Week ahead",
+   "region": "Global",
+   "importance": 2,
+   "tickers": [
+    "^TNX",
+    "^NSEI"
+   ],
+   "headline": "Week ahead: SEBI's board meets Tuesday; US GDP, PCE inflation and durable goods all come Wednesday",
+   "summary": "The three US reports are due at 7:00pm IST on December 23. Jobless claims follow on Thursday, and December 25 is a holiday. SEBI is expected to consider easing foreign-investor disclosure rules.",
+   "source": "EconomyFacts",
+   "url": "https://economyfacts.us/calendar/2026-12",
+   "date": "2026-12-17"
+  },
+  {
+   "feed": "ai",
+   "category": "Model launch",
+   "region": "Anthropic",
+   "importance": 2,
+   "tickers": [],
+   "headline": "Claude gets Quick Write dictation for most desktop apps, plus live translation on mobile",
+   "summary": "Both are in beta. Quick Write works on Mac, Windows and Linux on all plans including Free, while translation needs Pro, Max or Ultra; Anthropic says audio is not stored.",
+   "source": "MacRumors",
+   "url": "https://www.macrumors.com/2026/12/17/anthropic-claude-quick-write/",
+   "date": "2026-12-17"
+  },
+  {
+   "feed": "ai",
+   "category": "Model launch",
+   "region": "Perplexity",
+   "importance": 2,
+   "tickers": [],
+   "headline": "Perplexity launches a coding agent that can switch models in the middle of a task",
+   "summary": "Perplexity for Engineering runs in its Mac app and command line, and one model can write code while another reviews it. Its agents keep working after the laptop is closed; it is open to Pro and Max subscribers.",
+   "source": "MLQ",
+   "url": "https://mlq.ai/news/perplexity-launches-a-coding-agent-that-switches-models-mid-task/",
+   "date": "2026-12-17"
+  },
+  {
+   "feed": "ai",
+   "category": "Industry",
+   "region": "OpenAI",
+   "importance": 2,
+   "tickers": [],
+   "headline": "OpenAI's first smart speaker reportedly slips to March or April 2027",
+   "summary": "The Information reported the delay from a February target, citing an anonymous source, and OpenAI has not confirmed it. The device is expected to cost more than $300, and a business use is being considered.",
+   "source": "Startup Fortune",
+   "url": "https://startupfortune.com/openai-reportedly-pushes-its-first-smart-speaker-to-spring-2027-and-weighs-a-business-pitch/",
+   "date": "2026-12-18"
+  },
+  {
+   "feed": "ai",
+   "category": "Industry",
+   "region": "Google",
+   "importance": 3,
+   "tickers": [
+    "GOOGL"
+   ],
+   "headline": "From February 1, AI tools that read Gmail or Drive must use Google's own MCP servers or command line",
+   "summary": "New Workspace terms also stop tools from keeping derived data such as embeddings for more than 30 days. The free tier will be capped at 5,000 requests a day from April.",
+   "source": "Android Authority",
+   "url": "https://androidauthority.com/google-ai-agent-rules-gmail-drive-mcp-30-day-limit-3747088",
+   "date": "2026-12-16"
+  },
+  {
+   "feed": "ai",
+   "category": "Capital markets",
+   "region": "US",
+   "importance": 3,
+   "tickers": [
+    "CRWV",
+    "APLD"
+   ],
+   "headline": "Lenders tighten terms for AI data centres as project costs rise",
+   "summary": "QTS cut a planned private debt sale to $300m from $800m, and CoreWeave's $4.3bn loan is held in escrow until its chips are installed. Credit could fund more than half of about $3.8 trillion of projected spending in 2026-28.",
+   "source": "TokenPost",
+   "url": "https://www.tokenpost.com/news/business/77116",
+   "date": "2026-12-17"
+  },
+  {
+   "feed": "ai",
+   "category": "Industry",
+   "region": "Meta",
+   "importance": 2,
+   "tickers": [
+    "META",
+    "ETR"
+   ],
+   "headline": "Louisiana approves seven more gas plants to power Meta's Hyperion data centres",
+   "summary": "The 4-1 vote on Wednesday brings the total to ten plants. The roughly $50bn project is expected to need about 4,500 megawatts, around four times New Orleans' summer peak.",
+   "source": "WWNO",
+   "url": "https://www.wwno.org/economy/2026-12-16/louisiana-psc-approves-7-new-gas-plants-to-power-metas-hyperion-data-center-in-4-1-vote",
+   "date": "2026-12-16"
+  },
+  {
+   "feed": "ai",
+   "category": "Policy & safety",
+   "region": "US",
+   "importance": 2,
+   "tickers": [],
+   "headline": "Senate bill would let the Commerce Department halt risky frontier AI work for up to 30 days at a time",
+   "summary": "The bipartisan Kim-Banks bill covers developers with at least $500m in revenue or $1bn in frontier spending. They would report serious security events within 72 hours; open-weight models are not covered.",
+   "source": "AI Brief",
+   "url": "https://dailyaibrief.com/news/frontier-model-visibility-act-kim-banks-1EUcpumh",
+   "date": "2026-12-15"
+  },
+  {
+   "feed": "ai",
+   "category": "Open source",
+   "region": "CopilotKit",
+   "importance": 1,
+   "tickers": [],
+   "headline": "CopilotKit releases OpenBot, a workspace for AI agents that teams can host themselves",
+   "summary": "It carries an MIT licence, and each agent runs in its own sandboxed computer. This run saw it only in a news digest.",
+   "source": "Daily AI Report",
+   "url": "https://dailyai.report/story/e9cd3e1d-243b-45d6-8984-65340d07fbe5",
+   "date": "2026-12-18"
+  },
+  {
+   "feed": "ai",
+   "category": "GitHub / open source",
+   "region": "GitHub",
+   "importance": 1,
+   "tickers": [],
+   "headline": "Trending on GitHub: HeyGen's hyperframes leads with 1,633 new stars",
+   "summary": "The tool edits video through code. Also rising are magpie (+407), which pools paid AI plans for agents, trueforge (+263), an agent runtime, and a vLLM plugin for Huawei Ascend chips (+157).",
+   "source": "gittok digest",
+   "url": "https://github.com/Chestnuts-Sisyphus/gittok/issues/2341",
+   "date": "2026-12-17"
+  },
+  {
+   "feed": "ai",
+   "category": "Hidden / social",
+   "region": "Anthropic",
+   "importance": 1,
+   "tickers": [],
+   "headline": "Mathematicians debate an open letter criticising an Anthropic employee's release of obfuscated proofs",
+   "summary": "The letter objects to about 14.5m lines of deliberately unreadable Lean code. The employee has disputed parts of it, and the post has been discussed on Hacker News.",
+   "source": "DEV Community",
+   "url": "https://dev.to/trillioniar_s_14a3c313e14/ai-news-today-dec-18-the-keys-are-held-by-someone-else-3a79",
+   "date": "2026-12-18"
+  },
+  {
+   "feed": "ai",
+   "category": "Hidden / social",
+   "region": "Newsletters",
+   "importance": 1,
+   "tickers": [],
+   "headline": "Newsletter focus: The Rundown leads on Google's AI off switch for schools and the states' lawsuit",
+   "summary": "Its recent stories also cover Anthropic's statement that about 43,000 Claude agents ran at once in October, or eight for each employee.",
+   "source": "The Rundown AI",
+   "url": "https://www.therundown.ai/news",
+   "date": "2026-12-17"
+  }
+ ]
+}
