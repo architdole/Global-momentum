@@ -1,0 +1,388 @@
+{
+ "run_at": "2026-12-19T07:40:00Z",
+ "market_brief": "Stock markets are shut for the weekend after the S&P 500 closed up 1.5% on Friday at 7,301, capping its best three-day run since April 2025; BTIG warns the low may not be in. Crypto is the main mover since then, with bitcoin up 4.8% near $46,900 and ether up 8.3% near $1,555. Iran says four tankers hit mines in the Strait of Hormuz, a risk for oil when trading resumes: Brent ended near $90 and WTI near $81 on Yahoo prices. In India, the RBI cleared Kotak to buy up to 9.99% of IndusInd, and SEBI's board meets on Tuesday. The US 10-year yield is 4.98%, the dollar index 106.3 and gold about $3,678, with US inflation data due on Wednesday.",
+ "ai_brief": "Anthropic will stop its next Opus model from helping with LLM pretraining research, and US antitrust agencies say AI 'reverse acquihires' must be reported like mergers. Huawei reportedly aims to ship more than 2 million AI chips in 2027, though memory supply may not allow it. Musk says Grok 4.8 arrives next week.",
+ "items": [
+  {
+   "feed": "markets",
+   "category": "Company action",
+   "region": "India",
+   "importance": 3,
+   "tickers": [
+    "KOTAKBANK",
+    "INDUSINDBK"
+   ],
+   "headline": "RBI clears Kotak Mahindra Bank to buy up to 9.99% of IndusInd Bank",
+   "summary": "The approval, dated December 18, lapses if Kotak does not build a major holding within a year; it is a ceiling, not a commitment to buy. IndusInd closed 3.0% higher at ₹1,015.45 on Friday and Kotak rose 0.4% to ₹520.85.",
+   "source": "Kotak Neo",
+   "url": "https://www.kotakneo.com/news/stocks/kotak-mahindra-bank-gets-rbi-approval-to-acquire-up-to-9-99-percent-stake-in-indusind-bank-within-one-year/",
+   "date": "2026-12-19"
+  },
+  {
+   "feed": "markets",
+   "category": "Policy / trade",
+   "region": "US",
+   "importance": 3,
+   "tickers": [],
+   "headline": "SEC scraps the 2005 rule that stopped US venues trading through better prices elsewhere",
+   "summary": "Regulation NMS Rules 611 and 610(e) end 180 days after publication in the Federal Register, and the official best bid and offer definitions are amended too. Anyone who uses those benchmarks for execution checks or pricing will want to read the changes.",
+   "source": "US SEC",
+   "url": "https://www.sec.gov/newsroom/press-releases/2026-136-sec-rescinds-regulation-nms-rules-611-610e",
+   "date": "2026-12-18"
+  },
+  {
+   "feed": "markets",
+   "category": "Hidden / social",
+   "region": "US",
+   "importance": 2,
+   "tickers": [],
+   "headline": "The trade-through repeal divides opinion: an SEC advisory committee warned of worse prices, while Ondo Finance backed it",
+   "summary": "The Investor Advisory Committee said pricing benchmarks could weaken; Ondo is a tokenisation platform. Brokers' best-execution duty stays, and the change does not by itself permit unrestricted tokenised share trading.",
+   "source": "The Crypto Basic",
+   "url": "https://thecryptobasic.com/2026/12/19/us-sec-scraps-21-year-old-stock-trading-rules-in-major-market-reform-backed-by-ondo-finance/",
+   "date": "2026-12-19"
+  },
+  {
+   "feed": "markets",
+   "category": "Commodities",
+   "region": "Iran / Gulf",
+   "importance": 3,
+   "tickers": [
+    "BZ=F",
+    "CL=F"
+   ],
+   "headline": "Iran says four oil tankers hit mines in the Strait of Hormuz",
+   "summary": "The account comes from Iran's Revolutionary Guards. Foreign Minister Araghchi said messages are passing with the US but there are no serious negotiations, and the US naval blockade continues.",
+   "source": "The Daily Star",
+   "url": "https://www.thedailystar.net/news/world/news/four-tankers-explode-after-hitting-mines-hormuz-4364371",
+   "date": "2026-12-19"
+  },
+  {
+   "feed": "markets",
+   "category": "Market move",
+   "region": "Crypto",
+   "importance": 2,
+   "tickers": [
+    "BTC-USD",
+    "ETH-USD",
+    "SOL-USD"
+   ],
+   "headline": "Bitcoin tops $47,000 and ether gains about 8% to a two-week high",
+   "summary": "Ether traded up to $1,574 and Solana rose almost 7%. A widely watched sentiment index is still at 12, in extreme fear, and the report gives no specific trigger for the move.",
+   "source": "TokenPost",
+   "url": "https://www.tokenpost.com/news/investing/78675",
+   "date": "2026-12-18"
+  },
+  {
+   "feed": "markets",
+   "category": "Hidden / social",
+   "region": "Crypto",
+   "importance": 2,
+   "tickers": [
+    "BTC-USD",
+    "ETH-USD"
+   ],
+   "headline": "Flows: bitcoin ETFs lost about $1.15bn over six straight sessions to Thursday",
+   "summary": "The withdrawals ran from December 10 to 17, per SoSoValue figures. Ether funds went the other way, with $49.3m on Thursday, their largest daily inflow this month.",
+   "source": "CoinGabbar",
+   "url": "https://www.coingabbar.com/en/crypto-news-today-bitcoin-ethereum-rebound-etf-flows-and-risks",
+   "date": "2026-12-19"
+  },
+  {
+   "feed": "markets",
+   "category": "Market move",
+   "region": "US",
+   "importance": 2,
+   "tickers": [
+    "^GSPC",
+    "^IXIC",
+    "^SOX"
+   ],
+   "headline": "Update: the US rebound was the best three-day run since April 2025, but BTIG would sell into it",
+   "summary": "New since our last run: the Nasdaq rose over 7% in three days and left correction territory. BTIG's Jonathan Krinsky warns the low may not be in, while Interactive Brokers' Steve Sosnik credits options expiry for much of Thursday's jump.",
+   "source": "Oninvest",
+   "url": "https://en.oninvest.com/article/u-s-stocks-posted-their-best-three-day-gain-since-april-2025",
+   "date": "2026-12-19"
+  },
+  {
+   "feed": "markets",
+   "category": "Policy / trade",
+   "region": "India / US",
+   "importance": 2,
+   "tickers": [],
+   "headline": "Update: Goyal says any change to US tariffs on India would only be downward; talks resume after the holidays",
+   "summary": "A US investigation into excess capacity has proposed an extra 25% tariff on Indian goods, which could fall to 17% with a deal. The wider agreement may cover services, critical minerals and technology.",
+   "source": "INVC News",
+   "url": "https://www.internationalnewsandviews.com/news-14a71c4728dc5d8266ed/",
+   "date": "2026-12-19"
+  },
+  {
+   "feed": "markets",
+   "category": "Macro data",
+   "region": "India",
+   "importance": 2,
+   "tickers": [
+    "INR=X"
+   ],
+   "headline": "India's forex reserves rise $3.45bn to $702.04bn, ending a four-week fall",
+   "summary": "In the week to December 11, foreign currency assets rose $4.12bn to $583.71bn, while gold holdings slipped $555m to $95.38bn.",
+   "source": "Millennium Post",
+   "url": "https://www.millenniumpost.in/business/indias-forex-reserves-rise-by-3454-bn-to-702042-bn-687446",
+   "date": "2026-12-18"
+  },
+  {
+   "feed": "markets",
+   "category": "Policy / trade",
+   "region": "India",
+   "importance": 2,
+   "tickers": [],
+   "headline": "SEBI's Tuesday agenda: lighter foreign-investor disclosure, SME IPO rules and use of issue proceeds",
+   "summary": "Proposals reportedly include dropping the detailed ownership disclosures added in 2023 for high-risk foreign portfolio investors and halving the minimum SME IPO application to ₹1 lakh. Nothing is decided until the board meets on December 22.",
+   "source": "Univest",
+   "url": "https://univest.in/blogs/sebi-board-meeting-22-december-exchange-leadership-tenure-fpi-disclosure-relief-sme-initial-public-offering-framework-use-of-proceeds-agenda-december-18-2026",
+   "date": "2026-12-18"
+  },
+  {
+   "feed": "markets",
+   "category": "IPO / capital markets",
+   "region": "India",
+   "importance": 2,
+   "tickers": [],
+   "headline": "India IPOs: Svatantra Microfin ends 2.31 times subscribed and Silverton Industries 7.48 times",
+   "summary": "Anjali Labtech's ₹1,100 crore issue drew 2.91 times on its first day. SEBI also cleared Maharashtra Oil Extractions, which plans a ₹370 crore fresh issue plus a sale of 21.4m existing shares.",
+   "source": "IndiaIPO",
+   "url": "https://www.indiaipo.in/daily-reporter/india-ipo-daily-market-ipo-updates-19th-december-2026",
+   "date": "2026-12-19"
+  },
+  {
+   "feed": "markets",
+   "category": "IPO / capital markets",
+   "region": "India",
+   "importance": 1,
+   "tickers": [],
+   "headline": "Update: Carlsberg India's IPO closes Monday, with institutions only 0.28 times covered so far",
+   "summary": "The ₹3,673 crore issue, entirely a sale by existing holders, was 2.32 times subscribed overall by Friday evening. Listing is due on December 24; the unofficial grey-market premium is about 20%.",
+   "source": "IPO360",
+   "url": "https://www.ipo360.in/company/carlsberg-india-limited-ipo",
+   "date": "2026-12-19"
+  },
+  {
+   "feed": "markets",
+   "category": "Central bank",
+   "region": "Japan",
+   "importance": 2,
+   "tickers": [
+    "JPY=X"
+   ],
+   "headline": "Update: yen gives back its post-BoJ gain and trades near 161.7, its fourth weekly fall",
+   "summary": "The dollar index was heading for an eighth weekly rise, its longest run since July 2023. Governor Ueda said the bank must be mindful that currency moves can feed into underlying inflation.",
+   "source": "Business Recorder / Reuters",
+   "url": "https://www.brecorder.com/news/40454314/yen-wavers-after-boj-delivers-expected-hike",
+   "date": "2026-12-19"
+  },
+  {
+   "feed": "markets",
+   "category": "Hidden / social",
+   "region": "US",
+   "importance": 2,
+   "tickers": [],
+   "headline": "Prediction markets put a January 27 Fed rise at about 82%",
+   "summary": "Kalshi last traded at 81.5 cents and Polymarket at 82.5 cents on Friday evening US time.",
+   "source": "DeFi Rate",
+   "url": "https://defirate.com/odds/fed-decision/",
+   "date": "2026-12-18"
+  },
+  {
+   "feed": "markets",
+   "category": "Policy / trade",
+   "region": "US / China",
+   "importance": 2,
+   "tickers": [
+    "NVDA"
+   ],
+   "headline": "Nvidia asks cloud firms that rent its chips to vet their customers' customers",
+   "summary": "Per CNBC documents, the providers must keep records of the checks and report suspected export breaches. It follows a US rule effective November 19 limiting Chinese firms' remote access to advanced chips.",
+   "source": "The Next Web",
+   "url": "https://thenextweb.com/news/nvidia-neoclouds-export-controls-vet-downstream-customers-cnbc",
+   "date": "2026-12-18"
+  },
+  {
+   "feed": "markets",
+   "category": "Company action",
+   "region": "China",
+   "importance": 1,
+   "tickers": [
+    "1024.HK"
+   ],
+   "headline": "China fines Kuaishou RMB 417m over unlicensed restaurants on its platform",
+   "summary": "The regulator also bars it from adding new food-delivery stores for three months, after finding 3,740 outlets whose credentials were not checked.",
+   "source": "Longbridge",
+   "url": "https://longbridge.com/en/news/309121586",
+   "date": "2026-12-18"
+  },
+  {
+   "feed": "markets",
+   "category": "Week ahead",
+   "region": "Global",
+   "importance": 2,
+   "tickers": [],
+   "headline": "Week ahead with forecasts: US core PCE seen at 3.3% on Wednesday; China's loan rates expected to hold at 3% on Monday",
+   "summary": "Also due: UK final GDP and Australian minutes on Tuesday, US Q3 GDP (4.3% expected) on Wednesday, and Tokyo core inflation (3.2% expected) on Thursday. In India, SEBI's board meets on Tuesday.",
+   "source": "FXStreet",
+   "url": "https://www.fxstreet.com/analysis/forecasting-the-upcoming-week-us-pce-inflation-before-the-christmas-break-202612181729",
+   "date": "2026-12-18"
+  },
+  {
+   "feed": "ai",
+   "category": "Policy & safety",
+   "region": "Anthropic",
+   "importance": 3,
+   "tickers": [
+    "ANT"
+   ],
+   "headline": "Anthropic will block Claude from LLM pretraining research, starting with its next Opus model",
+   "summary": "Blocked requests fall back to an earlier Claude model in its apps, and the limits apply to all users by default. Anthropic's own internal research models are exempt; other machine-learning work, such as financial models, is not targeted.",
+   "source": "Anthropic",
+   "url": "https://www.anthropic.com/news/expanding-safeguards-ai-research",
+   "date": "2026-12-18"
+  },
+  {
+   "feed": "ai",
+   "category": "Industry",
+   "region": "Huawei",
+   "importance": 3,
+   "tickers": [],
+   "headline": "Huawei reportedly aims to double AI chip shipments to more than 2 million in 2027",
+   "summary": "Reuters' sources call it planning guidance to suppliers rather than a forecast. Memory is the constraint: Morgan Stanley estimates China's own HBM3E supply could support only about 800,000 accelerators.",
+   "source": "Business Recorder / Reuters",
+   "url": "https://www.brecorder.com/news/40454285/huawei-targets-over-2-million-ai-chips-in-2027-but-memory-shortage-threatens-goal-sources-say",
+   "date": "2026-12-18"
+  },
+  {
+   "feed": "ai",
+   "category": "Policy & safety",
+   "region": "US",
+   "importance": 3,
+   "tickers": [],
+   "headline": "US antitrust agencies say 'reverse acquihires' must be reported like mergers",
+   "summary": "The FTC and Justice Department say deals that license a start-up's technology and hire its key staff fall under merger-notice law, which requires 30 days' notice. This structure has been common in AI.",
+   "source": "US FTC",
+   "url": "https://www.ftc.gov/news-events/news/press-releases/2026/12/ftc-doj-issue-antitrust-policy-statement-reverse-acquihires",
+   "date": "2026-12-17"
+  },
+  {
+   "feed": "ai",
+   "category": "Model launch",
+   "region": "xAI",
+   "importance": 2,
+   "tickers": [],
+   "headline": "Musk says Grok 4.8 ships next week, with Grok 4.9 in three to four weeks",
+   "summary": "He described 4.8 as a major improvement but not yet a leading model. A larger run, which he labels 3.6 trillion parameters, is due to start on December 24; the sizes are his own figures and unverified.",
+   "source": "Shattered",
+   "url": "https://shattered.io/grok-4-8-next-week-grok-4-9-three-four-weeks-musk-dec-18/",
+   "date": "2026-12-18"
+  },
+  {
+   "feed": "ai",
+   "category": "Industry",
+   "region": "Google",
+   "importance": 2,
+   "tickers": [
+    "GOOGL"
+   ],
+   "headline": "Sergey Brin now decides which Google AI projects get chips, the FT reports",
+   "summary": "Some teams reportedly lobby him directly rather than CEO Sundar Pichai. The report links the shift to the departures of Noam Shazeer, now at OpenAI, and Jeff Dean.",
+   "source": "Longbridge / Benzinga",
+   "url": "https://longbridge.com/en/news/309060523",
+   "date": "2026-12-17"
+  },
+  {
+   "feed": "ai",
+   "category": "Model launch",
+   "region": "OpenAI",
+   "importance": 2,
+   "tickers": [],
+   "headline": "OpenAI's Skydive voice control reaches Windows, with a limited trial for Plus users",
+   "summary": "Plus and Business Standard users get one free hour a week until January 2; it first launched on Pro and Business Premium. It needs permission to record audio and view the screen.",
+   "source": "AI Matter",
+   "url": "https://aimatter.in/2026/12/18/openai-puts-skydive-voice-control-on-windows-and-plus/",
+   "date": "2026-12-18"
+  },
+  {
+   "feed": "ai",
+   "category": "Industry",
+   "region": "Google",
+   "importance": 2,
+   "tickers": [
+    "GOOGL"
+   ],
+   "headline": "Google says its Cogentic agents produced new proofs on open maths problems, including factoring",
+   "summary": "The factoring result improves a theoretical bound from 1992 but is far slower than existing methods in practice. Google says experts or proof software checked the work; no peer review is mentioned.",
+   "source": "Let's Data Science",
+   "url": "https://letsdatascience.com/news/google-research-says-gemini-based-cogentic-system-proved-ope-8a4eb1ae",
+   "date": "2026-12-18"
+  },
+  {
+   "feed": "ai",
+   "category": "Policy & safety",
+   "region": "Microsoft",
+   "importance": 2,
+   "tickers": [
+    "MSFT"
+   ],
+   "headline": "Microsoft brings its quantum-safe encryption deadline forward to the end of 2027, citing AI-driven threats",
+   "summary": "It covers critical products and services, with a roadmap due in late January. Amazon, Anthropic, Apple, Google, Meta, OpenAI and others joined a statement backing faster adoption.",
+   "source": "CyberScoop",
+   "url": "https://cyberscoop.com/microsoft-accelerates-post-quantum-cryptography-2027-linux-foundation/",
+   "date": "2026-12-18"
+  },
+  {
+   "feed": "ai",
+   "category": "Open source",
+   "region": "Databricks",
+   "importance": 2,
+   "tickers": [],
+   "headline": "Databricks opens up Unity Ontology, a shared layer of business definitions for AI agents",
+   "summary": "It is being added to the open-source Unity Catalog and works with agents from any vendor. Databricks' own test shows 91% of business questions answered correctly, against 45% and 58% for two rival agents.",
+   "source": "Databricks",
+   "url": "https://www.databricks.com/company/newsroom/press-releases/databricks-introduces-unity-ontology-open-governed-context-every",
+   "date": "2026-12-16"
+  },
+  {
+   "feed": "ai",
+   "category": "Pricing",
+   "region": "OpenAI / Google / Meta",
+   "importance": 2,
+   "tickers": [],
+   "headline": "Live voice AI compared: estimated input cost runs from $1.41 an hour at Meta to $8.12 at Google",
+   "summary": "Artificial Analysis figures, via Latent Space, put OpenAI's GPT-Live-1.2 at $7.50 an hour and Google's cheaper Gemini Live 1 at $3.59.",
+   "source": "Latent Space via SyncAI",
+   "url": "https://syncai.news/article/ainews-live-duplex-ai-from-openai-google-and-thinking-machines-under-minimum-wag-bea837",
+   "date": "2026-12-19"
+  },
+  {
+   "feed": "ai",
+   "category": "Hidden / social",
+   "region": "X / Reddit",
+   "importance": 1,
+   "tickers": [],
+   "headline": "What X is discussing: Musk's Grok roadmap leads, ahead of Neel Nanda's exit from DeepMind",
+   "summary": "That ranking is by engagement, per Latent Space's round-up. On Reddit, ChatGPT Plus users complain that usage limits run out quickly.",
+   "source": "Latent Space via SyncAI",
+   "url": "https://syncai.news/article/ainews-live-duplex-ai-from-openai-google-and-thinking-machines-under-minimum-wag-bea837",
+   "date": "2026-12-19"
+  },
+  {
+   "feed": "ai",
+   "category": "GitHub / open source",
+   "region": "GitHub",
+   "importance": 1,
+   "tickers": [],
+   "headline": "Trending on GitHub: cinetic, which makes launch videos from code, and a vLLM plugin for Huawei chips",
+   "summary": "Cinetic has about 4,100 stars and vllm-ascend about 3,500. Skill collections from Matt Pocock, OpenAI and Google remain on the list.",
+   "source": "GitHub (news-daily)",
+   "url": "https://github.com/onysakura/news-daily/issues/8018",
+   "date": "2026-12-19"
+  }
+ ]
+}
