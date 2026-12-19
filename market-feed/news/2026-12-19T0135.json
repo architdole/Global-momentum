@@ -41,8 +41,7 @@
    "region": "US / Asia",
    "importance": 3,
    "tickers": [
-    "NVDA",
-    "SMCI"
+    "NVDA"
    ],
    "headline": "US blacklists 47 entities over AI chip diversion, including Megaspeed's Indonesian unit",
    "summary": "Singapore has 13 of the names, Taiwan 12 and Malaysia 9. Sales of US technology to them now need a licence that officials will presume to deny; goods already in transit have until January 19.",
@@ -59,10 +58,25 @@
     "^TNX",
     "^IRX"
    ],
-   "headline": "Fed's Williams says policy needs to be more restrictive; Hammack sees 'a few more' rises in 2027",
-   "summary": "Williams said demand is increasingly driving inflation. Chicago's Goolsbee warned of overheating but opposed committing to rises. Newsquawk's wrap puts a January rise at roughly 80-85% priced.",
+   "headline": "Fed's Williams says policy needs to be more restrictive as demand drives more of inflation",
+   "summary": "He expects US growth of about 2.5% in 2027 and does not see markets signalling a recession. Newsquawk's wrap puts a January rise at roughly 80-85% priced.",
    "source": "Newsquawk",
    "url": "https://www.newsquawk.com/headlines/us-market-wrap-stocks-continue-to-rebound-while-dollar-jumps-on-quad-witching",
+   "date": "2026-12-18"
+  },
+  {
+   "feed": "markets",
+   "category": "Central bank",
+   "region": "US",
+   "importance": 2,
+   "tickers": [
+    "^TNX",
+    "^IRX"
+   ],
+   "headline": "Fed's Hammack sees rates rising 'a few more times' in 2027; Goolsbee resists committing",
+   "summary": "Cleveland's Hammack called lower inflation her top priority. Chicago's Goolsbee, a 2027 voter, warned of overheating linked to AI data-centre spending but does not want to promise rises. The next Fed meeting is January 26-27.",
+   "source": "24/7 Wall St.",
+   "url": "https://247wallst.com/investing/2026/12/18/the-feds-hammack-sees-a-few-more-rate-hikes-in-2027/",
    "date": "2026-12-18"
   },
   {
@@ -272,20 +286,6 @@
    "summary": "It was the central bank's last policy meeting of the year. A Reuters poll beforehand had shown economists split between a hold and a rise.",
    "source": "bne IntelliNews",
    "url": "https://www.intellinews.com/colombias-central-bank-raises-key-rate-to-12-5/",
-   "date": "2026-12-18"
-  },
-  {
-   "feed": "markets",
-   "category": "Company action",
-   "region": "US",
-   "importance": 1,
-   "tickers": [
-    "SPCX"
-   ],
-   "headline": "Goldman waives part of Musk's SpaceX lock-up so he can give shares to children's accounts",
-   "summary": "Musk plans one share per eligible child, and SpaceX will issue one new share per active Trump Account. The waiver does not let him sell his other shares; one estimate puts the total at up to $20.6bn.",
-   "source": "GuruFocus",
-   "url": "https://gurufocus.com/news/9261453/goldman-sachs-clears-major-elon-musk-spacex-stock-move",
    "date": "2026-12-18"
   },
   {
