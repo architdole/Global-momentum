@@ -1,0 +1,464 @@
+{
+ "run_at": "2026-12-19T01:35:00Z",
+ "market_brief": "US shares rose for a third day on Friday: the S&P 500 closed up 1.5% at 7,301 and is 3.3% higher on the week, and the VIX fell to 17.4. Anthropic jumped 12.8% to a record before joining the Nasdaq 100 on Monday, while Micron lost 6%. Rates remain the main pressure, with the US 10-year yield near 4.98%, the dollar index near 106.3 and Fed officials signalling more rises in 2027. Foreign investors bought ₹4,126 crore of Indian shares, their fifth straight day, with the Nifty at 25,729 and the rupee near 92.3. Oil settled little changed, with WTI at $80.69 but up on the week; gold fell almost 2% to about $3,670 and bitcoin was near $46,000.",
+ "ai_brief": "Google, OpenAI and Meta all released models on Friday: Gemini Helium at an unchanged price, GPT-Live-1.2 with live video, and the open-weight Muse Glimmer 1.5, which runs on one consumer GPU. Safety oversight was the other theme, as OpenAI said its researchers often cannot tell what its Codex tool decided and put its research chief back in charge of safety teams. In India, the government will summon Meta over blocking rival AI assistants on WhatsApp.",
+ "items": [
+  {
+   "feed": "markets",
+   "category": "Market move",
+   "region": "US",
+   "importance": 3,
+   "tickers": [
+    "^GSPC",
+    "^IXIC",
+    "^DJI",
+    "^VIX"
+   ],
+   "headline": "Wall Street rises for a third day: S&P 500 +1.5% to 7,301, Nasdaq +1.9% to 24,888",
+   "summary": "The S&P 500 gained 3.3% on the week and the Nasdaq 5.5%, while the VIX fell to 17.39 from 25.40 on Tuesday. The dashboard's US prices were taken around midday in New York, so they differ slightly from these closes.",
+   "source": "The Company Chronicle",
+   "url": "https://thecompanychronicle.com/story/stocks-close-nasdaq-up-1-9-percent-sp500-3-3-percent-week-micron-falls-6-2-percent-december-18-2026",
+   "date": "2026-12-18"
+  },
+  {
+   "feed": "markets",
+   "category": "Company action",
+   "region": "US",
+   "importance": 3,
+   "tickers": [
+    "ANT",
+    "^NDX"
+   ],
+   "headline": "Anthropic closes up 12.8% at a record $155.07, above $2 trillion in value, before Monday's Nasdaq 100 entry",
+   "summary": "Volume was about 2.5 times the average, with a late jump as index funds bought. Reports also tied the gain to its talks to borrow about $17bn for Nvidia chips, which is not a signed deal.",
+   "source": "The Company Chronicle",
+   "url": "https://thecompanychronicle.com/story/anthropic-record-12-8-percent-2-07-trillion-nasdaq-100-monday-december-18-2026",
+   "date": "2026-12-18"
+  },
+  {
+   "feed": "markets",
+   "category": "Policy / trade",
+   "region": "US / Asia",
+   "importance": 3,
+   "tickers": [
+    "NVDA",
+    "SMCI"
+   ],
+   "headline": "US blacklists 47 entities over AI chip diversion, including Megaspeed's Indonesian unit",
+   "summary": "Singapore has 13 of the names, Taiwan 12 and Malaysia 9. Sales of US technology to them now need a licence that officials will presume to deny; goods already in transit have until January 19.",
+   "source": "The Next Web",
+   "url": "https://thenextweb.com/news/megaspeed-indonesia-entity-list-47-entities",
+   "date": "2026-12-18"
+  },
+  {
+   "feed": "markets",
+   "category": "Central bank",
+   "region": "US",
+   "importance": 3,
+   "tickers": [
+    "^TNX",
+    "^IRX"
+   ],
+   "headline": "Fed's Williams says policy needs to be more restrictive; Hammack sees 'a few more' rises in 2027",
+   "summary": "Williams said demand is increasingly driving inflation. Chicago's Goolsbee warned of overheating but opposed committing to rises. Newsquawk's wrap puts a January rise at roughly 80-85% priced.",
+   "source": "Newsquawk",
+   "url": "https://www.newsquawk.com/headlines/us-market-wrap-stocks-continue-to-rebound-while-dollar-jumps-on-quad-witching",
+   "date": "2026-12-18"
+  },
+  {
+   "feed": "markets",
+   "category": "Policy / trade",
+   "region": "China / US",
+   "importance": 2,
+   "tickers": [
+    "^HSI",
+    "000001.SS"
+   ],
+   "headline": "China confirms it is working with the US to extend the trade truce before January 10",
+   "summary": "No length or date was given; a Natixis economist expects perhaps a month. The truce caps US tariffs on Chinese goods at 20% and keeps some rare-earth export controls waived.",
+   "source": "Fortune",
+   "url": "https://fortune.com/2026/12/18/china-confirms-its-working-with-the-u-s-to-extend-fragile-trade-truce-ahead-of-jan-10-deadline/",
+   "date": "2026-12-18"
+  },
+  {
+   "feed": "markets",
+   "category": "Policy / trade",
+   "region": "India / US",
+   "importance": 3,
+   "tickers": [
+    "^NSEI",
+    "INR=X"
+   ],
+   "headline": "Trump claims India will buy $600bn of US goods; India's figure is $500bn over five years and not binding",
+   "summary": "Commerce Minister Goyal says purchases depend on price and availability, and that the interim deal could take effect as early as April 2027. No product-by-product tariff schedule has been published.",
+   "source": "Business Today",
+   "url": "https://www.businesstoday.in/india/story/no-more-tariffs-600-billion-trump-makes-sweeping-claims-on-india-trade-deal-574206-2026-12-18",
+   "date": "2026-12-18"
+  },
+  {
+   "feed": "markets",
+   "category": "Hidden / social",
+   "region": "India",
+   "importance": 3,
+   "tickers": [
+    "^NSEI"
+   ],
+   "headline": "Flows: foreign investors buy ₹4,126 crore of Indian shares, a fifth straight day",
+   "summary": "That is the largest part of about ₹10,393 crore bought over the week, on provisional exchange data. Domestic institutions sold a net ₹151 crore on Friday and about ₹890 crore for the week.",
+   "source": "The Reader",
+   "url": "https://thereader.ai/news/market/five-straight-sessions-of-fii-buying-foreign-investors-add-4126-crore-on-friday-6b255a3327a2652e9753b12b",
+   "date": "2026-12-18"
+  },
+  {
+   "feed": "markets",
+   "category": "Policy / trade",
+   "region": "India",
+   "importance": 2,
+   "tickers": [
+    "^CNXPSUBANK",
+    "PNB.NS"
+   ],
+   "headline": "Why PSU banks jumped: a bill would reportedly lift the foreign ownership limit to 49% from 20%",
+   "summary": "The Banking Corporate Governance Reforms Bill is expected in the Winter Session of Parliament, which starts on Monday. It has not been tabled. The Nifty PSU Bank index ended 3.1% higher.",
+   "source": "The Reader",
+   "url": "https://thereader.ai/news/market/psu-bank-stocks-rally-up-to-35-on-reports-of-proposed-fdi-limit-hike-to-49-6b24fe586a459e1210788dba",
+   "date": "2026-12-18"
+  },
+  {
+   "feed": "markets",
+   "category": "Macro data",
+   "region": "US",
+   "importance": 2,
+   "tickers": [
+    "^TNX"
+   ],
+   "headline": "US consumer sentiment is revised up to 56.4; the current account gap widens 39% to $361.4bn",
+   "summary": "Sentiment beat the 55.7 consensus, and one-year inflation expectations eased to 3.5% from 3.7% in November. The third-quarter external gap was larger than the $320bn expected, at 4.4% of GDP.",
+   "source": "Investrade",
+   "url": "https://investrade.com/market-review-december-18-2026/",
+   "date": "2026-12-18"
+  },
+  {
+   "feed": "markets",
+   "category": "Commodities",
+   "region": "Global",
+   "importance": 2,
+   "tickers": [
+    "CL=F",
+    "BZ=F"
+   ],
+   "headline": "Oil settles little changed: WTI at $80.69 and Brent at $87.80, both up on the week",
+   "summary": "WTI lost 22 cents and Brent gained 9 cents, on February and March contracts respectively. Houthi attacks on Saudi targets continued, and US oil rigs rose by 4 to 476.",
+   "source": "Newsquawk",
+   "url": "https://www.newsquawk.com/headlines/us-market-wrap-stocks-continue-to-rebound-while-dollar-jumps-on-quad-witching",
+   "date": "2026-12-18"
+  },
+  {
+   "feed": "markets",
+   "category": "Market move",
+   "region": "Europe",
+   "importance": 2,
+   "tickers": [
+    "^STOXX",
+    "^GDAXI",
+    "^FTSE"
+   ],
+   "headline": "European shares close 1.2% higher, erasing the week's loss",
+   "summary": "The STOXX 600 ended at 644.30, up 0.1% for the week, after heading for a fall earlier in the day. Infineon rose 3.6% and Shell 2.4%; Stellantis recovered from a 5.3% drop to end 0.7% higher.",
+   "source": "MLQ.ai",
+   "url": "https://mlq.ai/news/european-stocks-close-up-12-as-chip-stocks-recover-and-wall-street-rallies/",
+   "date": "2026-12-18"
+  },
+  {
+   "feed": "markets",
+   "category": "Hidden / social",
+   "region": "Global",
+   "importance": 2,
+   "tickers": [
+    "^GSPC",
+    "ACWI"
+   ],
+   "headline": "Flows: equity funds take in $72.5bn in a week as a BofA breadth measure gives a contrarian buy signal",
+   "summary": "BofA says 91% of global indices were below their 50- and 200-day averages on Tuesday. It still calls a lasting move above the S&P 500's 200-day average, 7,377, unlikely.",
+   "source": "Yahoo Finance",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/stocks-flash-contrarian-buy-signal-125906928.html",
+   "date": "2026-12-18"
+  },
+  {
+   "feed": "markets",
+   "category": "Company action",
+   "region": "US",
+   "importance": 2,
+   "tickers": [
+    "MU",
+    "NKE",
+    "DRI",
+    "CCL"
+   ],
+   "headline": "US movers: Micron falls 6% and Nike drops, while Darden, Carnival and AppLovin gain 7-9%",
+   "summary": "Micron's outlook weighed on memory shares. Carnival raised its dividend on better earnings, and CrowdStrike and Fortinet rallied after Bank of America resumed coverage with Buy ratings.",
+   "source": "TheStreet Pro",
+   "url": "https://pro.thestreet.com/stock-market-today/2026-12-18",
+   "date": "2026-12-18"
+  },
+  {
+   "feed": "markets",
+   "category": "Analyst calls",
+   "region": "US",
+   "importance": 1,
+   "tickers": [
+    "W",
+    "KMX",
+    "GPC",
+    "C",
+    "WFC",
+    "STT"
+   ],
+   "headline": "Analyst calls: Wayfair, CarMax, Citi and Wells Fargo upgraded; Genuine Parts and State Street cut",
+   "summary": "KeyBanc moved Wayfair to Overweight with a $130 target and UBS moved CarMax to Buy. Oppenheimer raised Citi and Wells Fargo to Outperform, JPMorgan cut Genuine Parts to Neutral and BMO lowered State Street.",
+   "source": "Investrade",
+   "url": "https://investrade.com/market-review-december-18-2026/",
+   "date": "2026-12-18"
+  },
+  {
+   "feed": "markets",
+   "category": "Company action",
+   "region": "US",
+   "importance": 2,
+   "tickers": [
+    "NVDA"
+   ],
+   "headline": "Nvidia's board tells Congress it reinstated Huang because it had no obvious replacement",
+   "summary": "A letter obtained by the New York Times says directors spoke with Treasury Secretary Bessent in the days after Huang resigned in November. A Senate committee wants directors to testify or be interviewed by the end of January.",
+   "source": "The Next Web",
+   "url": "https://thenextweb.com/news/nvidia-board-letter-booker-bessent-huang-nyt",
+   "date": "2026-12-18"
+  },
+  {
+   "feed": "markets",
+   "category": "Policy / trade",
+   "region": "US",
+   "importance": 2,
+   "tickers": [],
+   "headline": "US agrees to open tariff refunds to smaller importers, worth as much as $30bn",
+   "summary": "The deal, filed in a class action, gives the government 60 days to update its refund system. Customs had returned $138bn of an estimated $166bn by November 24, after the Supreme Court struck down the emergency tariffs.",
+   "source": "Arab News",
+   "url": "https://arabnews.com/world/us-agrees-to-extend-trump-tariff-refunds-for-smaller-importers-3017018",
+   "date": "2026-12-18"
+  },
+  {
+   "feed": "markets",
+   "category": "Policy / trade",
+   "region": "US / China",
+   "importance": 2,
+   "tickers": [
+    "GM",
+    "F",
+    "BYDDY"
+   ],
+   "headline": "Congress sends Trump a 15-year ban on connected vehicles tied to China, Russia, Iran and North Korea",
+   "summary": "The House passed the final version 405-7 on Thursday. It also caps ownership by those countries at 25% until the end of 2029 and 20% after that; software rules start on January 1, 2027.",
+   "source": "FleetOwner",
+   "url": "https://www.fleetowner.com/news/regulations/news/55426004/connected-vehicle-security-act-passes-what-fleets-need-to-know",
+   "date": "2026-12-18"
+  },
+  {
+   "feed": "markets",
+   "category": "Central bank",
+   "region": "Colombia",
+   "importance": 1,
+   "tickers": [],
+   "headline": "Colombia raises its key rate by 25 bps to 12.50%",
+   "summary": "It was the central bank's last policy meeting of the year. A Reuters poll beforehand had shown economists split between a hold and a rise.",
+   "source": "bne IntelliNews",
+   "url": "https://www.intellinews.com/colombias-central-bank-raises-key-rate-to-12-5/",
+   "date": "2026-12-18"
+  },
+  {
+   "feed": "markets",
+   "category": "Company action",
+   "region": "US",
+   "importance": 1,
+   "tickers": [
+    "SPCX"
+   ],
+   "headline": "Goldman waives part of Musk's SpaceX lock-up so he can give shares to children's accounts",
+   "summary": "Musk plans one share per eligible child, and SpaceX will issue one new share per active Trump Account. The waiver does not let him sell his other shares; one estimate puts the total at up to $20.6bn.",
+   "source": "GuruFocus",
+   "url": "https://gurufocus.com/news/9261453/goldman-sachs-clears-major-elon-musk-spacex-stock-move",
+   "date": "2026-12-18"
+  },
+  {
+   "feed": "markets",
+   "category": "Week ahead",
+   "region": "Global",
+   "importance": 2,
+   "tickers": [
+    "^GSPC",
+    "^NSEI"
+   ],
+   "headline": "Week ahead: China loan rates Monday, US PCE inflation and GDP Wednesday, then Christmas closures",
+   "summary": "Central bank minutes are due from Australia, Sweden and Japan on Tuesday and Canada on Wednesday. US and UK markets close early on Thursday and are shut on Friday. In India, Parliament opens on Monday and SEBI's board meets on Tuesday.",
+   "source": "Newsquawk",
+   "url": "https://www.newsquawk.com/headlines/week-in-focus--21st-24th-december-2026-highlights-include-us-pce-chinese-lpr-tokyo-cpi-minutes-from-rba-and-boc",
+   "date": "2026-12-18"
+  },
+  {
+   "feed": "ai",
+   "category": "Model launch",
+   "region": "Google",
+   "importance": 3,
+   "tickers": [
+    "GOOGL"
+   ],
+   "headline": "Google launches Gemini Helium at the same price as the model it replaces, $1.50 in and $7.50 out",
+   "summary": "It scores 55 on the Artificial Analysis index against 50 for Gemini 4 Hydrogen and runs at about 251 tokens a second. VentureBeat notes it can use many tokens, so GPT-6.2 Sol may cost less per finished task.",
+   "source": "VentureBeat",
+   "url": "https://venturebeat.com/technology/google-launches-new-faster-more-capable-low-end-ai-model-gemini-helium-at-1-50-7-50-and-251-tokens-per-second",
+   "date": "2026-12-18"
+  },
+  {
+   "feed": "ai",
+   "category": "Model launch",
+   "region": "OpenAI",
+   "importance": 3,
+   "tickers": [],
+   "headline": "OpenAI releases GPT-Live-1.2, which can watch live video while it talks",
+   "summary": "It is the default voice model for paid ChatGPT plans and is available in the API. Video and screen sharing work on iOS and Android. OpenAI says it can misread small text or claim a user finished a step they skipped.",
+   "source": "OpenAI",
+   "url": "https://openai.com/index/introducing-gpt-live-1-2/",
+   "date": "2026-12-18"
+  },
+  {
+   "feed": "ai",
+   "category": "Open source",
+   "region": "Meta",
+   "importance": 3,
+   "tickers": [
+    "META"
+   ],
+   "headline": "Meta releases Muse Glimmer 1.5, a 30B open-weight model that runs on one consumer GPU",
+   "summary": "Artificial Analysis scores it 31, the highest of any open model under 40B parameters, with the next at 24. It carries an Apache 2.0 licence; its factual accuracy slipped, but it makes up answers far less often.",
+   "source": "Artificial Analysis",
+   "url": "https://artificialanalysis.ai/articles/meta-muse-glimmer-1-5",
+   "date": "2026-12-18"
+  },
+  {
+   "feed": "ai",
+   "category": "Policy & safety",
+   "region": "OpenAI",
+   "importance": 3,
+   "tickers": [],
+   "headline": "OpenAI says its researchers often cannot tell what its Codex tool decided in their experiments",
+   "summary": "On decisions they rated highly important, 94 surveyed staff were right 51% of the time, against 33% for guessing. Codex disclosed just under half of its research design choices.",
+   "source": "Reuters via MarketScreener",
+   "url": "https://www.marketscreener.com/news/openai-says-its-researchers-often-can-t-tell-what-their-ai-tools-decided-even-on-key-choices-ce7850d2da81f220",
+   "date": "2026-12-18"
+  },
+  {
+   "feed": "ai",
+   "category": "Policy & safety",
+   "region": "OpenAI",
+   "importance": 2,
+   "tickers": [],
+   "headline": "OpenAI's research chief Mark Chen takes back control of its safety teams",
+   "summary": "This reverses a July reorganisation, after the previous safety executive reportedly clashed with researchers over safeguards and launch decisions. The Wall Street Journal first reported the move.",
+   "source": "MLQ.ai",
+   "url": "https://mlq.ai/news/openai-reverses-summer-safety-reorg-as-cro-mark-chen-retakes-direct-oversight/",
+   "date": "2026-12-18"
+  },
+  {
+   "feed": "ai",
+   "category": "Policy & safety",
+   "region": "Google DeepMind",
+   "importance": 2,
+   "tickers": [
+    "GOOGL"
+   ],
+   "headline": "DeepMind interpretability lead Neel Nanda resigns and calls for slower AI development",
+   "summary": "He is joining METR, which evaluates AI models. He told the Guardian the industry risks losing its ability to monitor how models work.",
+   "source": "Techmeme / The Guardian",
+   "url": "https://www.techmeme.com/261218/p39",
+   "date": "2026-12-18"
+  },
+  {
+   "feed": "ai",
+   "category": "Policy & safety",
+   "region": "US",
+   "importance": 2,
+   "tickers": [
+    "NVDA",
+    "AMD"
+   ],
+   "headline": "US is drafting a rule that would make chipmakers disable restricted AI chips found in China",
+   "summary": "Commerce Secretary Lutnick told senators on Thursday he expects it within about a month. How a shutdown would be triggered is unclear, and Nvidia said in 2025 that its chips should not have kill switches.",
+   "source": "The Rundown AI",
+   "url": "https://www.therundown.ai/news/us-ai-chip-shutdown-rule-china",
+   "date": "2026-12-18"
+  },
+  {
+   "feed": "ai",
+   "category": "Industry",
+   "region": "Anthropic",
+   "importance": 2,
+   "tickers": [
+    "ANT"
+   ],
+   "headline": "Anthropic publishes 270 AI-generated biology hypotheses and offers up to $100m to test them",
+   "summary": "Claude agents produced about 2.3m raw leads, of which about 60,000 reached review. Its lab has early support for four; each grant offers $120,000 in cash plus $100,000 in Claude credits.",
+   "source": "The Rundown AI",
+   "url": "https://www.therundown.ai/articles/claude-digs-up-biology-s-hidden-secrets",
+   "date": "2026-12-18"
+  },
+  {
+   "feed": "ai",
+   "category": "Policy & safety",
+   "region": "India / Meta",
+   "importance": 2,
+   "tickers": [
+    "META"
+   ],
+   "headline": "India will summon Meta over blocking rival AI assistants on WhatsApp",
+   "summary": "Meta began deactivating third-party assistants on December 14 and launched its own Muse agent in India two days later. IT Minister Vaishnaw called the policy restrictive; Meta did not comment to the paper.",
+   "source": "Deccan Herald",
+   "url": "https://deccanherald.com/india/govt-to-summon-meta-over-whatsapp-ban-on-third-party-ai-assistants-after-muse-launch-2-4259284",
+   "date": "2026-12-18"
+  },
+  {
+   "feed": "ai",
+   "category": "Open source",
+   "region": "India / BharatGen",
+   "importance": 2,
+   "tickers": [],
+   "headline": "BharatGen releases an open search model covering English and all 22 scheduled Indian languages",
+   "summary": "The 1.42B-parameter model can match a Hindi question to an English passage and runs on a GPU with 8 GB of memory. It is free for commercial use under Apache 2.0.",
+   "source": "DataQuest India",
+   "url": "https://www.dqindia.com/data-and-ai/bharatgen-launches-open-weight-ai-model-for-multilingual-search-12920636",
+   "date": "2026-12-18"
+  },
+  {
+   "feed": "ai",
+   "category": "GitHub / open source",
+   "region": "GitHub",
+   "importance": 1,
+   "tickers": [],
+   "headline": "Trending on GitHub: skill libraries for coding agents lead, with mattpocock/skills up 1,242 stars",
+   "summary": "Also rising are claude-code-best-practice (+1,179), openai/plugins (+1,117) and cinetic (+768), which makes launch films from code. The counts come from an automated tracker.",
+   "source": "GitStock",
+   "url": "https://gitstock.org/trending/2026-12-18",
+   "date": "2026-12-18"
+  },
+  {
+   "feed": "ai",
+   "category": "Hidden / social",
+   "region": "Newsletters",
+   "importance": 1,
+   "tickers": [],
+   "headline": "Newsletter focus: The Rundown leads on Claude's biology catalogue and the chip shutdown rule",
+   "summary": "Its short items include a Stanford student who used GPT-6.3 Astra to rebuild 109 shredded pages of the Epstein files, and an open letter against the TRACE Act signed by Jeff Dean, Yann LeCun and Andrew Ng.",
+   "source": "The Rundown AI",
+   "url": "https://www.therundown.ai/articles/claude-digs-up-biology-s-hidden-secrets",
+   "date": "2026-12-18"
+  }
+ ]
+}
