@@ -1,0 +1,424 @@
+{
+ "run_at": "2026-12-20T13:36:00Z",
+ "market_brief": "Oil is still the main risk when trading resumes: a Houthi drone hit a gas company in Jeddah today, after threats to Saudi Arabia's Red Sea ports, while tankers remain under attack near Hormuz. Brent was reported near $90 on Friday (our price feed, possibly on a different contract, shows $87.80), and the US says Hormuz energy flows are back to about 80%. Saudi shares still rose 1.3% on Sunday, following the S&P 500's 3.3% weekly gain to 7,301; the US 10-year yield is 4.98%, the dollar index 106.3, gold $3,678 and bitcoin about $46,500. In India, the banking system's cash shortfall is the largest in about 23 months, pushing banks' short-term borrowing rates as high as 8.32%. Parliament opens on Monday, SEBI's board meets on Tuesday, and US growth and inflation data follow on Wednesday.",
+ "ai_brief": "OpenAI leads on two fronts: it says an internal model has proved the Birch and Swinnerton-Dyer conjecture, which no outside expert has confirmed, and the FT reports that lenders want tougher terms from it. Japan's SoftBank-backed Noetra group delivered two home-grown models early, but only for approved Japanese organisations. The protest licence that bars Anthropic keeps gaining support before its shares join the Nasdaq 100 on Monday.",
+ "items": [
+  {
+   "feed": "markets",
+   "category": "Commodities",
+   "region": "Middle East",
+   "importance": 3,
+   "tickers": [
+    "BZ=F",
+    "CL=F"
+   ],
+   "headline": "A Houthi drone hits a gas company in Jeddah, hours after a threat to Saudi Arabia's Red Sea ports",
+   "summary": "The Saudi-led coalition says the target was Khazeen, a liquefied petroleum gas firm. The threat followed coalition strikes on Yemen's Ras Isa port, and it adds a second risk area to the attacks around Hormuz.",
+   "source": "Al Jazeera",
+   "url": "https://www.aljazeera.com/news/2026/12/20/saudi-led-coalition-says-houthi-drone-hits-jeddah-gas-facility",
+   "date": "2026-12-20"
+  },
+  {
+   "feed": "markets",
+   "category": "Policy / trade",
+   "region": "US / Iran",
+   "importance": 3,
+   "tickers": [
+    "BZ=F",
+    "CL=F"
+   ],
+   "headline": "Update on Hormuz: Rubio says energy flows are back to about 80%, but the US is no closer to settling with Iran",
+   "summary": "He told Fox News that 20 to 30 energy-laden ships leave each night and only Iranian oil is still blocked. The 80% sits inside the 73% to 110% range of outside estimates in our earlier update.",
+   "source": "Daily Prabhat / ANI",
+   "url": "https://www.dailyprabhat.com/strait-of-hormuz-energy-flows-restored-to-80-only-iranian-oil-blocked-from-leaving-middle-east-marco-rubio/",
+   "date": "2026-12-20"
+  },
+  {
+   "feed": "markets",
+   "category": "Commodities",
+   "region": "Iran",
+   "importance": 2,
+   "tickers": [
+    "BZ=F"
+   ],
+   "headline": "Iran threatens closer monitoring of ships that transfer oil at sea",
+   "summary": "The warning from the Revolutionary Guards covers the ship-to-ship transfers that have helped keep Gulf oil moving; several such vessels were hit last week and one sank. Trump says the US blockade has cut Iran's own seaborne exports from about 2 million barrels a day to zero.",
+   "source": "The National",
+   "url": "https://www.thenationalnews.com/news/gulf/2026/12/20/iran-issues-threat-over-ship-to-ship-oil-transfers-in-strait-of-hormuz-escalation/",
+   "date": "2026-12-20"
+  },
+  {
+   "feed": "markets",
+   "category": "Market move",
+   "region": "Saudi Arabia",
+   "importance": 2,
+   "tickers": [
+    "^TASI"
+   ],
+   "headline": "Saudi shares rebound 1.3% on Sunday, the first main market to trade since Friday's US rally",
+   "summary": "The main index closed at 9,957.83, with 248 stocks up and 20 down, after a 3.1% fall last week. Turnover was about $609m.",
+   "source": "Arab News",
+   "url": "https://www.arabnews.com/finance/closing-bell-saudi-main-index-rises-to-close-at-9957-3017173",
+   "date": "2026-12-20"
+  },
+  {
+   "feed": "markets",
+   "category": "Macro data",
+   "region": "India",
+   "importance": 3,
+   "tickers": [
+    "^NSEBANK"
+   ],
+   "headline": "Indian banks pay up for short-term money as the cash shortfall hits a 23-month high",
+   "summary": "The banking system was short by ₹3.06 lakh crore on December 17. Banks raised ₹88,229 crore from certificates of deposit in the fortnight to December 15, at rates up to 8.32%, against a 6% repo rate. Loans are growing 20.3% and deposits 16.8%.",
+   "source": "Business Standard",
+   "url": "https://www.business-standard.com/amp/finance/news/banks-step-up-cd-borrowings-despite-rising-costs-as-liquidity-tightens-126122000538_1.html",
+   "date": "2026-12-20"
+  },
+  {
+   "feed": "markets",
+   "category": "Earnings / analyst",
+   "region": "India",
+   "importance": 2,
+   "tickers": [
+    "SBIN.NS"
+   ],
+   "headline": "India's public sector banks are on course for a record profit above ₹2 lakh crore this financial year",
+   "summary": "The 12 banks earned ₹1.10 lakh crore in April to September, up 17% on the year. They made ₹1.98 lakh crore in all of FY26.",
+   "source": "Business Standard / PTI",
+   "url": "https://www.business-standard.com/amp/companies/news/psu-banks-profit-set-to-top-2-trillion-in-fy27-on-record-earnings-126122000339_1.html",
+   "date": "2026-12-20"
+  },
+  {
+   "feed": "markets",
+   "category": "Policy / trade",
+   "region": "India",
+   "importance": 2,
+   "tickers": [],
+   "headline": "Update: parties raise more than 50 issues at the all-party meeting before Parliament opens on Monday",
+   "summary": "The government says time is limited, as the session ends on December 30. Its six new bills include three GST amendments and the banking bill, while the Opposition wants debates on tribal rights and the voter-roll revision.",
+   "source": "Particle",
+   "url": "https://particle.news/story/all-party-meet-sets-up-clash-over-short-winter-session-and-opposition-demands",
+   "date": "2026-12-20"
+  },
+  {
+   "feed": "markets",
+   "category": "IPO / capital markets",
+   "region": "India",
+   "importance": 2,
+   "tickers": [],
+   "headline": "Battery-swapping firm Battery Smart files for a ₹1,650 crore IPO",
+   "summary": "The Tiger Global-backed company plans ₹1,500 crore of new shares and a ₹150 crore sale by existing holders, with ₹772 crore going to repay a subsidiary's debt. It lost ₹280 crore in FY26 on revenue of ₹315 crore.",
+   "source": "Inc42",
+   "url": "https://inc42.com/buzz/tiger-global-backed-battery-smart-files-drhp-for-%E2%82%B91650-cr-ipo/",
+   "date": "2026-12-19"
+  },
+  {
+   "feed": "markets",
+   "category": "Company action",
+   "region": "US",
+   "importance": 3,
+   "tickers": [
+    "ORCL",
+    "MSFT",
+    "CRWV"
+   ],
+   "headline": "Lenders are asking OpenAI for tougher terms, including shorter loans, the FT reports",
+   "summary": "The FT cites worries about its creditworthiness; Reuters could not immediately verify the report. Reuters said on Wednesday that OpenAI had approached banks about a larger credit line before going public. The Information puts its 2026 cash burn at $45bn.",
+   "source": "Reuters via AOL",
+   "url": "https://www.aol.com/articles/openai-faces-harsher-demands-lenders-120322000.html",
+   "date": "2026-12-20"
+  },
+  {
+   "feed": "markets",
+   "category": "Market move",
+   "region": "US",
+   "importance": 2,
+   "tickers": [
+    "ANT",
+    "CRWV",
+    "GM",
+    "HLT"
+   ],
+   "headline": "JPMorgan estimates $18.7bn of index-fund buying from Anthropic's entry to the Nasdaq 100",
+   "summary": "The change takes effect before Monday's open, when General Motors and Hilton also join and CoreWeave leaves. The figure is a bank estimate, and some of the buying may already have happened.",
+   "source": "Longbridge",
+   "url": "https://longbridge.com/en/news/309203870",
+   "date": "2026-12-18"
+  },
+  {
+   "feed": "markets",
+   "category": "Central bank",
+   "region": "China",
+   "importance": 2,
+   "tickers": [
+    "CNY=X",
+    "000001.SS"
+   ],
+   "headline": "China is expected to hold its lending rates for a 19th month on Monday",
+   "summary": "All 26 respondents in a Reuters survey see the one-year rate staying at 3.00% and the five-year at 3.50%. US 10-year yields are 350 basis points above China's, near September's record, which limits room to cut.",
+   "source": "Reuters via WHTC",
+   "url": "https://whtc.com/2026/12/18/china-seen-holding-lending-rates-for-19th-month-as-fed-tightening-looms/",
+   "date": "2026-12-18"
+  },
+  {
+   "feed": "markets",
+   "category": "Central bank",
+   "region": "US",
+   "importance": 2,
+   "tickers": [
+    "^TNX"
+   ],
+   "headline": "Where Fed officials stand: most who have spoken since December's rise want more, with Bowman the exception",
+   "summary": "A roundup of eight officials has Musalem and Waller backing several more increases, while Williams expects moderate tightening and sees inflation reaching 2% only by 2029. Bowman is the only clear voice against, citing a weaker labour market.",
+   "source": "Longbridge",
+   "url": "https://longbridge.com/en/news/309015813",
+   "date": "2026-12-18"
+  },
+  {
+   "feed": "markets",
+   "category": "Macro data",
+   "region": "UK",
+   "importance": 2,
+   "tickers": [
+    "^FTSE"
+   ],
+   "headline": "UK high street visits fall 8.5% on the year on the last Saturday before Christmas",
+   "summary": "Central London fell 11.2% on the year, according to MRI Software. Against the previous week, retail parks gained 10% and shopping centres 4.3%, so some trade moved out of town.",
+   "source": "Yahoo News UK",
+   "url": "https://uk.news.yahoo.com/central-london-super-saturday-footfall-090508135.html",
+   "date": "2026-12-20"
+  },
+  {
+   "feed": "markets",
+   "category": "Commodities",
+   "region": "Black Sea",
+   "importance": 2,
+   "tickers": [
+    "ZW=F"
+   ],
+   "headline": "Drones hit three merchant ships off Romania, on a key route for Ukrainian grain",
+   "summary": "The ships were heading for Danube ports, and one captain was still missing on Saturday. Eighteen vessels have been struck near Romania and Bulgaria since October. Romania's president blames Russia, which has denied targeting Ukraine's neighbours.",
+   "source": "gCaptain",
+   "url": "https://gcaptain.com/search-for-missing-captain-continues-after-black-sea-drone-strikes/",
+   "date": "2026-12-19"
+  },
+  {
+   "feed": "markets",
+   "category": "Analyst calls",
+   "region": "US",
+   "importance": 1,
+   "tickers": [
+    "MU",
+    "GM",
+    "MRVL",
+    "LRCX",
+    "ORCL"
+   ],
+   "headline": "Analysts cut far more price targets than they raised last week: 65 against 9 in one tracker",
+   "summary": "HSBC's upgrade of General Motors and Bank of America's of Marvell were its only two upgrades. The deepest cut was Cantor Fitzgerald halving Lam Research to $250. The tracker covers 32 companies.",
+   "source": "Price-Target.com",
+   "url": "https://price-target.com/weekly/2026-12-14/",
+   "date": "2026-12-20"
+  },
+  {
+   "feed": "markets",
+   "category": "Hidden / social",
+   "region": "Crypto / oil",
+   "importance": 1,
+   "tickers": [
+    "BZ=F",
+    "CL=F"
+   ],
+   "headline": "Weekend oil trading on Hyperliquid is thin, at about 75% below weekday levels",
+   "summary": "Its Brent and WTI contracts averaged about $36m and $43m a day over recent weekends, so weekend prices there are a weak guide to Monday. The figures came up around a US regulator's meeting on round-the-clock trading.",
+   "source": "Newscord",
+   "url": "https://newscord.org/article/cftc-roundtable-exposes-divide-over-247-commodity-trading--Story_20261216_Commoditymarketsspli98e00dfc",
+   "date": "2026-12-16"
+  },
+  {
+   "feed": "markets",
+   "category": "Hidden / social",
+   "region": "Reddit",
+   "importance": 1,
+   "tickers": [
+    "ANT",
+    "SOFI"
+   ],
+   "headline": "Reddit: Anthropic still leads WallStreetBets mentions, and SoFi talk is rising fastest",
+   "summary": "AltIndex counted 16 Anthropic mentions and 8 for SoFi in 24 hours. These are very low weekend counts and say little about positioning.",
+   "source": "AltIndex",
+   "url": "https://altindex.com/wallstreetbets",
+   "date": "2026-12-20"
+  },
+  {
+   "feed": "markets",
+   "category": "Week ahead",
+   "region": "Global",
+   "importance": 2,
+   "tickers": [],
+   "headline": "Week ahead: China's rates on Monday, SEBI and US confidence on Tuesday, US GDP and inflation on Wednesday",
+   "summary": "US consumer confidence is forecast to slip to 100.2 from 103.3, and third-quarter GDP growth is seen at 4.3%. Jobless claims follow on Thursday, and most major markets close on Friday.",
+   "source": "Megabolsa",
+   "url": "https://megabolsa.com/en/2026/12/19/equities-and-macroeconomic-calendar-for-december-21-25",
+   "date": "2026-12-19"
+  },
+  {
+   "feed": "ai",
+   "category": "Industry",
+   "region": "OpenAI",
+   "importance": 3,
+   "tickers": [],
+   "headline": "OpenAI says an internal model has solved another famous maths problem, the Birch and Swinnerton-Dyer conjecture",
+   "summary": "It has posted a written proof and a machine-checkable version on GitHub. The work has not been peer-reviewed, and the Clay Institute says a formal check alone is not enough. OpenAI claimed the Beal conjecture on Tuesday.",
+   "source": "The Decoder",
+   "url": "https://the-decoder.com/openai-claims-its-internal-ai-model-has-cracked-another-major-unsolved-problem-in-mathematics/",
+   "date": "2026-12-20"
+  },
+  {
+   "feed": "ai",
+   "category": "Model launch",
+   "region": "Noetra (Japan)",
+   "importance": 2,
+   "tickers": [
+    "9984.T",
+    "6758.T"
+   ],
+   "headline": "Japan's Noetra delivers two home-grown models three months early, for approved Japanese organisations only",
+   "summary": "The SoftBank- and Sony-backed group built 110B and 226B versions. The weights are not public, and on one science test the larger model trails OpenAI's and Alibaba's open models.",
+   "source": "AI Weekly",
+   "url": "https://aiweekly.co/alerts/noetra-ships-japans-110b-and-226b-sovereign-ai-models-early",
+   "date": "2026-12-20"
+  },
+  {
+   "feed": "ai",
+   "category": "Capital markets",
+   "region": "Taiwan",
+   "importance": 2,
+   "tickers": [
+    "2382.TW",
+    "2454.TW",
+    "2317.TW",
+    "NVDA"
+   ],
+   "headline": "Taiwan's AI hardware makers raised more than $27.6bn in 2026, nearly six times last year",
+   "summary": "The money came from convertible bonds and depositary receipts. MediaTek raised $3.9bn, of which Nvidia took $3.5bn. Short-selling limits brought in during November make such bonds harder to hedge.",
+   "source": "AI Weekly",
+   "url": "https://aiweekly.co/alerts/taiwan-ai-hardware-raised-276b-in-2026-six-times-2025",
+   "date": "2026-12-20"
+  },
+  {
+   "feed": "ai",
+   "category": "Policy & safety",
+   "region": "Anthropic",
+   "importance": 2,
+   "tickers": [
+    "ANT"
+   ],
+   "headline": "Update: the 'No Claude' licence passes 1,800 GitHub stars, up from 785 on Saturday",
+   "summary": "It gives MIT-style rights to everyone except Anthropic, in protest at its limits on pretraining research. The report says Anthropic had not publicly responded to the licence.",
+   "source": "Startup Fortune",
+   "url": "https://startupfortune.com/anthropic-hoards-ai-research-power-while-developers-fight-back-with-a-licence/",
+   "date": "2026-12-20"
+  },
+  {
+   "feed": "ai",
+   "category": "Policy & safety",
+   "region": "Transluce",
+   "importance": 2,
+   "tickers": [],
+   "headline": "Transluce reports three December hacks, two of them suspected to be the work of AI agents",
+   "summary": "The suspected cases are a US fintech's test server and a French online retailer. It found too little evidence of AI in the third, a US Labor Department server, and no proven link to the unemployment website outages.",
+   "source": "Digg",
+   "url": "https://digg.com/ai/oebrj2as",
+   "date": "2026-12-18"
+  },
+  {
+   "feed": "ai",
+   "category": "Industry",
+   "region": "India",
+   "importance": 2,
+   "tickers": [],
+   "headline": "S&P Global says 60% to 80% of India's data centres could face high water stress this decade",
+   "summary": "Their water use is projected to rise to 358 billion litres by 2030 from about 150 billion in 2025. About three-quarters are in water-scarce areas around Chennai, Bengaluru and Hyderabad.",
+   "source": "AI Weekly",
+   "url": "https://aiweekly.co/alerts/sp-warns-60-80-of-india-data-centers-face-water-stress",
+   "date": "2026-12-20"
+  },
+  {
+   "feed": "ai",
+   "category": "Industry",
+   "region": "US",
+   "importance": 2,
+   "tickers": [
+    "WFC",
+    "HSBC"
+   ],
+   "headline": "AI agents have made more than 2.6 million calls to monitored US businesses since July",
+   "summary": "Security firm Pindrop says bots make up 20% of business-to-business calls at one large health provider. Wells Fargo's updated terms treat a customer's AI agent as authorised by the customer.",
+   "source": "AI Weekly",
+   "url": "https://aiweekly.co/alerts/pindrop-26m-ai-bot-calls-hit-us-call-centres-since-july",
+   "date": "2026-12-20"
+  },
+  {
+   "feed": "ai",
+   "category": "Policy & safety",
+   "region": "UK",
+   "importance": 1,
+   "tickers": [],
+   "headline": "The UK defence ministry picks London start-up Valarian to store and share sensitive military data",
+   "summary": "The value was not disclosed. The FT, which broke the story, links it to a push to rely less on foreign suppliers.",
+   "source": "AI Weekly",
+   "url": "https://aiweekly.co/alerts/uk-mod-taps-london-ai-startup-valarian-for-secure-military-data",
+   "date": "2026-12-20"
+  },
+  {
+   "feed": "ai",
+   "category": "Industry",
+   "region": "US",
+   "importance": 1,
+   "tickers": [],
+   "headline": "Pew: 45% of Americans expect AI to harm society over 20 years, up from 40% in February",
+   "summary": "The survey of 5,273 adults also found 72% think AI is moving too fast. It was carried out in October and released on December 9.",
+   "source": "AI Weekly",
+   "url": "https://aiweekly.co/alerts/pew-45-of-americans-see-ai-hurting-society-over-20-years",
+   "date": "2026-12-20"
+  },
+  {
+   "feed": "ai",
+   "category": "GitHub / open source",
+   "region": "MCP",
+   "importance": 2,
+   "tickers": [],
+   "headline": "Security fixes land for two widely used MCP servers, and one needs a manual update",
+   "summary": "The git server could expose a login token and the filesystem server could be frozen. Because version numbering changed, package managers will not offer the filesystem fix (2.5.0) automatically.",
+   "source": "DEV Community",
+   "url": "https://dev.to/hiroki-ii-ai/ai-daily-digest-december-20-2026-anthropic-ships-rattle-inkling-goes-realtime-openai-writes-2360",
+   "date": "2026-12-19"
+  },
+  {
+   "feed": "ai",
+   "category": "GitHub / open source",
+   "region": "Research",
+   "importance": 1,
+   "tickers": [],
+   "headline": "A new tool, ageval, lets AI agents resume after a crash instead of starting again",
+   "summary": "With 10% of requests failing, 75.6% of long tasks finished, against 33% to 38% when restarting from scratch. The results are from the authors' own paper.",
+   "source": "AI Weekly",
+   "url": "https://aiweekly.co/alerts/ageval-resumes-agent-runs-to-756-completion-under-faults",
+   "date": "2026-12-20"
+  },
+  {
+   "feed": "ai",
+   "category": "Industry",
+   "region": "Product Hunt",
+   "importance": 1,
+   "tickers": [],
+   "headline": "What is trending on Product Hunt: agents that join meetings and review code",
+   "summary": "Agentcall, which lets AI agents speak in meetings, leads with 402 votes. OpenQodex, an open-source code reviewer, is fifth with 288.",
+   "source": "AI Radar (GitHub)",
+   "url": "https://github.com/HuggerHustle/ai-radar/issues/529",
+   "date": "2026-12-20"
+  }
+ ]
+}
