@@ -1,0 +1,432 @@
+{
+ "run_at": "2026-12-20T07:40:00Z",
+ "market_brief": "Markets are shut for the weekend, so oil is the first test when trading resumes: Brent was reported at about $90 on Friday (our price feed, possibly on a different contract, shows $87.80), and shipping in the Strait of Hormuz is still under attack. The S&P 500 goes into a short Christmas week up 3.3% at 7,301, with the US 10-year yield at 4.98%, the dollar index at 106.3 and gold near $3,678. Bitcoin is near $46,400, with futures bets close to a record. In India, the Nifty ended the week down 0.7% at 25,729 despite foreign buying; Parliament opens on Monday, SEBI's board meets on Tuesday, and markets close on Friday. US growth and inflation data on Wednesday are the week's main releases.",
+ "ai_brief": "The main story is a growing boycott of Anthropic over its plan to block Claude from helping with AI pretraining research, just before its shares join the Nasdaq 100 on Monday. ServiceNow has fixed a critical AI Platform flaw that attackers had already used, so firms running their own copy need to patch. India's child rights body has proposed switching off AI companions for under-16s. We found no new model launch from a major lab since Friday.",
+ "items": [
+  {
+   "feed": "markets",
+   "category": "Commodities",
+   "region": "Middle East",
+   "importance": 3,
+   "tickers": [
+    "BZ=F",
+    "CL=F"
+   ],
+   "headline": "Update on Hormuz: an Iranian province orders the strait shut overnight to Sunday morning, citing storms",
+   "summary": "Trump is also reportedly weighing a return to major combat in the new year, according to the Global Trade Alert monitor. Iran has cut government office hours until March because of a daily gas shortfall.",
+   "source": "Global Trade Alert",
+   "url": "https://lab.globaltradealert.org/",
+   "date": "2026-12-19"
+  },
+  {
+   "feed": "markets",
+   "category": "Commodities",
+   "region": "Middle East",
+   "importance": 3,
+   "tickers": [
+    "BZ=F"
+   ],
+   "headline": "About 200 ship attacks reviewed by AFP show no report of a mine, undercutting Iran's account",
+   "summary": "The incident reports point to drones and missiles instead. The Washington Institute counts 14 vessels hit since last Sunday, and Saudi forces say they intercepted a Houthi drone and cruise missile aimed at the Riyadh region late on Saturday.",
+   "source": "Gulf News",
+   "url": "https://gulfnews.com/world/mena/middle-east-war-us-tightens-sanctions-on-iran-as-houthis-target-saudi-energy-facilities-1.500789300",
+   "date": "2026-12-19"
+  },
+  {
+   "feed": "markets",
+   "category": "Market move",
+   "region": "Gulf",
+   "importance": 2,
+   "tickers": [
+    "^TASI.SR"
+   ],
+   "headline": "Saudi shares fell 3.1% last week, the weakest of 33 indices in one weekly survey",
+   "summary": "Oman rose 2.1%, while Dubai, Kuwait and Qatar fell less than 1%. The Saudi figure runs from Thursday December 10 to Thursday December 17, and the survey gives no cause.",
+   "source": "Edge Consultancy",
+   "url": "https://edgeconsultancykw.com/weekly-markets-summary-19-december-2026/",
+   "date": "2026-12-19"
+  },
+  {
+   "feed": "markets",
+   "category": "Hidden / social",
+   "region": "India",
+   "importance": 3,
+   "tickers": [
+    "^NSEI",
+    "^NSEBANK"
+   ],
+   "headline": "Update on India flows: the gap between the two December totals looks like share sales outside the open market",
+   "summary": "One report puts settled foreign buying at ₹30,684 crore for December, against ₹9,140 crore in provisional exchange data. For last week alone it ties much of the gap to about ₹5,200 crore of primary deals such as IPOs.",
+   "source": "Lapaas Voice",
+   "url": "https://lapaasvoice.com/fiis-return-to-indian-markets-with-%E2%82%B930684-crore-december-inflows",
+   "date": "2026-12-20"
+  },
+  {
+   "feed": "markets",
+   "category": "Policy / trade",
+   "region": "India",
+   "importance": 2,
+   "tickers": [
+    "^NSEBANK",
+    "SBIN.NS"
+   ],
+   "headline": "Update: the all-party meeting is under way, with foreign limits in public sector banks likely to be contested",
+   "summary": "Opposition parties are also expected to raise voter-roll revision and the short session, which has seven sittings to December 30. The agenda includes the banking bill, three GST bills and a first batch of extra spending requests.",
+   "source": "Khanlist",
+   "url": "https://khanlist.com/story/all-party-meeting-underway-ahead-of-winter-session-af2e31f9",
+   "date": "2026-12-20"
+  },
+  {
+   "feed": "markets",
+   "category": "IPO / capital markets",
+   "region": "India",
+   "importance": 2,
+   "tickers": [],
+   "headline": "Maharashtra's power distributor MSEDCL targets a ₹10,000 crore IPO by the end of March 2027",
+   "summary": "The issue is all new shares, and about ₹9,500 crore would go to cut debt from about ₹52,000 crore. Draft papers are with SEBI; a tribunal order on a capital reduction is expected in February.",
+   "source": "Business Standard",
+   "url": "https://www.business-standard.com/markets/ipo/msedcl-targets-march-2027-launch-of-10-000-crore-ipo-to-cut-debt-126122000184_1.html",
+   "date": "2026-12-20"
+  },
+  {
+   "feed": "markets",
+   "category": "Company action",
+   "region": "India",
+   "importance": 2,
+   "tickers": [
+    "IDBI.NS"
+   ],
+   "headline": "RBI is still vetting Fairfax as the buyer of 60.72% of IDBI Bank, with no date for a decision",
+   "summary": "The government and LIC are selling for ₹52,878 crore, or ₹81 a share against Friday's close of ₹74.75. Fairfax must also make an open offer unless SEBI waives it, and must merge or exit CSB Bank.",
+   "source": "Business Standard",
+   "url": "https://www.business-standard.com/amp/finance/news/rbi-conducting-due-diligence-on-idbi-bank-s-potential-buyer-fairfax-126121800822_1.html",
+   "date": "2026-12-18"
+  },
+  {
+   "feed": "markets",
+   "category": "Company action",
+   "region": "India",
+   "importance": 1,
+   "tickers": [
+    "PAYTM.NS"
+   ],
+   "headline": "Court pauses a ₹704 crore GST demand on Paytm's gaming joint venture, First Games",
+   "summary": "The Allahabad High Court's stay covers tax for April 2018 to March 2023, plus an equal penalty and interest. First Games has stopped real-money gaming, and Paytm does not consolidate its revenue.",
+   "source": "A2Z Taxcorp",
+   "url": "https://a2ztaxcorp.net/paytm-shares-in-focus-allahabad-hc-stays-%E2%82%B9704-crore-gst-demand-against-subsidiary-heres-what-investors-should-know/",
+   "date": "2026-12-20"
+  },
+  {
+   "feed": "markets",
+   "category": "Company action",
+   "region": "India",
+   "importance": 1,
+   "tickers": [
+    "KWIL.NS"
+   ],
+   "headline": "Kwality Wall's to buy about 64% of ice cream brand Go Zero for ₹430 crore",
+   "summary": "The December 16 agreement values Go Zero at ₹600 crore before new money. Its turnover rose to ₹103 crore in FY26 from ₹42 crore a year earlier; completion is expected in the March quarter.",
+   "source": "Business News Today",
+   "url": "https://business-news-today.com/kwality-walls-to-acquire-63-7-of-go-zero-for-rs-430-crore-in-wellness-ice-cream-expansion/",
+   "date": "2026-12-20"
+  },
+  {
+   "feed": "markets",
+   "category": "Company action",
+   "region": "United Kingdom / Canada",
+   "importance": 2,
+   "tickers": [
+    "YCA.L",
+    "U-UN.TO"
+   ],
+   "headline": "Sprott's uranium trust is in advanced talks to buy Yellow Cake in an all-share deal worth about £1.46bn",
+   "summary": "The terms imply about 581p a share, 10.7% above the previous close, and would create a fund of about $10bn. Sprott has until January 15 to make a firm offer or walk away.",
+   "source": "IG",
+   "url": "https://www.ig.com/uk/news/yellow-cake-share-price-sprott-talks-261218",
+   "date": "2026-12-18"
+  },
+  {
+   "feed": "markets",
+   "category": "Analyst calls",
+   "region": "Global",
+   "importance": 2,
+   "tickers": [
+    "GC=F",
+    "SI=F",
+    "PL=F"
+   ],
+   "headline": "Heraeus sees gold between $3,250 and $5,000 in 2027, and silver between $35 and $75",
+   "summary": "Gold closed near $3,678 on Friday. The refiner estimates central banks bought 675 tonnes in the first nine months of 2026, and expects small surpluses in platinum and palladium next year.",
+   "source": "Kitco",
+   "url": "https://www.kitco.com/news/article/2026-12-17/gold-could-reach-5000oz-2027-silver-could-reclaim-75oz-pgms-will-remain",
+   "date": "2026-12-17"
+  },
+  {
+   "feed": "markets",
+   "category": "Analyst calls",
+   "region": "Global",
+   "importance": 2,
+   "tickers": [],
+   "headline": "Hedge fund returns in 2026: trend-following funds gain 7.5% and equity long/short 3.1% to December 10",
+   "summary": "That reverses 2025, when equity long/short led with 10.5%. Trend followers had been up 15.6% on October 12, so they gave back about half of their gain, Resonanz Capital says using NilssonHedge indices.",
+   "source": "Resonanz Capital",
+   "url": "https://resonanzcapital.com/insights/2026-was-two-years-for-hedge-funds",
+   "date": "2026-12-14"
+  },
+  {
+   "feed": "markets",
+   "category": "Hidden / social",
+   "region": "Global",
+   "importance": 2,
+   "tickers": [
+    "BTC-USD",
+    "GC=F"
+   ],
+   "headline": "Prediction markets: an 82% chance of a January Fed rise, and 44% that rates top 4.50% at the end of 2027",
+   "summary": "Polymarket put the US-Iran ceasefire lasting through December 22 at 82.5%. Kalshi gave gold a 7.5% chance of ending the year at $3,900 or more. Prices are from Saturday.",
+   "source": "Reflections of Reality",
+   "url": "https://reflectionsofreality.substack.com/p/polymarketkalshi-macro-weekly-2026-389",
+   "date": "2026-12-19"
+  },
+  {
+   "feed": "markets",
+   "category": "Hidden / social",
+   "region": "United States",
+   "importance": 1,
+   "tickers": [
+    "MU",
+    "ANT",
+    "ORCL",
+    "NVDA",
+    "TSLA"
+   ],
+   "headline": "Social media: Micron, Anthropic, Oracle, Nvidia and Tesla drew the most retail talk last week",
+   "summary": "Benzinga found the tone on X and Reddit's WallStreetBets mixed to sceptical, with some users mocking Anthropic's valuation.",
+   "source": "Benzinga",
+   "url": "https://www.benzinga.com/markets/equities/26/12/64325795/anthropic-micron-oracle-and-more-5-stocks-investors-couldnt-stop-buzzing-about-this-week",
+   "date": "2026-12-19"
+  },
+  {
+   "feed": "markets",
+   "category": "Market move",
+   "region": "Crypto",
+   "importance": 2,
+   "tickers": [
+    "BTC-USD"
+   ],
+   "headline": "Bitcoin trades near $46,400 on Sunday, with futures bets close to a record",
+   "summary": "Open positions stand at about 800,000 bitcoin, or $36bn, which could make thin holiday trading more volatile. The report also cites worries about quantum computing and year-end tax selling.",
+   "source": "Sunday Guardian",
+   "url": "https://sundayguardianlive.com/business/bitcoin-price-today-december-20-2026-btc-trades-at-46379-4285-lakh-check-latest-bitcoin-price-in-usd-and-inr-market-trends-price-snapshot-more-338693/",
+   "date": "2026-12-20"
+  },
+  {
+   "feed": "markets",
+   "category": "Week ahead",
+   "region": "Global",
+   "importance": 3,
+   "tickers": [
+    "^GSPC",
+    "^NSEI"
+   ],
+   "headline": "Week ahead with forecasts: US GDP seen at 4.3% and core inflation at 0.2% on the month, both on Wednesday",
+   "summary": "China's lending rates are expected to hold on Monday, and UK GDP follows on Tuesday. US shares close early on Thursday; Tokyo inflation on Friday is forecast at 3.2%, up from 2.9%.",
+   "source": "Open Outcry Trade",
+   "url": "https://openoutcrytrade.substack.com/p/weekly-market-wrap-up-and-look-ahead-034",
+   "date": "2026-12-19"
+  },
+  {
+   "feed": "markets",
+   "category": "Week ahead",
+   "region": "India",
+   "importance": 2,
+   "tickers": [
+    "^NSEI",
+    "^BSESN"
+   ],
+   "headline": "India's markets have four trading days this week: NSE, BSE and MCX shut on Friday for Christmas",
+   "summary": "Shares, derivatives, debt and commodities are all closed, and trading resumes on Monday, December 28.",
+   "source": "Free Press Journal",
+   "url": "https://www.freepressjournal.in/business/stock-market-heads-for-a-long-weekend-when-will-trading-resume-on-nse-bse-mcx",
+   "date": "2026-12-20"
+  },
+  {
+   "feed": "ai",
+   "category": "Industry",
+   "region": "Anthropic",
+   "importance": 3,
+   "tickers": [
+    "ANT"
+   ],
+   "headline": "Update: a 'declaude' boycott spreads over Anthropic's research block, a day before it joins the Nasdaq 100",
+   "summary": "Yann LeCun, Hugging Face's Clem Delangue, Elon Musk and Epic's Tim Sweeney have criticised the policy. Anthropic calls it a safety step; co-founder Sam McCandlish said an earlier hidden safeguard that weakened answers was the wrong choice.",
+   "source": "Stockcircle",
+   "url": "https://stockcircle.com/feed/developers-launch-a-declaude-boycott-against-anthropic-right-before-its-2-f69e4abe",
+   "date": "2026-12-20"
+  },
+  {
+   "feed": "ai",
+   "category": "GitHub / open source",
+   "region": "The Shop",
+   "importance": 2,
+   "tickers": [
+    "ANT"
+   ],
+   "headline": "Developers publish an 'MIT + No Claude' licence that bars Anthropic from using their code",
+   "summary": "It gives MIT-style rights to everyone except Anthropic, its crawlers and its models. The project had 785 GitHub stars by Saturday evening; its authors say it is not officially open source.",
+   "source": "MLQ",
+   "url": "https://mlq.ai/news/developers-publish-mit-no-claude-license-after-anthropic-research-block/",
+   "date": "2026-12-19"
+  },
+  {
+   "feed": "ai",
+   "category": "Policy & safety",
+   "region": "ServiceNow",
+   "importance": 3,
+   "tickers": [
+    "NOW"
+   ],
+   "headline": "ServiceNow fixes a critical AI Platform flaw that attackers had already used",
+   "summary": "The bug, rated 9.3 out of 10, lets someone without a login run code. Hosted systems are updated; firms running their own copy need to install patches issued by December 18.",
+   "source": "AI Weekly",
+   "url": "https://aiweekly.co/alerts/servicenow-patches-critical-ai-platform-flaw-cites-limited-exploits",
+   "date": "2026-12-19"
+  },
+  {
+   "feed": "ai",
+   "category": "Policy & safety",
+   "region": "India",
+   "importance": 2,
+   "tickers": [
+    "META",
+    "GOOGL"
+   ],
+   "headline": "India's child rights body proposes switching off AI chatbots and companions for under-16s",
+   "summary": "The draft would also turn off autoplay and algorithmic feeds by default for all under-18s and ban personalised ads to them. It is advisory, as the commission cannot impose fines.",
+   "source": "The Daily Jagran",
+   "url": "https://www.thedailyjagran.com/india/news/no-autoplay-infinite-scroll-or-ai-companions-ncpcr-proposes-age-based-restrictions-on-social-media-for-children-10340497",
+   "date": "2026-12-19"
+  },
+  {
+   "feed": "ai",
+   "category": "Industry",
+   "region": "Global",
+   "importance": 2,
+   "tickers": [],
+   "headline": "Young workers in AI-exposed US jobs, including accountancy, are employed about 19% below trend",
+   "summary": "The Stanford study compares them with peers in less exposed work, Reuters reports. Placement officers at Indian universities cite IT hiring down about 10-20% in Chennai, Pune and Jaipur; senior staff show little effect.",
+   "source": "AI Weekly",
+   "url": "https://aiweekly.co/alerts/reuters-ai-exposed-us-youth-employed-19-below-peers-france-28",
+   "date": "2026-12-19"
+  },
+  {
+   "feed": "ai",
+   "category": "Open source",
+   "region": "Google",
+   "importance": 2,
+   "tickers": [
+    "GOOGL"
+   ],
+   "headline": "Google open-sources SpannerCG, a code map it says cuts AI coding agents' token use by up to 50%",
+   "summary": "It works with Claude Code, Codex and Antigravity, and source code stays in the customer's systems. The savings come from Google's own tests and vary by project.",
+   "source": "AI Weekly",
+   "url": "https://aiweekly.co/alerts/google-open-sources-spannercg-says-agents-use-50-fewer-tokens",
+   "date": "2026-12-19"
+  },
+  {
+   "feed": "ai",
+   "category": "Model launch",
+   "region": "Maincode",
+   "importance": 2,
+   "tickers": [
+    "BABA"
+   ],
+   "headline": "Australia's Maincode releases a 39B open model made by joining parts of two Qwen models",
+   "summary": "Matilda Quokka 1 has an Apache 2.0 licence and scores 73.8 on SWE-bench Verified in the company's own tests. Maincode estimates the method is at least 240 times cheaper than training from scratch.",
+   "source": "AI Weekly",
+   "url": "https://aiweekly.co/alerts/maincode-ships-matilda-quokka-1-a-40b-retrofit-open-weight-model-splicing-two",
+   "date": "2026-12-19"
+  },
+  {
+   "feed": "ai",
+   "category": "Industry",
+   "region": "Hyundai",
+   "importance": 2,
+   "tickers": [
+    "005380.KS",
+    "NVDA"
+   ],
+   "headline": "Hyundai raises its planned Korean AI data centre to about 10 trillion won ($7.4bn) from 5.8 trillion",
+   "summary": "The site targets 50,000 GPUs for self-driving and robotics and is due to open in 2029. Hyundai would fund 4.9 trillion won and raise the rest from investors it has not named.",
+   "source": "AI Weekly",
+   "url": "https://aiweekly.co/alerts/hyundai-raises-saemangeum-ai-data-center-plan-to-739b",
+   "date": "2026-12-19"
+  },
+  {
+   "feed": "ai",
+   "category": "Policy & safety",
+   "region": "United States",
+   "importance": 2,
+   "tickers": [],
+   "headline": "An air traffic controller tells Congress that the US aviation regulator's AI routing tool is unsafe",
+   "summary": "He says it suggested a route that broke a weather advisory in force. The transport secretary says controllers can reject its advice, and that it has saved an average of 12 minutes on 900 flights.",
+   "source": "AI Weekly",
+   "url": "https://aiweekly.co/alerts/faa-whistleblower-says-smart-ai-tool-endangers-flying-public",
+   "date": "2026-12-19"
+  },
+  {
+   "feed": "ai",
+   "category": "Hidden / social",
+   "region": "Anthropic",
+   "importance": 1,
+   "tickers": [
+    "ANT"
+   ],
+   "headline": "Forum talk: a researcher says Claude Opus 5.5 is refusing routine blood-cell analysis",
+   "summary": "The account comes from one user on Hacker News, though others say the biology filter triggers inconsistently. Anthropic had not responded when the report was published.",
+   "source": "AI Weekly",
+   "url": "https://aiweekly.co/alerts/claude-opus-55-bio-tag-blocks-postdocs-blood-cell-code",
+   "date": "2026-12-19"
+  },
+  {
+   "feed": "ai",
+   "category": "Capital markets",
+   "region": "Global",
+   "importance": 2,
+   "tickers": [],
+   "headline": "AI start-up funding: 33 deals worth about $7.9bn last week, more than half of it for Databricks",
+   "summary": "Databricks raised $4bn, Physical Intelligence $1.5bn and Cyera $1bn, according to one tracker that counts only rounds stated in exact dollar amounts.",
+   "source": "Presspool",
+   "url": "https://presspool.ai/ai-startup-funding/week-of-2026-12-14",
+   "date": "2026-12-17"
+  },
+  {
+   "feed": "ai",
+   "category": "GitHub / open source",
+   "region": "Open-source tools",
+   "importance": 1,
+   "tickers": [
+    "META"
+   ],
+   "headline": "Local AI tools add Mistral 5 and Muse Glimmer 1.5 support; LiteLLM ships a patch after upgrade problems",
+   "summary": "Ollama 0.40.25 can import a Mistral 5 model, and Unsloth's beta supports both families. The automated digest also flags an open LiteLLM bug that silently drops tools with some providers.",
+   "source": "ai-radar",
+   "url": "https://github.com/HuggerHustle/ai-radar/issues/534",
+   "date": "2026-12-20"
+  },
+  {
+   "feed": "ai",
+   "category": "Hidden / social",
+   "region": "Hacker News",
+   "importance": 1,
+   "tickers": [
+    "ANT"
+   ],
+   "headline": "What Hacker News is discussing: criticism of Anthropic takes two of the top three AI spots",
+   "summary": "A post calling the company a threat to scientific freedom leads with 1,856 points. Mistral 5 Nano and Flash follow with 1,678, then the No Claude licence with 1,575.",
+   "source": "ai-radar",
+   "url": "https://github.com/HuggerHustle/ai-radar/issues/531",
+   "date": "2026-12-20"
+  }
+ ]
+}
