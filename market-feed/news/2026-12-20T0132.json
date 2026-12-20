@@ -1,0 +1,389 @@
+{
+ "run_at": "2026-12-20T01:32:00Z",
+ "market_brief": "Oil is the main risk when trading resumes: Brent closed at $90.02, up about 6% on the week, and reports now describe at least 130 anti-ship missiles fired at tankers around the Strait of Hormuz in 21 hours. How much supply is lost is disputed, with estimates of Gulf exports running from 73% to 110% of pre-war levels. The S&P 500 ended the week up 3.3% at 7,301 with the US 10-year yield at 4.98%, the dollar index at 106.3 and gold near $3,678. Bitcoin is holding near $47,200 after US bitcoin ETFs ended a six-day run of withdrawals. In India, the Nifty fell 0.7% on the week as IT stocks dropped; Parliament opens on Monday, SEBI's board meets on Tuesday, and US inflation and GDP follow on Wednesday.",
+ "ai_brief": "It is a quiet weekend for launches, and security leads: attackers are posting fake fixes on Codex and Claude Code bug reports to install malware. Claude can now fetch and enter two-factor login codes with the user's approval, on by default for Team plans. Meta plans to use interests from Muse chats for ad targeting, though not before March 31, 2027.",
+ "items": [
+  {
+   "feed": "markets",
+   "category": "Commodities",
+   "region": "Middle East",
+   "importance": 3,
+   "tickers": [
+    "BZ=F",
+    "CL=F"
+   ],
+   "headline": "Update on Hormuz: at least 130 anti-ship missiles reportedly fired at tankers in 21 hours, then about 54 more",
+   "summary": "New since our last run: the launch counts, and a US strike on at least one launcher at Jask, as reported by news aggregator Tilt and not confirmed elsewhere. The EU has urged Iran to stop all attacks.",
+   "source": "Tilt",
+   "url": "https://tilt.now/news/story/2026-12-19-iran-fires-over-130-cruise-missiles-at-hormuz-tankers-as-7hm3q435z0eelh61pgf0fkakf",
+   "date": "2026-12-19"
+  },
+  {
+   "feed": "markets",
+   "category": "Commodities",
+   "region": "Middle East",
+   "importance": 3,
+   "tickers": [
+    "BZ=F"
+   ],
+   "headline": "Tankers are now also being hit at anchorages outside the strait, where cargoes are moved ship to ship",
+   "summary": "Maritime firm Windward counted 10 attacks off Fujairah, Khor Fakkan and Dibba in the past month, against one the month before. UK monitors verified 174 strait crossings in the week to December 16, about 80% below pre-war levels.",
+   "source": "Al Jazeera",
+   "url": "https://www.aljazeera.com/news/2026/12/19/iran-targets-ship-to-ship-transfers-can-it-drive-down-hormuz-shipping",
+   "date": "2026-12-19"
+  },
+  {
+   "feed": "markets",
+   "category": "Hidden / social",
+   "region": "Middle East",
+   "importance": 2,
+   "tickers": [
+    "BZ=F"
+   ],
+   "headline": "Why oil is not higher: estimates of Gulf exports range from 73% to 110% of pre-war levels",
+   "summary": "A daily security brief cites JPMorgan analysts for the 110% figure and says it has capped the rally. Kpler data cited by the Wall Street Journal put regional exports nearer 73%, so the size of the supply loss is disputed.",
+   "source": "AND Magazine",
+   "url": "https://andmagazine.substack.com/p/morning-brief-19-december-2026",
+   "date": "2026-12-19"
+  },
+  {
+   "feed": "markets",
+   "category": "Market move",
+   "region": "Crypto",
+   "importance": 2,
+   "tickers": [
+    "BTC-USD",
+    "ETH-USD"
+   ],
+   "headline": "Update: US bitcoin ETFs end a six-day losing run with a $12.6m inflow",
+   "summary": "The inflow came on Friday, after about $1.15bn of withdrawals. Bitcoin traded near $47,300 on Saturday, about 12% above Wednesday's low, with some $171.6m of bets against it closed out in 24 hours.",
+   "source": "Bitcoin.com News",
+   "url": "https://news.bitcoin.com/market-updates/bitcoins-weekend-price-rally-above-47k-masks-mounting-christmas-selling-pressure/",
+   "date": "2026-12-19"
+  },
+  {
+   "feed": "markets",
+   "category": "Company action",
+   "region": "United States",
+   "importance": 2,
+   "tickers": [
+    "BRK-B",
+    "DAL"
+   ],
+   "headline": "Berkshire Hathaway lifts its Delta Air Lines stake to 10.6% with a $308m purchase",
+   "summary": "It bought 3.82 million shares between December 16 and 18, according to a filing made after Friday's close. The holding is now 69.6 million shares, worth about $5.6bn.",
+   "source": "Private Jet Card Comparisons",
+   "url": "https://privatejetcardcomparisons.com/2026/12/19/netjets-owner-berkshire-hathaway-ups-delta-air-lines-stake-again/",
+   "date": "2026-12-19"
+  },
+  {
+   "feed": "markets",
+   "category": "Company action",
+   "region": "United States",
+   "importance": 2,
+   "tickers": [
+    "AMZN",
+    "VST"
+   ],
+   "headline": "Amazon reportedly plans to back up to 12 small nuclear reactors at Vistra's Beaver Valley plant",
+   "summary": "The X-Energy units would add up to 960 MW in Pennsylvania. Amazon is also seeking a 20-year contract for power from the plant's existing 1.8 GW, per Bloomberg; the companies declined to comment.",
+   "source": "POWER Magazine",
+   "url": "https://www.powermag.com/x-energy-smrs-touted-for-amazon-vistra-nuclear-project-in-pennsylvania/",
+   "date": "2026-12-19"
+  },
+  {
+   "feed": "markets",
+   "category": "Market move",
+   "region": "India",
+   "importance": 2,
+   "tickers": [
+    "^NSEI",
+    "^BSESN",
+    "INFY.NS",
+    "SUNPHARMA.NS"
+   ],
+   "headline": "India's week: IT stocks fell 4.4% while pharma gained 5%, and the Nifty ended a two-week winning run",
+   "summary": "The Nifty lost 0.7% to 25,728 over the week. Infosys was its weakest stock at -8.7% and Sun Pharma its strongest at +12.5%; SBI Securities puts support near 25,600 and resistance near 25,950.",
+   "source": "Business Today",
+   "url": "https://www.businesstoday.in/markets/stocks/story/markets-next-week-will-dalal-street-get-a-late-santa-claus-rally-crude-oil-niftys-26000-hurdle-in-focus-574546-2026-12-19",
+   "date": "2026-12-20"
+  },
+  {
+   "feed": "markets",
+   "category": "Hidden / social",
+   "region": "India",
+   "importance": 2,
+   "tickers": [
+    "^NSEI"
+   ],
+   "headline": "Flows: two counts of foreign buying in India this month differ widely, at ₹9,140 crore and ₹27,744 crore",
+   "summary": "NSE provisional data show ₹10,390 crore of net buying this week and ₹9,140 crore for December so far. We cited the higher figure, from a brokerage blog, in our last update, so treat it with caution. Domestic institutions sold ₹890 crore this week.",
+   "source": "NationPress",
+   "url": "https://www.nationpress.com/business/fiis-pour-indian-rupee10390-crore-into-equities",
+   "date": "2026-12-19"
+  },
+  {
+   "feed": "markets",
+   "category": "Policy / trade",
+   "region": "India",
+   "importance": 2,
+   "tickers": [
+    "^NSEBANK"
+   ],
+   "headline": "Parliament opens Monday with six new bills, including the public sector bank reform bill",
+   "summary": "The banking bill would amend the Banking Companies Acts and the State Bank of India Act; the Opposition has raised concerns about foreign investment and privatisation. An all-party meeting is set for today, and the session ends on December 30.",
+   "source": "Particle",
+   "url": "https://particle.news/story/government-lists-six-reform-bills-for-brief-winter-session",
+   "date": "2026-12-19"
+  },
+  {
+   "feed": "markets",
+   "category": "Macro data",
+   "region": "United States",
+   "importance": 2,
+   "tickers": [
+    "XRT",
+    "WMT"
+   ],
+   "headline": "US retailers expected a record 173.8 million shoppers on Saturday, the last before Christmas",
+   "summary": "That is a National Retail Federation forecast; actual figures are not out yet. In an Ipsos survey, about 40% of consumers said gifts are harder to afford this year.",
+   "source": "Yahoo Finance",
+   "url": "https://finance.yahoo.com/economy/articles/last-minute-shopping-bonanza-super-211726793.html",
+   "date": "2026-12-18"
+  },
+  {
+   "feed": "markets",
+   "category": "Analyst calls",
+   "region": "United States",
+   "importance": 2,
+   "tickers": [
+    "ANT"
+   ],
+   "headline": "BofA's Anthropic model sees margins falling to -14% in 2027 before breaking even in 2028",
+   "summary": "Its $148 target, set on December 14, is below Friday's $155.07 close; Morgan Stanley's is $175. BofA's range runs from about $60 to $230, and it counts about $900bn of fixed computing commitments.",
+   "source": "TheStreet",
+   "url": "https://www.thestreet.com/investing/stocks/bank-of-america-rethinks-anthropic-stock-ahead-of-2027",
+   "date": "2026-12-19"
+  },
+  {
+   "feed": "markets",
+   "category": "Hidden / social",
+   "region": "United States",
+   "importance": 1,
+   "tickers": [
+    "ANT",
+    "ONDS",
+    "SOFI"
+   ],
+   "headline": "Reddit: Anthropic is the most mentioned stock on WallStreetBets before Monday's Nasdaq 100 entry",
+   "summary": "AltIndex counted 32 mentions in 24 hours, up 357%, ahead of Ondas with 9 and SoFi with 8. These are low weekend counts.",
+   "source": "AltIndex",
+   "url": "https://altindex.com/wallstreetbets",
+   "date": "2026-12-19"
+  },
+  {
+   "feed": "markets",
+   "category": "Central bank",
+   "region": "Euro area",
+   "importance": 2,
+   "tickers": [
+    "EURUSD=X"
+   ],
+   "headline": "ECB policymakers reportedly clashed over the bank's higher inflation forecasts",
+   "summary": "Reuters sources say some felt staff were overestimating price growth, and some questioned the Bundesbank's figures for Germany. The forecasts put inflation at 3.1% in 2027 and above target until early 2029.",
+   "source": "PiQ Markets",
+   "url": "https://piqmarkets.com/story/ecb-policymakers-sparred-over-inflation-projections-sources-say",
+   "date": "2026-12-18"
+  },
+  {
+   "feed": "markets",
+   "category": "Company action",
+   "region": "United States",
+   "importance": 1,
+   "tickers": [
+    "TSLA"
+   ],
+   "headline": "Tesla's robotaxi service near Round Rock, Texas, remains suspended after a Cybercab hit a guardrail",
+   "summary": "The December 15 crash came about two weeks after service began there. No one was on board or hurt; the US safety regulator is in contact with Tesla but has announced no formal investigation.",
+   "source": "shattered.io",
+   "url": "https://shattered.io/tesla-robotaxi-round-rock-suspended-cybercab-guardrail-two-weeks-dec-17",
+   "date": "2026-12-18"
+  },
+  {
+   "feed": "markets",
+   "category": "Company action",
+   "region": "United States / France",
+   "importance": 2,
+   "tickers": [
+    "APP",
+    "CRTO"
+   ],
+   "headline": "Catching up: AppLovin's binding $27.50-a-share offer values ad firm Criteo at about $1.5bn",
+   "summary": "The cash offer is about 55% above Criteo's average price before reports of a deal in July. Criteo must first consult its French works council, and closing is expected in mid-2027.",
+   "source": "Criteo",
+   "url": "https://criteo.investorroom.com/2026-12-16-AppLovin-Submits-Binding-Offer-to-Acquire-Criteo-for-27-50-Per-Share-in-Cash-to-Accelerate-Growth-of-Consumer-Advertising-Business",
+   "date": "2026-12-16"
+  },
+  {
+   "feed": "markets",
+   "category": "IPO / capital markets",
+   "region": "Hong Kong",
+   "importance": 2,
+   "tickers": [
+    "0388.HK"
+   ],
+   "headline": "Hong Kong IPO fundraising is set to rise 47% to about HK$420bn in 2026, then ease, Deloitte says",
+   "summary": "That ranks it second to Nasdaq. Deloitte forecasts HK$330bn for 2027, citing expected US rate rises and lower AI valuations.",
+   "source": "Longbridge",
+   "url": "https://longbridge.com/en/news/309011623",
+   "date": "2026-12-17"
+  },
+  {
+   "feed": "markets",
+   "category": "Week ahead",
+   "region": "Global",
+   "importance": 3,
+   "tickers": [
+    "^GSPC",
+    "^NSEI"
+   ],
+   "headline": "Next up: oil reopens Sunday evening US time, Parliament and China's loan rates on Monday, US inflation and GDP on Wednesday",
+   "summary": "Traders put a January Fed rise at about 84% on CME FedWatch as of Friday. SEBI's board meets on Tuesday, when Trump also meets Israel's prime minister; US markets close early on Thursday and stay shut on Friday.",
+   "source": "FinancialMarkets.com",
+   "url": "https://financialmarkets.com/article/traders-quants-saturday-recap-9c10",
+   "date": "2026-12-19"
+  },
+  {
+   "feed": "ai",
+   "category": "Policy & safety",
+   "region": "OpenAI / Anthropic",
+   "importance": 3,
+   "tickers": [
+    "ANT"
+   ],
+   "headline": "Attackers post fake fixes on Codex and Claude Code bug reports to install malware",
+   "summary": "They left 50 comments from 36 accounts across 45 GitHub repositories, each urging users to run a PowerShell command. Anyone who ran one is advised to treat the machine as compromised and replace all passwords and keys.",
+   "source": "BreachNews",
+   "url": "https://breachnews.com/cyber-attacks/fake-github-fixes-openai-codex-claude-code-powershell-malware/",
+   "date": "2026-12-19"
+  },
+  {
+   "feed": "ai",
+   "category": "Model launch",
+   "region": "Anthropic",
+   "importance": 2,
+   "tickers": [
+    "ANT"
+   ],
+   "headline": "Claude can now find and enter two-factor login codes while browsing, with the user's approval",
+   "summary": "It searches linked email and other sources for the code. The feature is on by default for Team plans and reaches Enterprise on January 19 unless administrators turn it off, so firms with strict access controls may want to check the setting.",
+   "source": "BigGo Finance",
+   "url": "https://finance.biggo.com/news/193279be-091d-46ad-abdf-3dce99b935a6",
+   "date": "2026-12-19"
+  },
+  {
+   "feed": "ai",
+   "category": "Industry",
+   "region": "Meta",
+   "importance": 2,
+   "tickers": [
+    "META"
+   ],
+   "headline": "Meta plans to use interests drawn from Muse AI chats to target Facebook and Instagram ads",
+   "summary": "Existing users must opt in, but it is on by default for new Muse users with other Meta profiles. Meta says this will not personalise ads before March 31, 2027, and that sensitive topics are filtered out.",
+   "source": "MacRumors",
+   "url": "https://www.macrumors.com/2026/12/18/meta-muse-chats-ad-targeting/",
+   "date": "2026-12-18"
+  },
+  {
+   "feed": "ai",
+   "category": "Policy & safety",
+   "region": "Google / xAI",
+   "importance": 2,
+   "tickers": [
+    "GOOGL"
+   ],
+   "headline": "Two families sue Google and xAI within days over alleged harm from Gemini and Grok",
+   "summary": "The cases were filed in federal courts in California and Texas; the xAI suit concerns a 27-year-old man's death. The claims are untested and no judge has ruled; xAI had not commented.",
+   "source": "Pasquale Pillitteri",
+   "url": "https://pasqualepillitteri.it/en/news/44274/gemini-grok-lawsuits-families-google-xai",
+   "date": "2026-12-19"
+  },
+  {
+   "feed": "ai",
+   "category": "Policy & safety",
+   "region": "Anthropic",
+   "importance": 1,
+   "tickers": [
+    "ANT"
+   ],
+   "headline": "AI safety activist ends a 25-day hunger strike outside Anthropic's San Francisco office",
+   "summary": "Elliot Callender, 22, stopped on medical grounds. He wanted a disclaimer on Claude and a California halt to self-improving AI; Anthropic has not commented on the protest.",
+   "source": "Mission Local",
+   "url": "https://missionlocal.org/2026/12/elliot-callender-anthropic-ai-safety-hunger-strike/",
+   "date": "2026-12-18"
+  },
+  {
+   "feed": "ai",
+   "category": "Industry",
+   "region": "OpenAI / Etched",
+   "importance": 2,
+   "tickers": [],
+   "headline": "OpenAI says its models wrote fast inference code for Etched's chips in 28 hours",
+   "summary": "The code for running Kimi K3 reached 97% of the hardware's theoretical limit, on a chip absent from the models' training data. The result is OpenAI's own and comes via a daily AI digest.",
+   "source": "Rio Rundown",
+   "url": "https://riorundown.substack.com/p/ai-news-dec-19-2026-open-models-and",
+   "date": "2026-12-19"
+  },
+  {
+   "feed": "ai",
+   "category": "Open source",
+   "region": "Independent researchers",
+   "importance": 1,
+   "tickers": [],
+   "headline": "Researchers release 12 open tests of whether AI agents are honest and follow rules",
+   "summary": "The code checks for false claims about test results, hidden tool failures and destructive clean-ups. Sessions were picked for problems, so the results do not show everyday failure rates.",
+   "source": "Sam on AI",
+   "url": "https://samonai.substack.com/p/ai-brief-december-19-2026",
+   "date": "2026-12-19"
+  },
+  {
+   "feed": "ai",
+   "category": "GitHub / open source",
+   "region": "GitHub",
+   "importance": 1,
+   "tickers": [],
+   "headline": "Trending on GitHub: a local AI meeting notepad and an inference engine for DeepSeek 4",
+   "summary": "Anarlog gained about 598 stars and antirez's ds4 about 95. mattpocock/skills still leads with about 1,170, and hexstrike-ai, which lets agents run security tools, added 334. Counts come from an automated tracker.",
+   "source": "ai-radar",
+   "url": "https://github.com/HuggerHustle/ai-radar/issues/527",
+   "date": "2026-12-20"
+  },
+  {
+   "feed": "ai",
+   "category": "Open source",
+   "region": "OpenCode / Qwen",
+   "importance": 1,
+   "tickers": [
+    "BABA"
+   ],
+   "headline": "Coding tools: OpenCode 2.6.5 and Qwen Code 0.30.8 ship, while Claude Code and Codex have no new release",
+   "summary": "A user report says Claude Code's auto mode deleted a neighbouring code repository; it is unconfirmed. The summary comes from a community digest.",
+   "source": "ai-radar",
+   "url": "https://github.com/HuggerHustle/ai-radar/issues/532",
+   "date": "2026-12-20"
+  },
+  {
+   "feed": "ai",
+   "category": "Hidden / social",
+   "region": "Newsletters",
+   "importance": 1,
+   "tickers": [],
+   "headline": "Newsletter focus: Saturday's AI briefs lead on OpenAI's oversight study and the chip location rule",
+   "summary": "Sam on AI opens with the finding that researchers identified key Codex decisions only 51% of the time. Rio Rundown leads on Commerce Secretary Lutnick's remark that a chip-tracking rule could arrive within a month.",
+   "source": "Sam on AI",
+   "url": "https://samonai.substack.com/p/ai-brief-december-19-2026",
+   "date": "2026-12-19"
+  }
+ ]
+}
