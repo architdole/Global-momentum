@@ -216,18 +216,6 @@
   },
   {
    "feed": "markets",
-   "category": "IPO / capital markets",
-   "region": "India",
-   "importance": 2,
-   "tickers": [],
-   "headline": "Update: Carlsberg India's ₹3,673 crore IPO closes on Monday, with big institutions yet to fill their share",
-   "summary": "By Friday evening it was 2.33 times subscribed overall and 2.16 times by retail investors, but only 0.28 times by institutions, which often bid on the last day. Listing is due on December 24.",
-   "source": "IPOji",
-   "url": "https://www.ipoji.com/ipo/carlsberg-india-ipo",
-   "date": "2026-12-18"
-  },
-  {
-   "feed": "markets",
    "category": "Analyst calls",
    "region": "US",
    "importance": 2,
