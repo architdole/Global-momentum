@@ -1,0 +1,412 @@
+{
+ "run_at": "2026-12-21T13:25:00Z",
+ "market_brief": "India missed out on today's global rise: the Nifty closed down 0.65% at 25,563, with state-owned banks off 4.3% after the bill to lift their foreign ownership limit was reportedly sent to a parliamentary committee. The government also introduced its GST bills, which end officers' power to arrest. Elsewhere, Taiwan and South Korea gained nearly 3% and the Nikkei 1.7%, and US futures were up 0.4% to 0.6%, with Nvidia and Alphabet higher before the open. The main risk is tonight's US House vote on chip export controls for China. The US 10-year yield is about 5.0%, the dollar index about 106.3, gold near $3,660, Brent $88 to $89.50 depending on the contract, and bitcoin just under $45,000.",
+ "ai_brief": "The EU will review Nvidia's $12.9bn purchase of Hugging Face, which cannot be completed until it is approved. Part of the $45bn Nscale data centre being built for Anthropic reportedly collapsed in high winds this month, adding to its funding problems. Anthropic joined the Nasdaq 100 today, with its shares about 2% lower before the open. We found no major new model launch since Friday.",
+ "items": [
+  {
+   "feed": "markets",
+   "category": "Market move",
+   "region": "India",
+   "importance": 3,
+   "tickers": [
+    "^NSEI",
+    "^BSESN"
+   ],
+   "headline": "India closes lower: the Nifty falls 0.65% to 25,563 and the Sensex 377 points to 83,278",
+   "summary": "Bank and drug shares led the drop, and the midcap index lost 1.3%. Analysts blamed Brent near $90, a US 10-year yield close to 5% and a strong dollar.",
+   "source": "Business Standard",
+   "url": "https://www.business-standard.com/amp/markets/news/stock-market-live-december-21-nse-bse-sensex-today-nifty50-gift-nifty-crude-oil-prices-ipo-today-126122100053_1.html",
+   "date": "2026-12-21"
+  },
+  {
+   "feed": "markets",
+   "category": "Policy / trade",
+   "region": "India",
+   "importance": 3,
+   "tickers": [
+    "SBIN.NS",
+    "PNB.NS"
+   ],
+   "headline": "State-owned bank shares fall 4.3% as the bill to raise foreign ownership heads to a committee",
+   "summary": "The bill would lift the foreign ownership limit to 49% from 20%. The government has reportedly agreed to send it to a parliamentary committee, so it may not pass this session; it has not been dropped.",
+   "source": "Lapaas Voice",
+   "url": "https://lapaasvoice.com/psu-bank-stocks-slide-4-3-as-49-foreign-investment-reform-faces-delay",
+   "date": "2026-12-21"
+  },
+  {
+   "feed": "markets",
+   "category": "Policy / trade",
+   "region": "India",
+   "importance": 3,
+   "tickers": [],
+   "headline": "Update: India's three GST bills are now before Parliament, ending officers' power to arrest",
+   "summary": "Finance Minister Sitharaman introduced them today. The prosecution threshold would rise to ₹5 crore from ₹1 crore, the general penalty would fall to ₹10,000 from ₹25,000, and notices would be issued only above ₹10,000. The session ends on December 30.",
+   "source": "DNP India",
+   "url": "https://www.dnpindia.in/business/gst-amendment-bills-lok-sabha-2026-arrest-powers-penalties-inspections/625252/",
+   "date": "2026-12-21"
+  },
+  {
+   "feed": "markets",
+   "category": "Policy / trade",
+   "region": "India",
+   "importance": 2,
+   "tickers": [],
+   "headline": "Sitharaman asks banks to give gold-loan borrowers more time before auctioning their jewellery",
+   "summary": "She said a sharp fall in gold prices has left borrowers in difficulty. It was a request made in Parliament, not a new rule.",
+   "source": "OMMCOM News / IANS",
+   "url": "https://ommcomnews.com/india-news/fm-sitharaman-introduces-3-gst-amendment-bills-in-lok-sabha/",
+   "date": "2026-12-21"
+  },
+  {
+   "feed": "markets",
+   "category": "Company action",
+   "region": "India",
+   "importance": 2,
+   "tickers": [
+    "MAHABANK.NS",
+    "CGCL.NS"
+   ],
+   "headline": "Bank of Maharashtra falls more than 6% after disclosing a ₹92.54 crore cyber fraud",
+   "summary": "The fraud took place between December 14 and 17, and the bank expects no material impact. Separately, Capri Global fell about 10% intraday after raising ₹3,500 crore from institutions at ₹220 a share.",
+   "source": "Business Standard",
+   "url": "https://www.business-standard.com/amp/markets/news/stock-market-live-december-21-nse-bse-sensex-today-nifty50-gift-nifty-crude-oil-prices-ipo-today-126122100053_1.html",
+   "date": "2026-12-21"
+  },
+  {
+   "feed": "markets",
+   "category": "IPO / capital markets",
+   "region": "India",
+   "importance": 2,
+   "tickers": [],
+   "headline": "Update: Carlsberg India's IPO draws bids for 23 times the shares on offer on its last day",
+   "summary": "The count is as of 2:50pm. Institutions bid for 39.7 times their share, wealthy investors 40.6 times and retail investors 6.4 times. Institutional cover had been only 0.28 times on Friday.",
+   "source": "Business Standard",
+   "url": "https://www.business-standard.com/amp/markets/news/stock-market-live-december-21-nse-bse-sensex-today-nifty50-gift-nifty-crude-oil-prices-ipo-today-126122100053_1.html",
+   "date": "2026-12-21"
+  },
+  {
+   "feed": "markets",
+   "category": "Market move",
+   "region": "India",
+   "importance": 2,
+   "tickers": [
+    "USDINR=X"
+   ],
+   "headline": "Update: the rupee gives up its early gain and closes 0.1% weaker at 92.37 per dollar",
+   "summary": "Dearer oil weighed on it, while dollar sales by foreign banks, probably linked to share inflows, gave support. MUFG expects trading volumes to drop sharply this week.",
+   "source": "Business Recorder / Reuters",
+   "url": "https://www.brecorder.com/news/40454619/indian-rupee-ends-subdued-trading-session-a-tad-lower-as-traders-gauge-oil-flows",
+   "date": "2026-12-21"
+  },
+  {
+   "feed": "markets",
+   "category": "Market move",
+   "region": "US",
+   "importance": 3,
+   "tickers": [
+    "NVDA",
+    "ES=F",
+    "NQ=F"
+   ],
+   "headline": "US futures rise before the open, with Nvidia up 2.6% despite tonight's export vote",
+   "summary": "S&P 500 futures were up 0.4% and Nasdaq 100 futures 0.6% at about 6:25am New York time. Nvidia was at $144.90, though Friday's close was still 41% below its October peak.",
+   "source": "The Company Chronicle",
+   "url": "https://thecompanychronicle.com/story/before-the-bell-december-21-2026",
+   "date": "2026-12-21"
+  },
+  {
+   "feed": "markets",
+   "category": "Company action",
+   "region": "US",
+   "importance": 2,
+   "tickers": [
+    "GOOGL"
+   ],
+   "headline": "Alphabet gains about 4% before the open after Friday's Gemini Helium launch",
+   "summary": "It traded near $293, against Friday's $282.49 close and a 52-week low of $259 on December 16. Google says the new model cuts coding costs by 20% to 30%, based on its own tests.",
+   "source": "TipRanks",
+   "url": "https://www.tipranks.com/news/why-is-google-stock-rising-in-premarket-trading-today-december-21",
+   "date": "2026-12-21"
+  },
+  {
+   "feed": "markets",
+   "category": "Hidden / social",
+   "region": "US",
+   "importance": 2,
+   "tickers": [
+    "NVDA"
+   ],
+   "headline": "Prediction market: odds of chip export curbs becoming US law this year jump to 48% from 18%",
+   "summary": "That is Kalshi's price early on Monday, a day after the Senate passed the package. The market closes on January 1, and the House needs a two-thirds majority to pass it.",
+   "source": "Unusual Whales",
+   "url": "https://unusualwhales.com/news/chip-export-controls-law-odds-jump-2026-12-21",
+   "date": "2026-12-21"
+  },
+  {
+   "feed": "markets",
+   "category": "Company action",
+   "region": "UK",
+   "importance": 3,
+   "tickers": [
+    "IMB.L",
+    "MO",
+    "2914.T"
+   ],
+   "headline": "Altria and Japan Tobacco raise their Imperial Brands bid to as much as £29.9bn",
+   "summary": "The fourth offer is £38.50 a share in cash plus up to £1.27 in dividends, after the board rejected £38. One shareholder wants about £52. The UK takeover deadline is December 24.",
+   "source": "Reuters via KELO",
+   "url": "https://kelo.com/2026/12/21/altria-japan-tobacco-submit-fourth-sweetened-bid-for-uks-imperial-brands/",
+   "date": "2026-12-21"
+  },
+  {
+   "feed": "markets",
+   "category": "Company action",
+   "region": "US",
+   "importance": 2,
+   "tickers": [
+    "DD"
+   ],
+   "headline": "DuPont agrees to buy medical packaging maker Nelipak for $1.63bn in cash",
+   "summary": "The seller is private equity firm Kohlberg. The price is about 15 times Nelipak's forecast 2026 adjusted EBITDA, or 12 times after planned savings. The deal should close in the second half of 2027.",
+   "source": "6ix",
+   "url": "https://6ix.com/news/dupont-to-acquire-nelipakr-healthcare-packaging",
+   "date": "2026-12-21"
+  },
+  {
+   "feed": "markets",
+   "category": "Company action",
+   "region": "US",
+   "importance": 2,
+   "tickers": [
+    "VST",
+    "AMZN",
+    "XE"
+   ],
+   "headline": "Update: Vistra confirms a 20-year Amazon power deal and rises about 3% before the open",
+   "summary": "It will supply 1,872MW from its Beaver Valley nuclear plant from January 2027, reaching full output by 2029. Amazon will also fund a study of 12 small reactors there, totalling 960MW.",
+   "source": "TradingView",
+   "url": "https://www.tradingview.com/news/tradingview:ac0ee29040b33:0-vistra-signs-20-year-amazon-power-deal-evaluates-960-mw-nuclear-project/",
+   "date": "2026-12-21"
+  },
+  {
+   "feed": "markets",
+   "category": "Market move",
+   "region": "Europe",
+   "importance": 2,
+   "tickers": [
+    "^STOXX",
+    "MTX.DE"
+   ],
+   "headline": "European shares edge up, led by a 2.6% rise in defence and aerospace",
+   "summary": "The STOXX 600 was up 0.1% at 644.68 by 0952 GMT, and other reports showed larger gains later in the morning. MTU Aero Engines rose 7%; it is considering a rival bid for Melrose, which has a possible £8.79bn offer from Advent and Bain.",
+   "source": "Devdiscourse / Reuters",
+   "url": "https://www.devdiscourse.com/article/international/4023972-european-shares-steady-as-defence-tech-gains-lend-support",
+   "date": "2026-12-21"
+  },
+  {
+   "feed": "markets",
+   "category": "Company action",
+   "region": "Switzerland",
+   "importance": 2,
+   "tickers": [
+    "NOVN.SW",
+    "NVS"
+   ],
+   "headline": "Novartis falls 1.9% after its drug ianalumab misses the main goal of a late-stage trial",
+   "summary": "The study covered newly diagnosed patients with ITP, a blood-platelet disorder. Results favoured the drug but were not statistically significant. It is already approved in the US for Sjögren's disease.",
+   "source": "Reuters via Yahoo Finance",
+   "url": "https://finance.yahoo.com/healthcare/articles/novartis-drug-ianalumab-misses-main-070021690.html",
+   "date": "2026-12-21"
+  },
+  {
+   "feed": "markets",
+   "category": "Company action",
+   "region": "US",
+   "importance": 1,
+   "tickers": [
+    "VKTX"
+   ],
+   "headline": "Obesity-drug developer Viking Therapeutics drops 15% before the open, with no cause given",
+   "summary": "It traded at $32.88 on thin volume, against Friday's $38.78 close. The shares had risen 48% over the past month.",
+   "source": "Unusual Whales",
+   "url": "https://unusualwhales.com/news/viking-therapeutics-stock-falls-premarket-2026-12-21",
+   "date": "2026-12-21"
+  },
+  {
+   "feed": "markets",
+   "category": "Central bank",
+   "region": "US",
+   "importance": 2,
+   "tickers": [
+    "^TNX",
+    "DX-Y.NYB"
+   ],
+   "headline": "US 10-year yield reaches 4.996% as markets fully price two Fed rises by June",
+   "summary": "The two-year yield was 4.824%. Traders see about an 83% chance of a quarter-point rise in January. Goldman Sachs says it is too early to call risk assets safe.",
+   "source": "Longbridge",
+   "url": "https://longbridge.com/en/news/309374072",
+   "date": "2026-12-21"
+  },
+  {
+   "feed": "markets",
+   "category": "Commodities",
+   "region": "Europe",
+   "importance": 2,
+   "tickers": [
+    "TTF=F"
+   ],
+   "headline": "European gas falls 7.5% to €66.3, while Brent slips back below $90",
+   "summary": "The gas figure is the January Dutch contract, as reported by ANSA; no reason was given. Brent quotes ranged from about $88 to $89.50 by contract, after $90.50 in early Asian trade.",
+   "source": "The Rio Times",
+   "url": "https://www.riotimesonline.com/europe-intelligence-brief-monday-december-21-2026",
+   "date": "2026-12-21"
+  },
+  {
+   "feed": "markets",
+   "category": "Market move",
+   "region": "Crypto",
+   "importance": 1,
+   "tickers": [
+    "BTC-USD"
+   ],
+   "headline": "Update: bitcoin falls below $45,000",
+   "summary": "It was at $44,940 on Coinbase at about 6:30am New York time, down 3.3% over 24 hours. Our price feed had it at $45,621 earlier in the day.",
+   "source": "The Company Chronicle",
+   "url": "https://thecompanychronicle.com/story/before-the-bell-december-21-2026",
+   "date": "2026-12-21"
+  },
+  {
+   "feed": "markets",
+   "category": "Week ahead",
+   "region": "Global",
+   "importance": 2,
+   "tickers": [],
+   "headline": "Next up: the House chip vote tonight, SEBI's board on Tuesday, US GDP and inflation on Wednesday",
+   "summary": "US third-quarter growth is forecast at 4.3% and weekly jobless claims at 190,000. US markets close at 1pm New York time on Thursday and stay shut on Friday.",
+   "source": "The Company Chronicle",
+   "url": "https://thecompanychronicle.com/story/before-the-bell-december-21-2026",
+   "date": "2026-12-21"
+  },
+  {
+   "feed": "ai",
+   "category": "Policy & safety",
+   "region": "Nvidia / Hugging Face",
+   "importance": 3,
+   "tickers": [
+    "NVDA"
+   ],
+   "headline": "The EU will review Nvidia's $12.9bn purchase of Hugging Face",
+   "summary": "The deal is below the usual EU size thresholds, but no member state objected to Nvidia's request for a single review. Nvidia still has to file formally, and it cannot complete the deal without approval.",
+   "source": "Unite.AI",
+   "url": "https://www.unite.ai/nvidias-proposed-hugging-face-buyout-moves-to-eu-review/",
+   "date": "2026-12-21"
+  },
+  {
+   "feed": "ai",
+   "category": "Industry",
+   "region": "Nscale / Anthropic",
+   "importance": 3,
+   "tickers": [
+    "ANT"
+   ],
+   "headline": "Part of Nscale's data centre for Anthropic collapsed in high winds before work was paused",
+   "summary": "The Financial Times says a steel frame fell at the West Virginia site in early December, when it was empty. Nscale has until February to secure funding, or Anthropic can end the $45bn contract. Reuters could not verify the report.",
+   "source": "Reuters via KELO",
+   "url": "https://kelo.com/2026/12/20/nscales-data-centre-for-anthropic-suffered-partial-collapse-days-before-work-halt-ft-reports/",
+   "date": "2026-12-20"
+  },
+  {
+   "feed": "ai",
+   "category": "Capital markets",
+   "region": "Anthropic",
+   "importance": 2,
+   "tickers": [
+    "ANT",
+    "QQQ"
+   ],
+   "headline": "Update: Anthropic slips about 2% before its first session in the Nasdaq 100",
+   "summary": "It was at $151.81, against Friday's record $155.07 close. This report puts JPMorgan's estimate of index-fund buying at $12.7bn; an earlier report we carried said $18.7bn.",
+   "source": "Yahoo Finance",
+   "url": "https://finance.yahoo.com/markets/article/anthropic-entering-the-nasdaq-100-proves-profits-can-wait-in-the-ai-era-101606846.html",
+   "date": "2026-12-21"
+  },
+  {
+   "feed": "ai",
+   "category": "Industry",
+   "region": "Global",
+   "importance": 2,
+   "tickers": [
+    "ANT"
+   ],
+   "headline": "Survey: 54% of technology chiefs name Anthropic among their three most critical AI partners",
+   "summary": "That is up from 40% in May, according to Evercore ISI. The respondents' median AI tool spending is expected to grow 22.5% in 2027, after 15% in 2026.",
+   "source": "Yahoo Finance",
+   "url": "https://finance.yahoo.com/markets/article/anthropic-entering-the-nasdaq-100-proves-profits-can-wait-in-the-ai-era-101606846.html",
+   "date": "2026-12-21"
+  },
+  {
+   "feed": "ai",
+   "category": "Industry",
+   "region": "US",
+   "importance": 2,
+   "tickers": [
+    "ORCL"
+   ],
+   "headline": "Local opposition, not power supply, stopped most of this year's halted US data centres",
+   "summary": "Modo Energy says 62% of 232 paused or cancelled projects were stopped by local opposition or building bans, and only 3% by grid limits. A Reuters/Ipsos poll finds 52% of respondents think AI is bad for humanity.",
+   "source": "Fortune",
+   "url": "https://fortune.com/2026/12/21/whats-really-holding-ai-boom-back/",
+   "date": "2026-12-21"
+  },
+  {
+   "feed": "ai",
+   "category": "Industry",
+   "region": "Palo Alto Networks",
+   "importance": 2,
+   "tickers": [
+    "PANW"
+   ],
+   "headline": "Palo Alto Networks is buying Clutch Security, which tracks AI agents and their access keys",
+   "summary": "The price was not disclosed. TechCrunch reported $500m in cash plus milestone payments, about 50 times Clutch's recurring revenue. The deal was announced on Thursday.",
+   "source": "The Next Web",
+   "url": "https://thenextweb.com/news/palo-alto-networks-clutch-security-ai-agent-identities",
+   "date": "2026-12-20"
+  },
+  {
+   "feed": "ai",
+   "category": "Industry",
+   "region": "Desert Ant Labs",
+   "importance": 1,
+   "tickers": [],
+   "headline": "Desert Ant Labs raises €21m to run small AI models on phones and laptops",
+   "summary": "Plural and Relentless co-led the seed round. The company offers 18 audio, vision and text models, free for up to 100,000 monthly active devices. Its speed claims have not been independently checked.",
+   "source": "Superpower Daily",
+   "url": "https://superpowerdaily.com/posts/desert-ant-labs-raises-21-million-to-bring-more-ai-work-onto-phones-and-laptops",
+   "date": "2026-12-21"
+  },
+  {
+   "feed": "ai",
+   "category": "Industry",
+   "region": "Dalpha (South Korea)",
+   "importance": 1,
+   "tickers": [],
+   "headline": "South Korea's Dalpha raises $35m for AI that predicts how people react to business decisions",
+   "summary": "Backers include Legend Capital, Krafton and Mirae Asset Venture Investment. The Seoul start-up says it has served more than 300 business customers.",
+   "source": "PR Newswire",
+   "url": "https://www.prnewswire.com/news-releases/dalpha-raises-35-million-in-series-a-funding-to-develop-ai-that-predicts-human-behavior-302972581.html",
+   "date": "2026-12-21"
+  },
+  {
+   "feed": "ai",
+   "category": "GitHub / open source",
+   "region": "GitHub",
+   "importance": 1,
+   "tickers": [],
+   "headline": "GitHub trending: the 'No Claude' licence shows about 15,700 stars, behind freefall and Rattle",
+   "summary": "The daily list puts voice agent freefall at about 36,900 stars and Anthropic's Rattle language at 27,100. DeskDive, a small screen-capture agent that supports several AI models, has about 4,700.",
+   "source": "GitHub (daily-trending-repo)",
+   "url": "https://github.com/marc-ko/daily-trending-repo/issues/643",
+   "date": "2026-12-21"
+  }
+ ]
+}
