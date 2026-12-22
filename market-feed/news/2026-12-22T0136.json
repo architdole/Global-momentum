@@ -1,0 +1,441 @@
+{
+ "run_at": "2026-12-22T01:36:00Z",
+ "market_brief": "Congress has sent the China chip export package to Trump after a 331-0 House vote, and the White House has not said whether he will sign it. Chip equipment makers fell about 5% to 6%, the PHLX chip index lost 0.7% and Samsung and SK Hynix are lower in Asia this morning, even as the S&P 500 rose 0.66% to 7,349 for a fourth straight gain. The US 10-year yield is back at 5.01%, with markets pricing about an 85% chance of a Fed rise in January before Wednesday's PCE and GDP data. Gold fell 1.2% to about $3,633 and bitcoin 3.6% to about $44,700, while US crude rose to about $81.7 on Iranian tanker attacks. In India, SEBI's board meets today on foreign investor and SME IPO rules, and Sagar Defence's ₹3,409 crore IPO opens; the Nifty last closed at 25,563 and the rupee is at about 92.4 per dollar.",
+ "ai_brief": "Anthropic released Claude Opus 5.6 and Sonnet 5.6 at unchanged prices, and Artificial Analysis now ranks Opus 5.6 first on its index at less than half the cost per task of Fable 5.2. Even so, Anthropic shares fell 4.2% on their first day in the Nasdaq 100. OpenAI launched GPT-6.2 Cyber and an invitation-only general model, GPT-Ada. The US chip export package, which would require location tracking in AI chips, now waits for Trump.",
+ "items": [
+  {
+   "feed": "markets",
+   "category": "Policy / trade",
+   "region": "US",
+   "importance": 3,
+   "tickers": [
+    "NVDA",
+    "ASML",
+    "AMAT",
+    "LRCX",
+    "KLAC"
+   ],
+   "headline": "Update: the House passes the chip export package 331-0, sending it to Trump",
+   "summary": "After Senate approval on Sunday, the House voted unanimously on Monday for three combined bills that write AI-chip bans on China into law, require location tracking in AI chips and align curbs on chipmaking tools with allies. The White House has not said whether Trump will sign it.",
+   "source": "Eurasia Business News",
+   "url": "https://eurasiabusinessnews.com/2026/12/22/house-votes-331-0-to-restrict-chip-exports-after-nvidia-scandal-what-the-bill-does/",
+   "date": "2026-12-21"
+  },
+  {
+   "feed": "markets",
+   "category": "Policy / trade",
+   "region": "EU / China",
+   "importance": 2,
+   "tickers": [
+    "ASML"
+   ],
+   "headline": "The EU and China object to the US chip bill; ASML is seen as most exposed",
+   "summary": "The European Council said it regrets the bill's extraterritorial reach and von der Leyen called for talks before it takes effect, while China promised 'resolute measures'. JPMorgan has estimated the bill could cut ASML's revenue by about 10%, the report says.",
+   "source": "Unbiased Headlines",
+   "url": "https://unbiasedheadlines.com/article/house-passes-chip-export-package-331-0-sending-it-to-trump-as-eu-and-china",
+   "date": "2026-12-21"
+  },
+  {
+   "feed": "markets",
+   "category": "Market move",
+   "region": "US",
+   "importance": 3,
+   "tickers": [
+    "SPX",
+    "NDX",
+    "GOOGL",
+    "META"
+   ],
+   "headline": "Wall Street extends its winning streak: the S&P 500 rises 0.66% to 7,349",
+   "summary": "The Dow gained 0.45% and the Nasdaq Composite 0.52%, led by communication services as Alphabet rose about 2.7%. Chip shares lagged, with the PHLX semiconductor index down 0.7% in our data, and the VIX eased to about 17.",
+   "source": "Vista Partners",
+   "url": "https://vistapglobal.com/wall-street-opens-christmas-week-higher-as-tech-rebound-extends-and-the-10-year-yield-holds-above-5-ant-apo-asts-eprx-googl-hack-modd-nvda-ser-spcx/",
+   "date": "2026-12-21"
+  },
+  {
+   "feed": "markets",
+   "category": "Market move",
+   "region": "US",
+   "importance": 2,
+   "tickers": [
+    "KLAC",
+    "AMAT",
+    "LRCX",
+    "SOXX"
+   ],
+   "headline": "Chip equipment makers fall about 5% to 6% as the export bill goes to a vote",
+   "summary": "By midday KLA was down 5.9%, Applied Materials 5.3% and Lam Research 5.2%, given the bill's limits on selling and servicing tools in China. Consumer staples fell 1.2% as bond yields rose.",
+   "source": "Benzinga",
+   "url": "https://www.benzinga.com/markets/equities/26/12/64351916/stock-market-today-anthropic-nasdaq-100-debut-chip-equipment-10-year-yield-5",
+   "date": "2026-12-21"
+  },
+  {
+   "feed": "markets",
+   "category": "Company action",
+   "region": "US",
+   "importance": 2,
+   "tickers": [
+    "ANT"
+   ],
+   "headline": "Update: Anthropic closes down 4.2% at $148.50 on its first day in the Nasdaq 100",
+   "summary": "Earlier in the day the shares had been down as much as 10.6%, giving back much of Friday's 13% index-related gain. Reports cited criticism of its limits on outside research and a partial collapse at a data centre being built for it.",
+   "source": "Yahoo Finance",
+   "url": "https://finance.yahoo.com/technology/article/anthropic-stock-sinks-4-on-its-first-day-in-the-nasdaq-100-214358443.html",
+   "date": "2026-12-21"
+  },
+  {
+   "feed": "markets",
+   "category": "Market move",
+   "region": "US",
+   "importance": 3,
+   "tickers": [
+    "TNX",
+    "TLT"
+   ],
+   "headline": "The US 10-year yield closes at 5.01%, back above 5% for the first time in two weeks",
+   "summary": "The 2-year rose to about 4.85% and the 30-year to 5.40%, and TLT lost 0.4%. Futures price an 83% to 85% chance that the Fed raises rates again in January.",
+   "source": "Benzinga",
+   "url": "https://www.benzinga.com/markets/equities/26/12/64351916/stock-market-today-anthropic-nasdaq-100-debut-chip-equipment-10-year-yield-5",
+   "date": "2026-12-21"
+  },
+  {
+   "feed": "markets",
+   "category": "Macro data",
+   "region": "US",
+   "importance": 3,
+   "tickers": [
+    "TNX",
+    "DXY"
+   ],
+   "headline": "Wednesday's November inflation figures are the next test for a January Fed rise",
+   "summary": "Forecasters expect overall PCE prices to be flat for the month after cheaper petrol, with core prices up 0.2% and about 3.2% to 3.3% on the year. Third-quarter GDP is expected to be confirmed at a 4.3% annual rate.",
+   "source": "Yahoo Finance (24/7 Wall St.)",
+   "url": "https://finance.yahoo.com/economy/policy/articles/pce-inflation-report-prices-may-174311320.html",
+   "date": "2026-12-21"
+  },
+  {
+   "feed": "markets",
+   "category": "Company action",
+   "region": "US",
+   "importance": 2,
+   "tickers": [
+    "COF",
+    "CARS"
+   ],
+   "headline": "Capital One agrees to buy Cars.com for $17 a share in cash, about $993m",
+   "summary": "Capital One will make a tender offer and then merge the rest; the deal is expected to close in the first quarter of 2027. Cars.com shares rose about 33%.",
+   "source": "SEC filing (Capital One 8-K)",
+   "url": "https://www.sec.gov/Archives/edgar/data/0000927628/000119312526504393/d193636dex991.htm",
+   "date": "2026-12-21"
+  },
+  {
+   "feed": "markets",
+   "category": "Company action",
+   "region": "US",
+   "importance": 2,
+   "tickers": [
+    "VKTX",
+    "ABBV"
+   ],
+   "headline": "Update: Viking Therapeutics closes down about 26%; the cause was AbbVie licensing a rival drug",
+   "summary": "Yesterday's early fall had no explanation; it now turns out AbbVie licensed a competing obesity drug from a Chinese biotech. Investors had hoped AbbVie might buy Viking.",
+   "source": "Benzinga",
+   "url": "https://www.benzinga.com/markets/equities/26/12/64351916/stock-market-today-anthropic-nasdaq-100-debut-chip-equipment-10-year-yield-5",
+   "date": "2026-12-21"
+  },
+  {
+   "feed": "markets",
+   "category": "Analyst calls",
+   "region": "US",
+   "importance": 1,
+   "tickers": [
+    "PS",
+    "ASTS",
+    "RBLX",
+    "U"
+   ],
+   "headline": "Movers: Pershing Square gains about 8% after a Citigroup upgrade; AST SpaceMobile rises 16%",
+   "summary": "AST SpaceMobile rose on a partnership with a carrier joint venture, and Roblox and Unity each gained about 10%. Retailers fell, with Five Below down 6.8% and Target 4.6%.",
+   "source": "Benzinga",
+   "url": "https://www.benzinga.com/markets/equities/26/12/64351916/stock-market-today-anthropic-nasdaq-100-debut-chip-equipment-10-year-yield-5",
+   "date": "2026-12-21"
+  },
+  {
+   "feed": "markets",
+   "category": "Market move",
+   "region": "Japan / South Korea",
+   "importance": 2,
+   "tickers": [
+    "N225",
+    "KS11",
+    "005930.KS",
+    "000660.KS",
+    "9984.T"
+   ],
+   "headline": "Japan and South Korea dip on Tuesday morning as chip shares fall",
+   "summary": "The Kospi was down about 0.9% and the Nikkei 0.3% after Monday's strong gains. Samsung fell 1.2%, SK Hynix 1.6% and SoftBank 1.4%; Argus cut its Micron target by 20%.",
+   "source": "TradingKey",
+   "url": "https://www.tradingkey.com/analysis/stocks/more/262357021-japan-south-korea-stocks-kospi-nikkei-softbank-sk-hynix-samsung-kioxia-tradingkey",
+   "date": "2026-12-22"
+  },
+  {
+   "feed": "markets",
+   "category": "Central bank",
+   "region": "Australia",
+   "importance": 2,
+   "tickers": [
+    "AXJO",
+    "AUDUSD"
+   ],
+   "headline": "RBA minutes: rates could go either way in 2027, which dims hopes of early cuts",
+   "summary": "The board held its cash rate at 4.85% unanimously and said policy probably needs to stay tight for a while, with inflation expected above 3% until late 2027. The ASX 200 rose about 0.3% in early trade.",
+   "source": "investingLive",
+   "url": "https://investinglive.com/central-banks/rba-minutes-keep-hikes-and-cuts-in-play-for-2027-cooling-hopes-of-early-easing/",
+   "date": "2026-12-22"
+  },
+  {
+   "feed": "markets",
+   "category": "Policy / trade",
+   "region": "India",
+   "importance": 3,
+   "tickers": [
+    "NSEI"
+   ],
+   "headline": "Today: SEBI's board meets on easier rules for foreign investors and a new SME IPO framework",
+   "summary": "The board is expected to consider removing the extra disclosure rules for foreign portfolio investors introduced in 2023, raising the minimum SME IPO application to ₹1 lakh and tightening checks on how IPO money is used. Changes to rules for exchange leadership are also on the list.",
+   "source": "Business Standard",
+   "url": "https://www.business-standard.com/markets/news/sebi-board-to-take-up-fpi-relief-sme-ipo-reforms-fund-use-norms-on-dec-22-126121801126_1.html",
+   "date": "2026-12-18"
+  },
+  {
+   "feed": "markets",
+   "category": "IPO / capital markets",
+   "region": "India",
+   "importance": 2,
+   "tickers": [],
+   "headline": "Sagar Defence's ₹3,409 crore IPO opens today, with two other mainboard issues",
+   "summary": "Sagar Defence Engineering is priced at ₹93 to ₹98 a share, while Krishna Buildspace (₹135 crore) and Supreet Chemicals (₹400 crore) also open today. All three close on December 24.",
+   "source": "Angel One",
+   "url": "https://www.angelone.in/news/ipos/upcoming-ipos-this-week-december-21-december-25-2026-in-india-krishna-buildspace-sagar-defence-engineering-and-others",
+   "date": "2026-12-21"
+  },
+  {
+   "feed": "markets",
+   "category": "Company action",
+   "region": "India",
+   "importance": 1,
+   "tickers": [
+    "LUPIN.NS",
+    "HCLTECH.NS"
+   ],
+   "headline": "India stocks to watch: Lupin gets US approval for a generic antidepressant; HCLTech wins a Swedish contract",
+   "summary": "Lupin's generic vortioxetine has 180 days of shared exclusivity in the US. HCLTech won a multi-year services deal from a Swedish commercial vehicle maker; its value was not disclosed.",
+   "source": "10BM News",
+   "url": "https://10bmnews.com/stocks-to-watch-today-hcltech-atomberg-lupin-olectra-greentech-poonawalla-fincorp-more/",
+   "date": "2026-12-21"
+  },
+  {
+   "feed": "markets",
+   "category": "Commodities",
+   "region": "Global",
+   "importance": 2,
+   "tickers": [
+    "CL=F",
+    "BZ=F",
+    "GC=F"
+   ],
+   "headline": "US crude closes up 1.4% at $81.81 as Iran widens tanker attacks; gold falls 1.2%",
+   "summary": "Iranian attacks on ships and Houthi strikes on Saudi Arabia kept oil supported, while gold fell to about $3,635 as yields rose. Our data shows Brent down 1.5% at $88.63, probably because of a contract change.",
+   "source": "Vista Partners",
+   "url": "https://vistapglobal.com/wall-street-opens-christmas-week-higher-as-tech-rebound-extends-and-the-10-year-yield-holds-above-5-ant-apo-asts-eprx-googl-hack-modd-nvda-ser-spcx/",
+   "date": "2026-12-21"
+  },
+  {
+   "feed": "markets",
+   "category": "Commodities",
+   "region": "Crypto",
+   "importance": 2,
+   "tickers": [
+    "BTC-USD",
+    "ETH-USD"
+   ],
+   "headline": "Update: bitcoin is near $45,000 and down about 48% this year, as ETF outflows continue",
+   "summary": "US spot bitcoin ETFs lost about $902m from December 14 to 18, and outflows for 2026 now exceed $7bn. Spot ether ETFs had their first weekly inflow in 11 weeks.",
+   "source": "Coin Alert News",
+   "url": "https://coinalertnews.com/news/2026/12/21/bitcoin-second-straight-annual-loss",
+   "date": "2026-12-21"
+  },
+  {
+   "feed": "markets",
+   "category": "Hidden / social",
+   "region": "US",
+   "importance": 1,
+   "tickers": [
+    "ANT",
+    "NVDA",
+    "GOOG",
+    "MU",
+    "ASTS"
+   ],
+   "headline": "Reddit: Anthropic is the most mentioned name on WallStreetBets again, on the day it joined the Nasdaq 100",
+   "summary": "AltIndex counted 1,154 mentions of Anthropic in 24 hours, ahead of Nvidia (487), Google (238), Micron and AST SpaceMobile. Yesterday Wolfspeed had briefly taken the top spot.",
+   "source": "AltIndex",
+   "url": "https://altindex.com/wallstreetbets",
+   "date": "2026-12-21"
+  },
+  {
+   "feed": "markets",
+   "category": "Week ahead",
+   "region": "US",
+   "importance": 2,
+   "tickers": [],
+   "headline": "Week ahead: US consumer confidence today, PCE and GDP on Wednesday, and a short Christmas week",
+   "summary": "Paychex and KB Home report today, and jobless claims come out a day early on Wednesday. US markets close at 1pm ET on December 24 and are shut on December 25.",
+   "source": "Gotrade",
+   "url": "https://www.heygotrade.com/en/news/weekly-economic-outlook-2026-12-21/",
+   "date": "2026-12-21"
+  },
+  {
+   "feed": "ai",
+   "category": "Model launch",
+   "region": "Anthropic",
+   "importance": 3,
+   "tickers": [
+    "ANT"
+   ],
+   "headline": "Anthropic releases Claude Opus 5.6 and Sonnet 5.6 at unchanged prices",
+   "summary": "Opus 5.6 costs $4/$20 per million input/output tokens and Sonnet 5.6 $2/$10. Opus 5.6 is better at computer use and spatial reasoning, Sonnet 5.6 becomes the free plan's default, and both are on AWS, Google Cloud and Microsoft Foundry.",
+   "source": "The Decoder",
+   "url": "https://the-decoder.com/anthropic-launches-claude-opus-5-6-and-sonnet-5-6-with-improved-computer-use-and-spatial-reasoning/",
+   "date": "2026-12-21"
+  },
+  {
+   "feed": "ai",
+   "category": "Model launch",
+   "region": "Anthropic",
+   "importance": 2,
+   "tickers": [],
+   "headline": "Artificial Analysis ranks Opus 5.6 first on its intelligence index, above Fable 5.2",
+   "summary": "Opus 5.6 scored 65, 3 points above Fable 5.2 and 10 above Opus 5.5, at less than half Fable 5.2's cost per task. The Decoder notes that both new models scored lower than their predecessors on one agentic knowledge-work test.",
+   "source": "Simon Willison (quoting Artificial Analysis)",
+   "url": "https://simonwillison.net/2026/Dec/21/artificial-analysis/",
+   "date": "2026-12-21"
+  },
+  {
+   "feed": "ai",
+   "category": "Model launch",
+   "region": "OpenAI",
+   "importance": 2,
+   "tickers": [
+    "MSFT"
+   ],
+   "headline": "OpenAI releases GPT-6.2 Cyber and GPT-Ada, the first model in its invitation-only 'Voyager' programme",
+   "summary": "GPT-6.2 Cyber, for finding and fixing security flaws, is available on application and through Amazon Bedrock. GPT-Ada is a general model for a small group of companies and research groups; prices were not disclosed.",
+   "source": "Fortune",
+   "url": "https://fortune.com/2026/12/21/openai-debuts-gpt-6-2-cyber-and-gpt-ada-bringing-its-model-release-count-to-over-50-for-the-year/",
+   "date": "2026-12-21"
+  },
+  {
+   "feed": "ai",
+   "category": "Policy & safety",
+   "region": "US",
+   "importance": 3,
+   "tickers": [
+    "NVDA"
+   ],
+   "headline": "Congress sends AI chip export controls to Trump, including a requirement to track chip locations",
+   "summary": "The Chip Security Act in the package would require location tracking in advanced AI chips, and the package would also let Congress block individual export licences. It follows hearings into Nvidia chips being smuggled into China.",
+   "source": "The Verge",
+   "url": "https://www.theverge.com/policy/1060680/congress-chip-export-controls-nvidia",
+   "date": "2026-12-21"
+  },
+  {
+   "feed": "ai",
+   "category": "Industry",
+   "region": "Sterling",
+   "importance": 1,
+   "tickers": [],
+   "headline": "Sterling raises $30m to build AI agents that would manage investors' portfolios",
+   "summary": "Lightspeed and Ribbit Capital led the round. The planned 'pods' would trade US stocks and ETFs in a client's own brokerage account based on a written brief; they have not launched yet.",
+   "source": "The Next Web",
+   "url": "https://thenextweb.com/news/sterling-30m-ai-investing-pods-lightspeed-ribbit",
+   "date": "2026-12-21"
+  },
+  {
+   "feed": "ai",
+   "category": "Industry",
+   "region": "Apkudo",
+   "importance": 1,
+   "tickers": [],
+   "headline": "Apkudo, which uses AI to grade used phones and devices, raises $105m",
+   "summary": "The Baltimore company last raised about $38m in 2023, according to Techmeme's summary of the announcement.",
+   "source": "Techmeme",
+   "url": "https://www.techmeme.com/261221/p46",
+   "date": "2026-12-21"
+  },
+  {
+   "feed": "ai",
+   "category": "Policy & safety",
+   "region": "China",
+   "importance": 2,
+   "tickers": [],
+   "headline": "China's World AI Cooperation Organization begins work in Shanghai",
+   "summary": "About 300 delegates attended the launch. The body says it will help members train models, build language datasets and develop open-source ecosystems.",
+   "source": "The Decoder",
+   "url": "https://the-decoder.com/chinas-world-ai-cooperation-organization-officially-begins-operations-in-shanghai/",
+   "date": "2026-12-21"
+  },
+  {
+   "feed": "ai",
+   "category": "Robotics",
+   "region": "Horizon Robotics",
+   "importance": 1,
+   "tickers": [
+    "9660.HK"
+   ],
+   "headline": "China's Horizon Robotics expands its business of licensing chip designs",
+   "summary": "The self-driving chip designer is licensing more of its technology to other companies, Tech in Asia reports. Its joint venture with Volkswagen's software unit CARIAD develops driving systems for VW cars in China.",
+   "source": "Tech in Asia",
+   "url": "https://www.techinasia.com/news/chinas-horizon-robotics-expands-chip-licensing-business",
+   "date": "2026-12-21"
+  },
+  {
+   "feed": "ai",
+   "category": "GitHub / open source",
+   "region": "GitHub",
+   "importance": 1,
+   "tickers": [],
+   "headline": "Trending on GitHub: a collection of 3,800 agent skills, a local meeting notepad and Nvidia's physics AI toolkit",
+   "summary": "agentic-awesome-skills collects reusable skills for Claude Code, Codex, Cursor and Gemini CLI. Also trending are anarlog, an open-source meeting notepad that runs locally, knolo-core and Nvidia's PhysicsNeMo.",
+   "source": "GitHub",
+   "url": "https://github.com/sickn33/agentic-awesome-skills",
+   "date": "2026-12-21"
+  },
+  {
+   "feed": "ai",
+   "category": "Open source",
+   "region": "OpenHands",
+   "importance": 1,
+   "tickers": [],
+   "headline": "OpenHands v1.58.0 adds an 'All Hands Mode' for service-account conversations",
+   "summary": "The open-source coding agent's latest release also adds new metric cards and fixes several bugs.",
+   "source": "GitHub",
+   "url": "https://github.com/OpenHands/OpenHands/releases/tag/v1.58.0",
+   "date": "2026-12-21"
+  },
+  {
+   "feed": "ai",
+   "category": "Capital markets",
+   "region": "Anthropic",
+   "importance": 2,
+   "tickers": [
+    "ANT"
+   ],
+   "headline": "Anthropic shares fall 4.2% on their first day in the Nasdaq 100, despite the new model launch",
+   "summary": "JPMorgan expected about $12.8bn of index-fund buying, much of which appears to have been priced in during Friday's rally. Retail traders on Reddit still mention Anthropic more than any other stock.",
+   "source": "Yahoo Finance",
+   "url": "https://finance.yahoo.com/technology/article/anthropic-stock-sinks-4-on-its-first-day-in-the-nasdaq-100-214358443.html",
+   "date": "2026-12-21"
+  }
+ ]
+}
