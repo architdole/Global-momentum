@@ -1,0 +1,358 @@
+{
+ "run_at": "2026-12-23T01:38:00Z",
+ "market_brief": "Chips set the tone: the US semiconductor index fell 4.6% on Tuesday and Nvidia 4.6% after S&P cut its credit rating, pulling the Nasdaq down 1.1% and ending a four-day rally even though most S&P 500 stocks rose (the dashboard's 19:19 UTC snapshot predates the close). Overnight, Trump's 'we'll see' on the chip export bill and his concern for chip stocks lifted Asia, with the Kospi up about 2.4% early. US consumer confidence fell sharply to 92.2, yet the 10-year yield is still near 5.0% and the dollar index near 106 before today's PCE and GDP data, with about 83% odds priced for a January Fed rise. Oil is the other pressure point: Brent settled near $93.90 (+3.7%) after a tanker strike at Basra, while gold is near $3,600. In India, FPIs sold ₹2,534 crore against ₹3,331 crore of domestic buying, and the rupee is near 92.8.",
+ "ai_brief": "OpenAI rolled out a finance-specific ChatGPT update with LSEG consensus data and company screeners, and said every research job now needs an approved safety case after 41 training pauses. Google DeepMind detailed a security agent that vets other agents' actions, and JFrog found about 9,100 malicious agent skills on skills.sh. Markets also felt AI: Anthropic shares fell 7.2%, and X posts tied part of Cadence's and Synopsys's slide to OpenAI's GPT-Ada chip-design claims.",
+ "items": [
+  {
+   "feed": "markets",
+   "category": "Market move",
+   "region": "US",
+   "importance": 3,
+   "tickers": [
+    "^GSPC",
+    "^IXIC",
+    "^SOX",
+    "NVDA",
+    "AMD"
+   ],
+   "headline": "Update: Wall Street ends a four-day rally as chip stocks fall 4.6%; S&P 500 closes down 0.42%",
+   "summary": "The S&P 500 closed at 7,318 (-0.42%), the Nasdaq Composite fell 1.08% and the Dow was flat (-0.04%), while the Philadelphia semiconductor index dropped 4.57%. Most S&P 500 stocks rose; the dashboard's 19:19 UTC snapshot was taken before the close, so its US figures differ slightly.",
+   "source": "The Company Chronicle",
+   "url": "https://thecompanychronicle.com/story/stocks-close-chips-nvidia-cadence-sp500-december-22-2026",
+   "date": "2026-12-22"
+  },
+  {
+   "feed": "markets",
+   "category": "Policy / trade",
+   "region": "US",
+   "importance": 3,
+   "tickers": [
+    "NVDA",
+    "AMAT",
+    "LRCX",
+    "^SOX"
+   ],
+   "headline": "Update: Trump says 'we'll see' on the chip export bill and voices concern about chip stocks",
+   "summary": "Asked whether he would sign the bill Congress passed unanimously, Trump said he had just received it and was looking at it; he reportedly told the WSJ the bill could push chip shares down. What changed: the bill has now reached the White House, so a signature, veto or law-without-signature is the live question.",
+   "source": "ABC News",
+   "url": "https://abcnews.com/Politics/trump-noncommittal-signing-chip-export-control-bill-congress/story?id=139132170",
+   "date": "2026-12-22"
+  },
+  {
+   "feed": "markets",
+   "category": "Market move",
+   "region": "Asia",
+   "importance": 3,
+   "tickers": [
+    "^KS11",
+    "^AXJO",
+    "^N225"
+   ],
+   "headline": "Asian shares rise as Trump sounds cautious on chip curbs; Kospi up 2.4% early",
+   "summary": "Per Bloomberg, the Kospi gained 2.4% and the ASX 200 0.9% in early Wednesday trade while the Topix slipped 0.2%; Nasdaq 100 futures rose about 0.2%. The 10-year Treasury yield held near 5.02% and the yen near 161.6 per dollar.",
+   "source": "Bloomberg via Swissinfo",
+   "url": "https://www.swissinfo.ch/eng/asian-stocks-rise-as-trump-cautious-on-chip-curbs:-markets-wrap/92586361",
+   "date": "2026-12-23"
+  },
+  {
+   "feed": "markets",
+   "category": "Company action",
+   "region": "US",
+   "importance": 3,
+   "tickers": [
+    "NVDA"
+   ],
+   "headline": "S&P cuts Nvidia's credit rating one notch to AA- and keeps a negative outlook",
+   "summary": "S&P Global Ratings cited weak senior-management oversight and disclosed material weaknesses in financial controls, alongside federal and state probes into export compliance (none has found a violation). Nvidia shares fell 4.6% to about $134.93.",
+   "source": "Reuters via Investing.com",
+   "url": "https://www.investing.com/news/stock-market-news/sp-downgrades-nvidia-by-one-notch-amid-governance-concerns-export-scrutiny-5100827",
+   "date": "2026-12-22"
+  },
+  {
+   "feed": "markets",
+   "category": "Hidden / social",
+   "region": "US",
+   "importance": 2,
+   "tickers": [
+    "CDNS",
+    "SNPS"
+   ],
+   "headline": "Cadence falls 13.9% and Synopsys 10.7%; X posts tie part of the drop to OpenAI's GPT-Ada chip-design claims",
+   "summary": "Chip-design software makers had their worst day in years alongside the export-bill selloff. Fintwit accounts and some outlets linked the move to OpenAI saying GPT-Ada designed CPU cores from a spec; no single cause has been confirmed.",
+   "source": "Global Eye 24 (citing X posts)",
+   "url": "https://globaleye24.com/news/cadence-and-synopsys-slump-after-openais-gpt-ada-chip-design-claim-6617",
+   "date": "2026-12-22"
+  },
+  {
+   "feed": "markets",
+   "category": "Hidden / social",
+   "region": "US",
+   "importance": 2,
+   "tickers": [
+    "NVDA",
+    "^SOX"
+   ],
+   "headline": "Kalshi traders split on the chip bill: about 33% signed, 33% vetoed, 27% law without signature",
+   "summary": "Kalshi's 'how will Trump act' market showed roughly even odds between a signature and a veto when checked, with a pocket veto priced at about 4%. The figures move quickly and the page showed some inconsistent readings.",
+   "source": "Kalshi",
+   "url": "https://kalshi.com/markets/kxchipbilloutcome/chip-export-bill-outcome/kxchipbilloutcome-27",
+   "date": "2026-12-23"
+  },
+  {
+   "feed": "markets",
+   "category": "Macro data",
+   "region": "US",
+   "importance": 2,
+   "tickers": [],
+   "headline": "US consumer confidence drops 10.2 points to 92.2 in December, much weaker than expected",
+   "summary": "The Conference Board index fell from 102.4, with expectations down to 73.8 and present conditions to 119.9. The board linked the drop to equity losses, higher rates, inflation and weaker job perceptions; the survey ran 1-16 December.",
+   "source": "The Conference Board",
+   "url": "https://www.prnewswire.com/news-releases/us-consumer-confidence-retreated-in-december-302973651.html",
+   "date": "2026-12-22"
+  },
+  {
+   "feed": "markets",
+   "category": "Commodities",
+   "region": "Middle East",
+   "importance": 2,
+   "tickers": [
+    "BZ=F",
+    "CL=F"
+   ],
+   "headline": "Update: Brent settles near $93.90, up about 3.7%, after a tanker is hit at Iraq's Basra port",
+   "summary": "What changed: the afternoon rally extended into the settlement after a Panama-flagged tanker was struck at Basra, adding to strikes near Al Faw and Jazan. WTI settled near $84.34; higher Saudi exports are the main offset.",
+   "source": "The National",
+   "url": "https://www.thenationalnews.com/business/energy/2026/12/22/brent-tops-93-as-tanker-attacks-spread-to-iraqs-basra/",
+   "date": "2026-12-22"
+  },
+  {
+   "feed": "markets",
+   "category": "Central bank",
+   "region": "Japan",
+   "importance": 2,
+   "tickers": [
+    "JPY=X"
+   ],
+   "headline": "BoJ's underlying inflation gauge rises to 3.8%, its highest since 2023, backing more rate rises",
+   "summary": "The measure of core prices excluding special factors rose to 3.8% in November, days after the BoJ raised rates to a three-decade high. Markets widely expect another move around March; the 10-year JGB yield rose to about 2.725% early Wednesday.",
+   "source": "Longbridge",
+   "url": "https://longbridge.com/en/news/309457723",
+   "date": "2026-12-22"
+  },
+  {
+   "feed": "markets",
+   "category": "Earnings / analyst",
+   "region": "US",
+   "importance": 1,
+   "tickers": [
+    "PAYX"
+   ],
+   "headline": "Paychex beats on EPS and raises the low end of its full-year profit outlook",
+   "summary": "Fiscal Q2 adjusted EPS was $1.30 versus $1.27 expected, with revenue of $1.626bn roughly in line. Adjusted EPS guidance is now $5.95-$6.01; shares were up about 3% during the session.",
+   "source": "Benzinga",
+   "url": "https://www.benzinga.com/markets/earnings/26/12/64376486/paychex-raises-profit-outlook-as-hr-outsourcing-business-booms",
+   "date": "2026-12-22"
+  },
+  {
+   "feed": "markets",
+   "category": "Company action",
+   "region": "US",
+   "importance": 2,
+   "tickers": [
+    "GILD"
+   ],
+   "headline": "FDA grants accelerated approval to Gilead's anito-cel CAR-T for relapsed multiple myeloma",
+   "summary": "The therapy, branded Zenddmya, is approved for adults after three or more prior lines of treatment, with continued approval tied to a confirmatory trial. Gilead shares rose about 3.8%.",
+   "source": "Gilead",
+   "url": "https://www.gilead.com/news/news-details/2026/fda-approves-zenddmya-anitocabtagene-autoleucel-or-anito-cel-a-single-infusion-car-t-cell-therapy-for-relapsed-or-refractory-multiple-myeloma",
+   "date": "2026-12-22"
+  },
+  {
+   "feed": "markets",
+   "category": "Company action",
+   "region": "US",
+   "importance": 1,
+   "tickers": [
+    "FLO"
+   ],
+   "headline": "Flowers Foods jumps 16.9% after activist Hestia Capital calls for board and strategy changes",
+   "summary": "The bread maker was the S&P's standout gainer on a day dominated by the chip selloff.",
+   "source": "The Motley Fool",
+   "url": "https://fool.com/coverage/stock-market-today/2026/12/22/stock-market-today-dec-22-ai-stocks-tumble-as-congress-passes-sweeping-china-chip-restrictions",
+   "date": "2026-12-22"
+  },
+  {
+   "feed": "markets",
+   "category": "Analyst calls",
+   "region": "US",
+   "importance": 2,
+   "tickers": [
+    "ACN",
+    "CTSH",
+    "COIN",
+    "VZ",
+    "GE",
+    "HIG"
+   ],
+   "headline": "Evercore cuts Accenture and Cognizant to In Line; KBW downgrades Coinbase; DZ Bank says sell Verizon and GE",
+   "summary": "IT-services downgrades add to pressure on the sector from AI disruption worries. Raymond James upgraded Hartford to Strong Buy, and Mizuho started Insulet at Underperform.",
+   "source": "Daily Trade Alert",
+   "url": "https://dailytradealert.com/2026/12/22/analyst-upgrades-and-downgrades-for-tuesday-12-22/",
+   "date": "2026-12-22"
+  },
+  {
+   "feed": "markets",
+   "category": "Market move",
+   "region": "India",
+   "importance": 2,
+   "tickers": [
+    "^NSEI",
+    "INR=X"
+   ],
+   "headline": "Foreign investors sold ₹2,534 crore of Indian shares on Tuesday while domestic funds bought ₹3,331 crore",
+   "summary": "Provisional data show FPIs at about -₹2,824 crore for December so far against roughly +₹35,792 crore from DIIs. Separately, Reuters reported the RBI has discussed with large banks how to rebuild FX reserves without unsettling the rupee, which closed near 92.79.",
+   "source": "Quantsapp",
+   "url": "https://www.quantsapp.com/fii-dii",
+   "date": "2026-12-22"
+  },
+  {
+   "feed": "markets",
+   "category": "Commodities",
+   "region": "Global",
+   "importance": 1,
+   "tickers": [
+    "BTC-USD",
+    "ETH-USD"
+   ],
+   "headline": "Bitcoin ETFs lose $216.7m on Monday, taking December outflows to about $1.9bn",
+   "summary": "BlackRock's and Fidelity's funds saw the biggest redemptions, while ether ETFs had a third day of inflows. Bitcoin traded near $45,300 Tuesday afternoon UTC; Bloomberg quoted it near $47,500 in early Asian trade on Wednesday.",
+   "source": "GazeWire",
+   "url": "https://gazewire.com/economy/fintech-and-crypto/bitcoin-holds-near-45k-as-chip-selloff-and-etf-outflows-weigh",
+   "date": "2026-12-22"
+  },
+  {
+   "feed": "markets",
+   "category": "Week ahead",
+   "region": "US",
+   "importance": 2,
+   "tickers": [],
+   "headline": "Next up: US PCE and final Q3 GDP at 13:30 UTC today, then holiday-thinned trading into Christmas",
+   "summary": "Economists expect core PCE of about 3.2-3.3% a year and Q3 growth around 4.3% annualised. CME FedWatch put the odds of a January Fed rise near 83% before the data.",
+   "source": "Yahoo Finance",
+   "url": "https://finance.yahoo.com/economy/policy/articles/pce-inflation-report-prices-may-174311320.html",
+   "date": "2026-12-22"
+  },
+  {
+   "feed": "ai",
+   "category": "Industry",
+   "region": "OpenAI",
+   "importance": 3,
+   "tickers": [],
+   "headline": "OpenAI updates ChatGPT for Financial Services with a finance search index and a tuned GPT-6.3 Astra",
+   "summary": "The update adds company screeners, LSEG I/B/E/S consensus estimates, Grata private-company data and a deeper Datasite link for deal teams. It is available now to banks, asset managers and investment firms.",
+   "source": "MLQ.ai",
+   "url": "https://mlq.ai/news/openai-puts-gpt-63-astra-into-chatgpt-for-financial-services/",
+   "date": "2026-12-22"
+  },
+  {
+   "feed": "ai",
+   "category": "Policy & safety",
+   "region": "OpenAI",
+   "importance": 2,
+   "tickers": [],
+   "headline": "OpenAI now requires an approved safety case for every research job that runs its models",
+   "summary": "Its Control Room system enforces the rule, and OpenAI disclosed at least 41 pauses in frontier training runs from September to November. It also published a redacted safety case for an unreleased model, Internal Model 2.",
+   "source": "The Next Web",
+   "url": "https://thenextweb.com/news/openai-safety-cases-every-research-job-41-pauses-im2",
+   "date": "2026-12-22"
+  },
+  {
+   "feed": "ai",
+   "category": "Policy & safety",
+   "region": "Google DeepMind",
+   "importance": 2,
+   "tickers": [
+    "GOOGL"
+   ],
+   "headline": "Google DeepMind details a security oversight agent that checks AI agents' actions before they run",
+   "summary": "It combines rule-based checks and Google security tools with selective AI review. Google says it cut successful prompt injections by nearly 3x in tests, while about 99% of actions in internal workflows passed without interruption.",
+   "source": "Google",
+   "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/security-oversight-ai-agents/",
+   "date": "2026-12-22"
+  },
+  {
+   "feed": "ai",
+   "category": "Capital markets",
+   "region": "Anthropic",
+   "importance": 2,
+   "tickers": [
+    "ANT"
+   ],
+   "headline": "Anthropic shares fall 7.2% a day after joining the Nasdaq-100",
+   "summary": "The stock closed at $137.85 as the AI and chip selloff hit, with profit-taking after the index debut. Lock-up expiries start on 5 January.",
+   "source": "The Motley Fool",
+   "url": "https://fool.com/coverage/stock-market-today/2026/12/22/stock-market-today-dec-22-anthropic-falls-amid-tighter-ai-chip-export-limits",
+   "date": "2026-12-22"
+  },
+  {
+   "feed": "ai",
+   "category": "Policy & safety",
+   "region": "Industry",
+   "importance": 2,
+   "tickers": [],
+   "headline": "JFrog finds about 9,100 fake coding-agent skills carrying a Windows infostealer",
+   "summary": "The 'LeaderboardCoup' campaign pushed lookalike skills to the top of the skills.sh directory using apparently inflated install counts. The malware targets browser passwords, cookies and crypto wallets, and JFrog says the campaign is still active.",
+   "source": "ai.info",
+   "url": "https://ai.info/news/jfrog-fake-agent-skills-windows-infostealer",
+   "date": "2026-12-21"
+  },
+  {
+   "feed": "ai",
+   "category": "Policy & safety",
+   "region": "US",
+   "importance": 1,
+   "tickers": [],
+   "headline": "New York requires AI developers to publish training-data summaries and label AI content",
+   "summary": "Hochul signed the AI Training Data Transparency Act, with disclosures due by 1 January, and a Digital Content Provenance Act requiring metadata on AI-generated content.",
+   "source": "ai.info",
+   "url": "https://ai.info/news/new-york-ai-training-data-disclosure-law",
+   "date": "2026-12-20"
+  },
+  {
+   "feed": "ai",
+   "category": "Policy & safety",
+   "region": "US",
+   "importance": 1,
+   "tickers": [],
+   "headline": "US spy agencies are sharing intelligence with top AI firms in the race with China, Bloomberg reports",
+   "summary": "The report adds to earlier Washington Post coverage of CIA briefings for OpenAI, Anthropic, Google, Meta and xAI on China's AI efforts. Details of what is shared have not been confirmed by the companies.",
+   "source": "Bloomberg",
+   "url": "https://www.bloomberg.com/news/articles/2026-12-22/us-spy-agencies-share-intel-with-top-ai-firms-in-race-with-china",
+   "date": "2026-12-22"
+  },
+  {
+   "feed": "ai",
+   "category": "Industry",
+   "region": "Friend",
+   "importance": 1,
+   "tickers": [],
+   "headline": "Friend turns its AI pendant into an errand-running agent priced at $999 a month",
+   "summary": "The chatbot-only tier costs $199 a month after 50 free messages; the founder says heavy users cost $500-$900 a month in inference. The company has about 5,000 users.",
+   "source": "TechCrunch",
+   "url": "https://techcrunch.com/2026/12/22/friends-ai-pendant-now-does-errands-for-a-whopping-999-a-month/",
+   "date": "2026-12-22"
+  },
+  {
+   "feed": "ai",
+   "category": "GitHub / open source",
+   "region": "Earendil",
+   "importance": 1,
+   "tickers": [],
+   "headline": "Earendil raises a $25m seed round and opens Pi Roam, an open-source agent app platform, in alpha",
+   "summary": "USV, Accel and Balderton led the round for the maker of the Pi agent harness.",
+   "source": "SiliconANGLE",
+   "url": "https://siliconangle.com/2026/12/21/agent-harness-developer-earendil-raises-25m-in-seed-funding/",
+   "date": "2026-12-21"
+  }
+ ]
+}
