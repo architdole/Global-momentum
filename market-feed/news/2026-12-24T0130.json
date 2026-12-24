@@ -1,0 +1,413 @@
+{
+ "run_at": "2026-12-24T01:30:00Z",
+ "market_brief": "Wall Street shrugged off a hot inflation print: core PCE hit 3.4% y/y (a three-year high), yet the Dow closed above 50,000 for the first time and the S&P 500 rose 0.8% as oil fell and chips rebounded (the dashboard's 1D figures still reflect the prior session, e.g. SOX -4.1%, Brent -5.9%). The US-China tariff truce was extended to July 10 and Trump signalled he would protect only Blackwell-class chips, easing fears around the unsigned export bill; Nvidia gained about 4.4% and Anthropic about 11%. Futures still price about 85% odds of a January Fed hike with the 10-year at about 5.03% and DXY at 106.3, while WTI fell to about $81 and gold rose to about $3,638. Asia opened higher (Nikkei +0.9%, Kospi +1.3%) and GIFT Nifty points to a flat-to-soft India open, with the rupee near 92.85 and foreign funds still selling. Note that the snapshot's Asia and India closes are dated 21 December.",
+ "ai_brief": "Chip policy dominates: Trump says only top-end chips need protecting as he weighs the export bill, and Beijing is weighing rare earth retaliation. Security is the other theme: a PyMilvus supply-chain attack aimed at coding-agent tokens, Anthropic's OSS Scanner tally of 21,337 patched issues, and OWASP's new agent vulnerability scoring standard. Mistral claims a sub-$1 perfect IMO score, and Figure has opened a 400-robot fleet-learning facility.",
+ "items": [
+  {
+   "feed": "markets",
+   "category": "Market move",
+   "region": "US",
+   "importance": 3,
+   "tickers": [
+    "^DJI",
+    "^GSPC",
+    "^IXIC"
+   ],
+   "headline": "Dow closes above 50,000 for the first time; S&P 500 +0.82%, Nasdaq +1.14%",
+   "summary": "The Dow ended at 50,106 and the S&P 500 at 7,378 as falling oil and a chip rebound outweighed hot inflation data. Industrials led, while communication services fell about 1%; the VIX dropped below 16.",
+   "source": "The Motley Fool via Yahoo Finance",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/stock-market-today-dec-23-221938421.html",
+   "date": "2026-12-23"
+  },
+  {
+   "feed": "markets",
+   "category": "Macro data",
+   "region": "US",
+   "importance": 3,
+   "tickers": [],
+   "headline": "US core PCE rises to 3.4% y/y, a three-year high; Q3 GDP confirmed at 4.3%",
+   "summary": "November headline PCE was 3.8% against 3.7% expected, and core rose 0.3% m/m versus 0.2% forecast, with October revised up to 3.9%. Final Q3 GDP was in line at a 4.3% annualised pace.",
+   "source": "Vista Partners",
+   "url": "https://vistapglobal.com/dow-closes-above-50000-as-year-end-rally-builds-hot-pce-inflation-fails-to-derail-stocks-ant-eprx-hack-nvda-modd-mp-ser-spcx-tsla/",
+   "date": "2026-12-23"
+  },
+  {
+   "feed": "markets",
+   "category": "Central bank",
+   "region": "US / Fed",
+   "importance": 3,
+   "tickers": [
+    "ZQ"
+   ],
+   "headline": "Markets price roughly 85% odds of a January Fed rate rise after the PCE beat",
+   "summary": "The hotter core reading kept futures pricing near 85% for another quarter-point hike next month. The 10-year yield held around 5.02-5.03%.",
+   "source": "The Motley Fool via Yahoo Finance",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/stock-market-today-dec-23-221938421.html",
+   "date": "2026-12-23"
+  },
+  {
+   "feed": "markets",
+   "category": "Policy / trade",
+   "region": "US / China",
+   "importance": 3,
+   "tickers": [],
+   "headline": "US and China extend their tariff truce by six months to July 10",
+   "summary": "Treasury Secretary Bessent and USTR Greer announced the extension of the truce, which was due to expire on Jan. 10, in a joint statement. It eases one tail risk while the chip export bill is still unsigned.",
+   "source": "Seoul Economic Daily",
+   "url": "https://en.sedaily.com/world/2026/12/24/wall-street-rebounds-on-tech-gains-us-china-extend-tariff",
+   "date": "2026-12-23"
+  },
+  {
+   "feed": "markets",
+   "category": "Policy / trade",
+   "region": "US",
+   "importance": 2,
+   "tickers": [
+    "NVDA",
+    "^SOX"
+   ],
+   "headline": "Update: Trump says the US should protect only Blackwell and the most advanced chips and sell the rest to China",
+   "summary": "This is new since the last run: Trump spelled out the narrower approach he prefers while still warning the bill could spark a trade war. Nvidia rebounded about 4.4% and the SOX rose about 1.75% after Tuesday's sell-off.",
+   "source": "Seoul Economic Daily",
+   "url": "https://en.sedaily.com/world/2026/12/24/wall-street-rebounds-on-tech-gains-us-china-extend-tariff",
+   "date": "2026-12-23"
+  },
+  {
+   "feed": "markets",
+   "category": "Market move",
+   "region": "Asia",
+   "importance": 2,
+   "tickers": [
+    "^N225",
+    "^KS11",
+    "^AXJO"
+   ],
+   "headline": "Asia opens higher on the truce: Nikkei +0.9%, Kospi +1.3%, ASX heading for a sixth gain",
+   "summary": "The Nikkei was near 60,750 and the Kospi around 5,293 early on Christmas Eve, with Samsung and SK Hynix higher. Hang Seng futures pointed slightly lower.",
+   "source": "MLQ.ai",
+   "url": "https://mlq.ai/news/nikkei-opens-09-higher-and-kospi-13-as-us-china-truce-lifts-asia/",
+   "date": "2026-12-24"
+  },
+  {
+   "feed": "markets",
+   "category": "Central bank",
+   "region": "Japan",
+   "importance": 2,
+   "tickers": [
+    "USDJPY"
+   ],
+   "headline": "BoJ Governor Ueda speaks to Keidanren today; Tokyo December CPI due Friday, seen at 3.2%",
+   "summary": "Ueda's remarks come after last week's hike to 1.50%, with the yen near 162 per dollar and intervention risk in focus. November services PPI is also out, expected at 4.0% y/y.",
+   "source": "investingLive",
+   "url": "https://investinglive.com/central-banks/economic-and-event-calendar-in-asia-thursday-december-24-2026-boj-gov-ueda-speaks/",
+   "date": "2026-12-23"
+  },
+  {
+   "feed": "markets",
+   "category": "Market move",
+   "region": "India",
+   "importance": 2,
+   "tickers": [
+    "^NSEI",
+    "^BSESN",
+    "USDINR"
+   ],
+   "headline": "GIFT Nifty points to a soft start; FIIs sold about ₹2,534 crore while DIIs bought ₹3,331 crore",
+   "summary": "GIFT Nifty traded at a small discount to Wednesday's 25,526 Nifty close. Indian markets shut on Friday for Christmas.",
+   "source": "HDFC Sky",
+   "url": "https://hdfcsky.com/news/gift-nifty-points-to-mildly-lower-start-for-sensex-and-nifty-on-thursday",
+   "date": "2026-12-23"
+  },
+  {
+   "feed": "markets",
+   "category": "Policy / trade",
+   "region": "India",
+   "importance": 1,
+   "tickers": [
+    "USDINR"
+   ],
+   "headline": "Rupee falls for a sixth session near 92.85; RBI finalises control-function norms for banks and NBFCs",
+   "summary": "Dollar demand and oil worries pressured the rupee, with bank selling near 93 limiting losses. Separately, the RBI set a three-year tenure for risk, compliance and audit heads at lenders.",
+   "source": "The Indian Wire",
+   "url": "https://www.theindianwire.com/business/sensex-nifty-rise-crude-falls-rupee-december-23-2026-357156/",
+   "date": "2026-12-23"
+  },
+  {
+   "feed": "markets",
+   "category": "Earnings / analyst",
+   "region": "US",
+   "importance": 2,
+   "tickers": [
+    "ANT"
+   ],
+   "headline": "Anthropic shares jump about 11% to around $153 after Jefferies names it a top pick",
+   "summary": "The rebound follows a two-day slide after Nasdaq-100 entry; a reported, unconfirmed $5.2bn data-centre lease was also cited by traders.",
+   "source": "Seoul Economic Daily",
+   "url": "https://en.sedaily.com/world/2026/12/24/wall-street-rebounds-on-tech-gains-us-china-extend-tariff",
+   "date": "2026-12-23"
+  },
+  {
+   "feed": "markets",
+   "category": "Company action",
+   "region": "US",
+   "importance": 2,
+   "tickers": [
+    "SPCX",
+    "NVDA"
+   ],
+   "headline": "SpaceX rises 3% on a reported plan to buy $250bn of Nvidia chips",
+   "summary": "The stock gained after a New York Times report on the size of SpaceX's planned Nvidia purchases, as relayed by Korean press; SpaceX has not confirmed the figure.",
+   "source": "Seoul Economic Daily",
+   "url": "https://en.sedaily.com/world/2026/12/24/wall-street-rebounds-on-tech-gains-us-china-extend-tariff",
+   "date": "2026-12-23"
+  },
+  {
+   "feed": "markets",
+   "category": "Analyst calls",
+   "region": "US / Europe",
+   "importance": 1,
+   "tickers": [
+    "SPCX",
+    "AVGO",
+    "EBAY",
+    "RBGLY",
+    "IKTSY"
+   ],
+   "headline": "Erste upgrades SpaceX and Broadcom to Buy and cuts eBay; Morgan Stanley downgrades Reckitt",
+   "summary": "Erste also lifted Inditex to Buy. UBS cut Intertek to Neutral, Raymond James lowered Hub Group, and Canaccord moved Blend Labs to Hold.",
+   "source": "Daily Trade Alert",
+   "url": "https://dailytradealert.com/2026/12/23/analyst-upgrades-and-downgrades-for-wednesday-12-23/",
+   "date": "2026-12-23"
+  },
+  {
+   "feed": "markets",
+   "category": "Company action",
+   "region": "Japan",
+   "importance": 2,
+   "tickers": [
+    "NSANY",
+    "7201.T",
+    "7267.T",
+    "7203.T"
+   ],
+   "headline": "Nissan's US shares jump about 15% on reports of renewed Honda talks and separate Toyota discussions",
+   "summary": "The FT reported Nissan and Honda have reopened talks, while Nikkei reported Toyota-Nissan discussions; neither has been confirmed by the companies in the coverage.",
+   "source": "Bloomberg via swissinfo",
+   "url": "https://www.swissinfo.ch/eng/asian-stocks-to-rise-on-trade-truce,-tech-rebound:-markets-wrap/92591270",
+   "date": "2026-12-24"
+  },
+  {
+   "feed": "markets",
+   "category": "Company action",
+   "region": "South Korea",
+   "importance": 1,
+   "tickers": [
+    "000660.KS"
+   ],
+   "headline": "SK Hynix commits ₩13.4 trillion (about $10bn) to an AI and semiconductor fund",
+   "summary": "The commitment was flagged in Bloomberg's Asia wrap as chip stocks rebounded in Seoul.",
+   "source": "Bloomberg via swissinfo",
+   "url": "https://www.swissinfo.ch/eng/asian-stocks-to-rise-on-trade-truce,-tech-rebound:-markets-wrap/92591270",
+   "date": "2026-12-24"
+  },
+  {
+   "feed": "markets",
+   "category": "Commodities",
+   "region": "Global",
+   "importance": 2,
+   "tickers": [
+    "CL=F",
+    "BZ=F",
+    "GC=F"
+   ],
+   "headline": "Oil falls about 3.6% (WTI $81.3, Brent $90.7) on Trump's Iran remarks and a surprise US crude build",
+   "summary": "EIA data showed an 828,000-barrel crude inventory rise against an expected draw. Gold rose about 0.9% to roughly $3,638.",
+   "source": "Seoul Economic Daily",
+   "url": "https://en.sedaily.com/world/2026/12/24/wall-street-rebounds-on-tech-gains-us-china-extend-tariff",
+   "date": "2026-12-23"
+  },
+  {
+   "feed": "markets",
+   "category": "Commodities",
+   "region": "Crypto",
+   "importance": 1,
+   "tickers": [
+    "BTC-USD",
+    "ETH-USD"
+   ],
+   "headline": "Update: bitcoin gives back gains, down about 2.2% to near $46,900 before the Christmas options expiry",
+   "summary": "After touching nearly $49,500 on Wednesday, bitcoin slipped and was flat in Asia; ether was near $1,517.",
+   "source": "Bloomberg via swissinfo",
+   "url": "https://www.swissinfo.ch/eng/asian-stocks-to-rise-on-trade-truce,-tech-rebound:-markets-wrap/92591270",
+   "date": "2026-12-24"
+  },
+  {
+   "feed": "markets",
+   "category": "Hidden / social",
+   "region": "South Korea",
+   "importance": 1,
+   "tickers": [
+    "^KS11"
+   ],
+   "headline": "Flows: foreign investors have sold Korean stocks for 13 straight sessions; consumer sentiment slips to 102",
+   "summary": "Foreign selling has topped ₩1 trillion over the streak even as the Kospi rallies. The Bank of Korea's December consumer sentiment index fell for a third month.",
+   "source": "MLQ.ai",
+   "url": "https://mlq.ai/news/nikkei-opens-09-higher-and-kospi-13-as-us-china-truce-lifts-asia/",
+   "date": "2026-12-24"
+  },
+  {
+   "feed": "markets",
+   "category": "Market move",
+   "region": "US",
+   "importance": 1,
+   "tickers": [
+    "HACK",
+    "CIBR",
+    "TSLA"
+   ],
+   "headline": "Cybersecurity ETFs hit records; Tesla reportedly applies for a California driverless testing permit",
+   "summary": "HACK and CIBR set highs alongside Fortinet and Cisco. Tesla rose about 0.5%, reportedly seeking a DMV permit for robotaxi testing and delivering its first Cybercab to a private buyer.",
+   "source": "Vista Partners",
+   "url": "https://vistapglobal.com/dow-closes-above-50000-as-year-end-rally-builds-hot-pce-inflation-fails-to-derail-stocks-ant-eprx-hack-nvda-modd-mp-ser-spcx-tsla/",
+   "date": "2026-12-23"
+  },
+  {
+   "feed": "markets",
+   "category": "Week ahead",
+   "region": "Global",
+   "importance": 2,
+   "tickers": [],
+   "headline": "Today: US and UK early closes, Ueda speech; Friday: Tokyo CPI, most markets incl. India shut for Christmas",
+   "summary": "Thin holiday liquidity may amplify moves. The chip export bill decision and January Fed pricing remain the main swing factors into year-end.",
+   "source": "investingLive",
+   "url": "https://investinglive.com/central-banks/economic-and-event-calendar-in-asia-thursday-december-24-2026-boj-gov-ueda-speaks/",
+   "date": "2026-12-23"
+  },
+  {
+   "feed": "ai",
+   "category": "Policy & safety",
+   "region": "US / China",
+   "importance": 3,
+   "tickers": [
+    "NVDA"
+   ],
+   "headline": "Update: Trump says only Blackwell-class chips need protecting as he weighs the AI chip export bill",
+   "summary": "Congress passed the bill 331-0; Trump remains undecided and warns of a trade war, while Beijing reportedly weighs rare earth curbs. The US-China truce was extended to July 10.",
+   "source": "The Signal (Reuters)",
+   "url": "https://signalscv.com/2026/12/trump-undecided-on-ai-chip-export-control-bill-passed-by-congress/",
+   "date": "2026-12-23"
+  },
+  {
+   "feed": "ai",
+   "category": "Policy & safety",
+   "region": "Anthropic",
+   "importance": 2,
+   "tickers": [
+    "ANT"
+   ],
+   "headline": "Anthropic says maintainers patched 21,337 issues flagged by its OSS Scanner in 11 weeks",
+   "summary": "The scanner sent 85,077 reports to 594 projects since Oct. 8, with a 25% patch rate overall and 36% for high/critical findings; the totals include ordinary bugs, per the company.",
+   "source": "AI Weekly",
+   "url": "https://aiweekly.co/alerts/anthropic-oss-scanner-85077-reports-21337-patches",
+   "date": "2026-12-23"
+  },
+  {
+   "feed": "ai",
+   "category": "Model launch",
+   "region": "Mistral",
+   "importance": 2,
+   "tickers": [],
+   "headline": "Update: Mistral says its Mistral 5 Flash scored 42/42 on IMO 2026 for under $1 of inference",
+   "summary": "The new claim accompanies the Mistral Discovery launch; Mistral contrasted it with a reported $51 cost for Claude Fable 5 to reach the same score. Figures are company-reported.",
+   "source": "AI Weekly",
+   "url": "https://aiweekly.co/alerts/mistral-unveils-discovery-team-touts-1-imo-run-vs-claudes-51",
+   "date": "2026-12-23"
+  },
+  {
+   "feed": "ai",
+   "category": "Robotics",
+   "region": "Figure AI",
+   "importance": 2,
+   "tickers": [],
+   "headline": "Figure opens 'The Loop', a facility where 400 F.03 humanoids learn tasks as a fleet",
+   "summary": "Robots load dishwashers autonomously, sync results every five minutes and receive refined policies over the air.",
+   "source": "AI Weekly (Interesting Engineering)",
+   "url": "https://aiweekly.co/alerts/figure-ai-opens-the-loop-facility-with-400-f03-humanoids-running-autonomous",
+   "date": "2026-12-23"
+  },
+  {
+   "feed": "ai",
+   "category": "Industry",
+   "region": "Epoch AI",
+   "importance": 1,
+   "tickers": [],
+   "headline": "Epoch: best open models under 40B parameters trail the frontier by about 11 months",
+   "summary": "Epoch's estimate is that small open-weight models match frontier capabilities from roughly 11 months earlier, with the gap widening over the past two years.",
+   "source": "AI Weekly (Epoch AI)",
+   "url": "https://aiweekly.co/alerts/open-models-under-40b-trail-frontier-by-11-months-epoch-says",
+   "date": "2026-12-23"
+  },
+  {
+   "feed": "ai",
+   "category": "Policy & safety",
+   "region": "OWASP",
+   "importance": 1,
+   "tickers": [],
+   "headline": "OWASP publishes AIVSS 1.0, a scoring system for vulnerabilities in AI agent systems",
+   "summary": "It keeps the CVSS base score and adds an agent-specific score across categories such as persistent context and reward hacking.",
+   "source": "OWASP",
+   "url": "https://aivss.owasp.org/assets/OWASP-AIVSS-v1.0.pdf?v=20261222a",
+   "date": "2026-12-22"
+  },
+  {
+   "feed": "ai",
+   "category": "GitHub / open source",
+   "region": "Open source",
+   "importance": 2,
+   "tickers": [],
+   "headline": "PyMilvus 3.0.6 shipped a credential stealer on PyPI for 32 minutes via its release pipeline",
+   "summary": "The malicious build targeted cloud keys and tokens for coding agents including Claude Code and Gemini CLI, but reportedly crashed before sending data; users are told to pin 3.0.5.",
+   "source": "The Hacker News",
+   "url": "https://thehackernews.com/2026/12/hackers-abuse-pymilvus-release-pipeline.html",
+   "date": "2026-12-22"
+  },
+  {
+   "feed": "ai",
+   "category": "Policy & safety",
+   "region": "Meta",
+   "importance": 2,
+   "tickers": [
+    "META"
+   ],
+   "headline": "Authors seek summary judgment, alleging Meta seeded pirated books from Anna's Archive",
+   "summary": "Since training was ruled fair use, the case now centres on how Meta obtained the books; filings allege large-scale torrenting.",
+   "source": "TechSpot",
+   "url": "https://www.techspot.com/news/115056-meta-accused-torrenting-82tb-pirated-books-what-call.html",
+   "date": "2026-12-21"
+  },
+  {
+   "feed": "ai",
+   "category": "Industry",
+   "region": "OpenAI / Anthropic / Meta",
+   "importance": 1,
+   "tickers": [],
+   "headline": "CNBC: AI is entering a 'voice era' as OpenAI, Anthropic and Meta push voice tools",
+   "summary": "The piece looks at the race for voice-first assistants after a run of realtime voice launches this month.",
+   "source": "CNBC",
+   "url": "https://www.cnbc.com/2026/12/23/openai-anthropic-meta-expand-ai-voice-tools.html",
+   "date": "2026-12-23"
+  },
+  {
+   "feed": "ai",
+   "category": "Policy & safety",
+   "region": "US",
+   "importance": 1,
+   "tickers": [],
+   "headline": "25,000 Kaiser Permanente nurses staged a two-day California strike over AI safeguards",
+   "summary": "The union wants contract language on clinical AI use, override rights and liability.",
+   "source": "Fierce Healthcare",
+   "url": "https://www.fiercehealthcare.com/providers/25000-nurse-kaiser-permanente-union-launches-2-day-strike-over-ai",
+   "date": "2026-12-21"
+  }
+ ]
+}
