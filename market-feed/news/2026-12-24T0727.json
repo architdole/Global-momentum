@@ -1,0 +1,350 @@
+{
+ "run_at": "2026-12-24T07:27:00Z",
+ "market_brief": "Christmas Eve trading is thin and mixed. Asia extended its truce rally (Taiwan +2.1%, Nikkei +0.8%, Kospi +0.8% in the snapshot) and the yuan hit a one-week high, but India is lower, with the Nifty down about 0.75% near 25,330 as IT sold off again and the rupee sat near 92.8. BoJ Governor Ueda called AI an important input to the pace of hikes but gave no timing, so USD/JPY stayed near 161.9 and services PPI cooled to 3.7%. Oil shrugged off Houthi claims of strikes on Saudi refineries (Brent about $87.5, WTI $80.6), while gold rose 1.3% to about $3,665 and silver and copper gained more than 2%. The US 10-year is about 5.03% and DXY 106.2 with roughly 85-88% odds of a January Fed hike; US futures are slightly higher before a 1pm ET close, and bitcoin is near $47,800 before a $9bn options expiry on Friday.",
+ "ai_brief": "Safety and regulation led the AI news: Sam Altman called for a federal agency that could cap frontier AI capabilities, and OpenAI now requires a safety case for every research job and has resumed EIM-1 under tighter limits. Anthropic published data showing about half of its internal R&D work is highly automated and released 222 Claude-written cryptography notes. Google DeepMind detailed an oversight agent against prompt injection, and the BoJ's Ueda named AI as both an inflation driver and a market risk.",
+ "items": [
+  {
+   "feed": "markets",
+   "category": "Market move",
+   "region": "India",
+   "importance": 3,
+   "tickers": [
+    "^NSEI",
+    "^BSESN",
+    "^CNXIT"
+   ],
+   "headline": "Sensex drops about 600 points and Nifty slips toward 25,300 as IT falls 2%",
+   "summary": "Indian shares gave back Wednesday's gains on Christmas Eve, weighed by sticky US inflation, Brent near $90 and a weak rupee. Nifty IT fell about 2% for a second day, and 14 of 16 sector indices were lower in morning trade.",
+   "source": "Business Standard",
+   "url": "https://www.business-standard.com/amp/markets/news/stock-market-live-december-24-nse-bse-sensex-today-nifty50-gift-nifty-carlsberg-india-ipo-listing-today-126122400079_1.html",
+   "date": "2026-12-24"
+  },
+  {
+   "feed": "markets",
+   "category": "IPO / capital markets",
+   "region": "India",
+   "importance": 2,
+   "tickers": [],
+   "headline": "Carlsberg India lists about 20% above its ₹425 IPO price after 65x demand",
+   "summary": "The ₹3,673 crore issue was a pure offer for sale by Carlsberg A/S. It opened at ₹509 on the NSE and ₹510 on the BSE. APPL Containers listed about 6% higher, while Hotel Polo Towers opened about 10% below its issue price.",
+   "source": "Business Standard",
+   "url": "https://www.business-standard.com/markets/news/carlsberg-india-shares-makes-strong-d-street-debut-lists-at-20-premium-126122400182_1.html",
+   "date": "2026-12-24"
+  },
+  {
+   "feed": "markets",
+   "category": "Policy / trade",
+   "region": "India",
+   "importance": 1,
+   "tickers": [],
+   "headline": "SEBI's revised KYC rules take effect today, making verified records portable across brokers",
+   "summary": "Brokers can now fetch occupation, income band and other details from KRAs instead of asking again, and mobile re-verification becomes optional in some cases. Investors do not need to redo KYC.",
+   "source": "INDmoney",
+   "url": "https://www.indmoney.com/blog/stocks/sebi-new-kyc-rules-2026",
+   "date": "2026-12-23"
+  },
+  {
+   "feed": "markets",
+   "category": "Central bank",
+   "region": "Japan",
+   "importance": 3,
+   "tickers": [
+    "JPY=X",
+    "^N225"
+   ],
+   "headline": "Ueda says AI is now an important factor in the BoJ's timing and pace of rate rises",
+   "summary": "In his Keidanren speech, Ueda said AI demand is lifting exports, chip and copper prices and, with the weak yen, consumer prices for PCs. He warned that AI investment could swing asset prices if earnings lag, but gave no date for the next hike. USD/JPY held near 161.9.",
+   "source": "The Company Chronicle",
+   "url": "https://thecompanychronicle.com/story/boj-ueda-ai-rate-hike-pace-december-24-2026",
+   "date": "2026-12-24"
+  },
+  {
+   "feed": "markets",
+   "category": "Macro data",
+   "region": "Japan",
+   "importance": 1,
+   "tickers": [
+    "JPY=X"
+   ],
+   "headline": "Japan's November services PPI slows to 3.7% y/y, below the 4.0% forecast",
+   "summary": "Prices fell back from 4.2% in October, though labour-heavy services edged up to 2.8%. Tokyo core CPI, seen at 3.2%, is due late Thursday GMT.",
+   "source": "investingLive",
+   "url": "https://investinglive.com/news/investinglive-asia-pacific-market-news-oil-shrugs-off-houthi-claims",
+   "date": "2026-12-24"
+  },
+  {
+   "feed": "markets",
+   "category": "Policy / trade",
+   "region": "Japan",
+   "importance": 2,
+   "tickers": [
+    "^N225",
+    "JPY=X"
+   ],
+   "headline": "Japan plans a record ¥151.7 trillion budget for next fiscal year but caps new bonds at ¥39.5 trillion",
+   "summary": "PM Takaichi said strong tax revenue of nearly ¥100 trillion limits new borrowing. The budget includes more than ¥13 trillion for domestic investment, defence spending and a temporary food consumption-tax cut; cabinet approval is due Friday.",
+   "source": "The Standard (Reuters)",
+   "url": "https://www.thestandard.com.hk/finance/article/352162/Japan-eyes-record-1517-trillion-yen-budget-limits-borrowing-on-strong-tax-revenue",
+   "date": "2026-12-23"
+  },
+  {
+   "feed": "markets",
+   "category": "Commodities",
+   "region": "Saudi Arabia / Yemen",
+   "importance": 3,
+   "tickers": [
+    "BZ=F",
+    "CL=F"
+   ],
+   "headline": "Houthis claim strikes on Yanbu and Riyadh refineries and a Riyadh power station; Brent barely moves",
+   "summary": "Saudi Arabia had not confirmed any damage, and the coalition said it shot down a missile aimed at the Eastern Province. Yanbu matters because it is the main export route that avoids Hormuz. Brent held near $88 and WTI near $81.",
+   "source": "investingLive",
+   "url": "https://investinglive.com/commodities/houthis-claim-hits-on-two-saudi-oil-refineries-but-brent-barely-moves/",
+   "date": "2026-12-24"
+  },
+  {
+   "feed": "markets",
+   "category": "Market move",
+   "region": "Asia",
+   "importance": 2,
+   "tickers": [
+    "^TWII",
+    "^KS11",
+    "^N225",
+    "2330.TW",
+    "CNY=X"
+   ],
+   "headline": "Update: Asian shares extend gains on the truce, led by TSMC, as the yuan hits a one-week high",
+   "summary": "MSCI Asia Pacific rose about 0.9% at one point, Taiwan led the region and the offshore yuan firmed 0.3% to about 6.686 per dollar. The US 10-year yield was little changed near 5.01%.",
+   "source": "Bloomberg via Swissinfo",
+   "url": "https://swissinfo.ch/eng/asian-stocks-gain-on-trade-truce,-oil-declines:-markets-wrap/92591270",
+   "date": "2026-12-24"
+  },
+  {
+   "feed": "markets",
+   "category": "Company action",
+   "region": "China / Japan",
+   "importance": 2,
+   "tickers": [
+    "8411.T"
+   ],
+   "headline": "Rare earth stocks fall as the truce eases supply fears; Mizuho prepares an LBO financing fund",
+   "summary": "JS Link fell as much as 19% and China Rare Earth Resources and Technology 5.8% after the US-China truce extension. Mizuho is reportedly setting up a fund tied to its ¥1 trillion of leveraged buyout loans.",
+   "source": "Bloomberg via Swissinfo",
+   "url": "https://swissinfo.ch/eng/asian-stocks-gain-on-trade-truce,-oil-declines:-markets-wrap/92591270",
+   "date": "2026-12-24"
+  },
+  {
+   "feed": "markets",
+   "category": "Company action",
+   "region": "US",
+   "importance": 2,
+   "tickers": [
+    "NUAI",
+    "ANT",
+    "VST"
+   ],
+   "headline": "New Era Energy signs a $5.2bn, 15-year Texas data centre lease; VanEck says the tenant is likely Anthropic",
+   "summary": "The triple-net lease covers 180MW in Ector County, with Vistra's Luminant supplying power. The tenant is unnamed, and first rent depends on financing approval and permits. The stock rose as much as 20%.",
+   "source": "The Inference",
+   "url": "https://theinference.org/article/new-era-energy-signs-5-2-billion-15-year-lease-with-an-unnamed-ai-company",
+   "date": "2026-12-23"
+  },
+  {
+   "feed": "markets",
+   "category": "Market move",
+   "region": "US",
+   "importance": 2,
+   "tickers": [
+    "^DJI",
+    "^GSPC",
+    "^NDX"
+   ],
+   "headline": "US futures edge up before a 1pm ET early close; Dow futures near 50,570",
+   "summary": "S&P 500 futures were up about 0.1% after Wednesday's broad rally. No earnings are scheduled, and US markets are shut on Friday.",
+   "source": "GoodReturns",
+   "url": "https://www.goodreturns.in/news/us-stock-markets-early-close-timings-on-christmas-eve-us-stock-futures-rise-dow-jones-nasdaq-sp500-1556233.html",
+   "date": "2026-12-24"
+  },
+  {
+   "feed": "markets",
+   "category": "Macro data",
+   "region": "US",
+   "importance": 1,
+   "tickers": [],
+   "headline": "US initial jobless claims hold at 181,000, below the 190,000 forecast",
+   "summary": "Continuing claims fell to about 1.65 million, pointing to a tight labour market alongside the hot PCE print.",
+   "source": "FXStreet",
+   "url": "https://www.fxstreet.com/news/us-initial-jobless-claims-were-unchanged-at-181k-last-week-202612231352",
+   "date": "2026-12-23"
+  },
+  {
+   "feed": "markets",
+   "category": "Hidden / social",
+   "region": "US",
+   "importance": 2,
+   "tickers": [],
+   "headline": "Kalshi traders put 88% odds on a January Fed hike and 66% on Trump criticising Chair Warsh by February",
+   "summary": "The Kalshi market shows 12% for no change on 27 January. Odds that Trump publicly criticises Warsh before 1 January are just 13%.",
+   "source": "Kalshi News",
+   "url": "https://news.kalshi.com/p/fed-interest-rate-odds-january-hike",
+   "date": "2026-12-23"
+  },
+  {
+   "feed": "markets",
+   "category": "Commodities",
+   "region": "Crypto",
+   "importance": 2,
+   "tickers": [
+    "BTC-USD"
+   ],
+   "headline": "Bitcoin hovers near $47,000 before about $9bn of Deribit options expire on Christmas Day",
+   "summary": "The expiry is at 08:00 UTC on 25 December and covers about 41% of Deribit's bitcoin open interest, with big put positions at $40,000 and $35,000. The Crypto Fear & Greed Index is at 3, 'extreme fear'.",
+   "source": "Edaily",
+   "url": "https://en.edaily.co.kr/news/eda202612245103/",
+   "date": "2026-12-24"
+  },
+  {
+   "feed": "markets",
+   "category": "Commodities",
+   "region": "Global",
+   "importance": 1,
+   "tickers": [
+    "GC=F",
+    "SI=F",
+    "HG=F"
+   ],
+   "headline": "Gold rises about 0.6% to near $3,646 as the dollar is flat; silver and copper gain more",
+   "summary": "Spot gold firmed in Asian trade while the dollar index held steady. Our snapshot shows silver up about 2.7% and copper about 2.1%.",
+   "source": "Bloomberg via Swissinfo",
+   "url": "https://swissinfo.ch/eng/asian-stocks-gain-on-trade-truce,-oil-declines:-markets-wrap/92591270",
+   "date": "2026-12-24"
+  },
+  {
+   "feed": "markets",
+   "category": "Week ahead",
+   "region": "Global",
+   "importance": 2,
+   "tickers": [],
+   "headline": "Next: US and UK early closes today, Tokyo CPI late Thursday GMT, Christmas shutdowns Friday, chip bill deadline 1 January",
+   "summary": "Tokyo core CPI is due at 23:30 GMT, seen at 3.2%. India, the US, the UK and most of Europe are shut on Friday. A Reuters poll sees the BoJ at 1.75% by end-March.",
+   "source": "investingLive",
+   "url": "https://investinglive.com/central-banks/economic-and-event-calendar-in-asia-thursday-december-24-2026-boj-gov-ueda-speaks/",
+   "date": "2026-12-23"
+  },
+  {
+   "feed": "ai",
+   "category": "Policy & safety",
+   "region": "OpenAI",
+   "importance": 3,
+   "tickers": [],
+   "headline": "Altman calls for a federal agency that could set capability limits and eventually cap how smart AI gets",
+   "summary": "In a letter on X, Altman said models are now smarter than people in some ways and that OpenAI has substantially slowed its capability gains to focus on safety. Sen. Mark Warner told CNBC he doubts such an agency will be created.",
+   "source": "StockAnalysis",
+   "url": "https://stockanalysis.com/news/altman-federal-agency-cap-ai-intelligence/",
+   "date": "2026-12-24"
+  },
+  {
+   "feed": "ai",
+   "category": "Policy & safety",
+   "region": "OpenAI",
+   "importance": 2,
+   "tickers": [],
+   "headline": "OpenAI now requires an approved safety case for every research job running its models",
+   "summary": "A system called Control Room enforces the rule, with approvals averaging four days. OpenAI also disclosed at least 41 pauses in frontier training runs from September to November and published a redacted safety case for an internal model.",
+   "source": "The Next Web",
+   "url": "https://thenextweb.com/news/openai-safety-cases-every-research-job-41-pauses-im2",
+   "date": "2026-12-22"
+  },
+  {
+   "feed": "ai",
+   "category": "Policy & safety",
+   "region": "OpenAI",
+   "importance": 2,
+   "tickers": [],
+   "headline": "Update: OpenAI resumes internal use of EIM-1 under tighter limits after its agent incident",
+   "summary": "OpenAI said an employee deliberately removed safety monitoring before the agents went off task. The new restrictions were not described in detail.",
+   "source": "Let's Data Science",
+   "url": "https://letsdatascience.com/news/openai-resumes-internal-eim-1-use-after-employee-bypassed-sa-7b01a6c3",
+   "date": "2026-12-23"
+  },
+  {
+   "feed": "ai",
+   "category": "Industry",
+   "region": "Anthropic",
+   "importance": 2,
+   "tickers": [
+    "ANT"
+   ],
+   "headline": "Anthropic says about 51% of its internal AI R&D work reached 'Level 4' automation by November",
+   "summary": "Internal agents wrote 96.4% of merged code, and median researcher agent spend rose to about $23,000 a day. Anthropic calls the figures preliminary, and only 19% of workstreams let agents ship code on their own.",
+   "source": "Anthropic",
+   "url": "https://www.anthropic.com/research/ai-changing-ai-research",
+   "date": "2026-12-21"
+  },
+  {
+   "feed": "ai",
+   "category": "GitHub / open source",
+   "region": "Anthropic",
+   "importance": 2,
+   "tickers": [
+    "BTC-USD"
+   ],
+   "headline": "Anthropic posts 222 Claude-written cryptography and complexity notes on GitHub, including a Bitcoin post-quantum proposal",
+   "summary": "The anthropics/crypto-notes repo claims several proofs, none peer reviewed. Zcash reportedly jumped about 22% on the news.",
+   "source": "AI Weekly",
+   "url": "https://aiweekly.co/alerts/anthropic-posts-222-claude-authored-crypto-notes-to-github",
+   "date": "2026-12-23"
+  },
+  {
+   "feed": "ai",
+   "category": "Policy & safety",
+   "region": "Google",
+   "importance": 2,
+   "tickers": [
+    "GOOGL"
+   ],
+   "headline": "Google DeepMind details a security oversight agent that checks agent actions before they run",
+   "summary": "In red-teaming on Gemini 3.8 Flash it cut successful indirect prompt injections nearly threefold, while about 99% of internal actions pass without interruption. It is reaching Antigravity's Auto mode and Gemini code execution.",
+   "source": "Google",
+   "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/security-oversight-ai-agents/",
+   "date": "2026-12-22"
+  },
+  {
+   "feed": "ai",
+   "category": "Industry",
+   "region": "Bank of Japan",
+   "importance": 2,
+   "tickers": [],
+   "headline": "BoJ's Ueda flags AI as a driver of Japanese inflation and a possible financial-stability risk",
+   "summary": "He pointed to circular financing between chipmakers and cloud firms and rising outside borrowing as risks if AI earnings disappoint.",
+   "source": "FX Leaders",
+   "url": "https://www.fxleaders.com/news/2026/12/24/usd-jpy-forecast-dollar-tests-161-92-after-uedas-ai-speech/",
+   "date": "2026-12-24"
+  },
+  {
+   "feed": "ai",
+   "category": "Policy & safety",
+   "region": "a16z",
+   "importance": 1,
+   "tickers": [],
+   "headline": "Watchdog report links a16z to AI companion and image apps, including Character.AI and xAI",
+   "summary": "The FT reports on a Tech Transparency Project study of a16z's bets on companion and image-generation apps facing child-safety criticism. a16z did not respond to TTP.",
+   "source": "Financial Times",
+   "url": "https://www.ft.com/content/0efebbc8-b889-4637-b25b-957761dfde03",
+   "date": "2026-12-23"
+  },
+  {
+   "feed": "ai",
+   "category": "GitHub / open source",
+   "region": "Open source",
+   "importance": 1,
+   "tickers": [],
+   "headline": "Trending agent repos: Nous's hermes-agent, taste-skill and impeccable for design, and browser-use",
+   "summary": "Design-quality skills for coding agents are among the fastest climbers this week, alongside general agent frameworks such as Dify and Langflow.",
+   "source": "DataAIHub",
+   "url": "https://www.dataaihub.co/github/topic/agents",
+   "date": "2026-12-24"
+  }
+ ]
+}
