@@ -1,0 +1,316 @@
+{
+ "run_at": "2026-12-24T13:36:00Z",
+ "market_brief": "India ended Christmas Eve sharply lower: the Sensex fell 786 points to 82,179 and the Nifty closed at 25,280 (-0.96%), with IT, FMCG and realty down about 2% as a new White House review of white-collar offshoring added to January Fed-hike fears; the rupee slipped to about 92.93. Europe was firmer in a half-day session, with the FTSE 100 up 0.36% to 10,946 and the STOXX 600 near a five-week high, helped by Imperial Brands (+4.9%) after its board said it would be minded to back a £40-a-share offer. US futures are up about 0.2-0.3% before a 1pm ET close, holding Wednesday's gains (S&P 500 +0.8%, SOX +1.7%, VIX 15.7), while Trump again attacked the Fed's rate hikes; the 10-year sits near 5.03% and DXY around 106.2. Commodities are split: Brent is down 3.5% in the snapshot near $87.5 and natural gas fell 10%, while gold (+1.3% to about $3,665), silver (+2.7%) and copper (+2.1%, LME back above $12,000/t) gained. Bitcoin is near $48,000 ahead of Friday's options expiry, while new home sales at a three-year low and weak durable goods orders are worth noting before the FOMC minutes on 30 December.",
+ "ai_brief": "OpenAI rolled out layered stereo sound generation in ChatGPT and Codex for paid plans, while Cloudflare reported a 3,000% jump in incident-response calls this month that it ties to AI agent-driven attacks. A Google-affiliated preprint showed Gemini agents paired with a physics simulator identifying 19 of 20 molecules from NMR data. Newsletters are focused on the unsigned US chip export bill and the mathematicians' open letter criticising Anthropic researcher Levent Alpöge's AI-generated Lean proofs.",
+ "items": [
+  {
+   "feed": "markets",
+   "category": "Market move",
+   "region": "India",
+   "importance": 3,
+   "tickers": [
+    "^NSEI",
+    "^BSESN",
+    "TECHM.NS",
+    "HINDUNILVR.NS"
+   ],
+   "headline": "Update: Sensex closes down 786 points at 82,179 and Nifty at 25,280 as all sectors fall",
+   "summary": "The intraday slide deepened into the close, with IT, FMCG and realty indices each down about 2% and Tech Mahindra, HUL and BEL the biggest Nifty losers. Fed-hike worries after the hot US PCE print and a weaker rupee near 92.93 weighed on sentiment; Indian markets are shut on 25 December.",
+   "source": "HDFC Sky",
+   "url": "https://hdfcsky.com/news/market-close-report-today-december-24-2026-nifty-sensex-plunge-as-oil-fed-scare-stocks",
+   "date": "2026-12-24"
+  },
+  {
+   "feed": "markets",
+   "category": "Policy / trade",
+   "region": "US / India",
+   "importance": 3,
+   "tickers": [
+    "INFY",
+    "TCS.NS",
+    "WIT"
+   ],
+   "headline": "Trump orders a review of white-collar job offshoring, putting India's GCC and IT hubs in focus",
+   "summary": "A presidential memorandum asks the Council of Economic Advisers for a 45-day assessment of white-collar offshoring and starts a 90-day review of whether federal contractors could be discouraged or barred from moving jobs abroad. It imposes no immediate curbs, but India hosts more than 2,100 global capability centres employing over 2.3 million people.",
+   "source": "Free Press Journal",
+   "url": "https://www.freepressjournal.in/business/trump-targets-white-collar-job-offshoring-is-indias-booming-gcc-sector-at-risk",
+   "date": "2026-12-24"
+  },
+  {
+   "feed": "markets",
+   "category": "Market move",
+   "region": "Europe / UK",
+   "importance": 2,
+   "tickers": [
+    "^FTSE",
+    "^STOXX",
+    "IMB.L",
+    "ASML"
+   ],
+   "headline": "FTSE 100 gains 0.36% to 10,946 in a half-day session; STOXX 600 nears a five-week high",
+   "summary": "London closed early with Germany, Switzerland and Italy shut; HSBC, Anglo American and Mondi rose while BAT and BT slipped. The STOXX 600 was set for its best week in four, helped by the US-China truce extension and lower oil, and the UK 10-year gilt yield fell about 2bp to 5.04%.",
+   "source": "MLQ.ai",
+   "url": "https://mlq.ai/news/ftse-100-and-stoxx-600-edge-higher-in-christmas-eve-half-day-as-xetra-shuts/",
+   "date": "2026-12-24"
+  },
+  {
+   "feed": "markets",
+   "category": "Company action",
+   "region": "UK",
+   "importance": 2,
+   "tickers": [
+    "IMB.L",
+    "MO",
+    "2914.T"
+   ],
+   "headline": "Update: Imperial Brands jumps 4.9% as its board signals it would back a £40-a-share offer",
+   "summary": "After rejecting the £39.77 fourth approach from Altria and Japan Tobacco, Imperial said it would be minded to support a £40-per-share bid; reports put the suitors' latest raised offer at about £30.06bn. Thursday is the deadline for the bidders to firm up or walk away.",
+   "source": "MLQ.ai",
+   "url": "https://mlq.ai/news/ftse-100-and-stoxx-600-edge-higher-in-christmas-eve-half-day-as-xetra-shuts/",
+   "date": "2026-12-24"
+  },
+  {
+   "feed": "markets",
+   "category": "Central bank",
+   "region": "US",
+   "importance": 2,
+   "tickers": [
+    "^TNX",
+    "DX-Y.NYB"
+   ],
+   "headline": "Trump calls the Fed the 'biggest problem' and attacks its rate hikes as US futures edge higher",
+   "summary": "In a social media post the president again criticised the Fed's tightening, as markets price strong odds of another hike in January. S&P and Nasdaq futures were up about 0.2-0.3% before a 1pm ET early close, with the dollar index flat near 106.2.",
+   "source": "StockNow (Newsquawk digest)",
+   "url": "https://stocknow.ai/en/breaking-news/z9je1tnmcb90slgppew429h0/daily-us-opening-news-24th-december-2026",
+   "date": "2026-12-24"
+  },
+  {
+   "feed": "markets",
+   "category": "Macro data",
+   "region": "US",
+   "importance": 2,
+   "tickers": [
+    "ITB",
+    "XHB",
+    "KBH"
+   ],
+   "headline": "US new home sales fall to 562,000, the lowest since September 2022; durable goods drop 1.6%",
+   "summary": "November new home sales missed the 650,000 consensus and October was revised sharply lower, a sign that 5% Treasury yields are hurting housing. Durable goods orders fell 1.6% (core -0.2%), while personal spending rose 0.4% and the savings rate was 4.2%.",
+   "source": "Zacks via Yahoo Finance",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/stock-market-news-dec-24-083400101.html",
+   "date": "2026-12-24"
+  },
+  {
+   "feed": "markets",
+   "category": "Policy / trade",
+   "region": "US / China",
+   "importance": 2,
+   "tickers": [
+    "NVDA",
+    "ZS=F"
+   ],
+   "headline": "Trump signs the farm bill and says China will buy more US farm goods; senator floats a carve-out on the chip bill",
+   "summary": "Trump signed the farm bill after the truce extension. Separately, Senator Ricketts reportedly proposed a trade carve-out to win Trump's signature on the unsigned chip export package, and a White House official said the bill played no part in the truce talks.",
+   "source": "StockNow (Newsquawk digest)",
+   "url": "https://stocknow.ai/en/breaking-news/z9je1tnmcb90slgppew429h0/daily-us-opening-news-24th-december-2026",
+   "date": "2026-12-24"
+  },
+  {
+   "feed": "markets",
+   "category": "Company action",
+   "region": "US",
+   "importance": 1,
+   "tickers": [
+    "CMRC",
+    "WYFI",
+    "RGP"
+   ],
+   "headline": "Commerce.com jumps 26% on a $4.15-a-share Haveli buyout; WhiteFiber falls 12% after a cloud outlook cut",
+   "summary": "Commerce.com agreed to be taken private by Haveli Investments for $4.15 per share in cash. WhiteFiber lowered its cloud revenue outlook and filed a $500m mixed shelf, and Resources Connection rose 24% after agreeing to sell its Countsy unit for $74m.",
+   "source": "Benzinga",
+   "url": "https://www.benzinga.com/trading-ideas/movers/26/12/64426256/why-commerce-com-shares-are-trading-higher-by-over-25-here-are-20-stocks-moving-premarket",
+   "date": "2026-12-24"
+  },
+  {
+   "feed": "markets",
+   "category": "Analyst calls",
+   "region": "US",
+   "importance": 1,
+   "tickers": [
+    "DIS",
+    "SPCX",
+    "SYY",
+    "KBH"
+   ],
+   "headline": "Needham lifts its Disney target to $160; Stifel and Yorkville raise SpaceX targets; KB Home targets cut",
+   "summary": "Needham raised Disney to $160 from $135 (Buy), while Stifel ($225) and Yorkville ($250) raised SpaceX targets. Guggenheim reiterated Buy on Sysco, and Truist and RBC cut KB Home targets after its results.",
+   "source": "Everhint",
+   "url": "https://www.everhint.com/analyst-ratings-december-23-2026-evening-update-last-24-hours-pacific-time/",
+   "date": "2026-12-23"
+  },
+  {
+   "feed": "markets",
+   "category": "Market move",
+   "region": "Australia",
+   "importance": 1,
+   "tickers": [
+    "^AXJO",
+    "FMG.AX",
+    "AUDUSD=X"
+   ],
+   "headline": "ASX 200 closes up 0.7% at 9,027 as miners lead; Fortescue gains 6.5%",
+   "summary": "Materials led a shortened Christmas Eve session and the Australian dollar held near 65.1 US cents. The RBA cash rate stays at 4.85% after five 2026 hikes, with November CPI due 6 January.",
+   "source": "ABC News (Australia)",
+   "url": "https://www.abc.net.au/news/2026-12-24/asx-markets-business-news-live-updates-thursday-24-december/107534058",
+   "date": "2026-12-24"
+  },
+  {
+   "feed": "markets",
+   "category": "Commodities",
+   "region": "Global",
+   "importance": 2,
+   "tickers": [
+    "HG=F",
+    "GC=F",
+    "CL=F",
+    "BZ=F"
+   ],
+   "headline": "Copper climbs back above $12,000 a tonne and gold firms, while crude extends losses",
+   "summary": "LME copper recovered $12,000/t and spot gold traded near the top of its $3,607-3,662 range. Crude slipped for a second session (WTI about $80.5-81.4) after Trump said he is in no rush to attack Iran and that more oil is moving through Hormuz than before the war.",
+   "source": "StockNow (Newsquawk digest)",
+   "url": "https://stocknow.ai/en/breaking-news/z9je1tnmcb90slgppew429h0/daily-us-opening-news-24th-december-2026",
+   "date": "2026-12-24"
+  },
+  {
+   "feed": "markets",
+   "category": "Hidden / social",
+   "region": "Crypto",
+   "importance": 1,
+   "tickers": [
+    "BTC-USD",
+    "ETH-USD",
+    "COIN"
+   ],
+   "headline": "Update: bitcoin recovers toward $48,000 and ether reclaims $1,500 before Friday's options expiry",
+   "summary": "Bitcoin rebounded from about $46,900 earlier in the week to near $48,000 in thin holiday trade. Coinbase Markets data has shown about 41% of its bitcoin options open interest expiring 25 December, clustered at the $45,000, $60,000 and $80,000 strikes.",
+   "source": "Crypto Briefing",
+   "url": "https://cryptobriefing.com/coinbase-bitcoin-options-december-25-expiry/",
+   "date": "2026-12-24"
+  },
+  {
+   "feed": "markets",
+   "category": "Week ahead",
+   "region": "Global",
+   "importance": 2,
+   "tickers": [
+    "^GSPC",
+    "^TNX"
+   ],
+   "headline": "Next: Christmas closures Friday, UK holiday Monday, FOMC minutes 30 December, chip bill deadline 1 January",
+   "summary": "US equities close at 1pm ET today and bonds at 2pm ET, and most markets are shut on 25 December. Next week brings the FOMC minutes on Wednesday 30 December, China PMIs at year-end and the 1 January deadline on the chip export bill; London is closed on 28 December.",
+   "source": "StockNow (Newsquawk digest)",
+   "url": "https://stocknow.ai/en/breaking-news/z9je1tnmcb90slgppew429h0/daily-us-opening-news-24th-december-2026",
+   "date": "2026-12-24"
+  },
+  {
+   "feed": "ai",
+   "category": "Model launch",
+   "region": "OpenAI",
+   "importance": 2,
+   "tickers": [],
+   "headline": "ChatGPT and Codex can now generate layered stereo audio from text prompts",
+   "summary": "Paid ChatGPT users on web and desktop can create sound effects, ambience, instrumental music and synthetic speech, timed and mixed through follow-up prompts in Work mode. Songs, lyrics, voice cloning and uploaded-audio editing are excluded, and there is no API access yet.",
+   "source": "The Decoder",
+   "url": "https://the-decoder.com/chatgpt-and-codex-now-turn-text-prompts-into-layered-stereo-audio-tracks/",
+   "date": "2026-12-24"
+  },
+  {
+   "feed": "ai",
+   "category": "Policy & safety",
+   "region": "Cloudflare",
+   "importance": 3,
+   "tickers": [
+    "NET"
+   ],
+   "headline": "Cloudflare reports a 3,000% jump in incident-response calls since 1 December as AI-driven attacks surge",
+   "summary": "Cloudflare's response team says attackers, including nation-states, are using agentic offensive frameworks and targeting staging and preview sites, using error messages to refine their attacks. It is also beta-testing an Autonomous WAF for enterprise customers.",
+   "source": "Cloudflare Blog",
+   "url": "https://blog.cloudflare.com/defending-against-ai-powered-cyber-attacks/",
+   "date": "2026-12-22"
+  },
+  {
+   "feed": "ai",
+   "category": "Industry",
+   "region": "Google",
+   "importance": 2,
+   "tickers": [
+    "GOOGL"
+   ],
+   "headline": "Gemini 4 Argon agent team identifies 19 of 20 molecules from NMR spectra with a physics checker",
+   "summary": "A Google-affiliated preprint reports 95% top-1 and 100% top-3 accuracy when agents propose structures and a simulator checks predicted spectra. Standalone LLMs scored 50-80%; the benchmark covers only 20 compounds.",
+   "source": "Crypto Briefing",
+   "url": "https://cryptobriefing.com/google-gemini-4-argon-agents-molecule-identification/",
+   "date": "2026-12-21"
+  },
+  {
+   "feed": "ai",
+   "category": "Policy & safety",
+   "region": "Anthropic",
+   "importance": 2,
+   "tickers": [],
+   "headline": "Mathematicians' open letter calls for a boycott of Anthropic researcher Levent Alpöge over obscured AI proofs",
+   "summary": "The letter accuses Alpöge of releasing hard-to-read machine-generated Lean proofs and of credit and timing lapses. It had 383 signatures by 18 December, and a later roundup put it at 547; Alpöge has apologised for the file release.",
+   "source": "Hürriyet Daily News",
+   "url": "https://www.hurriyetdailynews.com/turkish-mathematician-faces-boycott-call-over-ai-proofs-230774",
+   "date": "2026-12-20"
+  },
+  {
+   "feed": "ai",
+   "category": "GitHub / open source",
+   "region": "Google / community",
+   "importance": 1,
+   "tickers": [],
+   "headline": "Trending on GitHub: Google's official agent 'skills' repo, a 3,900-skill community library and DeepSeek's 3FS",
+   "summary": "Google published a repository of agent skills for its own products. A community collection offers more than 3,900 reusable skills for Claude Code, Codex, Cursor and Gemini CLI, and DeepSeek's 3FS distributed file system for training and inference is also trending.",
+   "source": "GitHub",
+   "url": "https://github.com/google/skills",
+   "date": "2026-12-24"
+  },
+  {
+   "feed": "ai",
+   "category": "Industry",
+   "region": "Newsletters / X",
+   "importance": 1,
+   "tickers": [],
+   "headline": "Newsletter focus: the unanimous House chip export vote, Altman's federal agency idea and the Alpöge row",
+   "summary": "Thursday's AI roundups led with Congress's rebuke of Trump on chip exports, OpenAI's mandatory safety cases and its call for federal oversight, and the boycott letter. A large share of the day's coverage went to agent-memory and agent-reliability research papers.",
+   "source": "AI News Brief",
+   "url": "https://www.ai-news-brief.info/ai-news-brief-roundup-2026-12-24-anthropic-researcher-faces-boycott-us-house-passes-export-bill/",
+   "date": "2026-12-24"
+  },
+  {
+   "feed": "ai",
+   "category": "Industry",
+   "region": "MIT Technology Review",
+   "importance": 1,
+   "tickers": [],
+   "headline": "MIT Technology Review: AI is giving people an extreme case of 'future shock'",
+   "summary": "The essay looks at how fast agentic tools are changing work, including a case where Claude helped organise a conference of more than 1,600 people. It argues that adapting to these changes is becoming a central challenge.",
+   "source": "AI News Brief (MIT Technology Review)",
+   "url": "https://www.ai-news-brief.info/ai-is-giving-people-an-extreme-case-of-future-shock/",
+   "date": "2026-12-24"
+  },
+  {
+   "feed": "ai",
+   "category": "Industry",
+   "region": "Friend",
+   "importance": 1,
+   "tickers": [],
+   "headline": "Friend launches a redesigned premium AI pendant priced at $999 a month",
+   "summary": "The always-listening companion device now comes as a bundled hardware and software subscription, per The Verge. The price puts it far above most consumer AI subscriptions.",
+   "source": "The Verge",
+   "url": "https://www.theverge.com/ai-artificial-intelligence/1061968/friend-ai-pendant-999",
+   "date": "2026-12-23"
+  }
+ ]
+}
