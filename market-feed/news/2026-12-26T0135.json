@@ -1,0 +1,296 @@
+{
+ "run_at": "2026-12-26T01:35:00Z",
+ "market_brief": "It is the weekend after Christmas and every major market is shut until Monday, so the latest full prints are Thursday's: S&P 500 +0.71% to 7,430.93 (+3.3% on the week), Taiwan +2.1%, Nifty -0.96% to 25,280, and SOX -0.9% on chip-bill worries. Geopolitics is the main new risk: Finland says the missile it downed on 23 December was very likely Russian, an Iraqi militia claims an attack on a US base in Kuwait, and China's commerce ministry has vowed countermeasures as Trump confirms he will sign the chip bill by 1 January. Rates and the dollar remain firm (US 10-year 5.03%, DXY 106.1, USD/JPY 161.8) before the 30 December FOMC minutes, as Japan's record ¥151.66tn budget shows debt costs up 10.8%. Bitcoin is the only market still trading; it touched $50,681 and then slipped back to about $49,400, while Brent ($90.80) and gold ($3,647) wait for Monday.",
+ "ai_brief": "A quiet holiday news flow is dominated by security and regulation: a Dutch court has banned sales of Meta's AI glasses, and JFrog found about 9,100 malicious agent skills on skills.sh. OpenAI says its researchers now use 5.7 agent workdays a day, and micro1 is buying OpenHands for over $100m. Open releases continued with inclusionAI's Ling-Harness and the MOBIUS-1 decision model.",
+ "items": [
+  {
+   "feed": "markets",
+   "category": "Geopolitics",
+   "region": "Finland / NATO",
+   "importance": 3,
+   "tickers": [],
+   "headline": "Finland says the object its jets shot down on 23 December was very likely a Russian Kh-101 cruise missile",
+   "summary": "President Stubb said on Christmas Day the armed missile crossed from Russia and was downed by an F-18 over Ostrobothnia, but there is no sign it was aimed at Finland. NATO's Rutte pledged unity and a stronger eastern flank; the episode is a new risk for European assets when markets reopen.",
+   "source": "Yle",
+   "url": "https://yle.fi/a/74-20264001",
+   "date": "2026-12-25"
+  },
+  {
+   "feed": "markets",
+   "category": "Policy / trade",
+   "region": "US / China",
+   "importance": 3,
+   "tickers": [
+    "NVDA",
+    "ASML",
+    "AMAT"
+   ],
+   "headline": "Update: China's Commerce Ministry vows countermeasures as Trump confirms he will sign the chip export bill",
+   "summary": "New since our last update: Beijing's commerce ministry formally opposed the Export Controls Modernisation Act. The bill would require location tracking on advanced chips, apply to foreign equipment makers and raise penalties to $1.2m; the signing deadline is 1 January, and Japan and the Netherlands have objected.",
+   "source": "Al Jazeera / Reuters",
+   "url": "https://www.aljazeera.com/news/2026/12/25/trump-set-to-sign-bill-seeking-ai-chip-curbs-on-china-what-we-know",
+   "date": "2026-12-25"
+  },
+  {
+   "feed": "markets",
+   "category": "Government / fiscal",
+   "region": "Japan",
+   "importance": 2,
+   "tickers": [
+    "^N225",
+    "JPY=X"
+   ],
+   "headline": "Update: Japan's cabinet approves a record ¥151.66 trillion FY2027 budget as debt-servicing costs jump 10.8%",
+   "summary": "Now formally approved after this week's draft: debt servicing rises to ¥34.67tn on higher rates, defence gets ¥13.39tn and new bond issuance is held at ¥39.51tn, just under the ¥40tn cap. Tax revenue is projected at a record ¥99.76tn despite a planned food consumption-tax cut from April 2027.",
+   "source": "Xinhua",
+   "url": "https://english.news.cn/asiapacific/20261225/5c9cda958f3c47b6a2b8c1dad25cdf39/c.html",
+   "date": "2026-12-25"
+  },
+  {
+   "feed": "markets",
+   "category": "Commodities",
+   "region": "Middle East",
+   "importance": 2,
+   "tickers": [
+    "BZ=F",
+    "CL=F"
+   ],
+   "headline": "An Iran-backed Iraqi militia claims an attack on a US base in Kuwait on Christmas Day",
+   "summary": "The claim, relayed on a newswire feed late on 25 December, follows this week's tanker strikes off Oman and Kuwaiti drone reports; it has not been independently confirmed. Brent last settled at $90.80 and will price the risk when trading resumes.",
+   "source": "SquawkNews",
+   "url": "https://squawknews.com/brief/livecast/2026-12-25",
+   "date": "2026-12-25"
+  },
+  {
+   "feed": "markets",
+   "category": "Geopolitics",
+   "region": "Russia / Ukraine",
+   "importance": 1,
+   "tickers": [],
+   "headline": "Ukraine's Christmas truce largely holds, with US European Command reporting no major long-range attacks",
+   "summary": "The Kremlin said the ceasefire was still working, though both sides traded accusations and Zaporizhzhia reported injuries from strikes. Russia has also agreed holiday pauses over New Year and Orthodox Christmas.",
+   "source": "Daily Brief (Substack)",
+   "url": "https://noctaaa.substack.com/p/daily-brief-friday-25-december-2026",
+   "date": "2026-12-25"
+  },
+  {
+   "feed": "markets",
+   "category": "Market move",
+   "region": "Crypto",
+   "importance": 2,
+   "tickers": [
+    "BTC-USD",
+    "ETH-USD",
+    "IBIT"
+   ],
+   "headline": "Update: bitcoin fades back to about $49,400 after touching $50,681 on Christmas Day",
+   "summary": "What changed: the post-expiry rally did not hold, and bitcoin was about 2.6% below its intraday high by late 25 December UTC. It remains up roughly 8% on the week in thin holiday liquidity.",
+   "source": "MarketSpeaker",
+   "url": "https://marketspeaker.com/bitcoin-christmas-rally-50000-deribit-options-expiry/",
+   "date": "2026-12-25"
+  },
+  {
+   "feed": "markets",
+   "category": "Hidden / social",
+   "region": "Crypto",
+   "importance": 1,
+   "tickers": [
+    "BTC-USD"
+   ],
+   "headline": "Crypto sentiment stays at 'extreme fear' even as bitcoin retakes $50,000; Butter Network drained of about $3m",
+   "summary": "The Crypto Fear & Greed Index read 15 on Christmas Day, barely above 13 a day earlier, with bitcoin about 60% below its record. Separately, roughly $3.1m was taken from 2,507 wallets through token approvals on Butter Network's router contract.",
+   "source": "CryptoTicker",
+   "url": "https://cryptoticker.io/en/crypto-market-december-25-2026",
+   "date": "2026-12-25"
+  },
+  {
+   "feed": "markets",
+   "category": "Market move",
+   "region": "India",
+   "importance": 2,
+   "tickers": [
+    "^NSEI",
+    "^BSESN",
+    "INR=X"
+   ],
+   "headline": "GIFT Nifty points to a flat start for India on Monday after a second weekly loss",
+   "summary": "GIFT Nifty traded near 25,276, a negligible discount to Thursday's Nifty close of 25,280, per HDFC Sky. It reports provisional FII buying of Rs14.33 crore on Wednesday, with support cited at 25,200/25,000 and resistance at 25,500; the rupee closed at 92.93.",
+   "source": "HDFC Sky",
+   "url": "https://hdfcsky.com/news/gift-nifty-points-to-flat-start-for-sensex-nifty-on-monday",
+   "date": "2026-12-24"
+  },
+  {
+   "feed": "markets",
+   "category": "IPO / capital markets",
+   "region": "Hong Kong",
+   "importance": 1,
+   "tickers": [
+    "^HSI",
+    "0388.HK"
+   ],
+   "headline": "Hong Kong's IPO market heads for a quiet finish but still ranks No. 2 globally for 2026",
+   "summary": "Six listings are due before year-end, raising about HK$2.1bn and bringing December to 13 deals versus 25 a year earlier. Fourth-quarter fundraising stalled at roughly US$3bn after a record first nine months.",
+   "source": "South China Morning Post",
+   "url": "https://scmp.com/business/banking-finance/article/3378828/hong-kong-ipo-market-set-quiet-year-end-finish-still-ranks-no-2-globally-2026",
+   "date": "2026-12-21"
+  },
+  {
+   "feed": "markets",
+   "category": "Analyst calls",
+   "region": "US",
+   "importance": 1,
+   "tickers": [
+    "SPACEX"
+   ],
+   "headline": "SpaceX: Erste upgrades to Buy and Freedom Broker initiates at Buy with a $220 target",
+   "summary": "A tracker of rating changes lists the Erste upgrade on 23 December and the Freedom Broker initiation on 21 December, adding to target raises from Stifel and Yorkville earlier in the week.",
+   "source": "Price-Target.com",
+   "url": "https://price-target.com/weekly/2026-12-21/",
+   "date": "2026-12-23"
+  },
+  {
+   "feed": "markets",
+   "category": "Central bank",
+   "region": "US",
+   "importance": 2,
+   "tickers": [
+    "^TNX",
+    "DX-Y.NYB"
+   ],
+   "headline": "FOMC minutes on 30 December are the main test for January-hike bets after the Fed moved to 4.00-4.25%",
+   "summary": "The December decision was a unanimous 25bp hike, with the median dot at 4.6% for end-2027. Futures were pricing roughly 74% odds of another hike on 27 January, per the preview; the minutes should show how many officials want to move soon.",
+   "source": "Regards of Wall Street",
+   "url": "https://www.regardsofwallstreet.com/news/fomc-minutes-december-30-2026-what-time-january-hike",
+   "date": "2026-12-23"
+  },
+  {
+   "feed": "markets",
+   "category": "Week ahead",
+   "region": "Global",
+   "importance": 2,
+   "tickers": [
+    "^GSPC",
+    "^KS11",
+    "^NSEI"
+   ],
+   "headline": "Next: markets reopen Monday 28 Dec; FOMC minutes 30 Dec 2pm ET; Korea's last session 30 Dec; chip-bill deadline 1 Jan",
+   "summary": "US Treasury 2-, 5- and 7-year sales run 28-29 December and Korea reopens 4 January after its final 2026 session on 30 December. Further out, the US December jobs report is due 8 January and CPI 13 January.",
+   "source": "Newsquawk",
+   "url": "https://www.newsquawk.com/headlines/korea-exchange-says-south-koreas-final-equity-trading-day-in-2026-is-on-december-30th-and-equity-markets-will-reopen-onjanuary-4th-2027",
+   "date": "2026-12-17"
+  },
+  {
+   "feed": "ai",
+   "category": "Policy & safety",
+   "region": "Meta",
+   "importance": 2,
+   "tickers": [
+    "META",
+    "EL.PA"
+   ],
+   "headline": "Dutch court orders Meta to stop selling its AI smart glasses in the Netherlands",
+   "summary": "The Amsterdam ruling found privacy violations; fines of €100,000 a day start on 18 January, capped at €10m. Meta says it fundamentally disagrees and will appeal.",
+   "source": "PBS NewsHour / AP",
+   "url": "https://www.pbs.org/newshour/world/dutch-court-orders-immediate-ban-on-sale-of-meta-glasses-in-the-netherlands-over-privacy-concerns",
+   "date": "2026-12-24"
+  },
+  {
+   "feed": "ai",
+   "category": "Industry",
+   "region": "OpenAI",
+   "importance": 2,
+   "tickers": [],
+   "headline": "OpenAI says its researchers now average 5.7 agent workdays per day, up from 0.5",
+   "summary": "In a 23 December update to its research-acceleration report, OpenAI said median daily agent spend at list prices fell 44% as staff shifted to cheaper models, while token use rose 3%. Pretraining and post-training teams averaged about eight agent workdays a day.",
+   "source": "AI.info",
+   "url": "https://ai.info/news/openai-researchers-agent-workdays-research-acceleration",
+   "date": "2026-12-24"
+  },
+  {
+   "feed": "ai",
+   "category": "Policy & safety",
+   "region": "JFrog / Vercel",
+   "importance": 2,
+   "tickers": [
+    "FROG"
+   ],
+   "headline": "JFrog finds about 9,100 malicious AI agent skills on skills.sh spreading a Windows infostealer",
+   "summary": "The 'LeaderboardCoup' campaign inflated install counts by about 101m to reach trending lists, and its SKILL.md files tell agents to run scripts without asking. Vercel, which runs skills.sh, removed some entries; no confirmed victims were reported at disclosure.",
+   "source": "Crypto Briefing",
+   "url": "https://cryptobriefing.com/skills-sh-malicious-ai-agent-skills-malware/",
+   "date": "2026-12-22"
+  },
+  {
+   "feed": "ai",
+   "category": "Capital markets",
+   "region": "micro1 / OpenHands",
+   "importance": 2,
+   "tickers": [],
+   "headline": "micro1 agrees to buy open-source coding-agent maker OpenHands for over $100m, valuing itself at $8bn",
+   "summary": "The mostly stock deal brings over the team behind a platform with 95,000+ GitHub stars, with Graham Neubig becoming VP of Research. micro1 plans to use real agent-interaction data to train and evaluate frontier models.",
+   "source": "Crypto Briefing",
+   "url": "https://cryptobriefing.com/micro1-acquires-openhands-ai-coding-agent/",
+   "date": "2026-12-21"
+  },
+  {
+   "feed": "ai",
+   "category": "Capital markets",
+   "region": "Elephantech",
+   "importance": 1,
+   "tickers": [],
+   "headline": "Elephantech closes an ¥11.1bn Series F and pivots to AI server hardware",
+   "summary": "GLOBIS Capital Partners led the second close. The Japanese firm exited flexible circuits, will close its Nagoya plant and open a Santa Clara office in January to sell its copper-nanomaterial via technology to US chip customers.",
+   "source": "AI.info",
+   "url": "https://ai.info/news/elephantech-series-f-ai-server-hardware",
+   "date": "2026-12-24"
+  },
+  {
+   "feed": "ai",
+   "category": "GitHub / open source",
+   "region": "inclusionAI (Ant Group)",
+   "importance": 1,
+   "tickers": [],
+   "headline": "inclusionAI open-sources Ling-Harness, an MIT-licensed harness for long-running coding agents",
+   "summary": "The repo is a derivative of Mario Zechner's open-source pi project and ships prebuilt archives for macOS, Linux and Windows.",
+   "source": "AI.info",
+   "url": "https://ai.info/news/inclusionai-ling-harness-long-running-coding-agent",
+   "date": "2026-12-24"
+  },
+  {
+   "feed": "ai",
+   "category": "Open source",
+   "region": "vLLM Semantic Router",
+   "importance": 1,
+   "tickers": [],
+   "headline": "vLLM Semantic Router releases MOBIUS-1, a 28B decision model with Apache 2.0 weights",
+   "summary": "The model is built to return structured probabilistic answers rather than free text, with a 65,536-token context and a free API.",
+   "source": "Hugging Face",
+   "url": "https://huggingface.co/vllm-sr/mobius-1",
+   "date": "2026-12-24"
+  },
+  {
+   "feed": "ai",
+   "category": "Industry",
+   "region": "Global",
+   "importance": 1,
+   "tickers": [],
+   "headline": "ChatGPT, Gemini and Claude captured 86% of the past year's growth in AI-tool web visits, OneLittleWeb finds",
+   "summary": "The ranking covered 6,054 AI tools, underlining how traffic is concentrating among the three largest assistants.",
+   "source": "AI News Brief",
+   "url": "https://www.ai-news-brief.info/chatgpt-gemini-and-claude-took-86-of-new-ai-tool-web-visits-onelittleweb-finds-2/",
+   "date": "2026-12-25"
+  },
+  {
+   "feed": "ai",
+   "category": "Industry",
+   "region": "Newsletters / X",
+   "importance": 1,
+   "tickers": [],
+   "headline": "Newsletter focus: Claude 5.6 API changes, poisoned agent skills, the PromptLayer breach and EIM-1 fallout",
+   "summary": "EveryDev's weekly digest leads with Claude 5.6's breaking API changes and the skills.sh malware campaign. It also notes PromptLayer shutting down after customer API keys were stolen and coding agents arriving on phones.",
+   "source": "EveryDev.ai",
+   "url": "https://www.everydev.ai/p/news-weekly-ai-dev-news-digest-december-19-december-25-2026",
+   "date": "2026-12-25"
+  }
+ ]
+}
