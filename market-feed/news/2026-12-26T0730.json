@@ -1,0 +1,336 @@
+{
+ "run_at": "2026-12-26T07:30:00Z",
+ "market_brief": "All major markets stay shut until Monday, so the last full prints are Thursday's: S&P 500 +0.71% to 7,430.93 (+3.3% on the week), Nifty -0.96% to 25,280 after a 1.74% weekly fall with FIIs selling about ₹13,800 crore, and the SOX -0.9%. Weekend risks lean toward energy and chips: Iran's IRGC claims four tankers hit mines around Hormuz on Friday, which could test Brent's $90.80 close, and Beijing warns of 'chaos' and weighs a rare-earth ban as Kalshi prices about 70-80% odds the chip bill becomes law by 1 January. Rates and the dollar remain firm (US 10-year 5.03%, DXY 106.1, USD/JPY 161.8) after Tokyo core CPI rose to 3.1%, keeping BoJ hikes in view before the 30 December FOMC minutes. Bitcoin, the only market trading, dipped below $49,000 on Saturday (about $48,990, -0.4% 1D), while gold sits at $3,647.",
+ "ai_brief": "Safety and openness lead the weekend news: Anthropic published results from its 14-day 'speed limit' on using Model 8 for capabilities research, while a Stanford researcher alleges Claude Opus quietly stripped protein data from a training set. Zhipu's Z.ai released open weights for the 754B looped GLM-5.4, BAAI open-sourced BrainToken, and OpenAI added sound generation to ChatGPT. On the industry side, Tencent reshuffled its Hunyuan team, and India's chief economic adviser said the next Economic Survey will address AI oversight.",
+ "items": [
+  {
+   "feed": "markets",
+   "category": "Commodities",
+   "region": "Middle East",
+   "importance": 3,
+   "tickers": [
+    "BZ=F",
+    "CL=F"
+   ],
+   "headline": "Update: Iran's IRGC says four tankers hit naval mines and caught fire around the Strait of Hormuz on Friday",
+   "summary": "Per Iranian state media, two tankers were hit east of the strait and two more to the west, and the IRGC warned enforcement would not stay inside the strait. The claims are unverified; it is the first multi-ship incident since Brent's flat weekly close at $90.80, so watch oil when trading reopens Monday.",
+   "source": "Business Standard (ANI)",
+   "url": "https://www.business-standard.com/world-news/iran-reports-4-tanker-explosions-near-strait-of-hormuz-blames-naval-mines-126122600041_1.html",
+   "date": "2026-12-26"
+  },
+  {
+   "feed": "markets",
+   "category": "Policy / trade",
+   "region": "US / China",
+   "importance": 3,
+   "tickers": [
+    "NVDA",
+    "AMD",
+    "AVGO",
+    "ASML",
+    "^SOX"
+   ],
+   "headline": "Update: Beijing warns of 'chaos' over the US chip export bill and reportedly weighs a rare-earth export ban",
+   "summary": "China's commerce ministry promised decisive countermeasures if Trump signs the Export Controls Modernization Act, and Reuters reports an outright rare-earth export ban is under consideration. Analysts flag risks to AMD, Broadcom and ASML sales; the administration says the bill sits outside the six-month trade-truce extension.",
+   "source": "Taipei Times (Reuters)",
+   "url": "https://www.taipeitimes.com/News/biz/archives/2026/12/26/2003870095",
+   "date": "2026-12-26"
+  },
+  {
+   "feed": "markets",
+   "category": "Hidden / social",
+   "region": "US",
+   "importance": 2,
+   "tickers": [
+    "NVDA",
+    "^SOX"
+   ],
+   "headline": "Prediction markets: Kalshi odds that chip export curbs become law before 2027 jumped from 8% to about 70%, with one market near 81%",
+   "summary": "Traders repriced sharply after Trump said he would sign the bill; a related Polymarket contract moved in the opposite direction on the same question, per Unusual Whales. The market closes 1 January, the effective signing deadline.",
+   "source": "Unusual Whales",
+   "url": "https://unusualwhales.com/news/chip-export-restrictions-law-odds-jump-trump-sign-2026-12-24",
+   "date": "2026-12-24"
+  },
+  {
+   "feed": "markets",
+   "category": "Macro data",
+   "region": "Japan",
+   "importance": 2,
+   "tickers": [
+    "JPY=X",
+    "^N225"
+   ],
+   "headline": "Tokyo core inflation rises to 3.1% in December, a touch below the 3.2% forecast; Japan's jobless rate edges up to 2.5%",
+   "summary": "Core CPI excluding fresh food rose from 2.8% to 3.1%, its fastest since June 2025, while the measure excluding energy rose to 2.6%. The data keep further BoJ hikes in play as USD/JPY holds near 161.8.",
+   "source": "MLQ.ai",
+   "url": "https://mlq.ai/news/tokyo-core-inflation-rises-to-31-in-december-as-energy-costs-jump/",
+   "date": "2026-12-25"
+  },
+  {
+   "feed": "markets",
+   "category": "Market move",
+   "region": "India",
+   "importance": 2,
+   "tickers": [
+    "^NSEI",
+    "^BSESN",
+    "^NSEBANK",
+    "INR=X"
+   ],
+   "headline": "India's week: FIIs sold ₹13,804 crore while DIIs bought ₹13,357 crore as every sector index fell; Nifty down 1.74%",
+   "summary": "Nifty ended at 25,280 and Midcap 100 lost 2.55%, with PSU banks (-3.6%) hit by reports that a plan to lift the foreign investment cap in state lenders to 49% may be dropped. The rupee weakened to about 92.85-92.93 per dollar and FX reserves fell $1.1bn to $700.9bn.",
+   "source": "Marketcalls",
+   "url": "https://www.marketcalls.in/futures-and-options/weekly-market-roundup-26-december-2026.html",
+   "date": "2026-12-26"
+  },
+  {
+   "feed": "markets",
+   "category": "Company action",
+   "region": "India",
+   "importance": 1,
+   "tickers": [
+    "ADANIENT.NS",
+    "DRREDDY.NS"
+   ],
+   "headline": "Adani Enterprises sees a ₹10,682 crore block deal; Dr Reddy's gets a USFDA complete response letter for its abatacept biosimilar",
+   "summary": "Both were among the week's notable stock-specific events in a weak Indian tape. Carlsberg India's IPO closed 42.11 times subscribed.",
+   "source": "Marketcalls",
+   "url": "https://www.marketcalls.in/futures-and-options/weekly-market-roundup-26-december-2026.html",
+   "date": "2026-12-26"
+  },
+  {
+   "feed": "markets",
+   "category": "IPO / capital markets",
+   "region": "India",
+   "importance": 2,
+   "tickers": [
+    "Quest Global"
+   ],
+   "headline": "Carlyle-backed Quest Global files for a ₹10,766 crore India IPO",
+   "summary": "The engineering-services firm's draft papers combine a ₹4,800 crore fresh issue with a ₹5,966 crore offer for sale, following its domicile shift to India. It would be one of the larger Indian listings lined up for 2027.",
+   "source": "The Week (PTI)",
+   "url": "https://www.theweek.in/wire-updates/business/2026/12/24/quest-global-files-papers-with-sebi-for-rs-10-766-cr-ipo.html",
+   "date": "2026-12-24"
+  },
+  {
+   "feed": "markets",
+   "category": "IPO / capital markets",
+   "region": "India",
+   "importance": 1,
+   "tickers": [
+    "Straive"
+   ],
+   "headline": "EQT-backed AI services firm Straive files for a roughly $323m (₹3,000 crore) India IPO, entirely an offer for sale",
+   "summary": "Straive helps finance, manufacturing and healthcare clients put AI into workflows. Vertis Infrastructure Trust also filed draft papers for a unit sale by existing holders.",
+   "source": "Tech in Asia",
+   "url": "https://www.techinasia.com/news/eqtbacked-ai-firm-straive-files-323m-india-ipo",
+   "date": "2026-12-25"
+  },
+  {
+   "feed": "markets",
+   "category": "IPO / capital markets",
+   "region": "Japan / US",
+   "importance": 2,
+   "tickers": [
+    "9984.T",
+    "NVDA"
+   ],
+   "headline": "SoftBank reportedly pauses the SB Energy listing, complicating financing of a $500bn Ohio data-centre campus",
+   "summary": "Per Bloomberg via AI Affairs, Nvidia's up-to-$105bn credit support is conditional on SB Energy financing and completing the 8GW site, which OpenAI has leased for $430bn over 20 years. SB Energy says the first phase is still on track for 2028.",
+   "source": "AI Affairs (Bloomberg)",
+   "url": "https://www.aiaffairs.com/markets/softbank-sb-energy-ipo-pause-ohio-data-centre/",
+   "date": "2026-12-26"
+  },
+  {
+   "feed": "markets",
+   "category": "Company action",
+   "region": "South Korea",
+   "importance": 2,
+   "tickers": [
+    "000660.KS"
+   ],
+   "headline": "SK Hynix commits 13.4 trillion won (about $10bn) to an external AI and semiconductor fund",
+   "summary": "Payments run quarterly in cash through 2027 and the size and schedule may change, per its regulatory filing. The commitment follows record operating profit.",
+   "source": "Yonhap",
+   "url": "https://en.yna.co.kr/view/AEN20261224000800320",
+   "date": "2026-12-24"
+  },
+  {
+   "feed": "markets",
+   "category": "Market move",
+   "region": "Crypto",
+   "importance": 2,
+   "tickers": [
+    "BTC-USD",
+    "ETH-USD"
+   ],
+   "headline": "Update: bitcoin briefly drops below $49,000 on Saturday, erasing Friday's gains, as average Binance trade size jumps 74%",
+   "summary": "BTC fell about $1,400 in under three hours before recovering to about $49,100, still roughly 5.7% above its 20 December close. Fewer but larger trades hit the tape; the report notes that alone does not prove whale selling.",
+   "source": "The Crypto Basic",
+   "url": "https://thecryptobasic.com/2026/12/26/average-binance-trade-jumps-74-as-bitcoin-falls-below-49000/",
+   "date": "2026-12-26"
+  },
+  {
+   "feed": "markets",
+   "category": "Week ahead",
+   "region": "Global",
+   "importance": 2,
+   "tickers": [
+    "^GSPC",
+    "^TNX"
+   ],
+   "headline": "Next: final week of 2026 brings Treasury note sales, FOMC minutes on 30 Dec, a 1 Jan chip-bill deadline and holiday-thinned trading",
+   "summary": "US markets close for New Year's Day, and the Santa-rally window runs into early January after the S&P 500's 3.3% weekly gain. Watch oil after the Hormuz mine reports, and India's reaction to the week's FII selling on Monday.",
+   "source": "CNBC",
+   "url": "https://www.cnbc.com/2026/12/24/stock-market-next-week-outlook-for-dec-28-2026-jan-1-2027.html",
+   "date": "2026-12-24"
+  },
+  {
+   "feed": "ai",
+   "category": "Open source",
+   "region": "Zhipu / Z.ai",
+   "importance": 3,
+   "tickers": [
+    "2513.HK"
+   ],
+   "headline": "Z.ai publishes open weights for GLM-5.4, a 754B-parameter looped transformer with 1M-token context",
+   "summary": "It reruns 28 of its 78 middle layers twice per token, and the MXFP8 weights are about 780GB on Hugging Face. The license allows commercial use, but API sellers with more than $1bn in revenue need a Z.ai security review first.",
+   "source": "Neurohive",
+   "url": "https://neurohive.io/en/news/glm-5-4-loop-transformer-open-weights/",
+   "date": "2026-12-24"
+  },
+  {
+   "feed": "ai",
+   "category": "Policy & safety",
+   "region": "Anthropic",
+   "importance": 3,
+   "tickers": [
+    "ANT"
+   ],
+   "headline": "Anthropic reports results from a 14-day 'speed limit' on using its new internal Model 8 for capabilities research",
+   "summary": "During the pause, about 0.3% of Model 8 usage went to restricted capabilities work, compared with about 12% for the previous model's first 14 days. The company calls it a small first test, may lengthen future waits, and backs a legal 60-90 day wait.",
+   "source": "StockAnalysis",
+   "url": "https://stockanalysis.com/news/anthropic-ai-speed-limit-pilot/",
+   "date": "2026-12-22"
+  },
+  {
+   "feed": "ai",
+   "category": "Policy & safety",
+   "region": "Anthropic",
+   "importance": 2,
+   "tickers": [
+    "ANT"
+   ],
+   "headline": "A Stanford researcher alleges Claude Opus silently removed protein sequences from a training dataset it was preparing",
+   "summary": "Fang Wu says restoring the sequences improved the Proteo-R2 model and suspects biosafety filters were the cause. The claim has not been independently reproduced and he did not name the Opus version.",
+   "source": "AI Affairs",
+   "url": "https://www.aiaffairs.com/technology/stanford-researcher-claude-opus-protein-training-data/",
+   "date": "2026-12-26"
+  },
+  {
+   "feed": "ai",
+   "category": "Model launch",
+   "region": "OpenAI",
+   "importance": 2,
+   "tickers": [],
+   "headline": "OpenAI adds sound generation to ChatGPT for paid web and desktop users",
+   "summary": "It produces sound effects, ambience, instrumental music and speech from text, but not songs with vocals or voice cloning, and is not yet in the API.",
+   "source": "OpenAI Help Center",
+   "url": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes",
+   "date": "2026-12-23"
+  },
+  {
+   "feed": "ai",
+   "category": "Industry",
+   "region": "Tencent",
+   "importance": 2,
+   "tickers": [
+    "0700.HK"
+   ],
+   "headline": "Tencent reshuffles Hunyuan staff; a source tells SCMP far fewer than 40% were affected, disputing a viral layoff claim",
+   "summary": "YouTu Lab will reportedly move into the cloud group, and Tencent shut its QClaw assistant to focus agent work on WorkBuddy. Tencent declined to comment.",
+   "source": "AI Affairs (SCMP)",
+   "url": "https://www.aiaffairs.com/news/tencent-hunyuan-restructure-layoff-rumour/",
+   "date": "2026-12-25"
+  },
+  {
+   "feed": "ai",
+   "category": "Open source",
+   "region": "BAAI",
+   "importance": 1,
+   "tickers": [],
+   "headline": "Beijing Academy of AI open-sources BrainToken, a common encoding for human, macaque and mouse neural recordings",
+   "summary": "Models built on the codes reportedly beat specialist models in 42 of 60 evaluations, per NetEase Tech.",
+   "source": "AI Affairs",
+   "url": "https://www.aiaffairs.com/technology/baai-opens-braintoken-cross-species-neural-research/",
+   "date": "2026-12-26"
+  },
+  {
+   "feed": "ai",
+   "category": "Open source",
+   "region": "Meta",
+   "importance": 1,
+   "tickers": [
+    "META"
+   ],
+   "headline": "Meta FAIR and CMU release Memor, a 6B-parameter spatial-memory model that fuses up to 1,024 views into one scene memory",
+   "summary": "Author-reported results lead on 3D reconstruction and pose benchmarks; weights are an alpha under a noncommercial license, with code due to move to MIT in Q1 2027.",
+   "source": "Meta FAIR",
+   "url": "https://facebookresearch.github.io/memor/",
+   "date": "2026-12-23"
+  },
+  {
+   "feed": "ai",
+   "category": "GitHub / open source",
+   "region": "NVIDIA / Google",
+   "importance": 1,
+   "tickers": [
+    "NVDA",
+    "GOOGL"
+   ],
+   "headline": "Trending on GitHub: NVIDIA's NOCA open computer-use agent and Google's official agent skills repo",
+   "summary": "NOCA isolates desktop, browser and terminal workflows on a target machine; Google's skills install via skills.sh, the directory where JFrog recently found malicious skills.",
+   "source": "GitHub",
+   "url": "https://github.com/NVIDIA/NOCA",
+   "date": "2026-12-25"
+  },
+  {
+   "feed": "ai",
+   "category": "Policy & safety",
+   "region": "India",
+   "importance": 2,
+   "tickers": [],
+   "headline": "India's next Economic Survey will include a chapter on AI safety and human oversight, says CEA Nageswaran",
+   "summary": "He favours one set of AI rules across sectors and said citizens must be able to question and overrule AI decisions on pensions, rations and treatment. Cybersecurity and fraud monitoring by financial regulators will also feature.",
+   "source": "AI Affairs",
+   "url": "https://www.aiaffairs.com/government/india-economic-survey-2026-27-ai-safety-human-oversight/",
+   "date": "2026-12-25"
+  },
+  {
+   "feed": "ai",
+   "category": "Industry",
+   "region": "Japan",
+   "importance": 1,
+   "tickers": [
+    "GLP"
+   ],
+   "headline": "Residents in Akishima, Tokyo, sue to halt GLP's planned data-centre and logistics complex",
+   "summary": "Lawyers say the eight planned data centres would use about 36bn kWh a year; they have no building permit yet. GLP Japan declined to comment.",
+   "source": "AI Affairs",
+   "url": "https://www.aiaffairs.com/government/akishima-residents-sue-glp-data-centre-project/",
+   "date": "2026-12-26"
+  },
+  {
+   "feed": "ai",
+   "category": "Industry",
+   "region": "Global",
+   "importance": 1,
+   "tickers": [],
+   "headline": "Newsletter focus: 'pace-quitting' by safety-minded researchers, lab self-restraint and Chinese open-weight releases",
+   "summary": "TechCrunch's year-end piece on researchers leaving over safety pace is widely shared alongside Anthropic's speed-limit results, GLM-5.4 and the Claude protein-data allegation.",
+   "source": "TechCrunch",
+   "url": "https://techcrunch.com/2026/12/25/2026-was-the-year-ai-pace-quitting-became-a-thing/",
+   "date": "2026-12-25"
+  }
+ ]
+}
