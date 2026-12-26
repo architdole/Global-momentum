@@ -1,0 +1,273 @@
+{
+ "run_at": "2026-12-26T13:31:00Z",
+ "market_brief": "Markets remain shut until Monday, so the last full prints are Thursday's: S&P 500 7,430.93 (+0.71%, +3.3% on the week) and Nifty 25,280 (-0.96%), while Nikkei (-0.6%) and Shanghai (-0.7%) slipped in thin Christmas trade. Oil risk dominates the weekend: Iran claims two more tankers hit mines west of Hormuz while Washington calls the claims a lie, leaving Brent's $90.80 close exposed to a Monday gap. Rates stay the key equity headwind, with the US 10-year at 5.03%, DXY 106.1 and prediction markets pricing about 89% odds of a January Fed hike before the 30 December minutes; China's PBoC, by contrast, hinted at an RRR cut. Bitcoin, the only market trading, is near $49,200 (-1.3% 1D) and on track for a roughly 44% annual loss, while gold sits at $3,647.",
+ "ai_brief": "India moved to the centre of AI policy as MeitY opened a consultation on a draft AI law (comments by 15 January) and IT Minister Vaishnaw called for a safety framework. Musk says a 1.8T looped Grok 4.8 beta is imminent and claims a 3.6T training run, while Jensen Huang laid out Nvidia's plan to become a frontier open-model developer. GitHub activity stays focused on agent skills and harnesses.",
+ "items": [
+  {
+   "feed": "markets",
+   "category": "Commodities",
+   "region": "Middle East",
+   "importance": 3,
+   "tickers": [
+    "BZ=F",
+    "CL=F"
+   ],
+   "headline": "Update: US rejects Iran's tanker-mine claims as IRGC says two more ships caught fire west of Hormuz",
+   "summary": "The IRGC says two tankers hit mines and burned west of the strait late Friday, taking its count for the day to four, with no casualties reported and no independent verification. Treasury Secretary Bessent called the mine claims a lie on X and CENTCOM says main lanes were cleared; Brent closed Thursday at $90.80 and is seen near $91 into Monday.",
+   "source": "Stockcircle / Africanews (AP)",
+   "url": "https://stockcircle.com/feed/iran-claims-new-tanker-mine-blasts-in-the-strait-of-hormuz-us-calls-it-a-lie-as-4657bee0",
+   "date": "2026-12-26"
+  },
+  {
+   "feed": "markets",
+   "category": "Policy / trade",
+   "region": "Russia / Ukraine",
+   "importance": 2,
+   "tickers": [],
+   "headline": "Russia strikes Kyiv with ballistic missiles as the Christmas truce ends and rejects an extension into January",
+   "summary": "At least 11 people were wounded in Kyiv and a water facility was hit; Moscow says it targeted a power plant serving military production. Both sides allege thousands of truce violations, peace talks remain stalled, and two more 48-hour ceasefires are scheduled for New Year and Orthodox Christmas.",
+   "source": "Euronews",
+   "url": "https://www.euronews.com/2026/12/26/russian-missiles-target-kyiv-after-christmas-truce-ends",
+   "date": "2026-12-26"
+  },
+  {
+   "feed": "markets",
+   "category": "Central bank",
+   "region": "China",
+   "importance": 2,
+   "tickers": [
+    "000001.SS",
+    "CNY=X"
+   ],
+   "headline": "PBoC's Q4 policy readout flags 'irrational trading' in bonds and lists the reserve ratio among its tools",
+   "summary": "The quarterly statement dropped its usual line on long-term yields, said it is watching big investors' bond trading and added a capital-market stabilisation mechanism, a first. Economists read the RRR mention as a possible cut signal, with China's 10-year yield below 1.5% and the CSI 300 near an 18-month low.",
+   "source": "Newzino",
+   "url": "https://newzino.com/story/china-pboc-financial-stability-pledge",
+   "date": "2026-12-25"
+  },
+  {
+   "feed": "markets",
+   "category": "Hidden / social",
+   "region": "United States",
+   "importance": 2,
+   "tickers": [
+    "^TNX"
+   ],
+   "headline": "Prediction markets put a January Fed hike at about 89% on both Kalshi and Polymarket",
+   "summary": "As of Saturday morning ET, a 25bp hike on 27 January traded near 88.5 cents on both venues, with a hold around 11%. That is up from roughly 65-74% earlier in December and raises the stakes for the 30 December FOMC minutes.",
+   "source": "DeFi Rate",
+   "url": "https://defirate.com/prediction-markets/fed-decision-odds/",
+   "date": "2026-12-26"
+  },
+  {
+   "feed": "markets",
+   "category": "Analyst calls",
+   "region": "United States",
+   "importance": 2,
+   "tickers": [
+    "^GSPC"
+   ],
+   "headline": "Strategists' 2027 S&P 500 targets average about 8,416 despite late cuts from JPMorgan and Jefferies",
+   "summary": "A Reuters survey of 16 houses shows every one expecting gains, with targets from JPMorgan's 7,700 and BofA's 7,800 up to Deutsche Bank's 9,000. JPMorgan trimmed its target about 6% and Jefferies cut from 9,000 in mid-December; the S&P now sits at 7,431.",
+   "source": "Beinsure",
+   "url": "https://beinsure.com/news/2027-stock-market-outlook-wall-street-sees-gains/",
+   "date": "2026-12-17"
+  },
+  {
+   "feed": "markets",
+   "category": "Market move",
+   "region": "Global",
+   "importance": 1,
+   "tickers": [
+    "^NDX",
+    "^TNX"
+   ],
+   "headline": "Year-end reviews: two surprise Fed hikes and a near-bear Nasdaq leave Wall Street split on 2027",
+   "summary": "Investors began 2026 expecting two cuts but got two hikes tied to Iran-war inflation, while the 10-year hit multi-decade highs, credit spreads widened and the Nasdaq 100 nearly entered a bear market on AI-spending doubts.",
+   "source": "Traders Union",
+   "url": "https://tradersunion.com/news/stocks/show/4859558-wall-street-2027-forecasts-rate-valuation-shocks/",
+   "date": "2026-12-24"
+  },
+  {
+   "feed": "markets",
+   "category": "Market move",
+   "region": "Asia",
+   "importance": 1,
+   "tickers": [
+    "^N225",
+    "000001.SS"
+   ],
+   "headline": "Nikkei slips 0.6% and Shanghai 0.8% in thin Christmas trading as chip-bill worries offset the trade truce",
+   "summary": "Tokyo closed at 60,245 and Shanghai at 3,557.7 on Friday while most markets were shut. The six-month US-China truce extension was overshadowed by Trump's plan to sign the chip-curb bill and the risk of rare-earth retaliation.",
+   "source": "AP (via ClickOnDetroit)",
+   "url": "https://www.clickondetroit.com/business/2026/12/25/shares-fall-in-japan-and-china-after-us-stocks-finish-a-second-straight-winning-week/",
+   "date": "2026-12-25"
+  },
+  {
+   "feed": "markets",
+   "category": "Policy / trade",
+   "region": "India",
+   "importance": 2,
+   "tickers": [],
+   "headline": "SEBI issues a common advertisement code for brokers, advisers, PMS and mutual funds, effective 8 April 2027",
+   "summary": "The circular brings intermediaries' ad rules under one code with a standard risk warning, minimum font sizes, and audible warnings in video ads. Non-celebrity ads must be reported within three working days and celebrity ads need prior approval through supervisory-body portals.",
+   "source": "SEBI",
+   "url": "https://www.sebi.gov.in/sebi_data/attachdocs/dec-2026/1797592530615.pdf",
+   "date": "2026-12-18"
+  },
+  {
+   "feed": "markets",
+   "category": "IPO / capital markets",
+   "region": "India",
+   "importance": 1,
+   "tickers": [],
+   "headline": "Five IPOs open in India's holiday week, led by Transline Technologies, Shriram Food Industries and Oswal Cables",
+   "summary": "Three mainboard issues and two SME offers (Conceptia Technologies, Utazzo Services) open between 28 December and 1 January, keeping the primary pipeline active despite heavy FII selling.",
+   "source": "Inshorts",
+   "url": "https://inshorts.com/en/news/which-ipos-will-open-for-subscription-next-week--1798287366193",
+   "date": "2026-12-26"
+  },
+  {
+   "feed": "markets",
+   "category": "Market move",
+   "region": "India",
+   "importance": 1,
+   "tickers": [
+    "^NSEI",
+    "^NSEBANK"
+   ],
+   "headline": "Nifty enters the final week of 2026 just above 25,250 support after a 1.7% weekly drop",
+   "summary": "Technical notes flag 25,250-25,200 then 25,000 as support and 25,450-25,550 as first resistance, with Bank Nifty support at 62,500. The indicative range for the week is 24,800-26,000 as year-end volumes thin.",
+   "source": "Liquide",
+   "url": "https://blog.liquide.life/weekly-review-indian-stock-market-prediction-dec-28th-2026-jan-1st-2027/",
+   "date": "2026-12-26"
+  },
+  {
+   "feed": "markets",
+   "category": "Commodities",
+   "region": "Crypto",
+   "importance": 1,
+   "tickers": [
+    "BTC-USD",
+    "ETH-USD"
+   ],
+   "headline": "Bitcoin hovers near $48,900, on course for a roughly 44% annual loss as sentiment stays at 'extreme fear'",
+   "summary": "Bitcoin is about 2% below Friday's close and 61% under its October 2025 record, though still up about 4% on the week. The Fear & Greed index reads 15; traders cite $46,100 as downside support and $51,000 as resistance.",
+   "source": "CoinAlertNews",
+   "url": "https://coinalertnews.com/news/2026/12/26/bitcoin-rally-fades-gold-slides",
+   "date": "2026-12-26"
+  },
+  {
+   "feed": "markets",
+   "category": "Week ahead",
+   "region": "Global",
+   "importance": 2,
+   "tickers": [],
+   "headline": "Next week: markets reopen 28 Dec; FOMC minutes 30 Dec; US jobless claims 31 Dec; chip-bill deadline 1 Jan; New Year truce in Ukraine",
+   "summary": "Holiday-thinned trading meets the Fed minutes, a signature deadline on the chip export bill, and Hormuz risk for oil. India sees five IPOs and month-end F&O positioning; the next FOMC decision is 27 January.",
+   "source": "MarketAlleys",
+   "url": "https://www.marketalleys.com/post/marketalleys-daily-brief-2026-12-26",
+   "date": "2026-12-26"
+  },
+  {
+   "feed": "ai",
+   "category": "Policy & safety",
+   "region": "India",
+   "importance": 3,
+   "tickers": [],
+   "headline": "India's MeitY opens consultation on a draft AI law, with feedback due by 15 January 2027",
+   "summary": "The draft covers pre-release risk evaluations, red-teaming, incident reporting and disclosure when AI is used in consequential decisions such as loans and jobs. It also floats an India AI Safety Institute testing route and 'AI Bills of Materials'.",
+   "source": "CareerIndia",
+   "url": "https://www.careerindia.com/news/meity-ai-regulation-consultation-2027-career-opportunities-students-job-seekers-011-70701.html",
+   "date": "2026-12-24"
+  },
+  {
+   "feed": "ai",
+   "category": "Policy & safety",
+   "region": "India",
+   "importance": 2,
+   "tickers": [],
+   "headline": "IT Minister Ashwini Vaishnaw says AI needs a regulatory framework as cyber risks rise",
+   "summary": "Vaishnaw said safety and security rules must keep being updated as the technology advances, adding political weight to the new MeitY consultation.",
+   "source": "Inshorts (via Moneycontrol)",
+   "url": "https://inshorts.com/en/news/ashwini-vaishnaw-calls-for-ai-regulation-amid-rising-cyber-risks-1798279683871",
+   "date": "2026-12-26"
+  },
+  {
+   "feed": "ai",
+   "category": "Model launch",
+   "region": "xAI",
+   "importance": 2,
+   "tickers": [],
+   "headline": "Update: Musk now says the 1.8T looped model becomes Grok 4.8, with a beta shortly after Christmas",
+   "summary": "This changes the earlier plan in which a 1.7T model was Grok 4.8. Musk also claims a separate 3.6T recurrent model trained in about 20 days on 220,000 GB300 GPUs using an in-house C/C++ stack; none of it has been independently verified.",
+   "source": "CEO Economy",
+   "url": "https://ceoeconomy.com/article/musk-says-xai-will-rush-out-grok-4-8-beta-after-disclosing-huge-new-tr",
+   "date": "2026-12-25"
+  },
+  {
+   "feed": "ai",
+   "category": "Industry",
+   "region": "Nvidia",
+   "importance": 2,
+   "tickers": [
+    "NVDA"
+   ],
+   "headline": "Jensen Huang says Nvidia will be a frontier model developer, naming five open model lines",
+   "summary": "On the No Priors podcast Huang cited Nemotron (language), Cosmos (physical AI), GR00T (humanoids), Alpamayo (driving) and BioNeMo (biology), with Nemotron-4 as the next language push. He also reportedly discussed leasing some chips.",
+   "source": "COINOTAG",
+   "url": "https://en.coinotag.com/nvidia-huang-five-open-ai-model-lines",
+   "date": "2026-12-26"
+  },
+  {
+   "feed": "ai",
+   "category": "GitHub / open source",
+   "region": "Google",
+   "importance": 1,
+   "tickers": [
+    "GOOGL"
+   ],
+   "headline": "Google's Gemini team publishes 'demolab', a repo of skills, prompts and scripts for reproducing model demos",
+   "summary": "It trended on GitHub alongside Orca, a tool to run Claude Code, Codex and other agents on your own subscriptions across devices, and reverse-api-engineer, which turns websites into typed API clients for coding agents.",
+   "source": "AIToolly",
+   "url": "https://aitoolly.com/ai-news/2026-12-26",
+   "date": "2026-12-25"
+  },
+  {
+   "feed": "ai",
+   "category": "GitHub / open source",
+   "region": "Open source",
+   "importance": 1,
+   "tickers": [],
+   "headline": "Agent skills and harnesses dominate 2026's most-starred new GitHub repos",
+   "summary": "Analytics Vidhya's year-end ranking puts morluto/rea (~502K stars) and openclaw (~396K) on top, with skills collections, DeepSeek's harness and Nous Research's hermes-agent also in the top 10.",
+   "source": "Analytics Vidhya",
+   "url": "https://www.analyticsvidhya.com/blog/2026/12/top-github-repositories-2026/",
+   "date": "2026-12-23"
+  },
+  {
+   "feed": "ai",
+   "category": "Model launch",
+   "region": "ElevenLabs",
+   "importance": 1,
+   "tickers": [],
+   "headline": "ElevenLabs adds Apps to ElevenCreative, letting teams turn creative workflows into reusable tools",
+   "summary": "The library has hundreds of ready-made apps for recasting, dubbing and lip-sync, and its Producer agent can build custom apps on request using a brand kit.",
+   "source": "ElevenLabs",
+   "url": "https://elevenlabs.io/blog/elevencreative-apps",
+   "date": "2026-12-17"
+  },
+  {
+   "feed": "ai",
+   "category": "Industry",
+   "region": "Newsletters",
+   "importance": 1,
+   "tickers": [],
+   "headline": "Newsletter focus: lab self-restraint, Nvidia's model ambitions and looped architectures",
+   "summary": "Boxing Day digests centre on Anthropic's 14-day Model 8 'speed limit', Huang's five open model lines, xAI's looped Grok plans and early GPT-Ada results such as an agent-built Rust JavaScript engine.",
+   "source": "DEV Community (AI Daily Digest)",
+   "url": "https://dev.to/hiroki-ii-ai/ai-daily-digest-december-26-2026-anthropic-caps-its-own-models-nvidia-plots-five-frontiers-fd9",
+   "date": "2026-12-26"
+  }
+ ]
+}
