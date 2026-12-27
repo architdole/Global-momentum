@@ -1,0 +1,324 @@
+{
+ "run_at": "2026-12-27T13:31:00Z",
+ "market_brief": "Markets reopen Monday with Thursday's prints still the reference: S&P 500 7,430.93 (+0.71%, +3.3% on the week), Nifty 25,280 (-0.96%, -1.7% on the week) and the SOX -0.9%. Oil is the main gap risk after Brent's 3% drop to $87.94: Iran now claims four tankers hit mines since Friday, two of them west of Hormuz, although Goldman estimates Gulf exports are still near 22m bpd. Rates stay the headwind (US 10-year 5.03%, DXY 106.1, USD/JPY 161.8) ahead of Wednesday's FOMC minutes, with roughly 85-88% odds of a January hike. In India, FIIs sold about ₹13,800 crore in the holiday week against matching DII buying, and SEBI data show SIP stoppages outpacing new registrations. Bitcoin is near $49,800 after a 17% December slide.",
+ "ai_brief": "The weekend's AI news was mostly about security: Singapore linked a 1.1m-person health breach to named AI attack kits, Paribu blamed an AI-assisted SQL attack for a $13.6m loss, and JFrog flagged malicious Hugging Face repos. On products, Musk says a 1.8T-parameter Grok 4.8 beta is imminent and DeepSeek priced image search the same as text in its API. A YouGov poll shows most Western respondents distrust AI companies.",
+ "items": [
+  {
+   "feed": "markets",
+   "category": "Commodities",
+   "region": "Middle East",
+   "importance": 3,
+   "tickers": [
+    "BZ=F",
+    "CL=F"
+   ],
+   "headline": "Update: Iran now says four tankers have hit mines around Hormuz, two of them west of the strait on Saturday",
+   "summary": "The IRGC Navy's count rose from earlier claims to four tankers set alight since Friday, with the latest two hit west of the strait and accused of carrying 'smuggled' oil under US air cover. The claims come from Iranian state media and have not been independently confirmed; Brent last settled at $87.94 (-3.0% on the day).",
+   "source": "The Nation (citing IRNA)",
+   "url": "https://www.nation.com.pk/27-Dec-2026/iran-says-four-oil-tankers-hit-mines-near-strait-hormuz",
+   "date": "2026-12-27"
+  },
+  {
+   "feed": "markets",
+   "category": "Commodities",
+   "region": "Middle East",
+   "importance": 2,
+   "tickers": [
+    "BZ=F"
+   ],
+   "headline": "Goldman: Gulf oil exports near 22m bpd in mid-December despite a record week of ship attacks",
+   "summary": "Goldman Sachs estimates Gulf crude exports slipped to roughly 22 million barrels a day in mid-December from about 25 million earlier in the month, while BBC Verify counted at least 13 vessels hit in the week to 20 December. A Goldman executive noted Brent has fallen about $30 since October.",
+   "source": "Oilprice.com",
+   "url": "https://oilprice.com/Latest-Energy-News/World-News/Goldman-Middle-East-Oil-Exports-Hold-Up-Despite-Hormuz-Slowdown.html",
+   "date": "2026-12-23"
+  },
+  {
+   "feed": "markets",
+   "category": "Central bank",
+   "region": "United States",
+   "importance": 3,
+   "tickers": [
+    "^TNX",
+    "DX-Y.NYB"
+   ],
+   "headline": "FedWatch prices about 85% odds of a January hike and roughly 61% for another in March",
+   "summary": "After the unanimous 25bp hike to 4.00-4.25% on 9 December, CME futures imply a high chance of a follow-up move on 27 January and a further step in March. Wednesday's minutes will be read for how many officials backed more increases; the US 10-year sits at 5.03% and DXY at 106.1.",
+   "source": "Kalkine Media",
+   "url": "https://kalkine.com/news/general-news/how-will-markets-read-the-fed-minutes-on-december-30-with-january-hike-odds-near-85",
+   "date": "2026-12-24"
+  },
+  {
+   "feed": "markets",
+   "category": "Hidden / social",
+   "region": "United States",
+   "importance": 2,
+   "tickers": [
+    "NVDA"
+   ],
+   "headline": "Prediction markets: Polymarket's export-control chip contract reportedly collapses from 72% to 12% in a day",
+   "summary": "A daily prediction-market digest flags the move on thin volume (about $51k) with no matching headline, even though Trump has said he will sign the chip-export bill before the 1 January deadline. The same digest shows a January Fed hike priced near 88% across ten venues.",
+   "source": "open-familyoffice digest (GitHub)",
+   "url": "https://github.com/8W9aG/open-familyoffice/issues/4504",
+   "date": "2026-12-27"
+  },
+  {
+   "feed": "markets",
+   "category": "Market move",
+   "region": "India",
+   "importance": 3,
+   "tickers": [
+    "^NSEI",
+    "^BSESN",
+    "^NSEBANK"
+   ],
+   "headline": "FIIs pulled about ₹13,805 crore from Indian equities in the holiday week as DIIs absorbed nearly all of it",
+   "summary": "Foreign investors were net sellers in three of four sessions (21-24 Dec), with ₹9,430 crore out on Monday alone, while domestic institutions bought about ₹13,358 crore. Nifty fell 1.74% to 25,280 and Sensex 1.76%, with IT (-2.4% Thursday) and FMCG leading losses; the rupee is near 93 per dollar.",
+   "source": "Liquide",
+   "url": "https://blog.liquide.life/weekly-review-indian-stock-market-prediction-dec-28th-2026-jan-1st-2027/",
+   "date": "2026-12-26"
+  },
+  {
+   "feed": "markets",
+   "category": "Policy / trade",
+   "region": "India",
+   "importance": 2,
+   "tickers": [],
+   "headline": "SEBI bulletin: SIP stoppages outpace new registrations for a second straight month",
+   "summary": "SEBI's monthly bulletin shows mutual-fund SIP discontinuations exceeding new registrations again, which it says could weigh on retail inflows, a key offset to recent FII selling.",
+   "source": "ANI",
+   "url": "https://www.aninews.in/news/business/mutual-fund-sip-stoppages-outpace-new-registrations-for-second-month-may-weigh-on-retail-inflows-sebi-bulletin20261227105257/",
+   "date": "2026-12-27"
+  },
+  {
+   "feed": "markets",
+   "category": "Week ahead",
+   "region": "India",
+   "importance": 2,
+   "tickers": [
+    "^NSEI"
+   ],
+   "headline": "India's final week of 2026: November IIP on Monday, monthly F&O expiry Tuesday, auto sales later",
+   "summary": "Brokers flag crude, foreign flows, the November industrial production print (28 Dec) and the 29 Dec derivatives expiry as the main drivers; one desk sees a Nifty range of about 24,800-26,000.",
+   "source": "Free Press Journal",
+   "url": "https://www.freepressjournal.in/business/stock-market-outlook-crude-oil-prices-fii-flows-iip-data-to-drive-final-trading-week-of-2026",
+   "date": "2026-12-27"
+  },
+  {
+   "feed": "markets",
+   "category": "Company action",
+   "region": "India",
+   "importance": 1,
+   "tickers": [
+    "RAILTEL.NS",
+    "PGEL.NS",
+    "JKCEMENT.NS",
+    "BHARATFORG.NS",
+    "BEML.NS",
+    "DATAPATTNS.NS",
+    "SPICEJET.BO"
+   ],
+   "headline": "Indian stocks in focus Monday: RailTel, PG Electroplast and JK Cement after weekend announcements",
+   "summary": "A pre-market watchlist also names Bharat Forge, BEML, Data Patterns, SpiceJet and CIAN Agro; RailTel's latest disclosed order is a ₹14.25 crore network and surveillance contract from ARCI.",
+   "source": "Wellstrack",
+   "url": "https://wellstrack.com/news/article/190352/stocks-to-watch-tomorrow-monday-28-december-why-railtel-data-patterns-spicejet-c",
+   "date": "2026-12-27"
+  },
+  {
+   "feed": "markets",
+   "category": "Policy / trade",
+   "region": "Japan",
+   "importance": 2,
+   "tickers": [
+    "^N225",
+    "JPY=X"
+   ],
+   "headline": "Japan approves a ¥160tn five-year public-private growth plan, with ¥39.4tn aimed at semiconductors",
+   "summary": "The cabinet plan, starting FY2027, targets 17 sectors with about ¥38tn of government money (partly from BoJ remittances), including ¥21.9tn for cloud, data centres and batteries and ¥4.6tn for physical AI. It lands alongside the record ¥151.7tn budget, keeping JGB supply in focus with USD/JPY at 161.8.",
+   "source": "The Asia Business Daily",
+   "url": "https://view.asiae.co.kr/en/article/2026122516571661051",
+   "date": "2026-12-25"
+  },
+  {
+   "feed": "markets",
+   "category": "Company action",
+   "region": "South Korea",
+   "importance": 2,
+   "tickers": [
+    "000660.KS",
+    "005930.KS",
+    "^KS11"
+   ],
+   "headline": "SK hynix reportedly starts mass production of HBM4E, ahead of Samsung's H1 2027 plan",
+   "summary": "Per the Korea Herald, the first output is 8-layer 32GB stacks with over 20% better power efficiency than HBM4, a step that matters for next-generation AI accelerators. The SOX fell 0.9% on Thursday and is down 4.3% on the week.",
+   "source": "Korea Herald",
+   "url": "https://www.koreaherald.com/article/10980844",
+   "date": "2026-12-27"
+  },
+  {
+   "feed": "markets",
+   "category": "Commodities",
+   "region": "Global",
+   "importance": 2,
+   "tickers": [
+    "BTC-USD",
+    "ETH-USD"
+   ],
+   "headline": "Bitcoin hovers near $49-50k, down about 17% in December, with sentiment at 'extreme fear'",
+   "summary": "Liquidations topped $100m on Saturday, mostly longs, and the Fear & Greed index sat at 15 as Fed hike expectations firmed the dollar. Spot ETFs took in $281.7m on 24 Dec but only $7.6m over the holiday week; the price file shows BTC at $49,815 (+1.0% 1D).",
+   "source": "Archyde",
+   "url": "https://www.archyde.com/bitcoin-traded-near-49-000-sunday/",
+   "date": "2026-12-27"
+  },
+  {
+   "feed": "markets",
+   "category": "IPO / capital markets",
+   "region": "United States",
+   "importance": 1,
+   "tickers": [
+    "SPCX"
+   ],
+   "headline": "SpaceX, now near $2tn, can't join the S&P 500 before June 2027, a Motley Fool write-up notes",
+   "summary": "Six months after its June IPO, SpaceX meets the size test but needs 12 months of seasoning, so the earliest date is 12 June 2027, the same day Musk's lock-up ends. It also needs Q4 profit above about $413m to make four-quarter GAAP earnings positive.",
+   "source": "The Motley Fool",
+   "url": "https://fool.com/investing/2026/12/26/spacex-worth-usd2-trillion-isn-t-in-sp-500-what-it-needs-to-get-in",
+   "date": "2026-12-26"
+  },
+  {
+   "feed": "markets",
+   "category": "Week ahead",
+   "region": "Global",
+   "importance": 3,
+   "tickers": [
+    "^GSPC",
+    "^TNX"
+   ],
+   "headline": "Week ahead: US trade data Monday, Fed minutes Wednesday, China PMI and a 1 January chip-bill deadline",
+   "summary": "The calendar has US goods trade (28 Dec), Case-Shiller (29 Dec), Chicago PMI and FOMC minutes (30 Dec), and China PMI plus jobless claims (31 Dec), with US markets shut on 1 January. The Santa-rally window runs to 5 January from the 7,378 close on 23 Dec; the S&P 500 closed Thursday at 7,430.93.",
+   "source": "Admiral Markets",
+   "url": "https://admiralmarkets.com/analytics/traders-blog/sp500-us500-outlook-28-31-december-2026",
+   "date": "2026-12-25"
+  },
+  {
+   "feed": "ai",
+   "category": "Model launch",
+   "region": "xAI",
+   "importance": 2,
+   "tickers": [],
+   "headline": "Musk says a Grok 4.8 beta built on a 1.8T-parameter looped model is due shortly after Christmas",
+   "summary": "Musk says the looped 1.8T model beat the planned 1.7T model, so it moves up to become Grok 4.8, and a 3.6T looped run has started with about 20 days to finish. As of this run there is no confirmed release.",
+   "source": "ForkLog",
+   "url": "https://forklog.com/en/musk-revises-grok-4-8-plans-announces-beta-version/",
+   "date": "2026-12-25"
+  },
+  {
+   "feed": "ai",
+   "category": "Policy & safety",
+   "region": "Singapore",
+   "importance": 3,
+   "tickers": [],
+   "headline": "Singapore links the NHG Health breach of 1.1m people to off-the-shelf AI attack kits",
+   "summary": "Police and the Cyber Security Agency named ARTEX, CyberStrikeAI and Cairn as tools used in the intrusions. It adds to a week of AI-assisted attacks on Asian health, customs and payment systems.",
+   "source": "AsiaOne",
+   "url": "https://www.asiaone.com/singapore/csa-police-ai-data-breaches",
+   "date": "2026-12-27"
+  },
+  {
+   "feed": "ai",
+   "category": "Policy & safety",
+   "region": "Turkey",
+   "importance": 2,
+   "tickers": [],
+   "headline": "Turkish exchange Paribu loses about $13.6m in what it calls an AI-assisted SQL-injection attack",
+   "summary": "Its preliminary report says attackers combined an SQL-injection flaw with a captured GitHub session cookie in the 22 December breach.",
+   "source": "ShiftDelete.Net",
+   "url": "https://shiftdelete.net/en/paribu-preliminary-report-attack-ai-sql-injection-github-cookie",
+   "date": "2026-12-26"
+  },
+  {
+   "feed": "ai",
+   "category": "Model launch",
+   "region": "DeepSeek",
+   "importance": 2,
+   "tickers": [],
+   "headline": "DeepSeek adds image search to its Search API at the same price as text, 5 yuan per 1,000 calls",
+   "summary": "Developers can run text-to-image and region-based image queries, a low-cost push into multimodal agent tooling.",
+   "source": "TechNode",
+   "url": "https://technode.com/2026/12/26/deepseek-opens-image-search-api-to-developers-at-the-same-price-as-text-search/",
+   "date": "2026-12-26"
+  },
+  {
+   "feed": "ai",
+   "category": "Open source",
+   "region": "Alibaba / community",
+   "importance": 1,
+   "tickers": [],
+   "headline": "Project Cale prunes Qwen4-35B down to a 2.96B 'reasoning core' without retraining",
+   "summary": "The community project says it removed about 97% of the MoE's neurons with no gradient retraining and runs at about 26 tokens/s on an Apple M5; the claims are self-reported.",
+   "source": "AI Weekly",
+   "url": "https://aiweekly.co/alerts/project-cale-strips-97-of-alibabas-qwen4-35b-moe-neurons-into-a-296b-reasoning",
+   "date": "2026-12-26"
+  },
+  {
+   "feed": "ai",
+   "category": "Policy & safety",
+   "region": "Hugging Face",
+   "importance": 2,
+   "tickers": [],
+   "headline": "JFrog finds 40+ malicious Hugging Face repos hiding pickle payloads",
+   "summary": "The repos, posted around 20 December, look like they target users of fal.ai, which puts model supply-chain security back in focus.",
+   "source": "Cybersecurity News",
+   "url": "https://cybersecuritynews.com/hugging-face-ai-models-attacks/",
+   "date": "2026-12-26"
+  },
+  {
+   "feed": "ai",
+   "category": "Industry",
+   "region": "Global",
+   "importance": 2,
+   "tickers": [],
+   "headline": "YouGov: 62-80% of people in six Western countries distrust AI companies",
+   "summary": "Between 54% and 61% back slowing AI development, a sign of the political headwinds facing labs and data-centre buildouts.",
+   "source": "The Next Web",
+   "url": "https://thenextweb.com/news/distrust-ai-companies-yougov-poll-europe-us-regulation",
+   "date": "2026-12-26"
+  },
+  {
+   "feed": "ai",
+   "category": "Industry",
+   "region": "Tencent",
+   "importance": 1,
+   "tickers": [
+    "0700.HK"
+   ],
+   "headline": "Tencent dissolves its YouTu Lab and moves the AI research into its cloud business",
+   "summary": "Staff and projects are being folded into the cloud unit, part of a wider push by Chinese tech groups to tie AI research to revenue.",
+   "source": "KuCoin News",
+   "url": "https://www.kucoin.com/news/flash/tencent-dissolves-youtu-lab-merges-ai-research-into-cloud-business",
+   "date": "2026-12-24"
+  },
+  {
+   "feed": "ai",
+   "category": "GitHub / open source",
+   "region": "Vercel",
+   "importance": 1,
+   "tickers": [],
+   "headline": "Vercel's AI Gateway auto-routing enters public beta, sending prompts to models by difficulty tier",
+   "summary": "The feature sorts requests into four difficulty tiers so cheaper models handle easy prompts, a cost lever for agent builders.",
+   "source": "Vercel",
+   "url": "https://vercel.com/changelog/auto-routing-now-available-on-ai-gateway",
+   "date": "2026-12-26"
+  },
+  {
+   "feed": "ai",
+   "category": "Industry",
+   "region": "Newsletters / X",
+   "importance": 1,
+   "tickers": [],
+   "headline": "Newsletter focus: AI attack kits in Asia, Grok 4.8 timing and public distrust",
+   "summary": "Weekend AI roundups lead with AI-assisted breaches in Singapore, Korea, China and Turkey, Musk's Grok claims, and polling on trust in AI firms.",
+   "source": "AI Weekly",
+   "url": "https://aiweekly.co/ai-news-today",
+   "date": "2026-12-27"
+  }
+ ]
+}
