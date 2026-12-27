@@ -1,0 +1,289 @@
+{
+ "run_at": "2026-12-27T07:42:00Z",
+ "market_brief": "Markets reopen in Asia on Monday with Thursday's prints still the reference: S&P 500 7,430.93 (+0.71%, +3.3% on the week), Nifty 25,280 (-0.96%) and the SOX -0.9%, while Bitcoin, the only market trading, is near $49,200 (-1.3% 1D). Sunday's China data showed November industrial profit growth slowing to 4.9% from 20.1%, with AI-linked electronics the bright spot, and Caixin reported AI-assisted hacks on more than 50 Chinese payment firms. Oil remains the main gap risk: the IRGC says it has tightened Hormuz restrictions and may act beyond the strait; the price file shows Brent at $87.94 (-3.0% 1D) and WTI $80.63, though news services reported a $90.80 Brent settlement. Rates stay the key headwind (US 10-year 5.03%, DXY 106.1, USD/JPY 161.8, gold $3,647) ahead of Wednesday's FOMC minutes and a ~89% priced January hike, while India watches November IIP on Monday and a crowded IPO listing calendar.",
+ "ai_brief": "AI-assisted cyberattacks lead the weekend AI news, with intrusions at Chinese payment firms and South Korea's customs agency adding to a global wave against financial systems. Microsoft said agents built much of the new Windows 11 Photos gallery and now help on OneDrive and SharePoint, while also putting Notepad and Paint AI tools behind Microsoft 365. On open weights, inclusionAI released the 560B MIT-licensed Ling-3.3-flash, and GitHub trending is led by agent-driven creative and API tooling.",
+ "items": [
+  {
+   "feed": "markets",
+   "category": "Commodities",
+   "region": "Middle East",
+   "importance": 3,
+   "tickers": [
+    "BZ=F",
+    "CL=F"
+   ],
+   "headline": "Update: IRGC tightens Hormuz traffic rules and says enforcement may reach beyond the strait",
+   "summary": "Iran's IRGC Navy now counts four tankers set ablaze since Friday and says it has tightened restrictions on shipping through the strait, warning shipowners that action against alleged violations will not stop at the strait's boundaries. It also claimed the latest two tankers were escorted by US military aircraft; none of the claims has been independently verified, and Washington has called earlier ones false.",
+   "source": "The Nation (citing IRNA)",
+   "url": "https://www.nation.com.pk/27-Dec-2026/iran-says-four-oil-tankers-hit-mines-near-strait-hormuz",
+   "date": "2026-12-27"
+  },
+  {
+   "feed": "markets",
+   "category": "Macro data",
+   "region": "China",
+   "importance": 3,
+   "tickers": [
+    "000001.SS",
+    "ASHR",
+    "^HSI"
+   ],
+   "headline": "China's November industrial profits slow to 4.9% y/y from 20.1% in October; Jan-Nov growth eases to 14.8%",
+   "summary": "NBS data released Sunday show profit growth at large industrial firms slowed sharply in November, though January-November profits still rose 14.8% to ¥7.45tn. Electronics profits roughly doubled on AI demand, adding 10 points to growth, while autos (-28.5%), steel (-25.4%) and utilities fell.",
+   "source": "MLQ.ai (NBS data)",
+   "url": "https://mlq.ai/news/chinas-industrial-profits-up-148-through-november-as-electronics-doubles/",
+   "date": "2026-12-27"
+  },
+  {
+   "feed": "markets",
+   "category": "Company action",
+   "region": "China",
+   "importance": 2,
+   "tickers": [
+    "0268.HK",
+    "600588.SS"
+   ],
+   "headline": "AI-assisted hackers hit settlement accounts of 50+ Chinese payment firms via Kingdee and Yonyou ERP systems",
+   "summary": "Caixin reports attackers used AI tools to breach ERP and office systems, alter code and send unauthorised payment instructions to banks, with one firm losing several million yuan in a Christmas Eve wave. Kingdee advised clients to suspend direct bank-connected payments, and banks added approval steps after a cybersecurity warning attributed to the PBoC.",
+   "source": "Business Standard (Bloomberg/Caixin)",
+   "url": "https://www.business-standard.com/world-news/ai-driven-cyberattacks-hit-china-s-payment-firms-on-christmas-eve-126122700172_1.html",
+   "date": "2026-12-27"
+  },
+  {
+   "feed": "markets",
+   "category": "Central bank",
+   "region": "India",
+   "importance": 2,
+   "tickers": [
+    "^NSEI",
+    "INR=X"
+   ],
+   "headline": "RBI Bulletin flags persistent, broad-based inflation and tighter global liquidity but calls growth resilient",
+   "summary": "The December Bulletin, following a 50bp MPC hike after inflation breached the tolerance band, points to strong Q2 FY27 growth, firmer exports, a manageable current-account gap and renewed portfolio inflows. It also notes a lower combined fiscal deficit in H1 FY27 and an AI-assisted study of ~1.08 lakh ombudsman complaints.",
+   "source": "Indian Masterminds",
+   "url": "https://indianmasterminds.com/news/rbi-bulletin-december-2026-inflation-global-liquidity-indian-economy-261193/",
+   "date": "2026-12-24"
+  },
+  {
+   "feed": "markets",
+   "category": "Commodities",
+   "region": "Global",
+   "importance": 2,
+   "tickers": [
+    "BTC-USD",
+    "IBIT",
+    "GBTC",
+    "FBTC"
+   ],
+   "headline": "US spot bitcoin ETFs head for their first year of net outflows, about $7.45bn",
+   "summary": "Farside data through 24 December show $7.45bn of 2026 net outflows, led by GBTC ($3.29bn), IBIT ($2.43bn) and FBTC ($2.16bn), after $35bn and $21bn of inflows in 2024 and 2025; November's $6.2bn exit was the worst month on record. Spot ether ETFs lost $1.71bn on the year.",
+   "source": "Cryptonews",
+   "url": "https://cryptonews.com/news/us-spot-bitcoin-etfs-first-annual-net-outflow-2026/",
+   "date": "2026-12-26"
+  },
+  {
+   "feed": "markets",
+   "category": "Hidden / social",
+   "region": "Global",
+   "importance": 1,
+   "tickers": [
+    "BTC-USD"
+   ],
+   "headline": "Polymarket gives about 71% odds that bitcoin settles between $48,000 and $50,000 today",
+   "summary": "The 27 December bitcoin price market on Polymarket priced the $48-50k band at about 71 cents, with $50-52k near 20%, on modest volume of about $55k. Bitcoin traded near $49,200 in the dashboard's latest data, down 1.3% on the day.",
+   "source": "Polymarket",
+   "url": "https://polymarket.com/event/bitcoin-price-on-december-27-2026",
+   "date": "2026-12-26"
+  },
+  {
+   "feed": "markets",
+   "category": "Analyst calls",
+   "region": "US",
+   "importance": 2,
+   "tickers": [
+    "TSLA"
+   ],
+   "headline": "Brokers' Tesla Q4 delivery calls run 482,500-510,000, above a 477,000 consensus, ahead of the ~2 January report",
+   "summary": "Goldman (~510k), Deutsche Bank (495k), UBS (~485k), Morgan Stanley (484,661) and Piper Sandler (~482.5k) all sit above the Visible Alpha consensus of about 477,000. Tesla is expected to publish Q4 production and deliveries around 2 January 2027.",
+   "source": "Tesla Newswire",
+   "url": "https://teslanewswire.com/articles/tesla-q4-2026-delivery-estimates-deutsche-bank-495000-ubs-485000-piper-sandler-482500-consensus-dec-2026",
+   "date": "2026-12-22"
+  },
+  {
+   "feed": "markets",
+   "category": "Commodities",
+   "region": "US",
+   "importance": 2,
+   "tickers": [
+    "VST",
+    "PEG",
+    "DUK",
+    "CEG"
+   ],
+   "headline": "US nuclear operators plan about 1,049 MW of uprates by 2034, mostly to serve data-centre demand",
+   "summary": "EIA survey data show about 60% of planned uprates are in PJM, led by Vistra's Perry plant (213 MW) and PSEG's Salem 2 (110 MW), with Duke's Catawba and McGuire units also large contributors. Constellation's uprates tied to Google and Amazon power deals are not yet in the data.",
+   "source": "World Nuclear News",
+   "url": "https://world-nuclear-news.org/articles/plant-uprates-expected-to-add-1049-mw-to-us-grid",
+   "date": "2026-12-23"
+  },
+  {
+   "feed": "markets",
+   "category": "IPO / capital markets",
+   "region": "India",
+   "importance": 1,
+   "tickers": [
+    "^NSEI"
+   ],
+   "headline": "Update: India's year-end listings line up, with Anjali LabTech on Monday and Sagar Defence and two others on 30 December",
+   "summary": "Besides the four issues opening Monday (Oswal Cables, Transline, Shriram Food, Conceptia), Anjali LabTech lists on 28 December, Sagar Defence Engineering, Supreet Chemicals and Krishna Buildspace on 30 December, and NDR InvIT units on 31 December. Only Anjali's date was exchange-confirmed at publication.",
+   "source": "NiftyTrader",
+   "url": "https://www.niftytrader.in/markets/upcoming-ipos-next-week-dec-28-2026/",
+   "date": "2026-12-26"
+  },
+  {
+   "feed": "markets",
+   "category": "Market move",
+   "region": "India",
+   "importance": 1,
+   "tickers": [
+    "^NSEBANK",
+    "^NSEI"
+   ],
+   "headline": "Bank Nifty posts a second weekly loss after slipping from record highs; 62,300 seen as support",
+   "summary": "Bank Nifty fell about 1.5% on the week to 62,977 as PSU banks led losses amid higher global yields and Fed worries. Analysts cited by Goodreturns flag support at 62,300 and 61,500 and resistance near 64,000, with Nifty support at 24,950-25,000.",
+   "source": "Goodreturns",
+   "url": "https://www.goodreturns.in/news/indian-stock-market-outlook-next-week-december-28-january-1-sensex-nifty-to-face-fresh-selling-pr-1556605.html",
+   "date": "2026-12-26"
+  },
+  {
+   "feed": "markets",
+   "category": "Macro data",
+   "region": "Japan",
+   "importance": 1,
+   "tickers": [
+    "^N225",
+    "JPY=X"
+   ],
+   "headline": "Japan's November housing starts rise 4.9% y/y and construction orders 24.2%, as gold holds near $3,640",
+   "summary": "Japan's housing data beat the 0.4% forecast after a 10% drop the prior month, while construction orders slowed from +39.9%. The Rio Times briefing also notes Brazil's central bank held the Selic at 13.75% this month and lists Japan's November industrial output and retail sales as due Sunday night.",
+   "source": "Rio Times",
+   "url": "https://www.riotimesonline.com/global-economy-briefing-december-26-2026",
+   "date": "2026-12-26"
+  },
+  {
+   "feed": "markets",
+   "category": "Week ahead",
+   "region": "Global",
+   "importance": 2,
+   "tickers": [],
+   "headline": "This week: Asia reopens Monday with Japan's November output and India's November IIP; China NPC 28-31 Dec; FOMC minutes 30 Dec; Tesla deliveries ~2 Jan",
+   "summary": "Japan's industrial production and retail sales print around Monday's Tokyo open and India's November IIP is due 28 December (October was +13.2%). China's legislature meets 28-31 December on AI and financial laws, $183bn of US 2-, 5- and 7-year notes are auctioned 28-29 December, FOMC minutes land 30 December at 2pm ET, and the chip-export bill deadline is 1 January.",
+   "source": "DD News",
+   "url": "https://ddnews.gov.in/en/indias-industrial-production-growth-surges-to-13-2-in-october-2026-manufacturing-expands-14-3/",
+   "date": "2026-11-30"
+  },
+  {
+   "feed": "ai",
+   "category": "Industry",
+   "region": "Microsoft",
+   "importance": 2,
+   "tickers": [
+    "MSFT"
+   ],
+   "headline": "Microsoft says AI agents largely rebuilt the Windows 11 Photos gallery, now on hundreds of millions of PCs",
+   "summary": "Microsoft's Jeff Teper said the team rewrote the Photos gallery in 1,021 commits over five weeks, starting with Claude Code and moving to GitHub Copilot, using Anthropic and OpenAI models; Microsoft later said the commit count was for the prototype. Windows Latest reports agents are also helping build OneDrive and SharePoint.",
+   "source": "Windows Latest",
+   "url": "https://www.windowslatest.com/2026/12/27/microsoft-says-ai-coded-software-is-already-on-hundreds-of-millions-of-windows-11-pcs-by-default-and-ai-agents-now-help-build-onedrive-and-sharepoint/",
+   "date": "2026-12-27"
+  },
+  {
+   "feed": "ai",
+   "category": "Policy & safety",
+   "region": "China",
+   "importance": 2,
+   "tickers": [
+    "0268.HK",
+    "600588.SS"
+   ],
+   "headline": "China sees its first reported cases in the global wave of AI-assisted attacks on financial systems",
+   "summary": "Caixin ties the Christmas Eve intrusions at 50+ payment firms to a wave of AI-assisted attacks on financial systems since late September that has hit Europe, the US, Japan, Korea and others. Chinese banks have asked corporate clients to add approval steps for online transfers.",
+   "source": "Business Standard (Bloomberg/Caixin)",
+   "url": "https://www.business-standard.com/world-news/ai-driven-cyberattacks-hit-china-s-payment-firms-on-christmas-eve-126122700172_1.html",
+   "date": "2026-12-27"
+  },
+  {
+   "feed": "ai",
+   "category": "Policy & safety",
+   "region": "South Korea",
+   "importance": 2,
+   "tickers": [],
+   "headline": "South Korea's customs agency says a suspected AI-powered hack exposed data of about 860,000 travellers",
+   "summary": "The Korea Customs Service said its online traveller-declaration system was breached, with names, birth dates, partial passport numbers and declaration details reportedly exposed; access was detected and blocked. It adds to a run of AI-assisted intrusions against Korean institutions this year.",
+   "source": "CTV News (Reuters)",
+   "url": "https://www.ctvnews.ca/sci-tech/article/south-korea-says-suspected-ai-hack-exposes-data-of-860000-travellers/",
+   "date": "2026-12-25"
+  },
+  {
+   "feed": "ai",
+   "category": "Open source",
+   "region": "Ant Group / inclusionAI",
+   "importance": 2,
+   "tickers": [],
+   "headline": "inclusionAI releases Ling-3.3-flash, a 560B-parameter MoE with 25B active and 1M-token context, under MIT",
+   "summary": "Ant Group's inclusionAI published weights for the multimodal hybrid-linear MoE (512 routed experts, eight active per token) handling text, images and video. It reports higher benchmark scores than Ling-3.2-flash.",
+   "source": "AI Weekly",
+   "url": "https://aiweekly.co/alerts/inclusionais-ling-33-flash-560b-moe-25b-active-1m-context",
+   "date": "2026-12-25"
+  },
+  {
+   "feed": "ai",
+   "category": "GitHub / open source",
+   "region": "GitHub",
+   "importance": 1,
+   "tickers": [],
+   "headline": "Weekly GitHub trending: agent-directed film tool cinetic, Google's GNM human models and reverse-api-engineer",
+   "summary": "Leonxlnx/cinetic, which has a coding agent produce launch films from code, gained about 9,300 stars this week, ahead of google/GNM (~7,800) and kalil0321/reverse-api-engineer (~5,000), which turns websites into typed API clients for coding agents. HKUDS's Vibe-Trading agent and NVIDIA's garak LLM scanner also made the list.",
+   "source": "GitStock",
+   "url": "https://gitstock.org/trending/weekly/2026-12-26",
+   "date": "2026-12-26"
+  },
+  {
+   "feed": "ai",
+   "category": "Industry",
+   "region": "Microsoft",
+   "importance": 1,
+   "tickers": [
+    "MSFT"
+   ],
+   "headline": "Windows 11 now requires a Microsoft 365 subscription for Notepad's writing tools and Paint's Image Creator",
+   "summary": "Windows Latest found Notepad's Write, Rewrite and Summarize and Paint's Image Creator now need a Microsoft account sign-in plus a paid subscription, while Paint's generative erase and background removal stay free. The change ends decades of account-free use for both apps' AI features.",
+   "source": "Windows Latest",
+   "url": "https://www.windowslatest.com/2026/12/22/paint-and-notepad-have-been-account-free-since-windows-1-0-but-windows-11-now-wants-a-microsoft-account-before-you-can-use-their-ai-tools/",
+   "date": "2026-12-24"
+  },
+  {
+   "feed": "ai",
+   "category": "Industry",
+   "region": "Research",
+   "importance": 1,
+   "tickers": [],
+   "headline": "RSIBench: Claude Opus 5 posts the biggest gain when frontier agents rewrite their own harnesses",
+   "summary": "A new benchmark testing seven frontier models on improving their own agent harnesses found an average held-out lift of 3.75 points; Claude Opus 5 led at +8.33 and improved in all four domains, while GPT-5.5 gained 0.55 and lost ground on held-out tasks.",
+   "source": "AI Weekly",
+   "url": "https://aiweekly.co/alerts/rsibench-7-agents-rewrite-harnesses-375pp-mean-lift",
+   "date": "2026-12-25"
+  },
+  {
+   "feed": "ai",
+   "category": "Industry",
+   "region": "Newsletters",
+   "importance": 1,
+   "tickers": [],
+   "headline": "Newsletter focus: AI-assisted attacks on finance, data-centre power rules and agent liability",
+   "summary": "Holiday digests are dominated by AI-assisted cyber incidents, New York's new data-centre renewable and permitting rules, India's consultation on liability for autonomous agents, and OpenAI's paid-plan sound generation.",
+   "source": "ai.info Daily",
+   "url": "https://ai.info/daily/2026-12-26",
+   "date": "2026-12-26"
+  }
+ ]
+}
