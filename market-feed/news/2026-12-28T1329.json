@@ -1,0 +1,383 @@
+{
+ "run_at": "2026-12-28T13:29:00Z",
+ "market_brief": "Geopolitics returned on Monday: the US struck military targets in Havana, and the market is digesting the chip export law that takes effect on 1 January. Nasdaq futures fell about 1% before the open, with Nvidia, Intel and Micron down about 3% premarket and rare-earth miners up as much as 10%. The reference US closes are still Thursday's (S&P 500 7,430.93, SOX -4.3% on the week). Asia closed lower: Hang Seng -1.2% at 22,383 (SMIC and Hua Hong -5% to -6%) and KOSPI -2.0%, while Europe was flat with ASML lagging. India finished up about 0.4% (Nifty 25,391) despite November IIP slowing to 2.8%. In other markets, BTC is below $48k (file: $48,255, -2.1%), gold is $3,619 (-0.8%), Brent is near $90.7 (the file shows $88.41 around the roll) as Iran sets seven preconditions for talks, USD/JPY is 162.5 (intervention zone), DXY 106.25 and the US 10-year 5.03%, with January Fed-hike odds near 85% ahead of Wednesday's minutes.",
+ "ai_brief": "The AI debate is about access: Anthropic's plan to block pre-training questions in its next Opus is drawing criticism from Nvidia, Hugging Face and LeCun, and developers are answering with 'no Claude' licenses. Jensen Huang says Nvidia will become a frontier-model company, and Z.ai released the weights of its 754B GLM-5.4. On funding, Databricks raised $4bn at $236bn, and Amazon is reportedly in talks to let OpenAI and Meta agents shop its store.",
+ "items": [
+  {
+   "feed": "markets",
+   "category": "Policy / trade",
+   "region": "US / Cuba",
+   "importance": 3,
+   "tickers": [
+    "ES=F",
+    "NQ=F"
+   ],
+   "headline": "US carries out a 'precision strike' on military targets in Havana",
+   "summary": "President Trump said US forces hit a military facility and naval shipyard in Havana tied to Cuba's drone and missile programme, after weeks of tension and tighter oil sanctions. The strike adds a second geopolitical risk alongside the Iran conflict going into year-end.",
+   "source": "Al Jazeera",
+   "url": "https://www.aljazeera.com/news/2026/12/28/trump-says-us-launched-strike-against-cuba",
+   "date": "2026-12-28"
+  },
+  {
+   "feed": "markets",
+   "category": "Market move",
+   "region": "US",
+   "importance": 3,
+   "tickers": [
+    "NQ=F",
+    "NVDA",
+    "MU",
+    "INTC",
+    "AMD"
+   ],
+   "headline": "Nasdaq futures fall about 1% on the Cuba strike and the chip law; Nvidia, Intel and Micron down 2.7-3.3% premarket",
+   "summary": "By 6:41am ET Nasdaq 100 futures were down about 1%, S&P 500 futures 0.55% and Dow futures 0.4%, with VIX futures jumping. The first full session since the chip-bill reversal tests last week's Santa-rally gains (S&P 500 +3.3% on the week).",
+   "source": "Reuters via Yahoo Finance",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/us-stock-futures-dip-china-120107192.html",
+   "date": "2026-12-28"
+  },
+  {
+   "feed": "markets",
+   "category": "Company action",
+   "region": "US",
+   "importance": 2,
+   "tickers": [
+    "MP",
+    "CRML",
+    "USAR"
+   ],
+   "headline": "Rare-earth miners jump premarket on China retaliation fears: Critical Metals +10.5%, USA Rare Earth +9.1%, MP Materials +3.1%",
+   "summary": "Traders bid up US rare-earth names as Beijing's reported consideration of an export ban, should the chip law take effect, puts domestic supply back in focus. Airlines also slipped premarket on the Cuba strike.",
+   "source": "Reuters via Yahoo Finance",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/us-stock-futures-dip-china-120107192.html",
+   "date": "2026-12-28"
+  },
+  {
+   "feed": "markets",
+   "category": "Market move",
+   "region": "Hong Kong",
+   "importance": 2,
+   "tickers": [
+    "^HSI",
+    "0981.HK",
+    "1347.HK",
+    "1810.HK"
+   ],
+   "headline": "Update: Hang Seng closes 313 points lower at 22,383 as SMIC and Hua Hong fall 5-6%",
+   "summary": "The index ended a five-day winning streak, with Xiaomi down nearly 5%, Kuaishou 4% and Tencent 2%; southbound flows turned to a small net outflow. A Quam Securities strategist flagged 22,000 as the support level to watch.",
+   "source": "Longbridge",
+   "url": "https://longbridge.com/en/news/309871768",
+   "date": "2026-12-28"
+  },
+  {
+   "feed": "markets",
+   "category": "Market move",
+   "region": "Europe",
+   "importance": 2,
+   "tickers": [
+    "^STOXX",
+    "ASML",
+    "PRY.MI"
+   ],
+   "headline": "European shares flat after Christmas: energy up, tech down 0.6%, ASML the STOXX 600's worst performer",
+   "summary": "The STOXX 600 was near 659 in thin trade with London closed; ASML fell about 1.7% on the US chip law while energy rose with oil. Prysmian agreed to buy TKH Group's optical-fibre business for an enterprise value of €225m.",
+   "source": "Reuters via Business Recorder",
+   "url": "https://www.brecorder.com/news/40455634/european-shares-muted-as-energy-gains-offset-tech-losses",
+   "date": "2026-12-28"
+  },
+  {
+   "feed": "markets",
+   "category": "Market move",
+   "region": "India",
+   "importance": 2,
+   "tickers": [
+    "^BSESN",
+    "^NSEI"
+   ],
+   "headline": "Update: Sensex and Nifty close 0.4% higher after recovering from the early PSU-bank sell-off",
+   "summary": "Sensex ended at 82,519 (+0.41%) and Nifty at 25,391 (+0.44%), led by Max Healthcare, Dr Reddy's, Adani Ports and Tech Mahindra; Tata Consumer, Shriram Finance and Adani Enterprises lagged. Small caps slipped 0.4%.",
+   "source": "Kotak Neo",
+   "url": "https://www.kotakneo.com/news/market-news/closing-bell-28-december-2026-bse-sensex-and-nifty-50-finish-higher-after-recovering-from-early-losses/",
+   "date": "2026-12-28"
+  },
+  {
+   "feed": "markets",
+   "category": "Macro data",
+   "region": "India",
+   "importance": 2,
+   "tickers": [
+    "^NSEI"
+   ],
+   "headline": "India's November industrial output growth slows to 2.8% from a revised 14.2% in October",
+   "summary": "Manufacturing grew 2.8% and power 9.8%, while mining contracted 4.7%; April-November growth is 7.1% versus 4.1% a year earlier. The sharp drop partly reflects October's festive-season base.",
+   "source": "Deccan Herald",
+   "url": "https://www.deccanherald.com/business/indias-industrial-production-growth-slips-to-28-in-november-govt-data-shows-4270018",
+   "date": "2026-12-28"
+  },
+  {
+   "feed": "markets",
+   "category": "Central bank",
+   "region": "US",
+   "importance": 2,
+   "tickers": [
+    "^IRX",
+    "^TNX"
+   ],
+   "headline": "Futures price about 85% odds of a January Fed hike, which would be the first January move since 2006",
+   "summary": "CME FedWatch odds have risen about 20 points in a month after November core PCE came in at 3.4% year on year. Wednesday's FOMC minutes for the December hike (to 4.00-4.25%) are the next test.",
+   "source": "Seoul Economic Daily",
+   "url": "https://en.sedaily.com/world/2026/12/28/fed-seen-lifting-rates-in-january-for-first-time-in-21-years",
+   "date": "2026-12-28"
+  },
+  {
+   "feed": "markets",
+   "category": "FX",
+   "region": "Japan",
+   "importance": 2,
+   "tickers": [
+    "JPY=X"
+   ],
+   "headline": "Update: USD/JPY breaks last week's 161.98 cap to trade near 162.5 despite hawkish BoJ minutes",
+   "summary": "The yen weakened even after a BoJ board member warned that delaying hikes carried 'considerable risk', in thin trading with London shut. Japan has intervened twice this year, and Finance Minister Katayama has pledged 'decisive action'.",
+   "source": "FX Leaders",
+   "url": "https://www.fxleaders.com/news/2026/12/28/usd-jpy-forecast-dollar-hits-162-45-as-boj-hike-talk-fails-to-lift-yen/",
+   "date": "2026-12-28"
+  },
+  {
+   "feed": "markets",
+   "category": "Commodities",
+   "region": "Middle East",
+   "importance": 2,
+   "tickers": [
+    "BZ=F",
+    "CL=F"
+   ],
+   "headline": "Update: Brent holds near $90.7 as Iran lists seven conditions before reopening Hormuz or resuming talks",
+   "summary": "Tehran's conditions include an end to hostilities, lifting the US naval blockade and oil sanctions, and releasing frozen assets; four tankers caught fire after hitting mines near Hormuz on Saturday. One analyst sees Brent ranging $84-102 until talks clarify.",
+   "source": "Reuters via Arab News",
+   "url": "https://www.arabnews.com/energy/brent-futures-edge-lower-as-hopes-of-us-iran-talks-offset-tanker-attacks-3018003",
+   "date": "2026-12-28"
+  },
+  {
+   "feed": "markets",
+   "category": "Crypto",
+   "region": "Global",
+   "importance": 2,
+   "tickers": [
+    "BTC-USD",
+    "ETH-USD"
+   ],
+   "headline": "Bitcoin slips below $48,000 after the Cuba strike as sentiment stays in 'extreme fear'",
+   "summary": "BTC fell about 3% intraday. Some analysts on social media see $40,000 or lower as a possible cycle bottom, including CryptoQuant's founder.",
+   "source": "CCN via Yahoo Finance",
+   "url": "https://finance.yahoo.com/markets/crypto/articles/bitcoin-falls-below-48k-trump-115216072.html",
+   "date": "2026-12-28"
+  },
+  {
+   "feed": "markets",
+   "category": "Hidden / social",
+   "region": "US / Cuba",
+   "importance": 1,
+   "tickers": [],
+   "headline": "Polymarket's 'US strike on Cuba in December' contract settles Yes after about $9.4m of volume",
+   "summary": "Prediction-market traders had a live market on the strike, which resolved Yes on Trump's announcement. That contrasts with last week's Kalshi miss on the chip bill signing.",
+   "source": "CCN via Yahoo Finance",
+   "url": "https://finance.yahoo.com/markets/crypto/articles/bitcoin-falls-below-48k-trump-115216072.html",
+   "date": "2026-12-28"
+  },
+  {
+   "feed": "markets",
+   "category": "Company action",
+   "region": "Singapore / US",
+   "importance": 2,
+   "tickers": [
+    "NVDA"
+   ],
+   "headline": "Lawmakers want more Nvidia executives and Treasury Secretary Bessent to testify on Megaspeed",
+   "summary": "Reuters says scrutiny of Nvidia's links to Megaspeed, the firm charged in Singapore over diverted servers, is widening after Jensen Huang and Commerce Secretary Lutnick testified. It adds headline risk to Nvidia as the chip law takes effect.",
+   "source": "Reuters via Yahoo Finance",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/us-stock-futures-dip-china-120107192.html",
+   "date": "2026-12-28"
+  },
+  {
+   "feed": "markets",
+   "category": "Analyst calls",
+   "region": "India",
+   "importance": 1,
+   "tickers": [
+    "LUMAXTECH.NS"
+   ],
+   "headline": "Motilal Oswal initiates Lumax Auto Technologies at Buy with a ₹3,250 target; stock hits a record",
+   "summary": "The broker values the auto-parts maker at 35x December 2028 EPS and forecasts a 31% earnings CAGR over FY26-29. The stock is up about 55% from its October low.",
+   "source": "Business Standard",
+   "url": "https://www.business-standard.com/markets/news/lumax-auto-hits-new-high-up-55-from-oct-low-mofsl-initiates-buy-rating-126122800213_1.html",
+   "date": "2026-12-28"
+  },
+  {
+   "feed": "markets",
+   "category": "Macro data",
+   "region": "India",
+   "importance": 1,
+   "tickers": [],
+   "headline": "India's money markets face a year-end funding test, with ₹6.7 lakh crore of CDs maturing by March",
+   "summary": "RBI's latest data showed net liquidity injection of about ₹3.84 lakh crore, with the call rate at 6.15%. Large repo maturities fall due on 30 and 31 December, and RBI has reportedly discussed the strain with banks.",
+   "source": "ABC Live",
+   "url": "https://abclive.in/2026/12/28/india-year-end-funding-squeeze-28-december-2026",
+   "date": "2026-12-28"
+  },
+  {
+   "feed": "markets",
+   "category": "Week ahead",
+   "region": "Global",
+   "importance": 2,
+   "tickers": [],
+   "headline": "Rest of the week: US goods trade and Dallas Fed today, Case-Shiller Tuesday, FOMC minutes and China PMIs Wednesday, chip law effective 1 January",
+   "summary": "US markets close for New Year's Day on Thursday, the day the Export Controls Modernization Act becomes law. Watch for any Chinese rare-earth response and yen intervention in thin holiday trade.",
+   "source": "E8 Markets",
+   "url": "https://blog.e8markets.com/article/two-us-data-releases-to-watch-as-2026-trading-winds-down",
+   "date": "2026-12-28"
+  },
+  {
+   "feed": "ai",
+   "category": "Policy & safety",
+   "region": "Anthropic",
+   "importance": 3,
+   "tickers": [],
+   "headline": "Backlash grows over Anthropic's plan to block LLM pre-training queries in its next Opus model",
+   "summary": "Anthropic said on 18 December that its next Opus will route questions on pre-training methods to an older model, citing 'compute multiplier' risks. Critics including Nvidia, Hugging Face's CEO and Yann LeCun object; an 'MIT + NO CLAUDE' license repo reportedly gained about 9,900 GitHub stars over the weekend.",
+   "source": "UkrMedia News",
+   "url": "https://ukrmedia.news/en/science-tech/anthropic-claude-opus-pretraining-block-backlash/",
+   "date": "2026-12-28"
+  },
+  {
+   "feed": "ai",
+   "category": "Industry",
+   "region": "Nvidia",
+   "importance": 2,
+   "tickers": [
+    "NVDA"
+   ],
+   "headline": "Jensen Huang says Nvidia will become a 'frontier AI model company'",
+   "summary": "On the No Priors podcast, Huang said Nvidia is building language, physical-AI, robotics and biology models and will co-develop foundation models with Mistral, Perplexity and Cognition. Commentators note this puts Nvidia in competition with some of its largest customers.",
+   "source": "Sulat",
+   "url": "https://news.sulat.com/2026/12/24/nvidia-frontier-models/",
+   "date": "2026-12-24"
+  },
+  {
+   "feed": "ai",
+   "category": "Open source",
+   "region": "Zhipu / Z.ai",
+   "importance": 2,
+   "tickers": [],
+   "headline": "Z.ai publishes GLM-5.4 weights: a 754B loop-transformer flagship",
+   "summary": "Z.ai says GLM-5.4 reuses its layers and performs like a 2-3T-parameter model, though the model card gives no benchmarks or license terms. It is also in Z.ai's Coding Plan with vision support.",
+   "source": "Let's Data Science",
+   "url": "https://letsdatascience.com/news/zai-releases-glm-54-weights-its-first-loop-transformer-flags-f32a3505",
+   "date": "2026-12-23"
+  },
+  {
+   "feed": "ai",
+   "category": "Capital markets",
+   "region": "Databricks",
+   "importance": 2,
+   "tickers": [],
+   "headline": "Week's AI funding: Databricks raises $4bn at a $236bn valuation; Cyera $1bn at $20bn",
+   "summary": "The Databricks round was led by TPG, and the Cyera round by Cyberstarts. Karman Industries raised a $320m Series B at a $1.6bn valuation, per The AI Insider's weekly tally.",
+   "source": "The AI Insider",
+   "url": "https://theaiinsider.tech/2026/12/28/the-ai-insider-funding-pulse-8/",
+   "date": "2026-12-28"
+  },
+  {
+   "feed": "ai",
+   "category": "Industry",
+   "region": "Amazon",
+   "importance": 2,
+   "tickers": [
+    "AMZN",
+    "META"
+   ],
+   "headline": "Amazon is reportedly in early talks to let OpenAI and Meta shopping agents into its store",
+   "summary": "The FT says customer data and commissions are unresolved, and Amazon blocked Meta's Muse agent in September. BrightEdge data shows Amazon's share of ChatGPT's US shopping citations fell sharply around Cyber Monday.",
+   "source": "Ecomdaily (citing FT)",
+   "url": "https://ecomdaily.com/news/amazon-in-talks-to-let-openai-and-meta-shopping-agents-into-its-store-with-customer-data-and-commissions-still-unsettled-ft-reports/",
+   "date": "2026-12-26"
+  },
+  {
+   "feed": "ai",
+   "category": "Industry",
+   "region": "Nscale / Anthropic",
+   "importance": 2,
+   "tickers": [],
+   "headline": "Part of Nscale's Monarch campus for Anthropic in West Virginia collapsed in high winds before work was paused",
+   "summary": "The FT reports the steel collapse happened in early December, days before Nvidia-backed Nscale paused construction over financing problems. The story feeds wider worries about funding for the AI data-centre build-out.",
+   "source": "Quartz",
+   "url": "https://qz.com/nscale-anthropic-data-center-collapse-west-virginia-122226",
+   "date": "2026-12-22"
+  },
+  {
+   "feed": "ai",
+   "category": "Industry",
+   "region": "Epoch AI",
+   "importance": 1,
+   "tickers": [],
+   "headline": "Epoch: open models that run on a 48GB laptop trail the frontier by about 11 months",
+   "summary": "Epoch's capability-index analysis suggests local open-weight models are closing in on frontier performance with a lag of under a year.",
+   "source": "Epoch AI",
+   "url": "https://epoch.ai/data-insights/laptop-open-models-eci-gap",
+   "date": "2026-12-27"
+  },
+  {
+   "feed": "ai",
+   "category": "Open source",
+   "region": "Research",
+   "importance": 1,
+   "tickers": [
+    "Qwen"
+   ],
+   "headline": "Riemann-8K dataset from a Claude-assisted Lean formalization lifts a 27B Qwen model's theorem-proving scores",
+   "summary": "Researchers built 8,058 training examples from a 17m-line Lean formalization; fine-tuning reportedly raised miniF2F pass@4 from 39% to 70%.",
+   "source": "arXiv",
+   "url": "https://arxiv.org/abs/2612.32252",
+   "date": "2026-12-27"
+  },
+  {
+   "feed": "ai",
+   "category": "GitHub / open source",
+   "region": "GitHub",
+   "importance": 1,
+   "tickers": [],
+   "headline": "Trending repos: an anti-detect browser with an MCP server, phone-control for agents, and a Rust inference engine for Apple Silicon",
+   "summary": "Moltskin-Browser, lusor (real-phone control for agents) and inferrax (Rust/Metal inference) are among the fastest-rising AI repos this weekend.",
+   "source": "GitHub",
+   "url": "https://github.com/lusor-ai/lusor",
+   "date": "2026-12-28"
+  },
+  {
+   "feed": "ai",
+   "category": "Industry",
+   "region": "X / Hacker News",
+   "importance": 1,
+   "tickers": [
+    "Anthropic",
+    "OpenAI"
+   ],
+   "headline": "X and HN focus: the Claude Desktop device-check debate continues, plus a 'pulling up the ladder' essay on lab access limits",
+   "summary": "Discussion has shifted to the encrypted device-check binary and the lack of a telemetry opt-out, and to a deleted post by an Anthropic engineer on lethal use. A widely shared essay argues labs present competitive moats as safety policy.",
+   "source": "Hacker News",
+   "url": "https://news.ycombinator.com/item?id=51080837",
+   "date": "2026-12-28"
+  },
+  {
+   "feed": "ai",
+   "category": "Industry",
+   "region": "Japan",
+   "importance": 1,
+   "tickers": [],
+   "headline": "Japan's Sanseido picks 'gyurareru' (to be made obsolete by AI) as word of the year",
+   "summary": "The dictionary publisher chose the coined verb, though some native speakers say it is rarely heard in daily life.",
+   "source": "nippon.com",
+   "url": "https://www.nippon.com/en/articles/-/58275",
+   "date": "2026-12-27"
+  }
+ ]
+}
