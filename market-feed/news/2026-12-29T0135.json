@@ -1,0 +1,457 @@
+{
+ "run_at": "2026-12-29T01:35:00Z",
+ "market_brief": "The final week of 2026 opened with a shrug rather than a sell-off: the S&P 500 closed down just 0.16% at 7,418.97 and the Nasdaq down 0.38%, and the SOX finished up 0.84% after an intraday drop on the Cuba strike and the chip-export law, while the STOXX 600 rose about 0.7%. The pressure is in rates and the dollar: the US 10-year is at 5.04%, DXY at 106.4 (+0.3%) and USD/JPY at 162.7 (+0.55%), with about 83% odds of a January Fed hike before Wednesday's FOMC minutes; gold fell 1.1% to about $3,607 and bitcoin 1.4% to about $48,560. AI-infrastructure names (CoreWeave, Nebius, Oracle, Cerebras) were the weak spot after the FT's report on OpenAI's Q4 miss. In commodities, US natural gas collapsed about 20% to $2.75 on warm January forecasts and Brent eased to about $88-90 despite more mine strikes near Hormuz. Asia is rebounding at Tuesday's open (Nikkei +0.8%, KOSPI +1.3%, Hang Seng +0.75%), and India's rupee is at 93.5 per dollar.",
+ "ai_brief": "The FT report that OpenAI missed internal Q4 targets and burned $13.5bn in a quarter is the main AI-economics story, and it fed straight into AI-infrastructure stocks. Anthropic is still dominating developer discussion, with the Claude Desktop device-check removal and a widening Chinese pushback against its Opus pre-training policy. Security is the other theme: China's state banks were reportedly told to avoid foreign models, AI-assisted PaperCut zero-days appeared, and backdoored AdalFlow packages reached PyPI.",
+ "items": [
+  {
+   "feed": "markets",
+   "category": "Market move",
+   "region": "US",
+   "importance": 3,
+   "tickers": [
+    "^GSPC",
+    "^IXIC",
+    "^DJI",
+    "^SOX"
+   ],
+   "headline": "Update: Wall Street trims losses to close slightly lower; chip index ends 0.8% higher after a 1.8% intraday drop",
+   "summary": "The S&P 500 slipped 0.16% to 7,418.97, the Nasdaq 0.38% to 25,090.63 and the Dow 0.11%, well off session lows after Nasdaq futures had been down about 1% on the Cuba strike and the chip-export law. The STOXX 600 rose 0.4% to 661.52, leaving it up about 11% for 2026; the S&P is on track for roughly 8.5%.",
+   "source": "Reuters via NewsBreak",
+   "url": "https://www.newsbreak.com/reuters-555486/5094240955473-stocks-falter-on-chip-worries-yen-hits-five-month-low",
+   "date": "2026-12-28"
+  },
+  {
+   "feed": "markets",
+   "category": "Company action",
+   "region": "US",
+   "importance": 3,
+   "tickers": [
+    "CRWV",
+    "NBIS",
+    "ORCL",
+    "CBRS",
+    "NVDA"
+   ],
+   "headline": "AI-infrastructure stocks slide after FT reports OpenAI missed Q4 targets and burned $13.5bn",
+   "summary": "Cerebras fell about 8% (OpenAI was 34% of its Q3 revenue), while CoreWeave and Nebius lost about 4% and Oracle about 3% in morning trade. Cerebras had already dropped about 11% on 22 December when Congress passed the chip bill.",
+   "source": "Benzinga",
+   "url": "https://benzinga.com/trading-ideas/movers/26/12/64452238/cerebras-stock-slides-8-as-openai-worries-china-chip-curbs-weigh",
+   "date": "2026-12-28"
+  },
+  {
+   "feed": "markets",
+   "category": "Policy / trade",
+   "region": "China / US",
+   "importance": 3,
+   "tickers": [
+    "MP",
+    "USAR",
+    "^HSI"
+   ],
+   "headline": "Update: Beijing promises 'resolute countermeasures' over the US chip law, with no specific steps yet",
+   "summary": "Foreign Ministry spokeswoman Mao Ning said the legislation departs from an understanding between the two leaders; no rare-earth measure has been announced. The next marker is 10 January, when China's suspension of its broader rare-earth controls expires. Rare-earth names led US gainers again, with USA Rare Earth up about 13% at the close per Swingfolio.",
+   "source": "FX Broker Trust",
+   "url": "https://www.fxbrokertrust.com/insights/china-vows-to-counter-us-chip-act-as-rare-earth-test-nears",
+   "date": "2026-12-28"
+  },
+  {
+   "feed": "markets",
+   "category": "Central bank",
+   "region": "US",
+   "importance": 3,
+   "tickers": [
+    "^TNX",
+    "DX-Y.NYB",
+    "^FVX"
+   ],
+   "headline": "10-year Treasury holds above 5% as futures price about 83% odds of a January Fed hike",
+   "summary": "The 10-year ended near 5.04% and the 2-year near 4.85% (2s10s about 19bp) ahead of Wednesday's FOMC minutes, with at least two 2027 hikes priced per LSEG. Over the weekend President Trump called the Fed the country's 'most dangerous enemy' on Truth Social, which markets largely ignored.",
+   "source": "Admirals",
+   "url": "https://admiralmarkets.com/analytics/traders-blog/trump-fed-most-dangerous-enemy-snb-zero-rate",
+   "date": "2026-12-28"
+  },
+  {
+   "feed": "markets",
+   "category": "Macro data",
+   "region": "US",
+   "importance": 2,
+   "tickers": [
+    "^GSPC",
+    "DX-Y.NYB"
+   ],
+   "headline": "US goods trade deficit widens to $162.7bn, well beyond forecasts; Dallas Fed index turns negative",
+   "summary": "The November advance goods gap came in at -$162.7bn against a -$145bn consensus, and the Dallas Fed manufacturing index fell to -1.9 against 6.5 expected, though its production gauge rose to 20.2. Wholesale (+0.2%) and retail (-0.3%) inventories also undershot.",
+   "source": "Babypips",
+   "url": "https://www.babypips.com/news/daily-financial-forex-market-recap-2026-12-28",
+   "date": "2026-12-28"
+  },
+  {
+   "feed": "markets",
+   "category": "Macro data",
+   "region": "Japan",
+   "importance": 2,
+   "tickers": [
+    "JPY=X",
+    "^N225"
+   ],
+   "headline": "Update: USD/JPY reaches 162.7 after Japan's November output and retail sales both miss",
+   "summary": "Industrial production rose just 0.2% m/m against 1.5% expected and retail sales grew 2.2% y/y against 2.9%. The BoJ's December Summary of Opinions said the weak yen is becoming a bigger inflation driver but showed no consensus on the pace of hikes; the yen was the weakest major currency on Monday.",
+   "source": "Babypips",
+   "url": "https://www.babypips.com/news/daily-financial-forex-market-recap-2026-12-28",
+   "date": "2026-12-28"
+  },
+  {
+   "feed": "markets",
+   "category": "Market move",
+   "region": "Asia",
+   "importance": 2,
+   "tickers": [
+    "^N225",
+    "^KS11",
+    "^HSI",
+    "000660.KS"
+   ],
+   "headline": "Asia rebounds at Tuesday's open: Nikkei retakes 60,000, KOSPI up 1.3%, Hang Seng up 0.75%",
+   "summary": "The Nikkei opened 0.84% higher at about 60,451 and the KOSPI rose to about 5,207 as SK hynix gained around 3% and Kioxia 2%, recovering part of Monday's chip-law sell-off. The Hang Seng opened up 0.75% and the Hang Seng Tech index 1%, after Monday's 1.4% drop.",
+   "source": "TradingKey",
+   "url": "https://www.tradingkey.com/analysis/stocks/more/262363424-japan-south-korea-stocks-kospi-nikkei-softbank-skhynix-skhy-samsung-kioxia-ai-2027-tradingkey",
+   "date": "2026-12-29"
+  },
+  {
+   "feed": "markets",
+   "category": "Commodities",
+   "region": "Middle East",
+   "importance": 3,
+   "tickers": [
+    "BZ=F",
+    "CL=F"
+   ],
+   "headline": "Update: Brent settles 0.7% lower at $90.15 even as Iran says three more tankers hit mines near Hormuz",
+   "summary": "WTI fell 1.3% to $79.89 as a near-2% intraday spike faded. Iran's military said three more tankers hit mines east of the strait overnight, and its foreign ministry dismissed the reported US outreach as 'not diplomacy' because it leaves sanctions and the blockade in place.",
+   "source": "Worldwide News",
+   "url": "https://www.worldwidenews.ca/three-tankers-hit-mines-near-hormuz-tehran-rejects-talks/",
+   "date": "2026-12-28"
+  },
+  {
+   "feed": "markets",
+   "category": "Commodities",
+   "region": "US",
+   "importance": 2,
+   "tickers": [
+    "NG=F"
+   ],
+   "headline": "US natural gas craters below $3 as weekend weather models erase January heating demand",
+   "summary": "Henry Hub prompt futures fell from near $4 in mid-December to below $3/MMBtu, and the March/April 'widow-maker' spread turned negative. Lower 48 output averaged a record 115.8 Bcf/d so far in December, per Trading Economics.",
+   "source": "Natural Gas Intelligence",
+   "url": "https://naturalgasintel.com/news/natural-gas-futures-crater-as-warm-january-forecasts-flip-widow-maker-spread/",
+   "date": "2026-12-28"
+  },
+  {
+   "feed": "markets",
+   "category": "Commodities",
+   "region": "Global",
+   "importance": 1,
+   "tickers": [
+    "GC=F",
+    "SI=F"
+   ],
+   "headline": "Gold drops 1.4% to about $3,586 and silver 2.3% as the dollar and hike bets firm",
+   "summary": "Both metals gave back their Christmas Eve gains. Gold remains on course for its weakest year since 2013.",
+   "source": "Eurasia Business News",
+   "url": "https://eurasiabusinessnews.com/2026/12/29/stock-market-today-december-28-2026-cuba-strike-and-chip-bill-send-dow-and-nasdaq-lower/",
+   "date": "2026-12-28"
+  },
+  {
+   "feed": "markets",
+   "category": "Company action",
+   "region": "US",
+   "importance": 2,
+   "tickers": [
+    "COIN",
+    "BTC-USD"
+   ],
+   "headline": "Coinbase shares fall after a Christmas Day exploit drained corporate funds; customer funds unaffected",
+   "summary": "A deposit-processing bug let attackers withdraw company money. Coinbase has not given an amount, but on-chain tracker Lookonchain estimates about $86m, mostly USDC, or roughly 1% of its quarter-end cash.",
+   "source": "GuruFocus",
+   "url": "https://www.gurufocus.com/news/9273333/coin-stock-falls-after-hack-exposes-corporate-funds",
+   "date": "2026-12-28"
+  },
+  {
+   "feed": "markets",
+   "category": "Hidden / social",
+   "region": "Crypto",
+   "importance": 2,
+   "tickers": [
+    "BTC-USD"
+   ],
+   "headline": "On-chain watchers flag dormant Mt. Gox wallets moving about 34,358 BTC as bitcoin slips to about $48,600",
+   "summary": "Per Babypips, the transfer was worth roughly $1.66bn. Wallet moves like this are often read as preparation for creditor distributions, which adds to supply worries while sentiment is already weak; bitcoin was down about 1.9% on the day.",
+   "source": "Babypips",
+   "url": "https://www.babypips.com/news/daily-financial-forex-market-recap-2026-12-28",
+   "date": "2026-12-28"
+  },
+  {
+   "feed": "markets",
+   "category": "Policy / trade",
+   "region": "Italy",
+   "importance": 1,
+   "tickers": [
+    "STLA",
+    "GM",
+    "F"
+   ],
+   "headline": "Stellantis falls 3.7% after Italy asks it to update its national investment plan before 22 January talks",
+   "summary": "Industry Minister Adolfo Urso asked for revised Italy plans amid the European auto slump, and the government is preparing roughly $1.5bn of support for the sector. GM and Ford also fell.",
+   "source": "The Motley Fool",
+   "url": "https://fool.com/coverage/stock-market-today/2026/12/28/stock-market-today-dec-28-stellantis-slides-as-italy-asks-for-updated-national-investment-plan",
+   "date": "2026-12-28"
+  },
+  {
+   "feed": "markets",
+   "category": "Dollar & FX",
+   "region": "India",
+   "importance": 2,
+   "tickers": [
+    "INR=X",
+    "^NSEI"
+   ],
+   "headline": "Rupee slides 50 paise to a provisional 93.51 per dollar on year-end dollar demand",
+   "summary": "A firmer dollar, Brent near $90, US yields above 5% and thin liquidity all weighed. Analysts point to about $702bn of RBI reserves as support for a 2027 range of roughly 89-95.",
+   "source": "Particle",
+   "url": "https://particle.news/story/rupee-weakens-to-9351-on-yearend-dollar-surge",
+   "date": "2026-12-28"
+  },
+  {
+   "feed": "markets",
+   "category": "Hidden / social",
+   "region": "India",
+   "importance": 1,
+   "tickers": [
+    "^NSEI",
+    "^BSESN"
+   ],
+   "headline": "Flows: FPIs turn net buyers of ₹1,298 crore on Monday while DIIs sell ₹442 crore",
+   "summary": "Provisional exchange data still show FPIs net sellers of about ₹3,367 crore for December, against about ₹37,722 crore of DII buying.",
+   "source": "TapeTide",
+   "url": "https://tapetide.com/insight/reports/fii-dii-flows/2026-12",
+   "date": "2026-12-28"
+  },
+  {
+   "feed": "markets",
+   "category": "Analyst calls",
+   "region": "US / Asia",
+   "importance": 1,
+   "tickers": [
+    "AVGO",
+    "EBAY",
+    "CHA",
+    "FCEL",
+    "ULTA"
+   ],
+   "headline": "Analyst calls: Erste moves Broadcom to Buy and eBay to Hold; CLSA upgrades Chagee; Citi cuts its FuelCell target to $7.50",
+   "summary": "CLSA raised Chagee to Outperform with a $16 target, from $11. Citi cut its FuelCell target from $19 and stayed at Neutral, and Argus lifted Ulta Beauty to $715.",
+   "source": "Everhint",
+   "url": "https://www.everhint.com/analyst-ratings-december-28-2026-midday-update-last-24-hours-pacific-time/",
+   "date": "2026-12-28"
+  },
+  {
+   "feed": "markets",
+   "category": "IPO / capital markets",
+   "region": "Global",
+   "importance": 2,
+   "tickers": [
+    "NVDA",
+    "MRVL"
+   ],
+   "headline": "Global M&A tops $5.1tn in 2026, the second-highest year since 2002, led by AI deals",
+   "summary": "Citing LSEG, the piece lists SpaceX's $250bn purchase of xAI as the largest deal on record. Tech deals rose 31% to $1.09tn and cross-border deals 27% to $1.7tn.",
+   "source": "Quartz",
+   "url": "https://qz.com/global-merger-deal-value-tops-5-trillion-ai-deals-lead-122826",
+   "date": "2026-12-28"
+  },
+  {
+   "feed": "markets",
+   "category": "Week ahead",
+   "region": "Global",
+   "importance": 2,
+   "tickers": [],
+   "headline": "Rest of the week: Case-Shiller today, FOMC minutes and China PMIs Wednesday, chip law effective 1 January",
+   "summary": "The FOMC minutes are due Wednesday at 19:00 UTC; China's NBS manufacturing PMI is expected at 49.4 and non-manufacturing at 49.7. US markets close on 1 January, when the chip law takes effect, and China's rare-earth suspension lapses on 10 January.",
+   "source": "Trading Economics",
+   "url": "https://tradingeconomics.com/articles/12242026175241.htm",
+   "date": "2026-12-28"
+  },
+  {
+   "feed": "ai",
+   "category": "Capital markets",
+   "region": "OpenAI",
+   "importance": 3,
+   "tickers": [
+    "CRWV",
+    "ORCL",
+    "CBRS"
+   ],
+   "headline": "FT: OpenAI missed internal Q4 targets and burned $13.5bn in the quarter ahead of a planned 2027 IPO",
+   "summary": "Per the report, growth has slowed since annualised revenue reached about $50bn in the summer, and some investors doubt a floated valuation of about $1.25tn for a listing targeted in H1 2027. The story weighed on AI-infrastructure stocks on Monday.",
+   "source": "StockAnalysis (citing FT)",
+   "url": "https://stockanalysis.com/news/openai-burns-13-5b-trails-q4-targets/",
+   "date": "2026-12-28"
+  },
+  {
+   "feed": "ai",
+   "category": "Policy & safety",
+   "region": "Anthropic",
+   "importance": 2,
+   "tickers": [
+    "ANT"
+   ],
+   "headline": "Update: Anthropic removes the Claude Desktop device-check module; debate keeps Anthropic atop Hacker News",
+   "summary": "SiliconANGLE reports the module, which gathered device data to spot account farms and resellers, has been taken out. A 'trojan' thread on HN topped 2,000 points, and an employee's deleted post on Claude and lethal decisions also drew wide criticism.",
+   "source": "SiliconANGLE",
+   "url": "https://siliconangle.com/2026/12/28/anthropic-removes-claude-desktop-module-that-collected-user-device-data/",
+   "date": "2026-12-28"
+  },
+  {
+   "feed": "ai",
+   "category": "Industry",
+   "region": "China",
+   "importance": 2,
+   "tickers": [
+    "ANT"
+   ],
+   "headline": "Update: Ant's inclusionAI, WavPub and StartLux restrict Anthropic's access in protest at its Opus pre-training policy",
+   "summary": "The moves cover content access and open-source licensing, including a model license that reportedly excludes Claude. They respond to Anthropic's plan to bar external users from using its next Opus model for LLM pre-training research.",
+   "source": "TechFlow (citing IT Home)",
+   "url": "https://techflowpost.com/en-US/newsletter/151303/chinese-companies-counter-anthropic-shengpai-ant-inclusionai-origin-starhui",
+   "date": "2026-12-26"
+  },
+  {
+   "feed": "ai",
+   "category": "Policy & safety",
+   "region": "China",
+   "importance": 2,
+   "tickers": [],
+   "headline": "China's biggest state banks will raise 2027 cybersecurity budgets by 10-15% and have been told to avoid foreign AI models, Reuters reports",
+   "summary": "Sources told Reuters the increases reflect rising fears of AI-enabled hacking. The guidance adds to China's moves to keep foreign models out of critical systems.",
+   "source": "BNN Bloomberg (Reuters)",
+   "url": "https://www.bnnbloomberg.ca/business/technology/2026/12/28/chinese-banks-to-raise-cybersecurity-spending-in-2027-as-ai-hacking-fears-mount-sources-say-reuters-exclusive/",
+   "date": "2026-12-28"
+  },
+  {
+   "feed": "ai",
+   "category": "Policy & safety",
+   "region": "Anthropic / PaperCut",
+   "importance": 2,
+   "tickers": [],
+   "headline": "PaperCut says Anthropic researchers used Claude to reproduce zero-days exploited in AI-assisted attacks",
+   "summary": "The flaws hit PaperCut NG/MF print servers and are fixed in versions 26.0.8 and 25.0.15. It is another case of attackers and defenders both using models on live vulnerabilities.",
+   "source": "SecurityWeek",
+   "url": "https://www.securityweek.com/papercut-ng-mf-zero-days-exploited-in-ai-assisted-attacks/",
+   "date": "2026-12-28"
+  },
+  {
+   "feed": "ai",
+   "category": "GitHub / open source",
+   "region": "Open source",
+   "importance": 2,
+   "tickers": [],
+   "headline": "Nine backdoored AdalFlow releases with a credential stealer were pushed to PyPI on Christmas Eve",
+   "summary": "The supply-chain attack hit a popular LLM-app library. Developers who installed recent versions are advised to check their environments and rotate credentials.",
+   "source": "The Hacker News",
+   "url": "https://thehackernews.com/2026/12/nine-backdoored-adalflow-releases-on.html",
+   "date": "2026-12-28"
+  },
+  {
+   "feed": "ai",
+   "category": "GitHub / open source",
+   "region": "Open source",
+   "importance": 1,
+   "tickers": [],
+   "headline": "FastAPI adds built-in MCP support; commenters warn that global auth dependencies don't cover MCP tools",
+   "summary": "Python APIs can now expose endpoints as Model Context Protocol tools natively. Early users noted that security set at the app level must be applied to the MCP routes separately.",
+   "source": "Carly AI News digest",
+   "url": "https://www.usecarly.com/blog/ai-news-2026-12-28/",
+   "date": "2026-12-28"
+  },
+  {
+   "feed": "ai",
+   "category": "Capital markets",
+   "region": "Global",
+   "importance": 2,
+   "tickers": [],
+   "headline": "Crunchbase counts more than $600bn of AI equity funding in 2026, over double 2025",
+   "summary": "The year-end tally also shows record-sized rounds and IPOs, concentrated in a handful of frontier labs and infrastructure companies.",
+   "source": "Crunchbase News",
+   "url": "https://news.crunchbase.com/startups/biggest-funding-round-venture-year-ipo-records-2026-data/",
+   "date": "2026-12-28"
+  },
+  {
+   "feed": "ai",
+   "category": "Industry",
+   "region": "Morgan Stanley",
+   "importance": 2,
+   "tickers": [
+    "GEV"
+   ],
+   "headline": "Morgan Stanley lifts its 2026-28 US data-center power demand forecast to 116 GW from 97 GW",
+   "summary": "Per the note, it sees a 38-56 GW shortfall even after alternative power sources. The morning brief says GE Vernova's turbine backlog of about 116 GW compares with roughly 20 GW of annual output.",
+   "source": "456X Semi-AI Morning Brief",
+   "url": "https://456xresearch.substack.com/p/openai-burns-135b-tops-anthropics",
+   "date": "2026-12-28"
+  },
+  {
+   "feed": "ai",
+   "category": "Industry",
+   "region": "China",
+   "importance": 1,
+   "tickers": [
+    "BIDU",
+    "TCEHY",
+    "BABA"
+   ],
+   "headline": "Baidu, Tencent, Alibaba and ByteDance wind down standalone AI-agent platforms; Baidu AgentBuilder stops 31 December",
+   "summary": "The groups are folding agent-building tools into larger apps and 'workbench' products rather than running them as separate platforms.",
+   "source": "Pandaily",
+   "url": "https://pandaily.com/baidu-tencent-alibaba-bytedance-pull-back-standalone-ai-agent-platforms",
+   "date": "2026-12-28"
+  },
+  {
+   "feed": "ai",
+   "category": "Industry",
+   "region": "Google",
+   "importance": 1,
+   "tickers": [
+    "GOOGL"
+   ],
+   "headline": "Google will require permission for AI agents to use the DV360 and Ad Manager interfaces from January 2027",
+   "summary": "The policy covers automated browser access that reads or changes campaigns, and points developers to the official APIs instead; Google Ads is not covered.",
+   "source": "Let's Data Science",
+   "url": "https://letsdatascience.com/news/google-to-ban-ai-agents-from-its-ad-platforms-from-january-2-36cec848",
+   "date": "2026-12-22"
+  },
+  {
+   "feed": "ai",
+   "category": "Model launch",
+   "region": "OpenAI",
+   "importance": 1,
+   "tickers": [],
+   "headline": "OpenAI starts a third holiday reset of Codex usage limits",
+   "summary": "Codex lead Thibault Sottiaux said allowances began refilling at midnight UTC on 28 December. OpenAI has not said which plans qualify.",
+   "source": "Zeniteq",
+   "url": "https://www.zeniteq.com/news/openai-s-codex-lead-signals-third-holiday-reset-has-begun-cazgyb",
+   "date": "2026-12-28"
+  },
+  {
+   "feed": "ai",
+   "category": "Industry",
+   "region": "Research",
+   "importance": 1,
+   "tickers": [],
+   "headline": "Study of 1.4m preprints finds AI tools are standardising statistical methods across science",
+   "summary": "Preregistration claims and Holm corrections rose sharply, but by late 2026 the analysis plans were publicly available for only 21% of preregistration claims, down from 73% in 2024.",
+   "source": "The Decoder",
+   "url": "https://the-decoder.com/ai-agents-and-ai-assisted-peer-reviews-are-standardizing-statistical-methods-across-science/",
+   "date": "2026-12-28"
+  }
+ ]
+}
