@@ -1,0 +1,411 @@
+{
+ "run_at": "2026-12-30T07:26:00Z",
+ "market_brief": "Markets are marking time before today's FOMC minutes (19:00 GMT). The US 10-year closed at about 5.06% (+2.8bp in the data) and the dollar index is near 106.8, a 2026 high. Futures price about an 85% chance of a January hike, while Goldman sees January as the last one. Asia was mixed: chip makers fell before Friday's US export law, pulling the KOSPI down about 1% on its final session (SK Hynix -3.8%), while the Hang Seng rose 1.1% and the Nikkei 0.4%. In India the Sensex gave up a 758-point morning rally and the Nifty is flat near 25,250, despite a second day of FII buying. In commodities, natural gas fell 11% and Brent is near $86 after a large API crude build (part of the data's -3.7% is the contract roll), gold is up about 0.5% from a five-week low, and copper rose 2%.",
+ "ai_brief": "Policy dominates: five frontier-AI CEOs, including Amodei, Altman and Musk, will testify at a 9 February House hearing, and researchers from OpenAI and Anthropic allege safety cuts in court filings. Google says the Gemini code theft did not reach customer data, but it has not said whether weights were taken. Capital keeps flowing to robotics, with Physical Intelligence raising $1.5bn at $20.6bn and Ant's Robbyant about $896m. A report says Oracle is borrowing up to $15.7bn from Broadcom for OpenAI's Jalapeño chips.",
+ "items": [
+  {
+   "feed": "markets",
+   "category": "Market move",
+   "region": "India",
+   "importance": 3,
+   "tickers": [
+    "^NSEI",
+    "^BSESN"
+   ],
+   "headline": "Sensex gives up a 758-point morning gain; Nifty slips back to about 25,250",
+   "summary": "The Sensex hit 82,940 early on FII buying but was slightly lower by 11:20 IST, with the Nifty near 25,245. Caution before tonight's Fed minutes, higher US yields and the Cuba strikes weighed; pharma and metals lagged while IT and realty gained.",
+   "source": "Archyde",
+   "url": "https://www.archyde.com/sensex-erases-gains-cupid-falls-20-below-82-156/",
+   "date": "2026-12-30"
+  },
+  {
+   "feed": "markets",
+   "category": "Flows",
+   "region": "India",
+   "importance": 2,
+   "tickers": [
+    "USDINR"
+   ],
+   "headline": "FIIs buy ₹4,731 crore on Tuesday, a second day of buying, but 2026 still shows about ₹1.05 trillion of FPI outflows",
+   "summary": "Provisional data show FIIs net bought ₹4,731 crore on 29 December while DIIs sold ₹2,094 crore; the rupee closed near 93.57 per dollar. FPIs pulled ₹2.74 trillion in H1 and returned ₹1.68 trillion in H2, a second straight year of outflows above ₹1 trillion.",
+   "source": "Business Standard",
+   "url": "https://www.business-standard.com/markets/news/tale-of-two-halves-fpis-reverse-course-in-h2-2026-what-awaits-in-2027-126122900598_1.html",
+   "date": "2026-12-29"
+  },
+  {
+   "feed": "markets",
+   "category": "Market move",
+   "region": "Korea / Japan / Taiwan",
+   "importance": 2,
+   "tickers": [
+    "^KS11",
+    "^N225",
+    "^TWII"
+   ],
+   "headline": "KOSPI ends 2026 up 22.9% after a 1.2% final-day drop; Nikkei closes the year up about 21%",
+   "summary": "Korea's KOSPI fell 1.16% to 5,177.80 on its last session of the year, leaving it up 22.9% after a 101% first-half surge and a 39% second-half slide. The Nikkei rose 0.5% to 61,060 and the Taiex 0.8%; Korea is shut until 4 January.",
+   "source": "MLQ.ai",
+   "url": "https://mlq.ai/news/kospi-ends-2026-up-229-after-final-day-drop-nikkei-gains-21/",
+   "date": "2026-12-30"
+  },
+  {
+   "feed": "markets",
+   "category": "Market move",
+   "region": "Asia / US",
+   "importance": 2,
+   "tickers": [
+    "000660.KS",
+    "005930.KS",
+    "NVDA"
+   ],
+   "headline": "Chip stocks keep sliding before Friday's US export law: SK Hynix -3.8%, Samsung -3%",
+   "summary": "Memory makers led Seoul lower after Tuesday's US chip sell-off; Nvidia fell 1.2% and is down about 25% from its October high amid the Huang scandal. Hong Kong's Hang Seng rose about 1.1% and US futures edged higher.",
+   "source": "AP (via ClickOrlando)",
+   "url": "https://www.clickorlando.com/business/2026/12/30/asian-shares-are-mixed-after-a-pullback-in-major-tech-stocks-drags-wall-st-lower/",
+   "date": "2026-12-30"
+  },
+  {
+   "feed": "markets",
+   "category": "Central bank",
+   "region": "US",
+   "importance": 3,
+   "tickers": [
+    "^TNX",
+    "DX-Y.NYB"
+   ],
+   "headline": "Today 19:00 GMT: FOMC minutes; dots showed a 9-8 split on how high rates go in 2027",
+   "summary": "The Fed hiked 25bp to 4.00-4.25% on a 12-0 vote in December; nine officials saw 4.625% at end-2027 and eight saw 4.875%. Markets will look for how broadly officials back a January move, which futures price at about 85%.",
+   "source": "Traders4Traders",
+   "url": "https://traders4traders.com/blog/fomc-minutes-december-2026-nine-eight-split",
+   "date": "2026-12-28"
+  },
+  {
+   "feed": "markets",
+   "category": "Analyst calls",
+   "region": "US",
+   "importance": 2,
+   "tickers": [
+    "^IRX"
+   ],
+   "headline": "Goldman sees one last Fed hike in January, then a cut in November 2027",
+   "summary": "Goldman's David Mericle expects a final 25bp hike to 4.25-4.50% and a first cut late in 2027, while bond markets price roughly two and a half more hikes. The bank sees core PCE easing to 2.4% by end-2027 and puts 12-month recession odds at 20%.",
+   "source": "investingLive",
+   "url": "https://investinglive.com/central-banks/goldman-sees-one-more-fed-hike-then-a-november-cut-defying-bond-market-bets-for-2027/",
+   "date": "2026-12-29"
+  },
+  {
+   "feed": "markets",
+   "category": "Bonds",
+   "region": "Japan",
+   "importance": 1,
+   "tickers": [
+    "JP10Y"
+   ],
+   "headline": "JGB yields steady at the year's end; 10-year at 2.77% after a 71bp rise in 2026",
+   "summary": "The 10-year JGB yield slipped 1bp to 2.77% and the 2-year held at 1.91%, both up more than 70bp this year after BoJ hikes. The 30-year sits near 4.10%.",
+   "source": "New Straits Times (via Kiosk News)",
+   "url": "https://kiosknews.app/article/d22aba66d07c1b03",
+   "date": "2026-12-30"
+  },
+  {
+   "feed": "markets",
+   "category": "Commodities",
+   "region": "Global",
+   "importance": 3,
+   "tickers": [
+    "BZ=F",
+    "CL=F"
+   ],
+   "headline": "Update: Brent slips to about $86 as API reports an 8.5m-barrel US crude build",
+   "summary": "An API estimate of the largest US crude build since August outweighed continued tanker attacks near Hormuz; Brent (March contract) traded near $86 and WTI near $78. The dashboard's -3.7% Brent move partly reflects the switch to the next contract month.",
+   "source": "CNBC-TV18 (via TradingView)",
+   "url": "https://www.tradingview.com/news/cnbctv:3c6afb6ef094b:0/",
+   "date": "2026-12-30"
+  },
+  {
+   "feed": "markets",
+   "category": "Policy / trade",
+   "region": "US / Iran",
+   "importance": 2,
+   "tickers": [
+    "BZ=F"
+   ],
+   "headline": "Axios: Trump weighs resuming major combat against Iran within weeks",
+   "summary": "Per Axios, unnamed US officials say Trump is considering a return to large-scale operations, while Vance met Israel's national security adviser. Iran has not answered a written US proposal for direct talks; oil still fell on the day.",
+   "source": "investingLive",
+   "url": "https://investinglive.com/commodities/trump-weighs-return-to-major-iran-combat-but-oil-slips-below-90/",
+   "date": "2026-12-29"
+  },
+  {
+   "feed": "markets",
+   "category": "Commodities",
+   "region": "Global",
+   "importance": 2,
+   "tickers": [
+    "GC=F",
+    "SI=F"
+   ],
+   "headline": "Gold rebounds 0.7% to about $3,565 from a five-week low but heads for its worst year since 2013",
+   "summary": "Spot gold fell as low as $3,530.70 before recovering; it is down more than 17% in 2026 and about 36% below January's record as central banks hike. Silver rose about 1% to $41.55.",
+   "source": "Business Day (Reuters)",
+   "url": "https://www.businessday.co.za/markets/2026-12-30-gold-ticks-up-from-more-than-one-month-low-before-us-fed-meeting/",
+   "date": "2026-12-30"
+  },
+  {
+   "feed": "markets",
+   "category": "Company action",
+   "region": "US",
+   "importance": 2,
+   "tickers": [
+    "ORCL",
+    "AVGO"
+   ],
+   "headline": "Oracle reportedly borrowing up to $15.7bn from Broadcom to buy OpenAI's Jalapeño chips",
+   "summary": "The Information reports Broadcom will lend Oracle up to $15.7bn to buy OpenAI's custom inference chips, which Oracle could own and lease back to OpenAI. Reuters could not verify it; the firms had earlier disclosed an unnamed loan of the same size.",
+   "source": "MarketScreener (Reuters)",
+   "url": "https://www.marketscreener.com/news/oracle-borrowing-up-to-16-billion-to-buy-openai-s-jalape-o-chips-the-information-reports-ce7959d8dc8dff24",
+   "date": "2026-12-29"
+  },
+  {
+   "feed": "markets",
+   "category": "Company action",
+   "region": "US / Tanzania / China",
+   "importance": 1,
+   "tickers": [
+    "LZM",
+    "2245.HK"
+   ],
+   "headline": "Lifezone Metals agrees to sell its Kabanga nickel stake to China's Lygend for $831m",
+   "summary": "Lifezone signed an exclusive memorandum to sell its 84% of Tembo Nickel, with 60 days to agree definitive terms and Chinese, Hong Kong and Tanzanian approvals required. Its shares fell about 7% on Tuesday.",
+   "source": "Business Wire (via FinancialContent)",
+   "url": "https://www.financialcontent.com/article/bizwire-2026-12-29-lifezone-metals-announces-exclusive-memorandum-of-agreement-with-lygend-for-us831-million-sale-of-its-stake-in-kabanga-nickel-project",
+   "date": "2026-12-29"
+  },
+  {
+   "feed": "markets",
+   "category": "IPO / capital markets",
+   "region": "India",
+   "importance": 1,
+   "tickers": [
+    "SAGARDEF"
+   ],
+   "headline": "Sagar Defence lists about 7% above its IPO price; Supreet Chemicals up 8-9%, Krishna Buildspace up 3%",
+   "summary": "Sagar Defence Engineering opened at ₹105 on NSE against a ₹98 issue price, and Supreet Chemicals listed at ₹153-155 versus ₹142. Krishna Buildspace debuted at ₹140 against ₹136.",
+   "source": "Business Today",
+   "url": "https://www.businesstoday.in/markets/trending-stocks/story/sagar-defence-supreet-chemicals-shares-make-decent-debuts-krishna-buildspace-list-on-positive-note-576311-2026-12-30",
+   "date": "2026-12-30"
+  },
+  {
+   "feed": "markets",
+   "category": "Company action",
+   "region": "India",
+   "importance": 1,
+   "tickers": [
+    "JIOFIN.NS",
+    "INDIGO.NS",
+    "DIXON.NS"
+   ],
+   "headline": "Jio Allianz gets its general-insurance licence; IndiGo to fly abroad from Navi Mumbai; Dixon ends HKC tie-up",
+   "summary": "IRDAI registered Jio Financial's JV Jio Allianz General Insurance, IndiGo plans international flights from Navi Mumbai from 15 February, and Dixon terminated its subscription agreement with HKC Overseas. Ashoka Buildcon's JV won ₹2,758 crore of Jaipur Metro work.",
+   "source": "Business Today",
+   "url": "https://www.businesstoday.in/markets/trending-stocks/story/gift-nifty-up-39-pts-jio-financial-waaree-safar-defence-indigo-among-top-stocks-in-focus-576293-2026-12-30",
+   "date": "2026-12-30"
+  },
+  {
+   "feed": "markets",
+   "category": "Market move",
+   "region": "Europe",
+   "importance": 1,
+   "tickers": [
+    "^GDAXI",
+    "^SSMI"
+   ],
+   "headline": "Europe seen opening slightly firmer as oil falls; Swiss healthcare lags and Cuba cuts US ties",
+   "summary": "RTTNews expected a firmer European open on cheaper crude, with the DAX at 26,494, while Roche, Alcon and Sandoz weighed on the SMI. Cuba cut diplomatic ties with Washington after the US strikes but has not retaliated militarily.",
+   "source": "RTTNews (via finanzen.ch)",
+   "url": "https://finanzen.ch/nachrichten/aktien/european-shares-likely-to-open-higher-ahead-of-fed-minutes-1036855916",
+   "date": "2026-12-30"
+  },
+  {
+   "feed": "markets",
+   "category": "Hidden / social",
+   "region": "US",
+   "importance": 1,
+   "tickers": [
+    "GOOG",
+    "MU",
+    "SPCX"
+   ],
+   "headline": "WallStreetBets chatter: Anthropic remains the most-mentioned ticker; Google mentions triple after the Gemini breach",
+   "summary": "Per AltIndex's 24-hour tally, Anthropic led with 589 mentions, Google mentions rose 228% and Micron's 164% after its sell-off. SpaceX mentions were up 292%, the biggest jump in the top ten.",
+   "source": "AltIndex",
+   "url": "https://altindex.com/wallstreetbets",
+   "date": "2026-12-29"
+  },
+  {
+   "feed": "markets",
+   "category": "Week ahead",
+   "region": "Global",
+   "importance": 2,
+   "tickers": [],
+   "headline": "Rest of the week: Chicago PMI and FOMC minutes today, China PMIs and jobless claims Thursday, most markets shut Friday",
+   "summary": "Chicago PMI is due at 14:45 GMT and the Fed minutes at 19:00 GMT; China's official PMIs come at 01:30 GMT Thursday. Tokyo and Frankfurt close on Thursday, London and US bonds close early, and the US chip export law takes effect on 1 January.",
+   "source": "RoboForex",
+   "url": "https://roboforex.com/blog/analysis/fomc-minutes-release-date-market-week-ahead-december-28-january-1/",
+   "date": "2026-12-28"
+  },
+  {
+   "feed": "ai",
+   "category": "Policy & safety",
+   "region": "US Congress",
+   "importance": 3,
+   "tickers": [
+    "GOOGL",
+    "META"
+   ],
+   "headline": "Amodei, Altman, Musk, Zuckerberg and Pichai to testify at a 9 February House AI hearing",
+   "summary": "Incoming Energy and Commerce chair Frank Pallone called the hearing to hear from frontier AI leaders as both parties push for national AI legislation in 2027. It will be the new Democratic-led Congress's first major AI hearing.",
+   "source": "StockAnalysis",
+   "url": "https://stockanalysis.com/news/house-hearing-ai-ceos-amodei-altman-musk-february/",
+   "date": "2026-12-29"
+  },
+  {
+   "feed": "ai",
+   "category": "Policy & safety",
+   "region": "OpenAI / Anthropic",
+   "importance": 2,
+   "tickers": [],
+   "headline": "Researchers from OpenAI and Anthropic allege safety cuts in sworn court filings",
+   "summary": "Seven current and former researchers reportedly said in filings that the labs lowered safety standards to ship products; four states are suing. The claims have not been tested in court.",
+   "source": "AI Weekly (citing PYMNTS)",
+   "url": "https://aiweekly.co/alerts/openai-anthropic-researchers-allege-safety-cuts-in-court-filings",
+   "date": "2026-12-29"
+  },
+  {
+   "feed": "ai",
+   "category": "Policy & safety",
+   "region": "Google",
+   "importance": 2,
+   "tickers": [
+    "GOOGL"
+   ],
+   "headline": "Update: Google says no customer or training data was accessed in the Gemini code theft; experts press on weights",
+   "summary": "Google says the attacker used an employee's credentials and showed no sign of reaching other models, including unreleased ones, and it has contacted law enforcement. It has not said whether model weights were taken, which experts including Helen Toner want clarified.",
+   "source": "Al Jazeera",
+   "url": "https://www.aljazeera.com/economy/2026/12/30/google-says-hackers-stole-code-from-gemini-ai-models",
+   "date": "2026-12-30"
+  },
+  {
+   "feed": "ai",
+   "category": "Capital markets",
+   "region": "Physical Intelligence",
+   "importance": 2,
+   "tickers": [],
+   "headline": "Physical Intelligence raises $1.5bn at a $20.6bn valuation",
+   "summary": "The robot-software startup's round was co-led by Avenir and Lux Capital, almost doubling its valuation from earlier in 2026 and taking total funding to about $3.5bn. It released its π1 model on 16 December.",
+   "source": "TokenPost",
+   "url": "https://www.tokenpost.com/news/business/83815",
+   "date": "2026-12-29"
+  },
+  {
+   "feed": "ai",
+   "category": "Robotics",
+   "region": "Ant Group / Robbyant",
+   "importance": 2,
+   "tickers": [
+    "9988.HK"
+   ],
+   "headline": "Ant Group spin-off Robbyant raises about $896m for robot foundation models",
+   "summary": "More than 20 investors, including China Telecom's AI fund and the Beijing Robotics Fund, joined the Shanghai startup's first round, per SCMP. It will expand its LingBot models for industrial handling and sorting.",
+   "source": "The AI Insider",
+   "url": "https://theaiinsider.tech/2026/12/29/ant-group-spin-off-robbyant-raises-896-2m-in-funding-to-develop-ai-models-for-robots/",
+   "date": "2026-12-29"
+  },
+  {
+   "feed": "ai",
+   "category": "Industry",
+   "region": "DeepSeek / Moonshot",
+   "importance": 2,
+   "tickers": [
+    "NVDA"
+   ],
+   "headline": "DeepSeek and Moonshot lean on Huawei Ascend chips to cut Nvidia reliance",
+   "summary": "DeepSeek says V4.1-Flash was trained on both Nvidia and Huawei Ascend hardware, and Moonshot runs Kimi inference on Ascend, per Nikkei. The shift comes as the US chip export law takes effect on 1 January.",
+   "source": "AI Weekly (citing Nikkei)",
+   "url": "https://aiweekly.co/alerts/deepseek-moonshot-tap-huawei-ascend-chips-to-cut-nvidia-reliance",
+   "date": "2026-12-29"
+  },
+  {
+   "feed": "ai",
+   "category": "Open source",
+   "region": "Ant Group / Inclusion AI",
+   "importance": 1,
+   "tickers": [],
+   "headline": "Inclusion AI open-sources LLaDA3.0-Live, a full-duplex speech-to-speech model",
+   "summary": "The model has 7.9B total and 1.3B active parameters and can resume speaking about one second after being interrupted. It is available on Hugging Face.",
+   "source": "AI Weekly",
+   "url": "https://aiweekly.co/alerts/ants-inclusion-ai-open-sources-llada30-live-duplex-speech-llm",
+   "date": "2026-12-29"
+  },
+  {
+   "feed": "ai",
+   "category": "Model launch",
+   "region": "OpenAI",
+   "importance": 1,
+   "tickers": [],
+   "headline": "OpenAI adds live iPhone and iPad previews to Codex Cloud",
+   "summary": "Developers can describe a change in ChatGPT and watch an iOS app preview update beside the chat, per 9to5Mac.",
+   "source": "AI Weekly (citing 9to5Mac)",
+   "url": "https://aiweekly.co/alerts/openai-puts-live-iphone-and-ipad-previews-in-codex-cloud",
+   "date": "2026-12-28"
+  },
+  {
+   "feed": "ai",
+   "category": "Policy & safety",
+   "region": "Security",
+   "importance": 1,
+   "tickers": [],
+   "headline": "Attacker mints a $1m LiteLLM key after breaking in through the React2Shell flaw",
+   "summary": "The attacker moved from a Next.js front end into a Kubernetes cluster, took a LiteLLM master key and created a virtual key with a $1m spend budget, per The Hacker News. It is a warning for teams running AI gateways.",
+   "source": "AI Weekly (citing The Hacker News)",
+   "url": "https://aiweekly.co/alerts/attacker-mints-1m-litellm-virtual-key-via-react2shell-flaw",
+   "date": "2026-12-29"
+  },
+  {
+   "feed": "ai",
+   "category": "Industry",
+   "region": "Nscale / Anthropic",
+   "importance": 1,
+   "tickers": [],
+   "headline": "Steel trestle collapse at Nscale's West Virginia campus being built for Anthropic",
+   "summary": "Two bays collapsed in high winds on 6 December, damaging a crane and forklifts, with no injuries, per The Next Web. The site is part of a reported $45bn compute deal.",
+   "source": "AI Weekly (citing The Next Web)",
+   "url": "https://aiweekly.co/alerts/steel-collapse-hits-nscales-45b-monarch-site-for-anthropic",
+   "date": "2026-12-29"
+  },
+  {
+   "feed": "ai",
+   "category": "GitHub / open source",
+   "region": "GitHub",
+   "importance": 1,
+   "tickers": [],
+   "headline": "Top GitHub repos of 2026: morluto/rea, OpenClaw and agent 'skills' collections lead",
+   "summary": "Analytics Vidhya's year-end list is led by morluto/rea (~502K stars), openclaw (~396K) and mattpocock/skills (~350K), with deepseek-harness and Nous Research's hermes-agent also in the top ten.",
+   "source": "Analytics Vidhya",
+   "url": "https://www.analyticsvidhya.com/blog/2026/12/top-github-repositories-2026/",
+   "date": "2026-12-23"
+  },
+  {
+   "feed": "ai",
+   "category": "Industry",
+   "region": "Newsletters",
+   "importance": 1,
+   "tickers": [],
+   "headline": "Newsletter focus: The Rundown rewinds 2026 and a survey finds few teams trust agent evals in production",
+   "summary": "The Rundown's recap covers agents, the Mythos and Fable 5 releases, Huang's brief exit from Nvidia and Anthropic's IPO. A LangChain survey it cites names security and compliance as the main blockers to shipping agents.",
+   "source": "The Rundown AI",
+   "url": "https://www.therundown.ai/articles/ai-s-wildest-year-rewound",
+   "date": "2026-12-28"
+  }
+ ]
+}
