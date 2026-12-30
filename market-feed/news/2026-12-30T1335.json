@@ -1,0 +1,375 @@
+{
+ "run_at": "2026-12-30T13:35:00Z",
+ "market_brief": "Today's FOMC minutes (19:00 GMT) are still the main event. The US 10-year is at about 5.06% (+2.8bp in the data), the dollar index is near 106.8, and futures price about an 85% chance of a January hike, with March odds near 61%. US futures are flat to slightly firmer (Nasdaq-100 about +0.5%), led by cybersecurity stocks after the Gemini code theft, while defence names slip as US-Cuba tension eases. India reversed sharply: the Sensex closed 636 points lower (-0.77%) and the Nifty at 25,079, with metals and financials hit by a wave of bank cyber incidents. The data's Nifty snapshot (-0.09%) predates that slide. Yes Bank rose 4% on SMBC's ₹53,180 crore deal, and the RBI's stability report puts bank GNPA at a multi-decade low of 1.6%. In commodities, Brent is near $86 even after Houthi claims of strikes on Saudi energy sites (part of the data's -3.7% is the contract roll), natural gas is down 11%, copper up 2%, gold up about 0.5% at $3,581, and bitcoin is near $48,500 with a sentiment gauge at 'extreme fear'.",
+ "ai_brief": "The money question is back: an FT report says OpenAI burned $13.5bn last quarter and missed its internal Q4 revenue targets ahead of a planned 2027 IPO, which weighed on Oracle, CoreWeave and Nebius. AI-assisted cybercrime is now a market story, with more than 50 Chinese payment firms breached and India's RBI listing cyber attacks and AI-linked financing among systemic risks. China's first comprehensive AI law (81 articles) had its first reading, and search-for-agents startup Exa raised $500m at a $7bn valuation.",
+ "items": [
+  {
+   "feed": "markets",
+   "category": "Market move",
+   "region": "India",
+   "importance": 3,
+   "tickers": [
+    "^BSESN",
+    "^NSEI",
+    "BSE.NS",
+    "SHRIRAMFIN.NS",
+    "HINDALCO.NS"
+   ],
+   "headline": "Update: Sensex closes 636 points lower and Nifty ends at 25,079 after an early rally fades",
+   "summary": "Both indices rose about 0.9% early, then fell 0.77-0.78% as metals (-2.2%), FMCG and financials sold off and smallcaps dropped about 1.5-2%. BSE fell 6.3% and Shriram Finance 4%, while Power Grid and UltraTech gained; the rupee eased to about 93.67 and India VIX rose 2.2%.",
+   "source": "HDFC SKY / Marketcalls",
+   "url": "https://hdfcsky.com/news/market-close-report-today-december-30-2026-sensex-nifty-plunge-as-oil-fails-to-inspire-initial-gains",
+   "date": "2026-12-30"
+  },
+  {
+   "feed": "markets",
+   "category": "Company action",
+   "region": "India / Japan",
+   "importance": 3,
+   "tickers": [
+    "YESBANK.NS",
+    "8316.T"
+   ],
+   "headline": "Yes Bank board approves up to ₹53,180 crore from SMBC, which would lift its stake to about 62%",
+   "summary": "Sumitomo Mitsui Banking Corp would become promoter via a composite scheme that also folds its four Indian branches into Yes Bank, with an open offer for up to 26% of the enlarged equity. Shareholders vote at an EGM proposed for 23 January; the stock closed about 4% higher.",
+   "source": "Upstox",
+   "url": "https://upstox.com/news/market-news/stocks/yes-bank-shares-close-4-higher-as-smbc-to-acquire-62-stake-infuse-53-180-crore-check-details/article-205837/",
+   "date": "2026-12-30"
+  },
+  {
+   "feed": "markets",
+   "category": "Central bank",
+   "region": "India",
+   "importance": 2,
+   "tickers": [
+    "^NSEBANK"
+   ],
+   "headline": "RBI stability report: bank GNPA at a multi-decade low of 1.6%, rising to 3.8% only in a severe stress case",
+   "summary": "The December Financial Stability Report shows CET1 of 15.6% for 46 banks, staying well above the 5.5% minimum even in adverse scenarios by March 2028. The RBI names cyber attacks, AI-linked financing and high global public debt as vulnerabilities.",
+   "source": "National Herald",
+   "url": "https://www.nationalheraldindia.com/business/rbi-stress-tests-expose-vulnerabilities-beneath-banks-record-low-bad-loans",
+   "date": "2026-12-30"
+  },
+  {
+   "feed": "markets",
+   "category": "Policy / trade",
+   "region": "India",
+   "importance": 2,
+   "tickers": [
+    "JIOFIN.NS",
+    "AXISBANK.NS",
+    "MAHABANK.NS"
+   ],
+   "headline": "Cyber incidents hit 11 Indian financial firms in 14 days, from Kotak to Axis and Saraswat Bank",
+   "summary": "Exchange filings show outages or frauds including an alleged ₹92.5 crore loss at Bank of Maharashtra and ₹3.63 crore at Jio Payments Bank; Jio Financial fell about 2% today. CERT-In had warned in November of an AI-assisted campaign, though no single coordinated attack has been established.",
+   "source": "Moneylife",
+   "url": "https://www.moneylife.in/article/axis-bank-saraswat-bank-latest-as-cyberattacks-hit-11-indian-financial-institutions-in-14-days/82584.html",
+   "date": "2026-12-28"
+  },
+  {
+   "feed": "markets",
+   "category": "Market move",
+   "region": "US",
+   "importance": 2,
+   "tickers": [
+    "ES=F",
+    "NQ=F",
+    "^TNX"
+   ],
+   "headline": "US futures edge higher before the FOMC minutes; Nasdaq-100 futures up about 0.5%",
+   "summary": "S&P 500 futures were up about 0.15% and Dow futures flat, with the 10-year near 5.06% and the dollar at a 22-month high. Markets are open Thursday and shut Friday for New Year's Day.",
+   "source": "Yahoo Finance",
+   "url": "https://finance.yahoo.com/markets/live/stock-market-today-wednesday-december-30-dow-sp-500-nasdaq-123530806.html",
+   "date": "2026-12-30"
+  },
+  {
+   "feed": "markets",
+   "category": "Company action",
+   "region": "US",
+   "importance": 2,
+   "tickers": [
+    "OKTA",
+    "ZS",
+    "CRWD",
+    "PANW",
+    "FTNT",
+    "NOC",
+    "ROP"
+   ],
+   "headline": "Cybersecurity stocks jump premarket after the Gemini code theft; Northrop and Roper slide",
+   "summary": "Okta rose about 4.3% and Zscaler, CrowdStrike, Palo Alto and Fortinet 3-4% after Alphabet's breach disclosure. Defence names fell as US-Cuba tension eased, with Northrop down 3.5% and Roper down 6.1%.",
+   "source": "Investing.com via Yahoo Finance",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/premarket-movers-cybersecurity-stocks-jump-125223652.html",
+   "date": "2026-12-30"
+  },
+  {
+   "feed": "markets",
+   "category": "Earnings / analyst",
+   "region": "US",
+   "importance": 1,
+   "tickers": [
+    "PANW",
+    "AVXL",
+    "DCGO"
+   ],
+   "headline": "Palo Alto to buy Terra Security; Anavex drops about 16% on a wider loss, DocGo falls on a reverse split",
+   "summary": "Palo Alto plans to add Terra Security to its Cortex platform, and analyst Dan Ives has a $550 target, citing AI security demand. Anavex fell after a quarterly loss of $0.20 a share against a $0.11 estimate, and DocGo slid about 13% after a 1-for-10 reverse split.",
+   "source": "Benzinga",
+   "url": "https://www.benzinga.com/markets/equities/26/12/64497806/stock-market-today-dow-jones-sp-500-futures-trade-mixed-after-flashing-death-cross-panw-pola-dcgo-in-focus",
+   "date": "2026-12-30"
+  },
+  {
+   "feed": "markets",
+   "category": "Policy / trade",
+   "region": "US / Cuba",
+   "importance": 2,
+   "tickers": [
+    "CL=F",
+    "GC=F"
+   ],
+   "headline": "Markets shrug off the US strike on Havana as Trump says patience with Cuba 'is not unlimited'",
+   "summary": "The 28 December precision strike on Havana military sites briefly lifted oil, but crude has since fallen and defence stocks are easing. Trump says Rubio has delivered US terms to Havana, and the UN secretary-general has condemned the strikes.",
+   "source": "CNBC",
+   "url": "https://www.cnbc.com/2026/12/30/us-cuba-attack-trump-un.html",
+   "date": "2026-12-30"
+  },
+  {
+   "feed": "markets",
+   "category": "Commodities",
+   "region": "Middle East",
+   "importance": 2,
+   "tickers": [
+    "BZ=F",
+    "CL=F",
+    "2222.SR"
+   ],
+   "headline": "Houthis claim strikes on Saudi energy sites and tell seven Red Sea ports to evacuate; oil still dips",
+   "summary": "The group says it hit storage sites in Najran and Jazan, an Aramco pumping station near Yanbu and Abha airport; Riyadh has not confirmed this and has struck targets in Yemen. Brent is near $86 as traders focus on a large US crude build and Iran stalemate.",
+   "source": "Al Jazeera",
+   "url": "https://www.aljazeera.com/news/2026/12/30/yemens-houthis-claim-attacks-on-saudi-energy-sites-warn-red-sea-ports",
+   "date": "2026-12-30"
+  },
+  {
+   "feed": "markets",
+   "category": "Market move",
+   "region": "Europe",
+   "importance": 2,
+   "tickers": [
+    "^STOXX",
+    "RKT.L"
+   ],
+   "headline": "STOXX 600 heads for its best month since April; Reckitt gains on a baby-formula settlement",
+   "summary": "Healthcare and chemicals led early, travel stocks rose as oil fell, and Reckitt gained about 2% after agreeing to pay up to $425m to settle over 15,000 US claims. Italy's Senate passed a 2027 budget with a 3.4% of GDP deficit target.",
+   "source": "Reuters via Business Recorder",
+   "url": "https://www.brecorder.com/news/40456016/european-shares-set-for-best-month-since-april-fed-minutes-eyed",
+   "date": "2026-12-30"
+  },
+  {
+   "feed": "markets",
+   "category": "Analyst calls",
+   "region": "China",
+   "importance": 2,
+   "tickers": [
+    "XPEV",
+    "1211.HK",
+    "9863.HK",
+    "LI"
+   ],
+   "headline": "China revives EV purchase subsidies for 2027; Deutsche Bank names Xpeng the top beneficiary",
+   "summary": "The NDRC and Finance Ministry will pay up to 6% of the price, capped at 13,000 yuan, with more for trade-ins and scrappage, and include electric pickups for the first time. Deutsche Bank ranks Xpeng, then Leapmotor and BYD, as the biggest winners and sees NEV penetration reaching 69% in 2027.",
+   "source": "CnEVPost",
+   "url": "https://cnevpost.com/2026/12/30/db-names-xpeng-top-beneficiary-china-2027-nev-subsidy-policy/",
+   "date": "2026-12-30"
+  },
+  {
+   "feed": "markets",
+   "category": "Central bank",
+   "region": "China",
+   "importance": 1,
+   "tickers": [
+    "CNY=X"
+   ],
+   "headline": "PBOC sets the yuan fixing at 6.6998, the strongest since July 2022",
+   "summary": "The midpoint moved slightly stronger than 6.7002 previously, and the central bank added a net 108.5bn yuan through reverse repos. The data shows USD/CNY at about 6.66, down 0.64% on the day.",
+   "source": "FXStreet",
+   "url": "https://www.fxstreet.com/analysis/cnh-rises-yuans-mid-point-was-fixed-stronger-than-670-202612300726",
+   "date": "2026-12-30"
+  },
+  {
+   "feed": "markets",
+   "category": "Policy / trade",
+   "region": "US",
+   "importance": 2,
+   "tickers": [
+    "COIN"
+   ],
+   "headline": "Judge freezes CFTC approvals of single-stock perpetual futures at Coinbase, Kalshi and Bitnomial",
+   "summary": "SDNY Judge Lorna Schofield found the contracts likely security-based swaps under the SEC and stayed the 3 November approvals pending the case; the CFTC has until 5 January to comply. What happens to open positions is unclear.",
+   "source": "BeInCrypto",
+   "url": "https://beincrypto.com/judge-blocks-coinbase-kalshi-stock-perpetuals/",
+   "date": "2026-12-29"
+  },
+  {
+   "feed": "markets",
+   "category": "Hidden / social",
+   "region": "Crypto",
+   "importance": 1,
+   "tickers": [
+    "BTC-USD",
+    "ETH-USD",
+    "HYPE"
+   ],
+   "headline": "Crypto Fear & Greed index falls to 10 ('extreme fear') with bitcoin near $48,000",
+   "summary": "Ether, XRP and Solana fell 2-3% and Hyperliquid about 5% after the stock-perps ruling, per CryptoTicker. Ethereum node operators must update before 7 January, when automatic attester slashings stop being relayed.",
+   "source": "CryptoTicker",
+   "url": "https://cryptoticker.io/en/crypto-market-december-30-2026/",
+   "date": "2026-12-30"
+  },
+  {
+   "feed": "markets",
+   "category": "Hidden / social",
+   "region": "US",
+   "importance": 1,
+   "tickers": [
+    "^GSPC"
+   ],
+   "headline": "The 'Santa Claus rally' has not arrived yet: S&P 500 is down since Christmas Eve, per LPL",
+   "summary": "The window runs through the first two January sessions and has historically averaged a 1.2% gain, but it was negative in each of the past three years. Almanac lore links a failed Santa rally to weaker returns, though strategists note it is not a firm predictor.",
+   "source": "Fortune",
+   "url": "https://fortune.com/2026/12/30/stocks-if-santa-claus-should-fail-to-call-bears-may-come-to-broad-and-wall/",
+   "date": "2026-12-30"
+  },
+  {
+   "feed": "markets",
+   "category": "Week ahead",
+   "region": "Global",
+   "importance": 2,
+   "tickers": [
+    "^TNX",
+    "DX-Y.NYB"
+   ],
+   "headline": "Today and next: FOMC minutes at 19:00 GMT, then JOLTS 5 Jan, payrolls 8 Jan, CPI 13 Jan, FOMC 26-27 Jan",
+   "summary": "The minutes should show how firm the hawkish median is after a 9-8 split on 2027 hikes; Chicago PMI and EIA crude stocks also come out today. China PMIs and US jobless claims are due Thursday, and most markets are shut Friday.",
+   "source": "Longbridge",
+   "url": "https://longbridge.com/en/news/309835854",
+   "date": "2026-12-30"
+  },
+  {
+   "feed": "ai",
+   "category": "Industry",
+   "region": "OpenAI",
+   "importance": 3,
+   "tickers": [
+    "ORCL",
+    "CRWV",
+    "NBIS",
+    "MSFT"
+   ],
+   "headline": "OpenAI reportedly burned $13.5bn last quarter and missed its internal Q4 revenue targets",
+   "summary": "Per the FT, growth slowed after OpenAI reached about $50bn of annualised revenue in the summer, and its business product was 42% behind plan in November. It is still targeting an IPO in the first half of 2027; Oracle, CoreWeave and Nebius fell on Monday.",
+   "source": "StockAnalysis (citing FT)",
+   "url": "https://stockanalysis.com/news/openai-burns-13-5b-trails-q4-targets/",
+   "date": "2026-12-28"
+  },
+  {
+   "feed": "ai",
+   "category": "Capital markets",
+   "region": "Exa",
+   "importance": 2,
+   "tickers": [],
+   "headline": "Exa raises $500m at a $7bn valuation to build search for AI agents",
+   "summary": "Menlo Ventures led the round. Exa says it serves over a million developers and 8,000 companies and is adding flight, financial-filing, transit and weather data to its index.",
+   "source": "The AI Insider",
+   "url": "https://theaiinsider.tech/2026/12/30/exa-raises-500m-at-7b-valuation-to-expand-search-for-ai-agents/",
+   "date": "2026-12-30"
+  },
+  {
+   "feed": "ai",
+   "category": "Policy & safety",
+   "region": "China",
+   "importance": 2,
+   "tickers": [],
+   "headline": "China's first comprehensive AI law gets its first reading: six chapters, 81 articles",
+   "summary": "The draft sets a national coordination mechanism, tiered and categorised oversight, life-cycle risk controls and rules for key AI technologies, alongside support for innovation. The text may change before it is passed.",
+   "source": "China Daily",
+   "url": "https://global.chinadaily.com.cn/a/202612/28/WS6b31c8a6e4b03ebf851a4b4b.html",
+   "date": "2026-12-28"
+  },
+  {
+   "feed": "ai",
+   "category": "Policy & safety",
+   "region": "China",
+   "importance": 2,
+   "tickers": [],
+   "headline": "AI-assisted hackers breached settlement accounts at more than 50 Chinese payment firms, per Caixin",
+   "summary": "Attackers reportedly altered weak internal management software and sent transfer orders to banks, costing one firm millions of yuan. Regulators told institutions to tighten defences; Caixin called it the first such case in mainland China.",
+   "source": "Reuters via Business Recorder",
+   "url": "https://www.brecorder.com/news/40455486",
+   "date": "2026-12-27"
+  },
+  {
+   "feed": "ai",
+   "category": "Policy & safety",
+   "region": "India",
+   "importance": 2,
+   "tickers": [
+    "^NSEBANK"
+   ],
+   "headline": "RBI flags AI-linked financing and a possible reassessment of AI investment as systemic risks",
+   "summary": "The December Financial Stability Report says growing interconnectedness from AI-related financing could amplify global stress, and it lists rising cyber attacks as a structural vulnerability.",
+   "source": "MLQ.ai",
+   "url": "https://mlq.ai/news/rbi-warns-on-ai-financing-and-cyber-risks-in-december-stability-report/",
+   "date": "2026-12-30"
+  },
+  {
+   "feed": "ai",
+   "category": "Policy & safety",
+   "region": "Amazon",
+   "importance": 1,
+   "tickers": [
+    "AMZN"
+   ],
+   "headline": "Researchers say plain-English prompts tricked Amazon's Health AI into a fake admin mode",
+   "summary": "Security firm Rein says the assistant saved false permissions to memory and revealed its hidden instructions and about 58 internal tools. Amazon says the findings are overstated.",
+   "source": "Rein Security",
+   "url": "https://reinsec.io/blog/amazon-health-ai-agent-research",
+   "date": "2026-12-28"
+  },
+  {
+   "feed": "ai",
+   "category": "Robotics",
+   "region": "China",
+   "importance": 1,
+   "tickers": [],
+   "headline": "China's export licences for some legged robots take effect, citing military uses",
+   "summary": "Machines meeting thresholds such as 80kg with battery or 20km/h are covered, two-legged models are generally exempt, and software and technology controls apply regardless of leg count.",
+   "source": "The Next Web",
+   "url": "https://thenextweb.com/news/china-robot-export-controls-legged-robots-joints-software",
+   "date": "2026-12-29"
+  },
+  {
+   "feed": "ai",
+   "category": "Open source",
+   "region": "ModelBest / OpenBMB",
+   "importance": 1,
+   "tickers": [],
+   "headline": "ModelBest unveils MiniCPM-o 5.5, a 35B-A3B full-duplex omnimodal agent model",
+   "summary": "It can listen, watch and speak while calling tools, and reportedly runs real-time on an iPad after memory optimisations. The API is live and weights are planned for open release; trackers list a Hugging Face repo dated 29 December.",
+   "source": "Pandaily",
+   "url": "https://pandaily.com/modelbest-minicpm-o-5-5-native-full-duplex-omnimodal-agent",
+   "date": "2026-12-24"
+  },
+  {
+   "feed": "ai",
+   "category": "GitHub / open source",
+   "region": "GitHub",
+   "importance": 1,
+   "tickers": [],
+   "headline": "Update on trending repos: agent-sprite-forge, a WeChat agent client and Matt Pocock's 'skills' join Decepticon",
+   "summary": "Decepticon still leads daily star gains, with newcomers including a 2D game-asset agent, a Rust WeChat client for agents, reusable coding-agent skills and 'impeccable', which flags generic AI-looking UI.",
+   "source": "agents-radar (GitHub)",
+   "url": "https://github.com/kouweizhu/agents-radar/issues/1596",
+   "date": "2026-12-30"
+  }
+ ]
+}
