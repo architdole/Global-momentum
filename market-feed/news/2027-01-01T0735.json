@@ -1,0 +1,381 @@
+{
+ "run_at": "2027-01-01T07:35:00Z",
+ "market_brief": "India is the only major market open on New Year's Day, and it shrugged off the oil shock: the Sensex fell as much as 466 points at the open as Brent held near $90 (+3.8% in our data, WTI +5.9%), then recovered to flat, with the Nifty at 25,307 (-0.01%) and Sensex at 82,297 (+0.06%) in the latest snapshot. Banks led the rebound, while refiners and Petronet LNG lagged and the rupee opened 44 paise weaker at 93.90. Trump said new strikes on Iran are 'nothing imminent' and CENTCOM denied reports of overnight US strikes, but Tehran says it is 'ready for war' and a tanker was hit off Oman, so the oil risk premium stays. Global risk ended 2026 on a soft note: the S&P 500 fell 0.9% to 7,265.61, the US 10Y closed at 5.20% (+14bp), the DXY at 107.4 and bitcoin is down about 1.2% near $49.3k. India's December GST collections jumped 24% year on year, and futures price about 85% odds of a Fed hike on 27 January.",
+ "ai_brief": "Anthropic CTO Rahul Patil apologised for two Claude privacy incidents, a fingerprinting experiment on Claude Desktop and chat titles shared with fraud vendor Sift, and promised vendor audits. Google's doubling of Gemini 3.8 and 3.6 Flash API prices took effect on 1 January, while xAI co-founder Igor Babuschkin's River AI released River-1-Base, a 2.66T-parameter open-weight base model. Tencent's New Year letter calls for a company-wide AI overhaul in 2027, and year-ahead pieces focus on cheaper inference but costlier compute.",
+ "items": [
+  {
+   "feed": "markets",
+   "category": "Market move",
+   "region": "India",
+   "importance": 3,
+   "tickers": [
+    "^NSEI",
+    "^BSESN",
+    "AXISBANK.NS",
+    "ICICIBANK.NS"
+   ],
+   "headline": "Sensex and Nifty recover from an oil-driven drop on 2027's first session; banks lead the rebound",
+   "summary": "The Sensex fell as much as 466 points and the Nifty 171 points at the open as Brent topped $90, but both were back to roughly flat by mid-morning, led by Axis Bank and ICICI Bank. India is one of the few markets open, with Japan, China and Korea shut.",
+   "source": "The Week",
+   "url": "https://www.theweek.in/news/biz-tech/2027/01/01/indian-stock-market-new-year.html",
+   "date": "2027-01-01"
+  },
+  {
+   "feed": "markets",
+   "category": "Policy / trade",
+   "region": "US / Iran",
+   "importance": 3,
+   "tickers": [
+    "BZ=F",
+    "CL=F"
+   ],
+   "headline": "Update: Trump says Iran strikes are 'nothing imminent' but says Tehran is 'misbehaving'; CENTCOM denies overnight strikes",
+   "summary": "Trump told reporters at Mar-a-Lago that no strike is imminent, and US Central Command called reports of overnight US strikes fake news after Iranian state media reported explosions in Bandar Abbas and on Qeshm Island. Asked about Israeli action, Trump said 'You'll be hearing about it.'",
+   "source": "Jerusalem Post",
+   "url": "https://www.jpost.com/international/article-920024",
+   "date": "2027-01-01"
+  },
+  {
+   "feed": "markets",
+   "category": "Policy / trade",
+   "region": "Middle East",
+   "importance": 2,
+   "tickers": [
+    "BZ=F"
+   ],
+   "headline": "Iran's Araghchi says Tehran is 'ready for war'; five regional foreign ministers plan a Tehran visit on Sunday",
+   "summary": "Foreign Minister Araghchi warned that new attacks would threaten the wider region. Trump discussed de-escalation and maritime navigation with Qatar's Emir, and Axios reports that the foreign ministers of Qatar, Turkiye, Saudi Arabia, Egypt and Pakistan plan to visit Tehran on Sunday.",
+   "source": "Al Jazeera",
+   "url": "https://www.aljazeera.com/news/2027/1/1/iranian-foreign-minister-says-tehran-ready-for-war-as-us-mulls-next-steps",
+   "date": "2027-01-01"
+  },
+  {
+   "feed": "markets",
+   "category": "Commodities",
+   "region": "Middle East",
+   "importance": 2,
+   "tickers": [
+    "BZ=F",
+    "CL=F"
+   ],
+   "headline": "UKMTO reports a tanker hit by an unidentified projectile off Sohar, Oman; no casualties",
+   "summary": "The UK maritime agency reported the hit about nine nautical miles north of Sohar early on 1 January, per Iran International's live blog, which also reports US refuelling aircraft landing in Tel Aviv. The incident adds to shipping-risk concerns after Brent's roughly 7% jump on 31 December.",
+   "source": "Iran International",
+   "url": "https://www.iranintl.com/en/liveblog/202612267802",
+   "date": "2027-01-01"
+  },
+  {
+   "feed": "markets",
+   "category": "Macro data",
+   "region": "India",
+   "importance": 3,
+   "tickers": [],
+   "headline": "India's December gross GST collections jump 24% year on year to Rs 2.16 lakh crore",
+   "summary": "Import-related GST rose 38.3% and domestic collections 17.9%, while refunds rose 44.2%, leaving net GST up 19.9% at Rs 1.75 lakh crore. April-December gross collections are up 15.8% at Rs 19.1 lakh crore. The figures are provisional.",
+   "source": "The Tribune (ANI)",
+   "url": "https://www.tribuneindia.com/news/business/gross-gst-collections-rise-24-yoy-to-rs-2-16-lakh-crore-in-dec-cross-rs-19-1-lakh-crore-in-apr-dec",
+   "date": "2027-01-01"
+  },
+  {
+   "feed": "markets",
+   "category": "Market move",
+   "region": "India",
+   "importance": 2,
+   "tickers": [
+    "INR=X"
+   ],
+   "headline": "Rupee opens 2027 44 paise weaker at 93.90 per dollar as crude surges; FIIs bought Rs 1,493 crore on 31 Dec",
+   "summary": "The rupee opened at 93.75 and slipped to 93.90 in early trade, pressured by Brent above $90 and the dollar index near 107.4. Exchange data show foreign investors were net buyers of Rs 1,492.62 crore of Indian equities in 2026's last session.",
+   "source": "National Herald",
+   "url": "https://www.nationalheraldindia.com/business/rupee-opens-2027-on-weak-note-falls-44-paise-to-9390-as-crude-surges",
+   "date": "2027-01-01"
+  },
+  {
+   "feed": "markets",
+   "category": "Company action",
+   "region": "India",
+   "importance": 2,
+   "tickers": [
+    "PETRONET.NS",
+    "BPCL.NS",
+    "HINDPETRO.NS",
+    "IOC.NS"
+   ],
+   "headline": "Petronet LNG falls about 3% after reissuing a force majeure notice; refiners drop up to 2.3%",
+   "summary": "Petronet reissued force majeure to QatarEnergy and notified offtakers including GAIL, BPCL and Indian Oil. QatarEnergy had already cut Petronet's 2027 supply plan by a third because of damage at Ras Laffan. BPCL, HPCL and Indian Oil fell 1.4-2.3% as oil jumped.",
+   "source": "Business Recorder (Reuters)",
+   "url": "https://www.brecorder.com/news/40456310/indian-shares-slip-as-middle-east-worries-push-oil-above-90",
+   "date": "2027-01-01"
+  },
+  {
+   "feed": "markets",
+   "category": "Company action",
+   "region": "India",
+   "importance": 2,
+   "tickers": [
+    "M&M.NS",
+    "EICHERMOT.NS",
+    "HYUNDAI.NS",
+    "ESCORTS.NS"
+   ],
+   "headline": "December auto sales: M&M +29%, Royal Enfield a record 151,474 units (+46%), Hyundai +12.7%",
+   "summary": "Mahindra & Mahindra sold 110,940 vehicles including exports, and Eicher's Royal Enfield had its best month ever. Hyundai Motor India sold 66,129 units, while Escorts Kubota tractor sales fell 16.5%. Maruti and Tata Motors figures were still pending at the time of the report.",
+   "source": "Upstox",
+   "url": "https://upstox.com/news/market-news/stocks/december-auto-sales-2026-live-updates-tata-motors-pv-maruti-suzuki-mahindra-and-mahindra-bajaj-auto-hyundai-eicher-tvs-hero-motocorp-force-share-price/liveblog-205919/",
+   "date": "2027-01-01"
+  },
+  {
+   "feed": "markets",
+   "category": "Macro data",
+   "region": "China",
+   "importance": 2,
+   "tickers": [
+    "000001.SS",
+    "ASHR",
+    "^HSI"
+   ],
+   "headline": "China's official manufacturing PMI edges up to 49.5 but stays in contraction for a third month",
+   "summary": "December's reading matched forecasts. New orders and export orders weakened, and input and factory-gate price gauges fell further below 50. The non-manufacturing index rose to 50.0 and the composite to 50.4.",
+   "source": "Stock Analysis",
+   "url": "https://stockanalysis.com/news/china-official-manufacturing-pmi-december-2026/",
+   "date": "2026-12-31"
+  },
+  {
+   "feed": "markets",
+   "category": "Policy / trade",
+   "region": "US / China",
+   "importance": 2,
+   "tickers": [
+    "GM",
+    "F",
+    "TSLA"
+   ],
+   "headline": "Trump signs a bill banning Chinese vehicles from the US for at least 15 years",
+   "summary": "The law, signed on New Year's Eve, shields US automakers from Chinese competition for at least 15 years. It adds to a year-end run of trade measures that includes the 15% refined-copper tariff.",
+   "source": "ABC News (AP)",
+   "url": "https://abcnews.com/Business/wireStory/trump-signs-bill-banning-chinese-autos-us-15-139280257",
+   "date": "2026-12-31"
+  },
+  {
+   "feed": "markets",
+   "category": "Central bank",
+   "region": "US",
+   "importance": 2,
+   "tickers": [
+    "^IRX",
+    "^FVX",
+    "^TNX"
+   ],
+   "headline": "Futures price about 85% odds of a Fed hike on 27 January and at least two hikes in 2027",
+   "summary": "CME FedWatch pricing, cited by Reuters in its year-end wrap, puts a January 25bp hike at about 85%. The US 10-year ended 2026 near 5.2% and the 2-year near 4.99%, as higher oil adds to inflation worries.",
+   "source": "Reuters via NewsBreak",
+   "url": "https://www.newsbreak.com/reuters-555486/5100034948195-stocks-drift-dollar-stands-tall-as-ai-worries-loom-over-2027",
+   "date": "2026-12-31"
+  },
+  {
+   "feed": "markets",
+   "category": "Market move",
+   "region": "US",
+   "importance": 2,
+   "tickers": [
+    "^GSPC",
+    "^DJI",
+    "^IXIC"
+   ],
+   "headline": "S&P 500 posts a fourth straight monthly loss in December, its longest losing streak since 2011",
+   "summary": "The index closed at 7,265.61 on 31 December, with the Dow at 49,520.78 and the Nasdaq at 24,493.17. Asian markets are closed on 1 January and most reopen on Monday.",
+   "source": "AP via Click2Houston",
+   "url": "https://www.click2houston.com/business/2027/01/01/markets-are-closed-in-asia-set-to-reopen-next-week-for-the-new-year/",
+   "date": "2027-01-01"
+  },
+  {
+   "feed": "markets",
+   "category": "Company action",
+   "region": "South Korea / US",
+   "importance": 2,
+   "tickers": [
+    "NVDA",
+    "009150.KS"
+   ],
+   "headline": "Nvidia reportedly plans about $6.8bn to help Samsung Electro-Mechanics build AI-chip substrate plants",
+   "summary": "The Korea Economic Daily reports that Nvidia would put about KRW 9 trillion towards new substrate lines in Sejong and Busan. Neither company has confirmed the amount or the form of the funding.",
+   "source": "Longbridge (citing Korea Economic Daily)",
+   "url": "https://longbridge.com/en/news/310198366",
+   "date": "2026-12-31"
+  },
+  {
+   "feed": "markets",
+   "category": "Commodities",
+   "region": "Global",
+   "importance": 2,
+   "tickers": [
+    "BTC-USD"
+   ],
+   "headline": "Bitcoin starts 2027 near $49k, down about 4% over 24 hours as the year-end short squeeze fades",
+   "summary": "Bitcoin traded between about $48.9k and $51.4k over the day, and about $258m of positions were liquidated. CryptoQuant's 2027 scenarios run from $74k to $99k, but it flags the delayed post-quantum signature upgrade as a key risk.",
+   "source": "The Crypto Times",
+   "url": "https://www.cryptotimes.io/2027/01/01/bitcoin-enters-2027-near-49k-cryptoquant-projects-99k-price-with-post-quantum-caveat/",
+   "date": "2027-01-01"
+  },
+  {
+   "feed": "markets",
+   "category": "Hidden / social",
+   "region": "India",
+   "importance": 1,
+   "tickers": [
+    "CUPID.NS"
+   ],
+   "headline": "Cupid rebounds 5% after a 48% two-day slide; traders blame its new F&O listing for the volatility",
+   "summary": "The condom maker rose after guiding to record December-quarter profit. Two traders quoted by Reuters said its recent inclusion in NSE derivatives made leveraged and short positions easier, amplifying the swings.",
+   "source": "Business Recorder (Reuters)",
+   "url": "https://www.brecorder.com/news/40456310/indian-shares-slip-as-middle-east-worries-push-oil-above-90",
+   "date": "2027-01-01"
+  },
+  {
+   "feed": "markets",
+   "category": "Week ahead",
+   "region": "Global",
+   "importance": 2,
+   "tickers": [
+    "TSLA"
+   ],
+   "headline": "Week ahead: Tesla Q4 deliveries (~477k consensus) 2 or 4 Jan; Gulf ministers in Tehran 3 Jan; Asia reopens 4 Jan; ISM 5 Jan; payrolls 8 Jan",
+   "summary": "Visible Alpha consensus for Tesla's Q4 deliveries is about 477,000, with bank estimates ranging from about 482,500 to 510,000. The Fed's next decision is on 27 January.",
+   "source": "Admiral Markets",
+   "url": "https://admiralmarkets.com/analytics/traders-blog/tesla-q4-2026-deliveries",
+   "date": "2026-12-23"
+  },
+  {
+   "feed": "ai",
+   "category": "Policy & safety",
+   "region": "Anthropic",
+   "importance": 3,
+   "tickers": [],
+   "headline": "Anthropic CTO apologises for two Claude privacy incidents and promises vendor audits",
+   "summary": "Rahul Patil said an anti-fraud fingerprinting experiment on Claude Desktop collected more than needed, and that chat, project and artifact titles were inadvertently shared with fraud vendor Sift. Anthropic says no full conversations were shared, and it pledged to publish privacy principles, delete data it doesn't need and audit its vendors.",
+   "source": "Business Standard",
+   "url": "https://www.business-standard.com/amp/technology/artificial-intelligence/claude-privacy-lapses-anthropic-promises-data-safeguards-vendor-audits-127010100252_1.html",
+   "date": "2027-01-01"
+  },
+  {
+   "feed": "ai",
+   "category": "Industry",
+   "region": "Google",
+   "importance": 3,
+   "tickers": [
+    "GOOGL"
+   ],
+   "headline": "Gemini 3.8 and 3.6 Flash API prices double from 1 January",
+   "summary": "Gemini 3.8 Flash input rises from $0.75 to $1.50 per million tokens and output from $3.75 to $7.50, with caching, batch and Flex rates also doubling. The free tier reportedly stays within its rate limits.",
+   "source": "DEV Community",
+   "url": "https://dev.to/helmhubtools/gemini-38-flash-api-prices-double-on-january-1-2027-what-it-costs-and-what-else-changes-in-27ll",
+   "date": "2026-12-27"
+  },
+  {
+   "feed": "ai",
+   "category": "Open source",
+   "region": "River AI",
+   "importance": 3,
+   "tickers": [],
+   "headline": "River AI releases River-1-Base, a 2.66T-parameter open-weight base model",
+   "summary": "The MoE model from Igor Babuschkin's startup has 52.8B active parameters and a 1M-token context. The company says four people pretrained it in about 60 days on 2,304 GB300s, for roughly $7.5m by its own estimate. It is a base checkpoint, not a chat model.",
+   "source": "Let's Data Science",
+   "url": "https://letsdatascience.com/news/river-ai-releases-266t-parameter-open-weight-model-river-1-b-4b1eef1c",
+   "date": "2026-12-31"
+  },
+  {
+   "feed": "ai",
+   "category": "Industry",
+   "region": "Tencent",
+   "importance": 2,
+   "tickers": [
+    "0700.HK"
+   ],
+   "headline": "Tencent's New Year letter calls for a company-wide AI overhaul in 2027",
+   "summary": "Pony Ma and the executive team told staff to put all core businesses on AI's 'front lines' and break down internal silos, reimagining products rather than just speeding up existing work.",
+   "source": "South China Morning Post",
+   "url": "https://www.scmp.com/tech/tech-trends/article/3379927/tencent-vows-company-wide-ai-overhaul-2027-keep-pace-rivals",
+   "date": "2026-12-31"
+  },
+  {
+   "feed": "ai",
+   "category": "Industry",
+   "region": "OpenAI",
+   "importance": 2,
+   "tickers": [],
+   "headline": "Reminder: OpenAI retires GPT-4o and GPT-4.1 snapshots from its API on 14 January",
+   "summary": "The gpt-4o, gpt-4o-mini, gpt-4.1 and gpt-4.1-mini snapshots named in the notice stop on 14 January, and fine-tunes built on them stop the same day, leaving developers two weeks to migrate. A separate guide lists older TTS models retiring on 6 January.",
+   "source": "Digital Applied",
+   "url": "https://www.digitalapplied.com/blog/gpt-4o-gpt-4-1-api-shutdown-january-2027",
+   "date": "2026-12-01"
+  },
+  {
+   "feed": "ai",
+   "category": "Industry",
+   "region": "Industry",
+   "importance": 2,
+   "tickers": [
+    "NVDA"
+   ],
+   "headline": "Investors expect AI to get cheaper to use but pricier to build in 2027",
+   "summary": "TechCrunch's survey of investors notes that token consumption is up 89% since summer while total token spending is flat. Views on compute costs diverge: one predicts GPU rental prices will double, and debt-funded neoclouds are seen as consolidation candidates.",
+   "source": "TechCrunch via Yahoo Finance",
+   "url": "https://finance.yahoo.com/technology/ai/articles/ai-cheaper-pricier-build-2027-154500142.html",
+   "date": "2026-12-29"
+  },
+  {
+   "feed": "ai",
+   "category": "Industry",
+   "region": "Meta",
+   "importance": 2,
+   "tickers": [
+    "META"
+   ],
+   "headline": "Meta's chief AI officer reportedly painted a gloomier picture in private than the company's public AI story",
+   "summary": "TechCrunch reports a gap between Meta's upbeat public messaging on AI and its chief AI officer's private assessment.",
+   "source": "TechCrunch",
+   "url": "https://techcrunch.com/2026/12/29/meta-has-been-selling-a-sunny-story-about-ai-but-in-private-its-chief-ai-officer-painted-a-different-picture/",
+   "date": "2026-12-29"
+  },
+  {
+   "feed": "ai",
+   "category": "Robotics",
+   "region": "XPeng",
+   "importance": 1,
+   "tickers": [
+    "XPEV"
+   ],
+   "headline": "XPeng CEO says humanoid robots could eventually be more profitable than its cars",
+   "summary": "He Xiaopeng positioned humanoids as a potentially bigger profit pool than EVs, adding to the humanoid narrative after Xiaomi's Robotics-2 reveal.",
+   "source": "TechCrunch",
+   "url": "https://techcrunch.com/2026/12/29/xpeng-ceo-says-humanoid-robots-could-become-more-profitable-than-its-cars/",
+   "date": "2026-12-29"
+  },
+  {
+   "feed": "ai",
+   "category": "Policy & safety",
+   "region": "Google",
+   "importance": 1,
+   "tickers": [
+    "GOOGL"
+   ],
+   "headline": "Google adds guardrails to stop Gemini from helping weaken cryptography",
+   "summary": "TechCrunch reports that Google is adding safeguards so Gemini won't help undermine cryptographic security, as AI-assisted cryptanalysis becomes a live concern.",
+   "source": "TechCrunch",
+   "url": "https://techcrunch.com/2026/12/27/google-says-its-adding-guardrails-to-prevent-gemini-from-weakening-cryptography/",
+   "date": "2026-12-27"
+  },
+  {
+   "feed": "ai",
+   "category": "Industry",
+   "region": "Industry",
+   "importance": 1,
+   "tickers": [],
+   "headline": "TechCrunch's 'AI graveyard' tracks the projects and startups that didn't make it in 2026",
+   "summary": "A running year-end list of shuttered AI products and failed startups, a counterpoint to the roughly 185-190 new unicorns minted this year.",
+   "source": "TechCrunch",
+   "url": "https://techcrunch.com/2026/12/31/the-ai-graveyard-a-running-list-of-projects-and-startups-that-didnt-make-it/",
+   "date": "2026-12-31"
+  }
+ ]
+}
