@@ -1,0 +1,265 @@
+{
+ "run_at": "2027-01-02T01:26:00Z",
+ "market_brief": "The weekend's big risk event has arrived: the US and Israel launched large joint strikes on Iran ('Operation True Alliance') late on 1 January, Iran answered with missile and drone barrages at Israel, and US officials say the campaign could run for days. Traditional markets are shut until oil futures reopen Sunday evening, so the last closes in our data already price a lot of risk: Brent $90.33 (+3.8%, +48% in 2026), WTI $80.87 (+5.9%), the US 10Y at 5.20% (+14bp), the DXY at 107.4, the S&P 500 at 7,265.6 (-0.9%) and the Nifty at 25,310 on its 31 December close (a slightly lower 25,276 on 1 January isn't in our data yet). Bitcoin, the only market trading live, fell about 5.5% to roughly $46.6k (our snapshot shows $49.0k). Polymarket odds of a 27 January Fed hike rose to about 92%. Tesla's Q4 deliveries (consensus ~482k) come today, and after Asia reopens on 4 January the US ISM (5 Jan) and payrolls (8 Jan) follow.",
+ "ai_brief": "The AI news is mostly about policy and money. China published its full 81-article draft AI Law, with a clause allowing retaliation against foreign restrictions, days after the US chip export law took effect. PitchBook says AI took about 80% of a record $618.5bn raised by US startups in 2026. The renewed Iran war also puts Gulf AI data centres back in focus, and CES (Huang's reported 5 January event, Samsung humanoids) is next week's main catalyst.",
+ "items": [
+  {
+   "feed": "markets",
+   "category": "Policy / trade",
+   "region": "Middle East",
+   "importance": 3,
+   "tickers": [
+    "BZ=F",
+    "CL=F"
+   ],
+   "headline": "US and Israel launch 'Operation True Alliance', their first major strikes on Iran in months",
+   "summary": "Joint US-Israeli strikes began late on 1 January (GMT), hitting military commanders, missile launch sites and air defences in central and western Iran, per the Israeli military; explosions were reported in Tehran and other cities. This reverses Trump's 'nothing imminent' remark from earlier in the day and lands while oil, equity and bond markets are shut for the weekend.",
+   "source": "PBS NewsHour (AP)",
+   "url": "https://www.pbs.org/newshour/world/iranian-state-media-reports-explosions-in-tehran-and-other-cities-as-u-s-iran-tensions-ratchet-up",
+   "date": "2027-01-01"
+  },
+  {
+   "feed": "markets",
+   "category": "Policy / trade",
+   "region": "Middle East",
+   "importance": 3,
+   "tickers": [],
+   "headline": "IRGC fires missiles and drones at US and Israeli targets; strikes expected to run for days",
+   "summary": "The Revolutionary Guards announced the first wave of an operation called Fath al-Mobin, and sirens sounded across Israel. Per Axios, a US official expects the campaign to last days with hundreds of aircraft; CNN reported the first use of a MOAB in the conflict, and Axios reported an attempt on Supreme Leader Mojtaba Khamenei in Mashhad (unconfirmed).",
+   "source": "Iran International live blog",
+   "url": "https://www.iranintl.com/en/liveblog/202612267802",
+   "date": "2027-01-02"
+  },
+  {
+   "feed": "markets",
+   "category": "Policy / trade",
+   "region": "Middle East",
+   "importance": 2,
+   "tickers": [],
+   "headline": "Israel's PM says diplomacy with Iran is 'exhausted'; US B-1 bombers flew 15+ hours to join strikes",
+   "summary": "PM Gadi Eisenkot warned of a possibly prolonged effort aimed at lasting damage to Iran's nuclear and military capabilities. The IDF said its opening wave targeted commanders, launch sites and air defences.",
+   "source": "Jerusalem Post",
+   "url": "https://www.jpost.com/middle-east/iran-news/article-920074",
+   "date": "2027-01-02"
+  },
+  {
+   "feed": "markets",
+   "category": "Market move",
+   "region": "Middle East",
+   "importance": 2,
+   "tickers": [],
+   "headline": "Israel shuts Ben Gurion airport; Iran and Iraq close airspace, while Gulf airspace stays open",
+   "summary": "All passenger flights to and from Israel are suspended with no reopening date. As of Friday evening ET the UAE, Qatar, Saudi Arabia, Bahrain and Kuwait had not closed their airspace, though the UK advises against all but essential travel to several Gulf states.",
+   "source": "Nacionale",
+   "url": "https://www.nacionale.com/en/articles/are-flights-to-israel-cancelled-iran-strikes-ben-gurion-closed-airspace-dubai-doha",
+   "date": "2027-01-01"
+  },
+  {
+   "feed": "markets",
+   "category": "Commodities",
+   "region": "Global",
+   "importance": 3,
+   "tickers": [
+    "BZ=F",
+    "CL=F"
+   ],
+   "headline": "Brent ended 2026 up about 48% at $90.33, its best year since 2021, before the weekend escalation",
+   "summary": "Brent jumped 7.1% on 31 December on strike reports; a US blockade has halted Iranian crude exports, with about 43m barrels stranded in the Gulf. Forecasters (EIA $85 average, Goldman ~$78 by December) had expected prices to ease in 2027, a view the renewed war now tests when futures reopen Sunday evening.",
+   "source": "The National",
+   "url": "https://www.thenationalnews.com/business/energy/2027/01/01/brent-posts-biggest-annual-gain-in-five-years-as-iran-looms-over-2027/",
+   "date": "2027-01-01"
+  },
+  {
+   "feed": "markets",
+   "category": "Market move",
+   "region": "Crypto",
+   "importance": 2,
+   "tickers": [
+    "BTC-USD"
+   ],
+   "headline": "Bitcoin drops about 5.5% to roughly $46,600 as the only major market trading through the strikes",
+   "summary": "CoinMarketCap data showed BTC at $46,643 shortly after midnight UTC, down 21% over 30 days, on thinner-than-usual turnover. Bitcoin is acting as the weekend's real-time risk gauge while other markets are closed.",
+   "source": "CoinMarketCap",
+   "url": "https://coinmarketcap.com/top-stories/6b3845bc4926ba39ffb11d28/",
+   "date": "2027-01-02"
+  },
+  {
+   "feed": "markets",
+   "category": "Hidden / social",
+   "region": "US",
+   "importance": 2,
+   "tickers": [],
+   "headline": "Polymarket odds of a 25bp Fed hike on 27 January rise to about 92%",
+   "summary": "That is up from about 85% in futures pricing before the strikes, per CoinGape citing Polymarket, as traders weigh an oil-driven inflation impulse. December minutes showed almost all officials expect further hikes in 2027.",
+   "source": "CoinGape",
+   "url": "https://coingape.com/bitcoin-falls-as-u-s-iran-war-resumes-with-fresh-u-s-israeli-strikes/",
+   "date": "2027-01-02"
+  },
+  {
+   "feed": "markets",
+   "category": "Policy / trade",
+   "region": "UK",
+   "importance": 1,
+   "tickers": [],
+   "headline": "UK temporarily withdraws embassy staff from Iran hours before the strikes",
+   "summary": "The Foreign Office called the move precautionary, said the Tehran embassy would operate remotely, and kept its advice against all travel to Iran.",
+   "source": "Global Oil Shock",
+   "url": "https://globaloilshock.com/en/news/brent-crude-price-uk-withdraws-iran-staff-1-january-2027/",
+   "date": "2027-01-01"
+  },
+  {
+   "feed": "markets",
+   "category": "Company action",
+   "region": "US",
+   "importance": 2,
+   "tickers": [
+    "TSLA"
+   ],
+   "headline": "Update: Tesla's own consensus points to about 481,900 Q4 deliveries, just short of a record year",
+   "summary": "The 28-analyst consensus compiled by Tesla sees 481,871 deliveries and 16.8 GWh of storage; about 483,900 are needed to beat 2023's annual record. The report, due today, is expected to be the first to include Cybercab deliveries.",
+   "source": "Not a Tesla App",
+   "url": "https://www.notateslaapp.com/news/5280/tesla-q4-2026-deliveries-what-to-expect-on-jan-2",
+   "date": "2026-12-31"
+  },
+  {
+   "feed": "markets",
+   "category": "Analyst calls",
+   "region": "India",
+   "importance": 1,
+   "tickers": [
+    "^NSEI",
+    "^BSESN"
+   ],
+   "headline": "Technical analysts map Nifty 30,000 and Sensex 1 lakh as 2027 upside targets",
+   "summary": "Religare's Ajit Mishra sees Nifty resistance at 26,500 and 28,500 and says the long-term uptrend holds above 22,600; a Sensex breakout near 87,450 could open 94,050 and 99,000. Both indices fell about 3% in 2026.",
+   "source": "Business Standard",
+   "url": "https://www.business-standard.com/markets/news/nifty-eyes-30-000-sensex-may-cross-1-00-000-milestone-in-2027-tech-analysts-126123000096_1.html",
+   "date": "2026-12-30"
+  },
+  {
+   "feed": "markets",
+   "category": "Company action",
+   "region": "US",
+   "importance": 1,
+   "tickers": [
+    "CZR",
+    "IRDM",
+    "AES",
+    "ON",
+    "SYNA"
+   ],
+   "headline": "2026 deal recap: Fertitta's $17.6bn Caesars buy, the $10.7bn AES take-private and Rocket Lab-Iridium lead",
+   "summary": "Benzinga's year-end list also includes Verizon's $6.5bn Fidium deal and onsemi-Synaptics ($5.7bn), while QVC, DISH DBS and LiveWire were among notable Chapter 11 filings.",
+   "source": "Benzinga",
+   "url": "https://www.benzinga.com/m-a/26/12/64513730/who-bought-what-who-went-bust-a-look-back-at-2026s-biggest-deals-and-bankruptcies",
+   "date": "2026-12-30"
+  },
+  {
+   "feed": "markets",
+   "category": "Week ahead",
+   "region": "Global",
+   "importance": 2,
+   "tickers": [],
+   "headline": "Week ahead: oil reopens Sunday; Asia/Europe 4 Jan; ISM 5 Jan; euro-area CPI 6 Jan; payrolls 8 Jan",
+   "summary": "Consensus: ISM manufacturing 55.1 and JOLTS 7.75m (5 Jan), ADP +45k (6 Jan), ISM services 55.3 (7 Jan), and payrolls +70k with 4.1% unemployment (8 Jan); euro-area flash CPI follows November's 3.7%. Also watch the Tehran regional ministers' meeting, Tesla deliveries, and CES (6-9 Jan).",
+   "source": "FX Leaders",
+   "url": "https://www.fxleaders.com/news/2027/01/01/week-ahead-us-jobs-report-nfp-ism-eurozone-inflation/",
+   "date": "2027-01-01"
+  },
+  {
+   "feed": "ai",
+   "category": "Policy & safety",
+   "region": "China",
+   "importance": 2,
+   "tickers": [],
+   "headline": "Update: China publishes its full draft AI Law, including power to retaliate against foreign restrictions",
+   "summary": "The 81-article text, open for comment until 29 January, covers offshore AI providers serving China and bars AI-generated content the law prohibits. Article 71 allows action against 'discriminatory' foreign measures, days after the US chip export law took effect.",
+   "source": "Tom's Hardware",
+   "url": "https://www.tomshardware.com/tech-industry/policy/china-releases-full-ai-law-draft-enables-retaliation-against-foreign-restrictions-proposed-rules-allow-beijing-and-state-departments-to-tighten-llm-guardrails-regulate-offshore-providers",
+   "date": "2027-01-01"
+  },
+  {
+   "feed": "ai",
+   "category": "Capital markets",
+   "region": "US",
+   "importance": 2,
+   "tickers": [],
+   "headline": "PitchBook: US startups raised a record $618.5bn in 2026, with about 80% going to AI",
+   "summary": "That is nearly double 2025, though Q4 funding was $96.9bn and AI's share fell to 63%. Anthropic's November listing made up 89% of global exit value last quarter, per the report.",
+   "source": "The Next Web",
+   "url": "https://thenextweb.com/news/us-startups-record-618-5-billion-2026-ai-80-percent-pitchbook",
+   "date": "2027-01-01"
+  },
+  {
+   "feed": "ai",
+   "category": "Industry",
+   "region": "Middle East",
+   "importance": 2,
+   "tickers": [
+    "MSFT",
+    "AMZN",
+    "GOOGL"
+   ],
+   "headline": "Renewed Iran war puts Gulf AI data centres and undersea cables back in the risk frame",
+   "summary": "Before the latest strikes, Tehran had threatened Gulf targets including data centres and undersea cables; hyperscalers have multibillion-dollar AI and cloud builds in the UAE and Saudi Arabia, and AWS facilities were hit by drones in March 2026.",
+   "source": "PBS NewsHour (AP)",
+   "url": "https://www.pbs.org/newshour/world/iranian-state-media-reports-explosions-in-tehran-and-other-cities-as-u-s-iran-tensions-ratchet-up",
+   "date": "2027-01-01"
+  },
+  {
+   "feed": "ai",
+   "category": "Industry",
+   "region": "Nvidia",
+   "importance": 2,
+   "tickers": [
+    "NVDA",
+    "AMD",
+    "INTC",
+    "QCOM"
+   ],
+   "headline": "CES preview: Huang reportedly holds a 5 January event on open models and physical AI",
+   "summary": "Per TrendForce, Nvidia may outline a server-leasing model in which it keeps ownership of infrastructure; Qualcomm's Amon keynotes 6 January, and AMD and Intel CPU updates are possible.",
+   "source": "TrendForce",
+   "url": "https://www.trendforce.com/news/2026/12/28/news-ces-2027-preview-nvidia-may-outline-server-rental-plans-amd-intel-cpu-updates-samsung-humanoid-debut/",
+   "date": "2026-12-28"
+  },
+  {
+   "feed": "ai",
+   "category": "Robotics",
+   "region": "Samsung",
+   "importance": 1,
+   "tickers": [
+    "005930.KS"
+   ],
+   "headline": "Samsung may debut two humanoid robots at CES, with factory trials from H2 2027",
+   "summary": "A manufacturing-focused robot could start trials on chip and appliance lines in the second half, while LG is expected to show a bipedal CLOiD home robot, per TrendForce (reported expectations).",
+   "source": "TrendForce",
+   "url": "https://www.trendforce.com/news/2026/12/28/news-ces-2027-preview-nvidia-may-outline-server-rental-plans-amd-intel-cpu-updates-samsung-humanoid-debut/",
+   "date": "2026-12-28"
+  },
+  {
+   "feed": "ai",
+   "category": "Hidden / social",
+   "region": "Global",
+   "importance": 1,
+   "tickers": [],
+   "headline": "New Year predictions: AI leaders split from 'superintelligence in 2027' to 'no AGI this year'",
+   "summary": "A 36Kr roundup logs Anthropic's Jack Clark giving about even odds of AI building its own successor in 2027, Musk and Suleyman forecasting dramatic gains, and Gary Marcus and Hinton on the sceptical and risk side.",
+   "source": "36Kr",
+   "url": "https://eu.36kr.com/en/p/4136915012445958",
+   "date": "2027-01-01"
+  },
+  {
+   "feed": "ai",
+   "category": "Policy & safety",
+   "region": "OpenAI",
+   "importance": 1,
+   "tickers": [],
+   "headline": "Hacker News threads claim Codex Desktop sends git diffs to analytics despite opt-out",
+   "summary": "The claim, aggregated from developer discussion and not confirmed by OpenAI, follows similar privacy complaints about other desktop AI clients this week.",
+   "source": "Headlines Briefing (Hacker News)",
+   "url": "https://headlinesbriefing.com/dev/hacker-news/codex-desktop-sends-raw-git-diffs-despite-analytics-opt-out-78a62993",
+   "date": "2027-01-01"
+  }
+ ]
+}
